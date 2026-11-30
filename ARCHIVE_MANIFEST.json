@@ -665,7 +665,7 @@
   "docs/archive/current_verification/q3-full.log": "cf83211673b10bf039175859732cfd67cf5cf1376d3c7406ad394c193c940728",
   "docs/archive/current_verification/q3.json": "1c742e728f9f1258ce57f87efd5674d80ec409074d4f78c2840b8f772f8b6ae6",
   "docs/archive/current_verification/verify.json": "15fc24f8f7fbcb14bda2c16e22dd43668b92674da6ffae86a4fda6df4ff8f663",
-  "docs/archive/SOURCE_COPY_MAP.json": "b73b3dbe93ae9b4a1b571790e8d3a994f8b3569591a826b7c896230fe0e44f37",
+  "docs/archive/SOURCE_COPY_MAP.json": "d36be13a122c6b5046b0430df97f227586287fa0307be2065bdcb074cfde09d5",
   "docs/ARCHIVE_NOTES.md": "3267690525d5d263fa55a99f5d54e532185265deb3b95ca107b5444d780490df",
   "docs/original_notes/3.txt": "a5f68c0ac0adb1742291cc0cbc638ba4504b4651bb2e8d3ed758090026312e2f",
   "docs/original_notes/开始这里.md": "56526a99337b18ce7b6797830490f0fae273dd7cbdbf2de620906b48359fc224",
@@ -2157,5 +2157,6 @@
   "research/论文写作准备/结构重写_v2_交付清单.json": "04b857be25bf7e5779ff5f871cc607bf8aa721828b869fabc072d7cacf4faea7",
   "research/论文写作准备/资料/数维杯C题_第四章问题一_论文结构逐节写作与数学证明合并稿.md": "6d0e36282bb1fc7e783e3014f488acaf8abd02aec324aeee1dee1a1903be91d5",
   "research/论文写作准备/资料/第四章_4.1至4.9_结构图_收到版.png": "a4932f7b1c4a2bab1ed066ec120e74d0c0574c9748c7ea173bda5d6ba22f1c3c",
-  "tools/check_archive.py": "d77f505a9a43d4de79d34ec5b1b6dae55c3489917ed0e295416c9f6547eb2dd4"
+  "tools/check_archive.py": "d77f505a9a43d4de79d34ec5b1b6dae55c3489917ed0e295416c9f6547eb2dd4",
+  "archive/earlier_paper/1.pdf": "5f9f52a59a9826c791b580801b182efc9e6108d64bdd31886b6c2af9a2c9d26a"
 }

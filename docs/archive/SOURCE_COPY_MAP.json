@@ -11908,5 +11908,11 @@
     "destination": "archive/packaging_tools/verify_review_delivery.py",
     "sha256": "481f6baf27a85cf717d52880e03881eeb0652d0350062aae24952feaf648a30b",
     "bytes": 3521
+  },
+  {
+    "source": "1.pdf",
+    "destination": "archive/earlier_paper/1.pdf",
+    "sha256": "5f9f52a59a9826c791b580801b182efc9e6108d64bdd31886b6c2af9a2c9d26a",
+    "bytes": 766170
   }
 ]

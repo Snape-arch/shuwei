@@ -1,0 +1,8 @@
+{
+  "primary": "Unweighted mean over 3 cases x 5 mappings x 30 common assignment seeds; task weights normalized inside each trial",
+  "bootstrap": "10000 paired seed-block resamples, preserving all cases/mappings and both fixed transfer folds for a sampled seed",
+  "interval_scope": "Conditional on the existing source pools; 2 transfer folds and 6 seeds do not establish population-wide environment coverage",
+  "confirmation_selection": "Frozen before inspecting these 30 new assignment seeds; same four already inspected test environments",
+  "timing": "Use wall_policy_ms in confirmation for end-to-end policy time including Bayesian update. Earlier validation policy_ms excludes the update overhead and is core planning time only.",
+  "terminal_mse": "Training crossfit prediction improvement is not automatically a scheduling improvement"
+}

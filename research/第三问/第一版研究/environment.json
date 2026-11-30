@@ -1,0 +1,14 @@
+{
+  "numpy": "2.4.1",
+  "pandas": "3.0.0",
+  "scipy": "1.17.0",
+  "scikit-learn": "1.8.0",
+  "pyarrow": "25.0.0",
+  "matplotlib": "3.10.8",
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "ortools": "9.15.6755",
+  "workers": 4,
+  "solver": "single-thread CP-SAT; deterministic search budget 0.05; native C rollouts",
+  "native_compiler": "LLVM clang MinGW target; D:/mingw64 sysroot"
+}

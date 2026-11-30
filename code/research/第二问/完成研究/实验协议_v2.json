@@ -1,0 +1,23 @@
+{
+  "version":"q2-completion-v2.0", "registered":"before new action-value outcomes", "seed":20261122,
+  "scope":"bounded completion of all optional modules in received proposal; negative results retained",
+  "prior_round":"Q2 stageAB-v1 remains unchanged; validation/test already repeatedly seen; all new scores exploratory re-evaluation",
+  "primary_objective":"environment-record-hand-window macro MSE, hard request budget, external cost weight zero; MDE always reported as secondary",
+  "clock":"same Q2-v1 rosters, score before current action, max one pending, capture=request at actual existing frame, arrival=capture+delay, update at capture then propagate",
+  "alignment_amendment":"v2 planner uses uniform checkpoint weights 1/N matching primary empirical MSE, rather than v1 near-uniform elapsed-time weights; all new methods compared on v2 engine",
+  "scenarios":[{"L":1,"B":2,"d":0.1},{"L":0.5,"B":2,"d":0.1},{"L":2,"B":2,"d":0.1},{"L":1,"B":1,"d":0.1},{"L":1,"B":4,"d":0.1},{"L":1,"B":2,"d":0},{"L":1,"B":2,"d":0.2}],
+  "training":"twelve Q1 fit environments; three outer environment folds for candidate CV; outer-training labels use inner held-out Q1 mean bundles, outer evaluation uses held-out outer mean bundle; risk heads inherited from corresponding outer training only",
+  "selection_claim":"candidate cross-validation used for selection, not an unbiased estimate of selected winner; old validation/test cannot be used to retune",
+  "pair_labels":{"continuation":"fixed empirical-risk DP with same algorithm separately re-planning under each branch state; also record MDE branch outcomes","current_action":"force request versus force wait from identical legal state; score future qualified references only; same overall budget and timing","label_units":"difference in remaining squared-error sum divided by whole-window qualified checkpoint count; root proxy gap same whole-window normalization","training_roster":"every second window per record/hand, three history policies none/uniform/risk-DP, at most two reproducibly sampled legal checkpoints per history; seven scenarios","test_labels":"diagnostic only, never update parameters"},
+  "models":{"ridge":{"alpha":0.2},"gam":{"alpha":1.0,"knots_quantiles":[0.25,0.5,0.75]},"tree":{"max_depth":3,"min_samples_leaf":150},"residual":"paired replay gap minus DP gap; training-only 1/99 percentile winsorization","uncertainty":"leave-one-training-environment-out model prediction spread, descriptive not confidence guarantee","fallback":"outside training feature range plus 10% span, insufficient support, or ambiguous corrected gap: base DP"},
+  "candidate_parameters":{"rho":[0,0.25,0.5,1],"kappa":[0,0.5,1],"horizon_fraction":[0.5,0.75,1],"internal_cost":0},
+  "search":{"methods":["grid","random","GP_expected_improvement_BO"],"evaluations_per_run":12,"seeds":[11,29,47],"shared_initial_points":4,"fixed_external_score":"training CV primary MSE","BO_kernel":"fixed Matern-5/2 lengthscale 0.35 on unit cube, GP alpha 1e-6, expected improvement xi=0.005","selection":"within 1% of minimum MSE prefer smaller rho, full horizon, greater conservatism, fewer parameters; family retained only if macro MSE improves >=1% and wins >=2/3 folds against its base"},
+  "optional_modules":["MDE-aligned loss DP","GAM","small_tree","conservative action flips","BO-vs-grid-vs-random same evaluation budget","one value-policy iteration","causal innovation/history features","request-cost frontier","training-scale tolerance-cost frontier","replay path calibration","natural-quality diagnostics","all-seven-scenario robustness","runtime and failure case audits"],
+  "cost_sweep_training_MSE_factors":[0,0.01,0.03,0.1,0.3],
+  "tolerance_training_RMS_factors":[0.25,0.5,1],
+  "iteration":"exactly one additional paired-label generation and refit under corrected fixed continuation; no unbounded search",
+  "new_candidate":"history/innovation-aware residual using only visible prefix change, last returned innovation and velocity alignment; compare separately to six-factor residual",
+  "deliverables":["frozen executable model","causal replay and source","all optional experiment results","vector figures + interactive HTML","Chinese chapter-five MD and LaTeX/PDF in separate manuscript version","result provenance and reproducibility audit"],
+  "nonclaims":["global continuous POMDP optimality","strict 95% or physical safety guarantee","new independent test","BO guaranteed global optimum"],
+  "missing_official_attachment":"missing_observation_experiments.md absent in current package; all numerical replay conditions local declared scenarios"
+}

@@ -1,0 +1,19 @@
+{
+  "states": 9,
+  "repetitions": 12,
+  "alternating_order": true,
+  "mean": [
+    {
+      "method": "adaptive_base",
+      "ms": 7.551049080103877,
+      "work": 218.66666666666666
+    },
+    {
+      "method": "rolling64",
+      "ms": 12.814040740421559,
+      "work": 483.55555555555554
+    }
+  ],
+  "timing_reduction": 0.4107206904466685,
+  "work_reduction": 0.5477941176470589
+}

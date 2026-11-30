@@ -1,0 +1,33 @@
+{
+  "q1": {
+    "model": "six-dimensional keypoint-0 position/velocity; gamma=4; fixed Q/R; Student4 future density; empirical regions",
+    "api": "第一问/第三轮/scripts/final_predictor.py:FinalPredictor",
+    "configuration": "第一问/第三轮/results/final_decision.json",
+    "history": [
+      "第一问/results",
+      "第一问/升级研究/results",
+      "第一问/第三轮/results"
+    ]
+  },
+  "q2": {
+    "model": "finite-horizon deterministic moment surrogate DP + paired action-gap spline + two separate guards",
+    "api": "第二问/完成研究/scripts/final_policy.py:FrozenObservationPolicy",
+    "configuration": "第二问/完成研究/results/final_policy.json",
+    "BO_role": "offline diagnostic; not adopted as core",
+    "history": [
+      "第二问/results",
+      "第二问/完成研究/results",
+      "第二问/收尾定稿/results"
+    ]
+  },
+  "q3": {
+    "model": "prefix duration + trial-reset Bayesian family shift + adaptive common-scenario rolling",
+    "api": "第三问/第三轮研究/scripts/policy_v3.py:Policy3",
+    "configuration": "第三问/第三轮研究/results/final_policy_v3.json",
+    "history": [
+      "第三问/第一版研究/results",
+      "第三问/第二轮研究/results",
+      "第三问/第三轮研究/results"
+    ]
+  }
+}

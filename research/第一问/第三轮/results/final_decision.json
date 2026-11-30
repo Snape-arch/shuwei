@@ -1,0 +1,10 @@
+{
+  "CV_chosen": "P3_r0.1",
+  "validation_NLL_gain": 0.27846277214296933,
+  "validation_radius95_ratio": 1.1223492003132054,
+  "validation_max_coverage_drop": 0.020108837847493954,
+  "accepted": false,
+  "final_probability_model": "P0",
+  "point_mean_fixed": true,
+  "validation_previously_used_in_prior_rounds": true
+}

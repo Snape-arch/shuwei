@@ -1,0 +1,36 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+LPDHUO+TimesNewRomanPS-BoldMT        CID TrueType      Identity-H       yes yes yes      4  0
+CVVUSW+TimesNewRomanPSMT             CID TrueType      Identity-H       yes yes yes      6  0
+KNHAWY+TimesNewRomanPS-BoldItalicMT  CID TrueType      Identity-H       yes yes yes      8  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes     34  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     41  0
+MNEDNX+NewTXMI                       Type 1C           Builtin          yes yes yes     57  0
+CURIYX+TeXGyreTermesX-Regular        Type 1C           Custom           yes yes yes     58  0
+APTBVA+txmiaX                        Type 1C           Builtin          yes yes yes     59  0
+REHUWH+txsys                         Type 1C           Builtin          yes yes yes     60  0
+FPPUZU+txexs                         Type 1C           Builtin          yes yes no      69  0
+MFUYSJ+txsym                         Type 1C           Builtin          yes yes yes     70  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes     77  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     84  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    125  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    132  0
+ZNGAIE+NewTXMI7                      Type 1C           Builtin          yes yes yes    159  0
+GCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes    167  0
+BMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes    174  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    181  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    188  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    220  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    227  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    244  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    251  0
+OZKMMV+TeXGyreTermesX-Bold           Type 1C           Custom           yes yes yes    275  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    300  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    307  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    325  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    332  0
+NIWXNK+TimesNewRomanPS-ItalicMT      CID TrueType      Identity-H       yes yes yes    356  0
+JWEIGB+LMMono12-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    363  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    398  0
+HIQOUK+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes    405  0
+HIQOUK+ArialMT                       CID TrueType      Identity-H       yes yes yes    449  0

@@ -1,0 +1,1080 @@
+最终支撑包AI辅助标注清单
+ZIP: C:\Users\34712\Desktop\数维杯\C题最终交付_SWBMCM2635565_复核更新版\01_正式提交\CSWBMCM2635565fj.zip
+SHA256: 6fd0b79227cda621dd3875dc4b17656c0ad93f4cabc6d813cbc54bfb6121f7ee
+
+
+[代码与脚本]
+文件名: INSTALL_AND_RUN.cmd
+包内路径: INSTALL_AND_RUN.cmd
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/INSTALL_AND_RUN.cmd
+首处标注行: 2
+首处内容: REM AI-assisted: OpenAI Codex / GPT-6.1 Sol (gpt-6.1-sol), OpenAI.
+
+文件名: make_figures.py
+包内路径: figure_project/scripts/make_figures.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/figure_project/scripts/make_figures.py
+首处标注行: 1
+首处内容: # AI-assisted: OpenAI Codex / GPT-6.1 Sol (gpt-6.1-sol), OpenAI.
+
+文件名: audit_archives.py
+包内路径: research/C题数据处理/scripts/audit_archives.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/audit_archives.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: extract_raw.py
+包内路径: research/C题数据处理/scripts/extract_raw.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/extract_raw.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: inspect_package.py
+包内路径: research/C题数据处理/scripts/inspect_package.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/inspect_package.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: observe_and_report.py
+包内路径: research/C题数据处理/scripts/observe_and_report.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/observe_and_report.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: prepare_data.py
+包内路径: research/C题数据处理/scripts/prepare_data.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/prepare_data.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_pipeline.py
+包内路径: research/C题数据处理/scripts/run_pipeline.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/run_pipeline.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_data.py
+包内路径: research/C题数据处理/scripts/verify_data.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/scripts/verify_data.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: delivery_native.py
+包内路径: research/delivery_native.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/delivery_native.py
+首处标注行: 3
+首处内容: AI-assisted packaging: OpenAI Codex, OpenAI, 2026-11-23.
+
+文件名: smoke_interfaces.py
+包内路径: research/smoke_interfaces.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/smoke_interfaces.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: analyze_results.py
+包内路径: research/第一问/scripts/analyze_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/scripts/analyze_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_protocol_support.py
+包内路径: research/第一问/scripts/check_protocol_support.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/scripts/check_protocol_support.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: kf_core.cpp
+包内路径: research/第一问/scripts/kf_core.cpp
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/scripts/kf_core.cpp
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q1_common.py
+包内路径: research/第一问/scripts/q1_common.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/scripts/q1_common.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_experiments.py
+包内路径: research/第一问/scripts/run_experiments.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/scripts/run_experiments.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_experiment_engine.py
+包内路径: research/第一问/scripts/verify_experiment_engine.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/scripts/verify_experiment_engine.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: predict_interface.py
+包内路径: research/第一问/升级研究/scripts/predict_interface.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/predict_interface.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: region_sensitivity.py
+包内路径: research/第一问/升级研究/scripts/region_sensitivity.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/region_sensitivity.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_ar.py
+包内路径: research/第一问/升级研究/scripts/v2_ar.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_ar.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_data.py
+包内路径: research/第一问/升级研究/scripts/v2_data.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_data.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_diagnostics.py
+包内路径: research/第一问/升级研究/scripts/v2_diagnostics.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_diagnostics.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_experiments.py
+包内路径: research/第一问/升级研究/scripts/v2_experiments.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_experiments.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_followup_checks.py
+包内路径: research/第一问/升级研究/scripts/v2_followup_checks.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_followup_checks.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_models.py
+包内路径: research/第一问/升级研究/scripts/v2_models.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_models.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_native.c
+包内路径: research/第一问/升级研究/scripts/v2_native.c
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_native.c
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v2_report.py
+包内路径: research/第一问/升级研究/scripts/v2_report.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/v2_report.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_archive_and_interface.py
+包内路径: research/第一问/升级研究/scripts/verify_archive_and_interface.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/verify_archive_and_interface.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_v2_engine.py
+包内路径: research/第一问/升级研究/scripts/verify_v2_engine.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/scripts/verify_v2_engine.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: assemble_results.py
+包内路径: research/第一问/第三轮/scripts/assemble_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/assemble_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: descriptive_groups.py
+包内路径: research/第一问/第三轮/scripts/descriptive_groups.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/descriptive_groups.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: final_predictor.py
+包内路径: research/第一问/第三轮/scripts/final_predictor.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/final_predictor.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: path_risk.py
+包内路径: research/第一问/第三轮/scripts/path_risk.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/path_risk.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_v3.py
+包内路径: research/第一问/第三轮/scripts/run_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/run_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: sensitivity_final.py
+包内路径: research/第一问/第三轮/scripts/sensitivity_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/sensitivity_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v3_common.py
+包内路径: research/第一问/第三轮/scripts/v3_common.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/v3_common.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v3_diagnostics.py
+包内路径: research/第一问/第三轮/scripts/v3_diagnostics.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/v3_diagnostics.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: v3_heads.py
+包内路径: research/第一问/第三轮/scripts/v3_heads.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/v3_heads.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_final.py
+包内路径: research/第一问/第三轮/scripts/verify_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/verify_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_v3_heads.py
+包内路径: research/第一问/第三轮/scripts/verify_v3_heads.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/scripts/verify_v3_heads.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: audit_results.py
+包内路径: research/第三问/第一版研究/scripts/audit_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/audit_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: matched_budget.py
+包内路径: research/第三问/第一版研究/scripts/matched_budget.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/matched_budget.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: publish_results.py
+包内路径: research/第三问/第一版研究/scripts/publish_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/publish_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_data.py
+包内路径: research/第三问/第一版研究/scripts/q3_data.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_data.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_diagnostics.py
+包内路径: research/第三问/第一版研究/scripts/q3_diagnostics.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_diagnostics.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_models.py
+包内路径: research/第三问/第一版研究/scripts/q3_models.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_models.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_native.c
+包内路径: research/第三问/第一版研究/scripts/q3_native.c
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_native.c
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_planner.py
+包内路径: research/第三问/第一版研究/scripts/q3_planner.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_planner.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_policy.py
+包内路径: research/第三问/第一版研究/scripts/q3_policy.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_policy.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q3_world.py
+包内路径: research/第三问/第一版研究/scripts/q3_world.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/q3_world.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_q3.py
+包内路径: research/第三问/第一版研究/scripts/run_q3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/run_q3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: seal_delivery.py
+包内路径: research/第三问/第一版研究/scripts/seal_delivery.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/seal_delivery.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: summarize_results.py
+包内路径: research/第三问/第一版研究/scripts/summarize_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/summarize_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_protocol.py
+包内路径: research/第三问/第一版研究/scripts/verify_protocol.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/verify_protocol.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: write_report.py
+包内路径: research/第三问/第一版研究/scripts/write_report.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第一版研究/scripts/write_report.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: analyze_v3.py
+包内路径: research/第三问/第三轮研究/scripts/analyze_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/analyze_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: archive_precheck.py
+包内路径: research/第三问/第三轮研究/scripts/archive_precheck.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/archive_precheck.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: audit_v3.py
+包内路径: research/第三问/第三轮研究/scripts/audit_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/audit_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_pdf_v3.py
+包内路径: research/第三问/第三轮研究/scripts/check_pdf_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/check_pdf_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: clean_ablation.py
+包内路径: research/第三问/第三轮研究/scripts/clean_ablation.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/clean_ablation.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: environment_transfer.py
+包内路径: research/第三问/第三轮研究/scripts/environment_transfer.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/environment_transfer.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: feedback_transfer.py
+包内路径: research/第三问/第三轮研究/scripts/feedback_transfer.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/feedback_transfer.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: native_extension.inc
+包内路径: research/第三问/第三轮研究/scripts/native_extension.inc
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/native_extension.inc
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: native_v3.c
+包内路径: research/第三问/第三轮研究/scripts/native_v3.c
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/native_v3.c
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: plot_v3.py
+包内路径: research/第三问/第三轮研究/scripts/plot_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/plot_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: policy_v3.py
+包内路径: research/第三问/第三轮研究/scripts/policy_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/policy_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: probe_extra.py
+包内路径: research/第三问/第三轮研究/scripts/probe_extra.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/probe_extra.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: register_components.py
+包内路径: research/第三问/第三轮研究/scripts/register_components.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/register_components.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: register_deep.py
+包内路径: research/第三问/第三轮研究/scripts/register_deep.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/register_deep.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: register_family.py
+包内路径: research/第三问/第三轮研究/scripts/register_family.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/register_family.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: register_feedback.py
+包内路径: research/第三问/第三轮研究/scripts/register_feedback.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/register_feedback.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: register_shrink.py
+包内路径: research/第三问/第三轮研究/scripts/register_shrink.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/register_shrink.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_precision.py
+包内路径: research/第三问/第三轮研究/scripts/run_precision.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/run_precision.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_v3.py
+包内路径: research/第三问/第三轮研究/scripts/run_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/run_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: seal_v3.py
+包内路径: research/第三问/第三轮研究/scripts/seal_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/seal_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: setup_v3.py
+包内路径: research/第三问/第三轮研究/scripts/setup_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/setup_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: timing_v3.py
+包内路径: research/第三问/第三轮研究/scripts/timing_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/timing_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: train_components.py
+包内路径: research/第三问/第三轮研究/scripts/train_components.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/train_components.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_feedback.py
+包内路径: research/第三问/第三轮研究/scripts/verify_feedback.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/verify_feedback.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: write_v3.py
+包内路径: research/第三问/第三轮研究/scripts/write_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第三轮研究/scripts/write_v3.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: analyze_final.py
+包内路径: research/第三问/第二轮研究/scripts/analyze_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/analyze_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: analyze_round.py
+包内路径: research/第三问/第二轮研究/scripts/analyze_round.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/analyze_round.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: audit_final.py
+包内路径: research/第三问/第二轮研究/scripts/audit_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/audit_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: audit_v2.py
+包内路径: research/第三问/第二轮研究/scripts/audit_v2.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/audit_v2.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: calibration.py
+包内路径: research/第三问/第二轮研究/scripts/calibration.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/calibration.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_pdf.py
+包内路径: research/第三问/第二轮研究/scripts/check_pdf.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/check_pdf.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: cp_benchmark.py
+包内路径: research/第三问/第二轮研究/scripts/cp_benchmark.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/cp_benchmark.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: mechanisms.py
+包内路径: research/第三问/第二轮研究/scripts/mechanisms.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/mechanisms.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: plot_final.py
+包内路径: research/第三问/第二轮研究/scripts/plot_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/plot_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: plot_round.py
+包内路径: research/第三问/第二轮研究/scripts/plot_round.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/plot_round.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: policy_v2.py
+包内路径: research/第三问/第二轮研究/scripts/policy_v2.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/policy_v2.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: prepare_analysis_final.py
+包内路径: research/第三问/第二轮研究/scripts/prepare_analysis_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/prepare_analysis_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: prepare_freeze.py
+包内路径: research/第三问/第二轮研究/scripts/prepare_freeze.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/prepare_freeze.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: prepare_plot_final.py
+包内路径: research/第三问/第二轮研究/scripts/prepare_plot_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/prepare_plot_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_round.py
+包内路径: research/第三问/第二轮研究/scripts/run_round.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/run_round.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: seal_final.py
+包内路径: research/第三问/第二轮研究/scripts/seal_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/seal_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: setup_round.py
+包内路径: research/第三问/第二轮研究/scripts/setup_round.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/setup_round.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: timing_benchmark.py
+包内路径: research/第三问/第二轮研究/scripts/timing_benchmark.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/timing_benchmark.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_round.py
+包内路径: research/第三问/第二轮研究/scripts/verify_round.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/verify_round.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: write_chapter.py
+包内路径: research/第三问/第二轮研究/scripts/write_chapter.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/write_chapter.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: write_final.py
+包内路径: research/第三问/第二轮研究/scripts/write_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第三问/第二轮研究/scripts/write_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: analyze_and_plot.py
+包内路径: research/第二问/scripts/analyze_and_plot.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/analyze_and_plot.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_planner.py
+包内路径: research/第二问/scripts/check_planner.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/check_planner.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: diagnostics.py
+包内路径: research/第二问/scripts/diagnostics.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/diagnostics.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: final_audit.py
+包内路径: research/第二问/scripts/final_audit.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/final_audit.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q2_common.py
+包内路径: research/第二问/scripts/q2_common.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/q2_common.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: q2_native.c
+包内路径: research/第二问/scripts/q2_native.c
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/q2_native.c
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_experiments.py
+包内路径: research/第二问/scripts/run_experiments.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/scripts/run_experiments.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: audit_and_package.py
+包内路径: research/第二问/完成研究/scripts/audit_and_package.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/audit_and_package.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_models.py
+包内路径: research/第二问/完成研究/scripts/check_models.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/check_models.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: clock_diagnostic.py
+包内路径: research/第二问/完成研究/scripts/clock_diagnostic.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/clock_diagnostic.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: condition_diagnostics.py
+包内路径: research/第二问/完成研究/scripts/condition_diagnostics.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/condition_diagnostics.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: evaluate_final.py
+包内路径: research/第二问/完成研究/scripts/evaluate_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/evaluate_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: final_policy.py
+包内路径: research/第二问/完成研究/scripts/final_policy.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/final_policy.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: finish_training.py
+包内路径: research/第二问/完成研究/scripts/finish_training.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/finish_training.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: postprocess.py
+包内路径: research/第二问/完成研究/scripts/postprocess.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/postprocess.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: publish_results.py
+包内路径: research/第二问/完成研究/scripts/publish_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/publish_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: render_manuscript.py
+包内路径: research/第二问/完成研究/scripts/render_manuscript.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/render_manuscript.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_completion.py
+包内路径: research/第二问/完成研究/scripts/run_completion.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/run_completion.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: value_common.py
+包内路径: research/第二问/完成研究/scripts/value_common.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/value_common.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: value_native.c
+包内路径: research/第二问/完成研究/scripts/value_native.c
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/value_native.c
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: write_deliverables.py
+包内路径: research/第二问/完成研究/scripts/write_deliverables.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/完成研究/scripts/write_deliverables.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: close_search.py
+包内路径: research/第二问/收尾定稿/scripts/close_search.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/收尾定稿/scripts/close_search.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: deliver_final.py
+包内路径: research/第二问/收尾定稿/scripts/deliver_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/收尾定稿/scripts/deliver_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: finalize_writing.py
+包内路径: research/第二问/收尾定稿/scripts/finalize_writing.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第二问/收尾定稿/scripts/finalize_writing.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build.py
+包内路径: research/论文写作准备/LaTeX中文工作稿/build.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/LaTeX中文工作稿/build.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: prepare_tables.py
+包内路径: research/论文写作准备/prepare_tables.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/prepare_tables.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_manuscript_math.py
+包内路径: research/论文写作准备/verify_manuscript_math.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/verify_manuscript_math.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build_reference_pack.py
+包内路径: research/论文写作准备/参考文献核验_20261121/scripts/build_reference_pack.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/参考文献核验_20261121/scripts/build_reference_pack.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: fetch_crossref.py
+包内路径: research/论文写作准备/参考文献核验_20261121/scripts/fetch_crossref.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/参考文献核验_20261121/scripts/fetch_crossref.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: fetch_primary_sources.py
+包内路径: research/论文写作准备/参考文献核验_20261121/scripts/fetch_primary_sources.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/参考文献核验_20261121/scripts/fetch_primary_sources.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: validate_pack.py
+包内路径: research/论文写作准备/参考文献核验_20261121/scripts/validate_pack.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/参考文献核验_20261121/scripts/validate_pack.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build.py
+包内路径: research/论文写作准备/归档/结构重写前_中文稿_v1/build.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/归档/结构重写前_中文稿_v1/build.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: prepare_tables.py
+包内路径: research/论文写作准备/归档/结构重写前_中文稿_v1/prepare_tables.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/归档/结构重写前_中文稿_v1/prepare_tables.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build.py
+包内路径: research/论文写作准备/第一二问_中文完成稿_v1/build.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第一二问_中文完成稿_v1/build.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build.py
+包内路径: research/论文写作准备/第一二问_中文定稿_v3/build.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第一二问_中文定稿_v3/build.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build.py
+包内路径: research/论文写作准备/第一二问_中文重构稿_v2/build.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第一二问_中文重构稿_v2/build.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_official_updates.py
+包内路径: research/论文写作准备/第二问写作重构_v2/scripts/check_official_updates.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第二问写作重构_v2/scripts/check_official_updates.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: review_delivery.py
+包内路径: research/论文写作准备/第二问写作重构_v2/scripts/review_delivery.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第二问写作重构_v2/scripts/review_delivery.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: rewrite_chapter.py
+包内路径: research/论文写作准备/第二问写作重构_v2/scripts/rewrite_chapter.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第二问写作重构_v2/scripts/rewrite_chapter.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build_snapshot.py
+包内路径: research/项目交接/第一问_封存_20261121/scripts/build_snapshot.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第一问_封存_20261121/scripts/build_snapshot.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: verify_handoff.py
+包内路径: research/项目交接/第一问_封存_20261121/scripts/verify_handoff.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第一问_封存_20261121/scripts/verify_handoff.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: audit_and_package.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/audit_and_package.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/audit_and_package.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: check_models.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/check_models.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/check_models.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: clock_diagnostic.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/clock_diagnostic.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/clock_diagnostic.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: condition_diagnostics.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/condition_diagnostics.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/condition_diagnostics.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: evaluate_final.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/evaluate_final.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/evaluate_final.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: final_policy.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/final_policy.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/final_policy.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: finish_training.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/finish_training.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/finish_training.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: postprocess.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/postprocess.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/postprocess.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: publish_results.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/publish_results.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/publish_results.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: render_manuscript.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/render_manuscript.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/render_manuscript.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_completion.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/run_completion.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/run_completion.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: value_common.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/value_common.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/value_common.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: value_native.c
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/value_native.c
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/value_native.c
+首处标注行: 2
+首处内容: * AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: write_deliverables.py
+包内路径: research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/write_deliverables.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/第二问/完成研究/scripts/write_deliverables.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: build.py
+包内路径: research/项目交接/第二问_完成交付_20261121/论文写作准备/第一二问_中文完成稿_v1/build.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/论文写作准备/第一二问_中文完成稿_v1/build.py
+首处标注行: 1
+首处内容: # AI-assisted development and packaging: OpenAI Codex; developer: OpenAI.
+
+文件名: run_delivery.py
+包内路径: run_delivery.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/run_delivery.py
+首处标注行: 3
+首处内容: AI-assisted implementation: OpenAI Codex / GPT-6.1 Sol (gpt-6.1-sol).
+
+
+[说明与配置]
+文件名: AI_TOOL_USAGE.md
+包内路径: AI_TOOL_USAGE.md
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/AI_TOOL_USAGE.md
+首处标注行: 1
+首处内容: # AI工具使用情况说明
+
+文件名: README_RUN.md
+包内路径: README_RUN.md
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/README_RUN.md
+首处标注行: 66
+首处内容: AI-assisted files identify OpenAI Codex, GPT-6.1 Sol, OpenAI and the model release
+
+文件名: 阶段记录与AI辅助说明.md
+包内路径: audit_evidence/evaluation_history/第一问/升级研究/阶段记录与AI辅助说明.md
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/audit_evidence/evaluation_history/第一问/升级研究/阶段记录与AI辅助说明.md
+首处标注行: 1
+首处内容: # 阶段记录与AI辅助说明
+
+文件名: MODEL_METADATA_VERIFIED.json
+包内路径: provenance/MODEL_METADATA_VERIFIED.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/provenance/MODEL_METADATA_VERIFIED.json
+首处标注行: 2
+首处内容: "tool": "OpenAI Codex",
+
+文件名: AI_TOOL_USAGE.md
+包内路径: research/AI_TOOL_USAGE.md
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/AI_TOOL_USAGE.md
+首处标注行: 1
+首处内容: # AI工具使用情况说明
+
+文件名: preprocessing_config.json
+包内路径: research/C题数据处理/audit/preprocessing_config.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/C题数据处理/audit/preprocessing_config.json
+首处标注行: 20
+首处内容: "ai_assistance": "OpenAI Codex used for preprocessing scripts; user must verify and disclose actual use"
+
+文件名: 实验协议_v2.json
+包内路径: research/第一问/升级研究/实验协议_v2.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/实验协议_v2.json
+首处标注行: 195
+首处内容: "AI_assistance": "OpenAI Codex code, design refinement and analysis assistance; actual app model identifier to be recorded by team",
+
+文件名: 实验协议_v2_阶段A版.json
+包内路径: research/第一问/升级研究/资料/实验协议_v2_阶段A版.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/升级研究/资料/实验协议_v2_阶段A版.json
+首处标注行: 97
+首处内容: "AI_assistance": "OpenAI Codex code, design refinement and analysis assistance; actual app model identifier to be recorded by team"
+
+文件名: 实验协议_v3.json
+包内路径: research/第一问/第三轮/实验协议_v3.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/实验协议_v3.json
+首处标注行: 81
+首处内容: "AI_assistance": "OpenAI Codex implementation and analysis assistance; team to verify and record actual model/version"
+
+文件名: 实验实现_v1_1.json
+包内路径: research/第一问/配置/实验实现_v1_1.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/配置/实验实现_v1_1.json
+首处标注行: 48
+首处内容: "AI_assistance": "OpenAI Codex implementation and analysis assistance, 2026-11-20; record actual app model identifier in team AI-use log"
+
+
+[仅路径或哈希引用]
+文件名: FILE_MANIFEST.json
+包内路径: FILE_MANIFEST.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/FILE_MANIFEST.json
+首处标注行: 13
+首处内容: "audit_evidence/evaluation_history/第一问/升级研究/阶段记录与AI辅助说明.md": "f2f66df383b5a018aa0fbc17986bfc5c350327c38a16bb7f37eb10d8d8d136e8",
+
+文件名: REVIEW_CHECKS.json
+包内路径: audit_evidence/evaluation_history/REVIEW_CHECKS.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/audit_evidence/evaluation_history/REVIEW_CHECKS.json
+首处标注行: 135
+首处内容: "第一问/升级研究/阶段记录与AI辅助说明.md": "f2f66df383b5a018aa0fbc17986bfc5c350327c38a16bb7f37eb10d8d8d136e8",
+
+文件名: final_delivery_manifest.json
+包内路径: provenance/model_metadata_update/第一问/第三轮/results/final_delivery_manifest.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/provenance/model_metadata_update/第一问/第三轮/results/final_delivery_manifest.json
+首处标注行: 196
+首处内容: "第一问\\第三轮\\阶段记录与AI辅助说明.md": "403e61d217d27775ea5d09e73645c4a97cec6ecf650c958d6e86114c6f798c8b",
+
+文件名: final_delivery_manifest.json
+包内路径: provenance/original_hash_manifests/第一问/第三轮/results/final_delivery_manifest.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/provenance/original_hash_manifests/第一问/第三轮/results/final_delivery_manifest.json
+首处标注行: 196
+首处内容: "第一问\\第三轮\\阶段记录与AI辅助说明.md": "403e61d217d27775ea5d09e73645c4a97cec6ecf650c958d6e86114c6f798c8b",
+
+文件名: final_delivery_manifest.json
+包内路径: research/第一问/第三轮/results/final_delivery_manifest.json
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/第一问/第三轮/results/final_delivery_manifest.json
+首处标注行: 196
+首处内容: "第一问\\第三轮\\阶段记录与AI辅助说明.md": "403e61d217d27775ea5d09e73645c4a97cec6ecf650c958d6e86114c6f798c8b",
+
+
+[无显式标注的历史脚本]
+文件名: timing_v3.py
+包内路径: audit_evidence/evaluation_history/第三问/第三轮研究/scripts/timing_v3.py
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/audit_evidence/evaluation_history/第三问/第三轮研究/scripts/timing_v3.py
+首处标注行: —
+
+文件名: build.ps1
+包内路径: research/论文写作准备/LaTeX中文工作稿/build.ps1
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/LaTeX中文工作稿/build.ps1
+首处标注行: —
+
+文件名: build.ps1
+包内路径: research/论文写作准备/归档/结构重写前_中文稿_v1/build.ps1
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/归档/结构重写前_中文稿_v1/build.ps1
+首处标注行: —
+
+文件名: build.ps1
+包内路径: research/论文写作准备/第一二问_中文完成稿_v1/build.ps1
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第一二问_中文完成稿_v1/build.ps1
+首处标注行: —
+
+文件名: build.ps1
+包内路径: research/论文写作准备/第一二问_中文重构稿_v2/build.ps1
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/论文写作准备/第一二问_中文重构稿_v2/build.ps1
+首处标注行: —
+
+文件名: build.ps1
+包内路径: research/项目交接/第二问_完成交付_20261121/论文写作准备/第一二问_中文完成稿_v1/build.ps1
+本地路径: C:/Users/34712/Desktop/数维杯/C题最终交付_SWBMCM2635565_复核更新版/03_源代码与运行/research/项目交接/第二问_完成交付_20261121/论文写作准备/第一二问_中文完成稿_v1/build.ps1
+首处标注行: —
+

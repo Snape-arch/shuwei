@@ -1,0 +1,1005 @@
+{
+  "key": "windows",
+  "requested_doi": "10.1016/j.ejor.2023.10.027",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2023.10.027",
+  "checked_at_utc": "2026-11-21T11:26:15.693376+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            5
+          ]
+        ],
+        "date-time": "2026-06-05T15:23:09Z",
+        "timestamp": 1780672989620,
+        "version": "3.54.1"
+      },
+      "reference-count": 51,
+      "publisher": "Elsevier BV",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2024-04-01T00:00:00Z",
+            "timestamp": 1711929600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100020884",
+          "name": "National Agency for Research and Development",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100020884",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100030716",
+          "name": "Centro de Modelamiento Matemático, Facultad de Ciencias Físicas y Matemáticas",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "FB21005"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "FB21005"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100030716",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100030716",
+          "name": "Centro de Modelamiento Matemático, Facultad de Ciencias Físicas y Matemáticas",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "ACE210010"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ACE210010"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100030716",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002850",
+          "name": "Fondo Nacional de Desarrollo Científico y Tecnológico",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "1231092"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "1231092"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002850",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100002850",
+          "name": "Fondo Nacional de Desarrollo Científico y Tecnológico",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "ID21I10184"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "ID21I10184"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100002850",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100019783",
+          "name": "Agenția Națională pentru Cercetare și Dezvoltare",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100019783",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "European Journal of Operational Research"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.ejor.2023.10.027",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            26
+          ]
+        ],
+        "date-time": "2023-10-26T20:23:42Z",
+        "timestamp": 1698351822000
+      },
+      "page": "792-806",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 5,
+      "title": [
+        "A target-time-windows technique for project scheduling under uncertainty"
+      ],
+      "prefix": "10.1016",
+      "volume": "314",
+      "author": [
+        {
+          "given": "Patricio",
+          "family": "Lamas",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1904-7215",
+          "authenticated-orcid": false,
+          "given": "Marcos",
+          "family": "Goycoolea",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bernardo",
+          "family": "Pagnoncelli",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9886-9721",
+          "authenticated-orcid": false,
+          "given": "Alexandra",
+          "family": "Newman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2023.10.027_b1",
+          "doi-asserted-by": "crossref",
+          "first-page": "483",
+          "DOI": "10.1287/ijoc.2016.0695",
+          "article-title": "Improving the integer L-shaped method",
+          "volume": "28",
+          "author": "Angulo",
+          "year": "2016",
+          "journal-title": "INFORMS Journal on Computing"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b2",
+          "doi-asserted-by": "crossref",
+          "first-page": "86",
+          "DOI": "10.1016/j.ejor.2003.08.027",
+          "article-title": "Executing production schedules in the face of uncertainties: A review and some future directions",
+          "volume": "161",
+          "author": "Aytug",
+          "year": "2005",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b3",
+          "doi-asserted-by": "crossref",
+          "first-page": "457",
+          "DOI": "10.1016/j.ejor.2019.09.052",
+          "article-title": "A robust optimization approach for the multi-mode resource-constrained project scheduling problem",
+          "volume": "291",
+          "author": "Balouka",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b4",
+          "doi-asserted-by": "crossref",
+          "first-page": "35",
+          "DOI": "10.1287/opre.1030.0065",
+          "article-title": "The price of robustness",
+          "volume": "52",
+          "author": "Bertsimas",
+          "year": "2004",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b5",
+          "series-title": "Introduction to stochastic programming",
+          "author": "Birge",
+          "year": "2011"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b6",
+          "first-page": "1",
+          "article-title": "A multistage stochastic programming approach to open pit mine production scheduling with uncertain geology",
+          "author": "Boland",
+          "year": "2008",
+          "journal-title": "Optimization Online"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2023.10.027_b7",
+          "doi-asserted-by": "crossref",
+          "first-page": "4541",
+          "DOI": "10.1109/TPWRS.2017.2672204",
+          "article-title": "Assessing the cost of time-inconsistent operation policies in hydrothermal power systems",
+          "volume": "32",
+          "author": "Brigatto",
+          "year": "2017",
+          "journal-title": "IEEE Transactions on Power Systems"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b8",
+          "series-title": "Project management for the pharmaceutical industry",
+          "author": "Brown",
+          "year": "2016"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2023.10.027_b9",
+          "doi-asserted-by": "crossref",
+          "first-page": "1211",
+          "DOI": "10.1137/07069821X",
+          "article-title": "The exact feasibility of randomized solutions of uncertain convex programs",
+          "volume": "19",
+          "author": "Campi",
+          "year": "2008",
+          "journal-title": "SIAM Journal on Optimization"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2023.10.027_b10",
+          "doi-asserted-by": "crossref",
+          "first-page": "589",
+          "DOI": "10.1007/s10589-018-00055-9",
+          "article-title": "An algorithm for binary linear chance-constrained problems using IIS",
+          "volume": "72",
+          "author": "Canessa",
+          "year": "2019",
+          "journal-title": "Computational Optimization and Applications"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b11",
+          "first-page": "1",
+          "article-title": "On sample average approximation for two-stage stochastic programs without relatively complete recourse",
+          "author": "Chen",
+          "year": "2022",
+          "journal-title": "Mathematical Programming"
+        },
+        {
+          "issue": "3–4",
+          "key": "10.1016/j.ejor.2023.10.027_b12",
+          "first-page": "201",
+          "article-title": "Robust project scheduling",
+          "volume": "3",
+          "author": "Demeulemeester",
+          "year": "2010",
+          "journal-title": "Foundations and Trends® in Technology, Information and Operations Management"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2023.10.027_b13",
+          "doi-asserted-by": "crossref",
+          "first-page": "258",
+          "DOI": "10.1080/10429247.2017.1380579",
+          "article-title": "Measuring project management performance: Case of construction industry",
+          "volume": "29",
+          "author": "Demirkesen",
+          "year": "2017",
+          "journal-title": "Engineering Management Journal"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b14",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/j.ejor.2011.11.044",
+          "article-title": "Two-stage stochastic optimization problems with stochastic ordering constraints on the recourse",
+          "volume": "219",
+          "author": "Dentcheva",
+          "year": "2012",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2023.10.027_b15",
+          "doi-asserted-by": "crossref",
+          "first-page": "5",
+          "DOI": "10.1080/10429247.1998.11415002",
+          "article-title": "Understanding simulation solutions to resource constrained project scheduling problems with stochastic task durations",
+          "volume": "10",
+          "author": "Fernandez",
+          "year": "1998",
+          "journal-title": "Engineering Management Journal"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2023.10.027_b16",
+          "doi-asserted-by": "crossref",
+          "first-page": "471",
+          "DOI": "10.1016/j.ejor.2013.09.036",
+          "article-title": "Recent advances in robust optimization: An overview",
+          "volume": "235",
+          "author": "Gabrel",
+          "year": "2014",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "8",
+          "key": "10.1016/j.ejor.2023.10.027_b17",
+          "doi-asserted-by": "crossref",
+          "first-page": "1409",
+          "DOI": "10.1016/j.compchemeng.2003.10.005",
+          "article-title": "A stochastic programming approach to planning of offshore gas field developments under uncertainty in reserves",
+          "volume": "28",
+          "author": "Goel",
+          "year": "2004",
+          "journal-title": "Computers & Chemical Engineering"
+        },
+        {
+          "issue": "8",
+          "key": "10.1016/j.ejor.2023.10.027_b18",
+          "doi-asserted-by": "crossref",
+          "first-page": "1599",
+          "DOI": "10.1080/00207540310001638055",
+          "article-title": "Robust and reactive project scheduling: a review and classification of procedures",
+          "volume": "42",
+          "author": "Herroelen",
+          "year": "2004",
+          "journal-title": "International Journal of Production Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b19",
+          "doi-asserted-by": "crossref",
+          "first-page": "289",
+          "DOI": "10.1016/j.ejor.2004.04.002",
+          "article-title": "Project scheduling under uncertainty: Survey and research potentials",
+          "volume": "165",
+          "author": "Herroelen",
+          "year": "2005",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b20",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cie.2021.107114",
+          "article-title": "Pharmaceutical R&D project portfolio selection and scheduling under uncertainty: A robust possibilistic optimization approach",
+          "volume": "155",
+          "author": "Hesarsorkh",
+          "year": "2021",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2023.10.027_b21",
+          "doi-asserted-by": "crossref",
+          "first-page": "992",
+          "DOI": "10.1287/opre.1080.0524",
+          "article-title": "The pseudoflow algorithm: A new algorithm for the maximum-flow problem",
+          "volume": "56",
+          "author": "Hochbaum",
+          "year": "2008",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b22",
+          "doi-asserted-by": "crossref",
+          "first-page": "56",
+          "DOI": "10.1016/j.sorms.2014.05.001",
+          "article-title": "Monte Carlo sampling-based methods for stochastic optimization",
+          "volume": "19",
+          "author": "Homem de Mello",
+          "year": "2014",
+          "journal-title": "Surveys in Operations Research and Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b23",
+          "doi-asserted-by": "crossref",
+          "first-page": "239",
+          "DOI": "10.1016/S0377-2217(99)00484-1",
+          "article-title": "Improving project cost estimation by taking into account managerial flexibility",
+          "volume": "127",
+          "author": "Jørgensen",
+          "year": "2000",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "10",
+          "key": "10.1016/j.ejor.2023.10.027_b24",
+          "doi-asserted-by": "crossref",
+          "first-page": "1262",
+          "DOI": "10.1057/jors.1996.153",
+          "article-title": "Project scheduling with discounted cash flows and progress payments",
+          "volume": "47",
+          "author": "Kazaz",
+          "year": "1996",
+          "journal-title": "Journal of the Operational Research Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b25",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Kelley Jr., J. E., & Walker, M. R. (1959). Critical-path planning and scheduling. In Papers presented at the December 1-3, 1959, eastern joint IRE-AIEE-ACM computer conference (pp. 160–173).",
+          "DOI": "10.1145/1460299.1460318"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b26",
+          "doi-asserted-by": "crossref",
+          "first-page": "479",
+          "DOI": "10.1137/S1052623499363220",
+          "article-title": "The sample average approximation method for stochastic discrete optimization",
+          "volume": "12",
+          "author": "Kleywegt",
+          "year": "2002",
+          "journal-title": "SIAM Journal on Optimization"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b27",
+          "doi-asserted-by": "crossref",
+          "first-page": "205",
+          "DOI": "10.1016/S0377-2217(96)00170-1",
+          "article-title": "PSPLIB-a project scheduling problem library: OR software-ORSEP operations research software exchange program",
+          "volume": "96",
+          "author": "Kolisch",
+          "year": "1997",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b28",
+          "series-title": "Mine project scheduling: Deterministic and stochastic models",
+          "author": "Lamas",
+          "year": "2021"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2023.10.027_b29",
+          "doi-asserted-by": "crossref",
+          "first-page": "409",
+          "DOI": "10.1007/s10951-015-0423-3",
+          "article-title": "A purely proactive scheduling procedure for the resource-constrained project scheduling problem with stochastic activity durations",
+          "volume": "19",
+          "author": "Lamas",
+          "year": "2016",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b30",
+          "doi-asserted-by": "crossref",
+          "first-page": "219",
+          "DOI": "10.1007/s00291-018-0533-3",
+          "article-title": "Robust resource-constrained max-NPV project scheduling with stochastic activity duration",
+          "volume": "41",
+          "author": "Liang",
+          "year": "2019",
+          "journal-title": "OR Spectrum"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2023.10.027_b31",
+          "doi-asserted-by": "crossref",
+          "first-page": "1582",
+          "DOI": "10.1016/j.cor.2008.03.001",
+          "article-title": "A two-stage stochastic programming model for transportation network protection",
+          "volume": "36",
+          "author": "Liu",
+          "year": "2009",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b32",
+          "doi-asserted-by": "crossref",
+          "first-page": "674",
+          "DOI": "10.1137/070702928",
+          "article-title": "A sample approximation approach for optimization with probabilistic constraints",
+          "volume": "19",
+          "author": "Luedtke",
+          "year": "2008",
+          "journal-title": "SIAM Journal on Optimization"
+        },
+        {
+          "issue": "1–2",
+          "key": "10.1016/j.ejor.2023.10.027_b33",
+          "doi-asserted-by": "crossref",
+          "first-page": "47",
+          "DOI": "10.1016/S0167-6377(98)00054-6",
+          "article-title": "Monte Carlo bounding techniques for determining solution quality in stochastic programs",
+          "volume": "24",
+          "author": "Mak",
+          "year": "1999",
+          "journal-title": "Operations Research Letters"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b34",
+          "doi-asserted-by": "crossref",
+          "first-page": "238",
+          "DOI": "10.1016/j.cageo.2012.08.008",
+          "article-title": "Ultimate open pit stochastic optimization",
+          "volume": "51",
+          "author": "Marcotte",
+          "year": "2013",
+          "journal-title": "Computers & Geosciences"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2023.10.027_b35",
+          "doi-asserted-by": "crossref",
+          "first-page": "365",
+          "DOI": "10.1109/70.678447",
+          "article-title": "Predictable scheduling of a job shop subject to breakdowns",
+          "volume": "14",
+          "author": "Mehta",
+          "year": "1998",
+          "journal-title": "IEEE Transactions on Robotics and Automation"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2023.10.027_b36",
+          "doi-asserted-by": "crossref",
+          "first-page": "827",
+          "DOI": "10.1057/palgrave.jors.2602204",
+          "article-title": "A lognormal approximation of activity duration in PERT using two time estimates",
+          "volume": "58",
+          "author": "Mohan",
+          "year": "2007",
+          "journal-title": "Journal of the Operational Research Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b37",
+          "unstructured": "Moreno, E., Emery, X., Goycoolea, M., Morales, N., & Nelis, G. (2017). A two-stage stochastic model for open pit mine planning under geological uncertainty. In Proceedings of the 38th international symposium on the application of computers and operations research in the mineral industry (APCOM) (pp. 13–27)."
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b38",
+          "series-title": "Construction project scheduling and control",
+          "author": "Mubarak",
+          "year": "2015"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b39",
+          "doi-asserted-by": "crossref",
+          "first-page": "501",
+          "DOI": "10.1007/s10589-017-9946-1",
+          "article-title": "A study of the Bienstock–Zuckerberg algorithm: Applications in mining and resource constrained project scheduling",
+          "volume": "69",
+          "author": "Muñoz",
+          "year": "2018",
+          "journal-title": "Computational Optimization and Applications"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b40",
+          "doi-asserted-by": "crossref",
+          "first-page": "340",
+          "DOI": "10.1016/j.ejor.2021.01.011",
+          "article-title": "Underground mine scheduling under uncertainty",
+          "volume": "294",
+          "author": "Nesbitt",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2023.10.027_b41",
+          "doi-asserted-by": "crossref",
+          "first-page": "541",
+          "DOI": "10.1016/j.cor.2011.03.017",
+          "article-title": "Risk-averse two-stage stochastic programming with an application to disaster management",
+          "volume": "39",
+          "author": "Noyan",
+          "year": "2012",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2023.10.027_b42",
+          "first-page": "116",
+          "article-title": "The project scheduling problem with non-deterministic activities duration: A literature review",
+          "volume": "11",
+          "author": "Ortiz-Pimiento",
+          "year": "2018",
+          "journal-title": "Journal of Industrial Engineering and Management (JIEM)"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b43",
+          "doi-asserted-by": "crossref",
+          "first-page": "399",
+          "DOI": "10.1007/s10957-009-9523-6",
+          "article-title": "Sample average approximation method for chance constrained programming: theory and applications",
+          "volume": "142",
+          "author": "Pagnoncelli",
+          "year": "2009",
+          "journal-title": "Journal of Optimization Theory and Applications"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b44",
+          "unstructured": "Project Management Institute (2018). Pulse of the profession. Technical Report."
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b45",
+          "doi-asserted-by": "crossref",
+          "first-page": "420",
+          "DOI": "10.1016/j.ejor.2018.05.022",
+          "article-title": "Robust allocation of operating rooms: A cutting plane approach to handle lognormal case durations",
+          "volume": "271",
+          "author": "Sagnol",
+          "year": "2018",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b46",
+          "doi-asserted-by": "crossref",
+          "first-page": "1350",
+          "DOI": "10.1007/978-1-4419-1153-7_1154",
+          "article-title": "Sample average approximation",
+          "volume": "3",
+          "author": "Shapiro",
+          "year": "2013",
+          "journal-title": "Encyclopedia of Operations Research and Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b47",
+          "series-title": "Stochastic resource-constrained project scheduling",
+          "author": "Stork",
+          "year": "2001"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b48",
+          "doi-asserted-by": "crossref",
+          "first-page": "784",
+          "DOI": "10.1016/j.ejor.2022.12.037",
+          "article-title": "Project scheduling under the threat of catastrophic disruption",
+          "volume": "309",
+          "author": "Szmerekovsky",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2023.10.027_b49",
+          "series-title": "Program evaluation research task (PERT): Summary report. Phase 1",
+          "author": "United States Bureau of Naval Weapons, Special Projects Office",
+          "year": "1958"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b50",
+          "doi-asserted-by": "crossref",
+          "first-page": "356",
+          "DOI": "10.1016/j.ejor.2009.05.045",
+          "article-title": "Maximizing the net present value of a project under uncertainty",
+          "volume": "202",
+          "author": "Wiesemann",
+          "year": "2010",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2023.10.027_b51",
+          "doi-asserted-by": "crossref",
+          "first-page": "430",
+          "DOI": "10.1016/S0377-2217(02)00769-5",
+          "article-title": "Gantt charts: A centenary appreciation",
+          "volume": "149",
+          "author": "Wilson",
+          "year": "2003",
+          "journal-title": "European Journal of Operational Research"
+        }
+      ],
+      "container-title": [
+        "European Journal of Operational Research"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0377221723008020?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0377221723008020?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            11
+          ]
+        ],
+        "date-time": "2026-05-11T22:52:15Z",
+        "timestamp": 1778539935000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0377221723008020"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "references-count": 51,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "S0377221723008020"
+      ],
+      "URL": "https://doi.org/10.1016/j.ejor.2023.10.027",
+      "relation": {},
+      "ISSN": [
+        "0377-2217"
+      ],
+      "issn-type": [
+        {
+          "value": "0377-2217",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "A target-time-windows technique for project scheduling under uncertainty",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "European Journal of Operational Research",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.ejor.2023.10.027",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "© 2023 Elsevier B.V. All rights reserved.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  }
+}

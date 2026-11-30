@@ -1,0 +1,14 @@
+{
+  "label": "SAA_rolling_M64",
+  "method": "SAA_rolling",
+  "M": 64,
+  "topk": 3,
+  "margin": 0.5,
+  "reserve_s": 0.2,
+  "duration_model": "joint6_no_state",
+  "model_pickle": "duration_selected.pkl",
+  "selection_source": "fixed-budget supplementary validation audit",
+  "original_pretest_freeze": "policy_freeze.json",
+  "original_pretest_policy_preserved": true,
+  "test_results_not_used_for_selection": true
+}

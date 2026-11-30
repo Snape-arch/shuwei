@@ -1,0 +1,98 @@
+[
+  {
+    "output": "q1_means.csv",
+    "original": "第一问/定稿包/表格/状态与均值模型_第二轮同预算.csv",
+    "sha256": "14068778f21feca36803676fd756661e0ebc5b1132d2a7e00131ad05932f878e"
+  },
+  {
+    "output": "q1_probability.csv",
+    "original": "第一问/定稿包/表格/validation_逐时距.csv",
+    "sha256": "617d98e37d5f4d161efca9885fa51a131dea5a77f86e1d762f8ea6b3e2d088dc"
+  },
+  {
+    "output": "q1_memory.csv",
+    "original": "第一问/升级研究/results/diagnostics_velocity_memory_common_origins.csv",
+    "sha256": "90b2a2a8843df2e5e43c7a4cfda2a052b40f824a12729c095d5f1a6e47de38fa"
+  },
+  {
+    "output": "q2_summary.csv",
+    "original": "第二问/完成研究/results/evaluation_summary.csv",
+    "sha256": "a99cbeb61540bb024c0d91dcdf8a574f0fc482b6cc6e5d7f0e9c904173a3bad5"
+  },
+  {
+    "output": "q2_environment.csv",
+    "original": "第二问/完成研究/results/environment_summary.csv",
+    "sha256": "d6b8e84deed7151592dfe4848eb42a8c6c5b3eb2dc37f5ef4144e654a76aab82"
+  },
+  {
+    "output": "q2_cv.csv",
+    "original": "第二问/完成研究/results/robust_cv_summary.csv",
+    "sha256": "318bb59648bb008bf0f332eb0868cf75fa142c77494893f79fb6b8497a4dc3ef"
+  },
+  {
+    "output": "q2_path.csv",
+    "original": "第二问/完成研究/results/path_recalibration_summary.csv",
+    "sha256": "d9f5b4e4f1d05afb581cd9c1e3625cb9baa3ba29f7cb29dd7ae6d485664fdbbc"
+  },
+  {
+    "output": "q2_search.csv",
+    "original": "第二问/完成研究/results/parameter_search.csv",
+    "sha256": "a54bfc765b7a4d0fd975bbe83e719b4c4713693130102fcec99bf52eb8736510"
+  },
+  {
+    "output": "q2_grid.csv",
+    "original": "第二问/收尾定稿/results/完整时域_强度门控网格.csv",
+    "sha256": "e2e558e7c4f110022416dcf9d95869ffec4926acacf71e275da8fa79100d9e9d"
+  },
+  {
+    "output": "q2_policy.json",
+    "original": "第二问/完成研究/results/final_policy.json",
+    "sha256": "e7fd1980504bc39195b45c94886c4f8ecd67ce80f369b4e6ee019d9c008be509"
+  },
+  {
+    "output": "q3_precision.csv",
+    "original": "第三问/第三轮研究/results/summary_precision.csv",
+    "sha256": "769944a0ff840360d9f764608944b006155160ae6948befeec58c866d9b5c638"
+  },
+  {
+    "output": "q3_clean_effects.csv",
+    "original": "第三问/第三轮研究/results/effects_vs_clean.csv",
+    "sha256": "97dca3d20d1b31077d83f1e2f90cea8ea8e9eee383d9bebb56efaa248949b18e"
+  },
+  {
+    "output": "q3_timing.csv",
+    "original": "第三问/第三轮研究/results/matched_timing_summary.csv",
+    "sha256": "d2c7238353389afa2855dfebd7951e8cd4eb71c4e602c060b83f7ed3e7c0b5db"
+  },
+  {
+    "output": "q3_trials.csv",
+    "original": "第三问/第三轮研究/results/trials_precision.csv",
+    "sha256": "7f851fc3b7182ed09a8cf65f3fca8d51f53dbcbe966c91fa2038f7a9339a76f7"
+  },
+  {
+    "output": "tasks.csv",
+    "original": "C题数据处理/metadata/Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/tasks.csv",
+    "sha256": "0239280895139104feec55b7e8cd8e9903eda7122d0ad9e34d9960de6bf9dbd5"
+  },
+  {
+    "output": "q2_example.csv",
+    "original": "第二问\\完成研究\\results\\primary_traces.parquet",
+    "selection": {
+      "window_id": "028b3d0d-11a6-4d3f-bd9b-8915ba281b3e|left|165|1",
+      "selection": "lexicographically first validation window with a legal in-support action flip; not selected by error gain",
+      "first_flip_time": 0.20000000000000018,
+      "base_gap": 0.26213671846531916,
+      "corrected_gap": -0.12002030214609449
+    }
+  },
+  {
+    "output": "q3_trace_adaptive_clean.csv",
+    "original": "第三问/第三轮研究/results/runs_confirmation/adaptive_clean/S3_a1_b0.5_events.parquet",
+    "selection": "S3, nominal mapping, first new seed 2026112200; not chosen by gain"
+  },
+  {
+    "output": "q3_trace_feedback_adaptive.csv",
+    "original": "第三问/第三轮研究/results/runs_confirmation/feedback_adaptive/S3_a1_b0.5_events.parquet",
+    "selection": "S3, nominal mapping, first new seed 2026112200; not chosen by gain"
+  }
+]

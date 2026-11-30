@@ -1,0 +1,7 @@
+{
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "logical_cpus": 16,
+  "definition": "median/p95 ms per complete 1s native replay window; five repeated calls, first 100 validation windows; warmup excluded; not end-to-end robot latency"
+}

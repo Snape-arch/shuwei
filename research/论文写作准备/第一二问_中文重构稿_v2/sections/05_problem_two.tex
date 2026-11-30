@@ -1,0 +1,171 @@
+\section{问题二：缺失观测期间的预测与再观测决策}\label{sec:q2}
+\subsection{问题二分析与总体求解框架}
+第四章已经给出手部状态后验及未来预测，但区间变宽只能说明信息在变旧，不能决定下一次观测应放在哪里。
+请求过早可能耗尽后续预算，过晚则可能因返回延迟而来不及改善窗内预测。
+本问因此固定预测器，在相同资源条件下比较整个缺失窗口的请求安排：
+\begin{equation}\label{eq:q2objective}
+\min_{\pi}\;\mathbb E_\pi\!\left[\frac1N\sum_{k=1}^N\|\hat p_k^\pi-z_k^{\rm ref}\|_2^2\right],
+\qquad \sum_{k=1}^N u_k\le B_{\rm obs},\quad u_k\in\{0,1\}.
+\end{equation}
+参考坐标只用于离线评分。主实验不另加请求罚项，以比较同一预算内的时机；费用与容忍度另作权衡。
+求解中有两层需要检验的失配：滤波协方差未必等于真实误差，而误差估得准也未必排对请求收益。
+据此先建立预算／时延DP，再用配对回放修正行动差；资源条件的回退规则限制修正的适用范围。
+\begin{figure}[H]\centering
+\begin{tikzpicture}[>=Stealth,box/.style={draw=black!50,rounded corners=2pt,align=center,text width=3.8cm,minimum height=.78cm,font=\footnotesize},arr/.style={->,line width=.55pt}]
+\node[box,fill=blue!5] (kf) at (0,0) {已返回观测\\六维衰减KF后验};
+\node[box,fill=cyan!6] (risk) at (4.7,0) {协方差／经验损失\\描述缺失期间的预测风险};
+\node[box,fill=cyan!6] (dp) at (9.4,0) {预算与时延DP\\计算基础行动差$G_k^0$};
+\node[box,fill=orange!8] (value) at (9.4,-1.35) {配对回放训练的样条修正\\$\widehat G_k=G_k^0+\rho g_\phi(s_k)$};
+\node[box,fill=orange!5] (gate) at (4.7,-1.35) {支持域与分歧门控\\未通过：保留原风险DP动作};
+\node[box,fill=blue!5] (act) at (0,-1.35) {请求或等待\\返回后按采集时刻更新};
+\draw[arr] (kf)--(risk);\draw[arr] (risk)--(dp);\draw[arr] (dp)--node[left,font=\scriptsize]{资源验收通过}(value);\draw[arr] (value)--(gate);\draw[arr] (gate)--(act);
+\draw[arr] (dp.east)--(12,0)--(12,-2.5)--node[below,font=\scriptsize]{资源未验收：使用协方差DP}(0,-2.5)--(act.south);
+\draw[arr] (act.west)--++(-.48,0)|-(kf.west);
+\node[draw=black!35,dashed,rounded corners,fill=white,font=\scriptsize,align=center] (offline) at (4.7,1.0) {离线：训练配对标签、拟合修正器、比较参数\\网格／随机／BO；BO未进入最终核心};
+\draw[arr,dashed] (offline.east)-|(dp.north);
+\draw[arr,dashed] (offline.west)--++(-.3,0)--++(0,.5)-|(11.65,-1.35)--(value.east);
+\end{tikzpicture}
+\caption{在线规划与离线学习的关系。实线为执行循环，虚线为离线工作；两层回退的对象不同。}\label{fig:q2framework}
+\end{figure}
+
+\subsection{缺失观测回放及延迟状态更新}
+保持第四章每手编号0代表点的位置—速度六维状态、$\gamma=4$及分来源固定噪声参数。
+采用附件\texttt{record\_split.csv}的环境划分与锁定归一化尺度，不将含噪记录误差解释为米制物理真值。
+主场景声明为1秒窗口、2次请求和0.1秒延迟；起点前至少0.5秒历史，检查点为名义0.1秒间隔后的首个实际记录帧。
+每点先处理已到达包并评分，再决定当前请求；发出即计费，最多一个在途包，等待不披露隐藏坐标。
+这是团队声明的共同场景；现有索引CSV只给出记录划分与源片段映射，不包含缺失观测回放的数值约定。
+校准／验证／旧测主比较为841／413／772个合格单手窗口，按环境—记录—手—窗口等权；自然降质另列30／20／26个。
+
+在$c$采集的$z_c$到$a=c+\delta_{\rm obs}$才可用。最近后验位于$\ell$时，到达后应
+\begin{equation}\label{eq:q2delay}
+(\hat x_\ell^+,P_\ell^+)\xrightarrow{F_{c-\ell},Q_{c-\ell}}
+(\hat x_c^-,P_c^-)\xrightarrow{z_c}(\hat x_c^+,P_c^+)
+\xrightarrow{F_{t-c},Q_{t-c}}(\hat x_t,P_t),\quad t\ge a.
+\end{equation}
+把$z_c$当作$z_a$会改变创新和信息年龄。当前单在途设定下，式\eqref{eq:q2delay}与已返回历史的顺序滤波一致；
+证明及乱序更新的适用边界见附录\ref{app:q2math}。
+\begin{figure}[H]\centering
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+\draw[->](-.3,0)--(12,0) node[right]{时间};
+\draw[orange!80!black,line width=2pt](3.8,0)--(7.7,0);
+\foreach \x/\name/\desc in {0/\ell/已有后验,3.8/c/请求并采集,7.7/a/实际到达,10.6/t/当前评分}{\fill(\x,0)circle(1.5pt);\node[below,align=center]at(\x,-.1){$\name$\\\desc};}
+\draw[<->](3.8,.5)--node[above]{返回前载荷不可见；$a=c+\delta_{\mathrm{obs}}$}(7.7,.5);
+\draw[->,cyan!60!black](0,-.95)--node[below]{传播至$c$，使用$z_c$更新}(3.8,-.95);
+\draw[->,cyan!60!black](3.8,-.95)--node[below]{再传播至$t$}(10.6,-.95);
+\end{tikzpicture}
+\caption{观测的采集时刻不等于可用时刻。时间轴仅示意先后关系，不另设实验数值。}\label{fig:q2timeline}
+\end{figure}
+
+\subsection{预测损失代理与运动信息修正}
+固定线性KF的协方差轨迹只取决于初值、噪声及观测时序，不含具体测量值。
+因此两段运动即使速度不同，也可能得到相同协方差计划。
+更一般地，条件平方误差等于误差协方差的迹加条件偏差平方；只用协方差可能遗漏系统运动偏差。
+记记录预测的每轴方差为$v^{\rm ref}$，采用
+\begin{equation}\label{eq:q2loss}
+\widehat L_0=3v^{\rm ref},\qquad
+\widehat L_1=b_0^{\rm loss}+b_1^{\rm loss}3v^{\rm ref}
++b_2^{\rm loss}a_\omega^2\|\hat v_\ell\|^2,\quad
+a_\omega=\frac{1-e^{-\gamma\omega}}{\gamma}.
+\end{equation}
+$\omega=t-\ell$是信息年龄。$3v^{\rm ref}$只有在无偏且方差正确时才是精确风险；
+速度项仅有位移平方尺度的解释，系数非负且在训练环境外回放中正则化拟合，不能当作已证明的真实偏差形式。
+连续合格2秒窗口的无请求误差随时距增长；示例容忍度1.7163／3.4326／6.8653下，
+各检查点经验边际覆盖连续达到95\%的前缀，在验证为0.1／0.2／0.4秒，旧测为0.1／0.3／0.5秒。
+这不是单轨迹的安全外推时长，完整曲线和推导保留于附录。
+
+\subsection{预算与时延约束的有限时域动态规划}
+风险描述“可能错多少”，请求安排还须计入剩余机会。用后验、信息年龄、预算、在途状态和剩余时长构造工作状态
+\begin{equation}
+s_k=(\hat x_\ell,P_\ell,\omega_k,b_k^{\rm obs},\eta_k,T-t_k,B_\ell).
+\end{equation}
+它是近似信念摘要\cite{pomdp}；跟踪器保留六维均值，规划将未来速度作用压缩为期望二阶矩。
+合法动作排除预算耗尽、包在途及最终检查点的请求；窗后返回的请求仍收费，不把它另称协议违规。
+给定代理损失和期望矩转移，递推为
+\begin{equation}\label{eq:q2bellman}
+U_k(s)=\frac{\widehat L(s)}N+\min_{u\in\mathcal A_k(s)}Q_k^0(s,u),\qquad
+Q_k^0(s,u)=\lambda_{\rm int}u+\widetilde{\mathbb E}[U_{k+1}(s')\mid s,u].
+\end{equation}
+$U_{N+1}=0$，共享的当期评分不计入日志中的两分支$Q$，不影响其差值。
+主场景$\lambda_{\rm int}=0$；平局等待。未返回观测只按工作创新均值和方差预测，真实返回后再用实际创新重规划。
+逆向递推及18个独立枚举案例确认了给定离散代理问题的求解，不确认真实连续POMDP的全局最优。
+
+\subsection{配对回放下的行动价值差校正}
+高风险并不一定值得立即请求：载荷可能到得太晚，也可能占用更难预测时段的预算。
+因此直接检查$G_k^0=Q_k^0(s,\mathrm{Wait})-Q_k^0(s,\mathrm{Request})$。
+请求费用已在分支中，只计一次，不另加信息奖励。
+从同一合法状态分别强制两个首动作，之后均执行固定的经验风险DP规则$\pi_0$，并按各自实际返回信息重规划。
+同一底层记录给出两分支剩余代价$C_W^{\pi_0},C_R^{\pi_0}$，定义
+\begin{equation}\label{eq:q2paired}
+G_k^{\rm replay}=C_W^{\pi_0}-C_R^{\pi_0},\qquad
+r_k^G=G_k^{\rm replay}-G_k^0,\qquad
+\widehat G_k=G_k^0+\rho g_\phi(s_k).
+\end{equation}
+代价除以整窗合格检查点数。未来参考只作离线标签；配对依赖请求不改变被记录人的运动，不是事后真实最优未来。
+45090条环境外标签来自12个环境，相关时点不当作独立样本。
+修正器比较Ridge、加性样条和小树，使用协方差、速度、信息年龄及剩余资源等在线特征。
+这一设计针对行动排序\cite{mandi}，没有实现该文的排名损失或深度模型。
+
+对拟改变的动作，仅当输入处于训练支持域且
+$|\widehat G_k|>\kappa\rho\hat\sigma_g$时允许翻转；$\hat\sigma_g$为环境留一修正器的预测分歧。
+否则保留\emph{原经验风险DP动作}。该分歧未被校准为误差上界，因此门控不提供性能或概率保证。
+校正后策略也不再具有式\eqref{eq:q2bellman}的同一精确最优性结论。
+
+\subsection{参数选择与跨资源条件回退}
+\subsubsection{外层搜索只选择实现参数}
+外层固定评价同预算完整回放MSE，不让费用偏好随搜索目标变化。
+网格、随机搜索\cite{randomsearch}和固定核GP-EI BO\cite{bo}各运行三个种子，每轮12次逻辑候选，前四点共享。
+本次BO相对较好替代方法的终点中位数优势约0.097\%，低于预定1\%门槛，故不进入核心；这不意味着BO普遍无用或已找到全局最优。
+\subsubsection{门控和等价参数简化}
+选择加性分段线性样条，$\rho=0.6704$、$\kappa=0.5124$。
+一次迭代训练收益不足1\%，未因旧测稍好而回选。
+主场景最多剩余9步，搜索比例$0.9083682>8/9$使$\lceil0.9083682m\rceil=m$；部署据此等价采用完整时域。
+\subsubsection{资源条件与动作门控分开处理}
+资源迁移中，始终校正未保持优势。保留环境评价前规定：每个已声明资源条件须在训练CV改善至少1\%、且三折至少两折改善，才启用修正。
+七条件仅主场景通过；其余及实现范围内的未知组合退回\emph{协方差DP}。
+这不同于已启用场景内的动作门控，两者都只是经验回退，不保证跨环境或资源条件最优。
+
+\subsection{策略效果、机制检验与可靠性评价}
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{同预算主场景的误差。归一化记录参考；旧测试为再评价。}\label{tab:q2main}
+\begin{tabular}{lrrrrr}\toprule
+方法 & 验证MSE & 验证MDE & 旧测MSE & 旧测MDE & 请求\\\midrule
+定期请求 & 5.3457 & 1.5859 & 2.6079 & 1.1470 & 2.0 \\
+协方差DP & 5.6150 & 1.5498 & 2.3563 & 1.0868 & 2.0 \\
+经验风险DP & 5.1179 & 1.4863 & 2.5383 & 1.1197 & 2.0 \\
+距离损失DP & 4.5149 & 1.4791 & 2.5394 & 1.1199 & 2.0 \\
+行动价值校正 & 4.3552 & 1.4514 & 2.3670 & 1.0939 & 2.0 \\
+一次迭代（未保留） & 4.3536 & 1.4509 & 2.3415 & 1.0900 & 2.0 \\
+\bottomrule\end{tabular}
+\end{table}
+相同主场景各主动策略每窗均请求2次，收益来自时机而非节约次数。
+校正相对经验风险DP的MSE在验证／旧测下降14.90\%／6.75\%；相对协方差DP则为验证改善22.44\%、旧测略差0.45\%。
+距离损失DP的收益同样未稳定迁移，MSE与MDE不能择优报告。
+四环境配对区间较宽，验证区间跨零；旧测试已有研究复用，不作新独立确认。
+
+\begin{figure}[H]\centering
+\includegraphics[width=\linewidth]{figures/q2_v2_mechanism.pdf}
+\caption{行动机制与迁移边界。左：固定续行标签的高影响符号准确率，非整窗误差；右：始终校正的七条件MSE降幅，负值为退化。}\label{fig:q2mechanism}
+\end{figure}
+高影响定义为$|G^{\rm replay}|$大于训练无请求MSE的1\%，近零组另报。
+旧测符号准确率由81.03\%至82.96\%，但验证单步配对损失略升，整窗MSE却下降，说明标签与执行访问分布不同。
+训练中短窗／长窗／单次预算／零延迟下的始终校正相对协方差DP退化约5.1\%／9.2\%／11.4\%／5.9\%。
+资源回退限制了已知条件的负迁移，仍不能消除主场景的环境迁移。
+
+另以训练无请求RMS的0.25／0.5／1倍作为示例容忍度，在五个费用候选中选择超限率不超过5\%时请求最少的策略。
+严格条件训练不可行，中等条件验证超限9.50\%，宽松条件可减少请求；不是求得业务安全阈值。
+固定策略后，用四个校准环境的窗口最大标准化误差膨胀路径区域（附录\ref{app:q2math}）：
+\begin{table}[H]\centering\small
+\caption{最终策略十检查点路径覆盖与平均半径。覆盖率单位为\%。}\label{tab:q2region}
+\begin{tabular}{lrrrr}\toprule
+划分 & 原覆盖 & 再校准覆盖 & 原半径 & 再校准半径\\\midrule
+验证 & 76.73 & 93.65 & 4.027 & 5.975 \\
+旧测 & 78.64 & 96.27 & 2.539 & 3.767 \\
+\bottomrule\end{tabular}\end{table}
+覆盖增加伴随半径扩大；时序相关、环境少及策略选择分布变化，不支持严格95\%或连续时间保证\cite{trajectory}。
+自然降质只在合格恢复点评分，不把坏坐标当真值。全部资源热图、实例、费用曲线、自然质量和计算开销均留于附录与支撑结果。
+
+\subsection{本问小结与适用边界}
+预算与延迟DP解决了剩余窗口的请求安排，配对行动差进一步检查风险代理是否排对请求收益；
+最终以明确的两层回退限制修正。证据支持主场景相对经验风险DP的改进，也保留了对协方差基线的局部退化。
+未来观测的期望矩近似、固定续行标签及少量环境仍是限制。
+第三问可借鉴信息价值和因果访问，不能照搬本问0.1秒再观测规则，而须按题面前缀披露和复核成本另建时长／调度模型。

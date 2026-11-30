@@ -1,0 +1,17 @@
+﻿role,environment_id,method,gain_percent
+validation,hospitality_x_restaurant_0004,cov_dp,-17.878517781423888
+validation,hospitality_x_restaurant_0004,risk_dp,-12.368251788041395
+validation,logistics_x_courier_station_0022,cov_dp,11.662340307729623
+validation,logistics_x_courier_station_0022,risk_dp,15.987016178934299
+validation,retail_x_supermarket_0074,cov_dp,9.574448994814011
+validation,retail_x_supermarket_0074,risk_dp,14.06360246096472
+validation,retail_x_supermarket_0147,cov_dp,16.06754696694829
+validation,retail_x_supermarket_0147,risk_dp,25.66445140068253
+test,logistics_x_courier_station_0011,cov_dp,5.3904256257283345
+test,logistics_x_courier_station_0011,risk_dp,6.5894035719096244
+test,logistics_x_courier_station_0041,cov_dp,10.851055006012167
+test,logistics_x_courier_station_0041,risk_dp,-18.167266507175995
+test,retail_x_supermarket_0078,cov_dp,21.09121721983074
+test,retail_x_supermarket_0078,risk_dp,21.94015411783513
+test,retail_x_supermarket_0159,cov_dp,10.438942819292741
+test,retail_x_supermarket_0159,risk_dp,0.7965019550825736

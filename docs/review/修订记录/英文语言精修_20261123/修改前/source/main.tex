@@ -1,0 +1,74 @@
+% !TeX program = xelatex
+\RequirePackage{fontspec}
+\documentclass{swmcmthesis}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Times New Roman}[Path=fonts/,Extension=.ttf,UprightFont=times,BoldFont=timesbd,ItalicFont=timesi,BoldItalicFont=timesbi]
+\AtBeginDocument{\setmainfont{Times New Roman}[Path=fonts/,Extension=.ttf,UprightFont=times,BoldFont=timesbd,ItalicFont=timesi,BoldItalicFont=timesbi]}
+\usepackage{tabularx,placeins,float,etoolbox,needspace}
+\usepackage{colortbl}
+\normalem
+\definecolor{selectedrow}{HTML}{EDF6F5}
+\captionsetup[figure]{font=small,labelfont=bf,textfont=normalfont,labelsep=period,justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{font=small,labelfont=bf,textfont=normalfont,labelsep=period,justification=raggedright,singlelinecheck=false}
+\graphicspath{{figures/}}
+\setlength{\headheight}{20pt}
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.95}
+\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.8}
+\linespread{1.08}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\AtBeginEnvironment{thebibliography}{\linespread{1.0}\selectfont}
+\apptocmd{\thebibliography}{\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}}{}{\PackageError{final}{Bibliography spacing patch failed}{Check class}}
+\raggedbottom\emergencystretch=2em
+\makeatletter\setlength{\@fptop}{0pt}
+\patchcmd{\@maketitle}{\fontsize{20pt}{\baselineskip}\selectfont\color{red}\swmcm@tokens@baominghao}{\fontsize{14pt}{16pt}\selectfont\color{black}\swmcm@tokens@baominghao}{}{\PackageError{final}{Team header patch failed}{Check official class}}
+\renewcommand\tableofcontents{\thispagestyle{empty}\centerline{\Large\bfseries Contents}\par\medskip{\normalsize\linespread{1.0}\selectfont\@starttoc{toc}\par}}
+\AtBeginDocument{
+\renewcommand\swmcm@cap@contentsname{Contents}
+\renewcommand\swmcm@cap@refname{References}
+\renewcommand\swmcm@cap@figurename{Figure}
+\renewcommand\swmcm@cap@tablename{Table}
+\renewcommand\swmcm@cap@keywordsname{Keywords:}
+\renewcommand\swmcm@cap@appendixname{Appendix}}
+\makeatother
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\numberwithin{equation}{section}\counterwithin{table}{section}\counterwithin{figure}{section}
+\setcounter{tocdepth}{1}
+\newcommand{\R}{\mathbb R}
+\hypersetup{pdftitle={State Estimation, Active Observation and Feedback Scheduling for Restocking under Incomplete Information},pdfauthor={}}
+\title{State Estimation, Active Observation and Feedback Scheduling for Restocking under Incomplete Information}
+\baominghao{SWBMCM2635565}\zubie{C}\date{2026}
+\abstract{
+\begingroup\linespread{1.0}\selectfont
+Restocking in unmanned supermarkets involves continuous hand movements and multiple tasks. Changing motion, missing observations and uncertain durations complicate decisions under observation budgets and equipment constraints. Using human operation records from EgoDemo, EgoPro and EgoStandard, we develop a framework progressing from state estimation to active observation and feedback scheduling, evaluated through baseline comparisons, ablations and replay experiments.
+
+\textbf{Problem 1:} Time alignment and quality checks yield 69 records from 24 environments. Each hand has a six-dimensional state comprising the position and velocity of keypoint 0. Difference-noise analysis and future-displacement projections identify finite velocity memory, motivating a Kalman filter with velocity damping. Relative to a random-walk baseline, validation mean distance error, normalized by source scale and macro-averaged across environments, decreases from 3.9223 to 3.3040. A multivariate Student-t distribution with four degrees of freedom addresses heavy-tailed errors. With predictive means and empirical regions unchanged, mean validation negative log-likelihood decreases by 0.7694 nats per target relative to a calibrated Gaussian model.
+
+\textbf{Problem 2:} Under request budgets and return delays, a finite-horizon dynamic program uses an approximate belief state containing the state posterior, information age, remaining budget and in-transit requests. It compares the future costs of requesting and waiting to determine observation times. Paired replays of the same record correct action values, while support-domain gating limits unreliable corrections in unfamiliar states. In the main resource setting, the corrected policy reduces mean squared error by 14.90\% on validation data and 6.75\% on reused test data relative to the empirical-risk dynamic program.
+
+\textbf{Problem 3:} A conditional duration model uses legally disclosed demonstration prefixes. Service durations returned after task completion update task-family shifts through a truncated-likelihood posterior. Rolling scheduling considers release times, precedence, equipment occupancy, costs and deadlines; adaptive scenario allocation reduces evaluation work. Across 120 additional assignment seeds from the existing source pool, weighted on-time completion reaches 83.984\%, improving on the no-feedback ablation by 0.385 percentage points. Action-scenario evaluations decrease by 51.5\% relative to the fixed-64-scenario method with the same feedback mechanism.
+
+Finally, sensitivity analyses, baseline comparisons, ablations and constraint audits assess the models. Under the studied data and scenarios, the framework improves state estimation and active observation decisions, while natural completion feedback improves scheduling returns. Prediction errors and generalization across environments delimit its applicability.
+\par\endgroup}
+\keywords{Finite motion memory; State estimation; Kalman filtering; Active observation; Feedback scheduling}
+\begin{document}
+\maketitle\tableofcontents\clearpage
+\input{sections/01_introduction}
+\input{sections/02_assumptions}
+\input{sections/03_notation}
+\input{sections/04_problem_one}\FloatBarrier
+\input{sections/05_problem_two}\FloatBarrier
+\input{sections/06_problem_three}\FloatBarrier
+\input{sections/07_discussion}
+\FloatBarrier\bibliographystyle{unsrt}\bibliography{references_core}
+\label{end:main}\clearpage\appendix
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}}
+\input{sections/09_q1_proofs}
+\input{sections/10_q2_proofs}
+\input{sections/12_search_and_details}
+\input{sections/13_common_evidence}
+\input{sections/11_additional_proofs}
+\end{document}

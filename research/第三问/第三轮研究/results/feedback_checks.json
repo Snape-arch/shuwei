@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "empty_feedback_equals_baseline": true,
+  "repeat_update_not_double_counted": true,
+  "returned_feedback_count_correct": true,
+  "base_model_immutable": true,
+  "new_trial_reset": true
+}

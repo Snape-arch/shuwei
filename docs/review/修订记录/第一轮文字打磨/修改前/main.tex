@@ -1,0 +1,68 @@
+% !TeX program = xelatex
+% Chinese integrated manuscript; numerical model snapshots remain unchanged.
+\RequirePackage{xeCJK}
+\documentclass{swmcmthesis}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Times New Roman}
+\usepackage[UTF8,fontset=windows,zihao=-4]{ctex}
+\AtBeginDocument{\setmainfont{Times New Roman}}
+\usepackage{tabularx,placeins,float,etoolbox,tikz,needspace}
+\usetikzlibrary{arrows.meta,calc}
+\graphicspath{{figures/}}
+\setlength{\headheight}{20pt}
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.95}
+\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.8}
+\raggedbottom\emergencystretch=2em
+\makeatletter\setlength{\@fptop}{0pt}
+\patchcmd{\@maketitle}{\fontsize{20pt}{\baselineskip}\selectfont\color{red}\swmcm@tokens@baominghao}{\fontsize{14pt}{16pt}\selectfont\color{black}\swmcm@tokens@baominghao}{}{\PackageError{draft}{Team slot patch failed}{Check official class}}
+\renewcommand\tableofcontents{\thispagestyle{empty}\centerline{\Large\bfseries\contentsname}\par\medskip{\small\linespread{1.05}\selectfont\@starttoc{toc}\par}}
+\makeatother
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\numberwithin{equation}{section}\counterwithin{table}{section}\counterwithin{figure}{section}
+\setcounter{tocdepth}{1}
+\newcommand{\R}{\mathbb R}
+\hypersetup{pdftitle={不完全信息下的补货作业状态估计、主动观测与反馈调度},pdfauthor={}}
+\title{不完全信息下的补货作业状态估计、主动观测与反馈调度}
+\baominghao{SWBMCM26XXXXX}\zubie{C}\date{2026}
+\abstract{
+无人超市补货同时面临运动变化、观测缺失与资源约束。本文以人类操作记录为证据，
+按“状态认识—信息获取—任务执行”建立预测与决策闭环，并区分真实记录分析、人工缺失回放和场景调度的适用范围。
+
+首先，完整核验三套原始数据的69条记录与24个环境，以每手编号0关键点的位置和速度构成六维状态。
+差分噪声分析解释递推融合的必要性，同起点速度记忆诊断引出固定速度衰减模型。
+同预算验证中，其宏平均距离误差由随机游走的3.9223降至3.3040。
+保持均值与经验区域不变，Student4未来密度相对校准高斯降低负对数似然0.7694 nats/目标；
+95\%区域仍有欠覆盖，故概率评分改善不解释为覆盖保证。
+
+其次，在共同遮蔽窗口、请求预算和返回延迟下，构造近似信念状态的有限时域动态规划，
+用配对回放学习请求与等待的价值差，并以支持域门控和训练资源切换限制失配。
+主场景相对经验风险DP的验证与既有测试均方误差分别降低14.90\%和6.75\%，
+既有测试仍略逊协方差DP。等预算搜索表明BO未达到预设采用门槛，最终部署固定参数和完整剩余时域。
+
+最后，根据合法示范前缀估计时长，将完成服务反馈用于任务族偏移的截断似然后验更新，
+再以共同情景滚动选择任务。冻结后固定120个新增分配种子中，加权准时率由83.565\%升至83.984\%，
+配对提升0.419个百分点，95\%区间为[0.040,0.742]个百分点；
+与同反馈固定64情景方案相比，自适应评价量减少51.5\%。合计39690次正式比较的467903个动作独立核算为零违规。
+新增分配仍使用已有源池，尾部收益和相对上一版求解时延没有同时改善，结论不外推为真实机器人的普遍性能保证。
+}
+\keywords{有限运动记忆；状态估计；动态观测；行动价值；反馈调度}
+\begin{document}
+\maketitle\tableofcontents\clearpage
+\input{sections/01_introduction}
+\input{sections/02_assumptions}
+\input{sections/03_notation}
+\input{sections/04_problem_one}\FloatBarrier
+\input{sections/05_problem_two}\FloatBarrier
+\input{sections/06_problem_three}\FloatBarrier
+\input{sections/07_discussion}
+\FloatBarrier\bibliographystyle{unsrt}\bibliography{references_core}
+\label{end:main}\clearpage\appendix
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}}
+\input{sections/09_q1_proofs}
+\input{sections/10_q2_proofs}
+\input{sections/12_search_and_details}
+\input{sections/13_common_evidence}
+\input{sections/11_additional_proofs}
+\end{document}

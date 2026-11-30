@@ -1,0 +1,10 @@
+{
+  "Singer_supported": false,
+  "robust_acceleration_environments": 0,
+  "environments": 12,
+  "minimal_mixture_tested": true,
+  "full_IMM_not_yet_justified": true,
+  "stopping_covariance_tested_as_mechanism_control": true,
+  "HSMM_requires_benefit_beyond_simple_controls": true,
+  "note": "event probabilities exclude early-censored pairs; descriptive proxy analysis, not independent-censoring proof"
+}

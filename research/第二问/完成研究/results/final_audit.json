@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "created": "2026-11-21T04:45:57.358861+00:00",
+  "unchanged_manifests": [
+    {
+      "manifest": "第一问/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true
+    },
+    {
+      "manifest": "第一问/升级研究/results/v2_frozen_manifest.json",
+      "files": 14,
+      "unchanged": true
+    },
+    {
+      "manifest": "第一问/第三轮/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true
+    },
+    {
+      "manifest": "论文写作准备/结构重写_v2_交付清单.json",
+      "files": 38,
+      "unchanged": true
+    },
+    {
+      "manifest": "第二问/results/policy_freeze.json",
+      "files": 4,
+      "unchanged": true
+    }
+  ],
+  "round2_freeze_unchanged": true,
+  "resource_group_common_rosters": 42,
+  "methods": 18,
+  "no_query_resource_invariance": true,
+  "final_horizon_equivalence_cases": 10,
+  "final_horizon_equivalence_max": 0.0,
+  "fitted_policy_future_isolation_cases": 10,
+  "fitted_policy_future_isolation_max": 0.0,
+  "pure_state_API_edge_cases_passed": true,
+  "event_count": 156990,
+  "earliest_use_violations": 0,
+  "HTML_offline_and_JS_syntax_passed": true,
+  "HTML_browser_runtime_checked": false,
+  "static_figures_inspected": 6,
+  "PDF_pages": 33,
+  "PDF_chapter5_pages": 8,
+  "PDF_cover_TOC_notation_chapter5_appendix_visually_inspected": true,
+  "all_model_export_checks": true
+}

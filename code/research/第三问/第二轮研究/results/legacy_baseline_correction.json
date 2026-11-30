@@ -1,0 +1,5 @@
+{
+  "reason": "restore first-round top-k=3, previously pilot used common top-k=2",
+  "prior_results_retained": "results\\exploration\\legacy_topk2_validation",
+  "new_methods_unchanged": true
+}

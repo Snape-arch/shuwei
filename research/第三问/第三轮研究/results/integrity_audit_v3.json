@@ -1,0 +1,6081 @@
+{
+  "passed": true,
+  "trials": 32490,
+  "events": 383445,
+  "feedback_posteriors_reconstructed": 65595,
+  "legacy_fallback_events": 0,
+  "all_source_rng_and_metrics_reconstructed": true,
+  "all_visible_prefixes_checked": true,
+  "zero_invalid_actions": true,
+  "previous_rounds_unchanged": true,
+  "freeze_unchanged": true,
+  "environment_fits_isolated": true,
+  "details": [
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptive_clean\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s0.5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\adaptiveL_V_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\affine_calibrated\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base128\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base256\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\base64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\certified64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation1_64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation2_64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation3_64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation4_64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\continuation5_64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar10\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\cvar25\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep32_half\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\deep64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_certified\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s0.5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\dual_empirical_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\family_shrink_rule5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_moments\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_naive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s0.5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\feedback_point_s2\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule0\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.25_rule5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule0\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.5_rule5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule0\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\info0.75_rule5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio01\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0123\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio0135\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio02\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio03\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio04\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio05\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\portfolio_high_budget\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\rule5_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\v2_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.25\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s0.5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L1_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.25\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s0.5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L2_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.25\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s0.5\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "path": "results\\runs_validation\\V_L3_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\adaptive_clean\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\affine_calibrated\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base128\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\base64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\certified64\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_moments\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_naive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\feedback_point_s1\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "confirmation",
+      "path": "results\\runs_confirmation\\v2_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 30,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_adaptive_clean_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_affine_calibrated_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_base64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_continuation5_64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_cvar10_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_cvar25_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_deep32_half_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_deep64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_family_shrink64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_family_shrink_rule5_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_feedback_adaptive_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_feedback_moments_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_feedback_naive_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_feedback_point_s0.5_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_feedback_point_s1_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_feedback_point_s2_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_v2_adaptive_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer0",
+      "path": "results\\environment_transfer\\fold0_V_L3_s0.5_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_adaptive_clean_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_affine_calibrated_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_base64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_continuation5_64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_cvar10_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_cvar25_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_deep32_half_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_deep64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_family_shrink64_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_family_shrink_rule5_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_feedback_adaptive_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_feedback_moments_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_feedback_naive_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_feedback_point_s0.5_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_feedback_point_s1_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_feedback_point_s2_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_v2_adaptive_trials.parquet",
+      "trials": 90,
+      "passed": true
+    },
+    {
+      "role": "transfer1",
+      "path": "results\\environment_transfer\\fold1_V_L3_s0.5_trials.parquet",
+      "trials": 90,
+      "passed": true
+    }
+  ]
+}

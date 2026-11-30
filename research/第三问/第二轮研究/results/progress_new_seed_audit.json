@@ -1,0 +1,15 @@
+{
+  "batch": 180,
+  "total": 180,
+  "elapsed": 466.35415629995987,
+  "last": {
+    "method": "CP_mean64",
+    "case": "S3",
+    "alpha": 1.0,
+    "beta": 1.0,
+    "trials": 30,
+    "rate": 0.684375,
+    "seconds": 65.65772489958908,
+    "invalid": 0
+  }
+}

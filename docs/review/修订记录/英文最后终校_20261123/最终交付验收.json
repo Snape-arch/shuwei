@@ -1,0 +1,21 @@
+{
+  "final_version": true,
+  "passed": true,
+  "main_pages": 25,
+  "appendix_pages": 11,
+  "total_pages": 36,
+  "summary_one_page": true,
+  "final_review_positions": 102,
+  "displayed_equations_unchanged": 56,
+  "fixed_count_expression": "55 x 3 x 5 x 30 = 24750",
+  "standalone_zip_compiled": true,
+  "active_source_scripts": [
+    "scripts/build_english.py",
+    "scripts/make_figures.py",
+    "scripts/qa_english.py"
+  ],
+  "paper_sha256": "2428fbd682ff7e2401b56b290fc13984b836a402b50183d778179aa9c55cf158",
+  "overleaf_sha256": "12398958e3251dbac4ff73072d002edda9dbfcaeb8398adc34d932269079471f",
+  "figure_and_research_archives_unchanged": true,
+  "source_and_pdf_matching": true
+}

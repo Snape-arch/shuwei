@@ -1,0 +1,2212 @@
+{
+  "CV6": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.3102165700990813,
+        "q90": 7.784762418951982,
+        "q95": 12.610713814035709
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.3151102901413907,
+          "local_temperature": 1.3299013932407224,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 8.321125581553904,
+          "local_q90": 10.162304798181102,
+          "q95": 13.270311327413083,
+          "local_q95": 15.463415909215799
+        },
+        "EgoPro": {
+          "temperature": 1.3706390812797102,
+          "local_temperature": 1.5691453723401114,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 8.073681159234091,
+          "local_q90": 9.006380461051737,
+          "q95": 13.522536008325455,
+          "local_q95": 16.672993327033918
+        },
+        "EgoStandard": {
+          "temperature": 1.3422763865921359,
+          "local_temperature": 1.37512067784839,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 7.3157906569716875,
+          "local_q90": 6.8750708186466944,
+          "q95": 12.176193884421021,
+          "local_q95": 11.756645951793704
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.8542131096894693,
+        "q90": 5.914249369943548,
+        "q95": 8.821921524691172
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.9563025668975689,
+          "local_temperature": 1.3417839390282287,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 6.598269447273004,
+          "local_q90": 9.162654039595092,
+          "q95": 9.448044814084264,
+          "local_q95": 11.60588352286005
+        },
+        "EgoPro": {
+          "temperature": 0.8476574893971187,
+          "local_temperature": 0.8282909519386423,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 5.83238906418264,
+          "local_q90": 5.5935439021361555,
+          "q95": 8.716212567073969,
+          "local_q95": 8.406625130718327
+        },
+        "EgoStandard": {
+          "temperature": 0.8650180052363876,
+          "local_temperature": 0.8759595713242466,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 5.672195972855456,
+          "local_q90": 5.440049132521573,
+          "q95": 8.438561370203807,
+          "local_q95": 8.071860285697655
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.6505143609950533,
+        "q90": 4.472079650272339,
+        "q95": 6.7753111635232015
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.7705335473567406,
+          "local_temperature": 1.2805470525898615,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 5.268788042037315,
+          "local_q90": 8.616171224383345,
+          "q95": 7.656665771540296,
+          "local_q95": 11.050222491958667
+        },
+        "EgoPro": {
+          "temperature": 0.6346706948369459,
+          "local_temperature": 0.5894176234889789,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 4.333857376052201,
+          "local_q90": 3.9442993656648597,
+          "q95": 6.506203306489746,
+          "local_q95": 5.761330426370798
+        },
+        "EgoStandard": {
+          "temperature": 0.6468963616297744,
+          "local_temperature": 0.6432984846786834,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 4.105409120848552,
+          "local_q90": 3.7688022950396434,
+          "q95": 6.328713602764626,
+          "local_q95": 5.911553713053442
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.4326929455556702,
+        "q90": 3.154139629492712,
+        "q95": 4.585616278666923
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.5184040856440122,
+          "local_temperature": 0.8915264212478978,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 3.7453512792769503,
+          "local_q90": 6.270865440694536,
+          "q95": 5.46137315598518,
+          "local_q95": 9.226017498956697
+        },
+        "EgoPro": {
+          "temperature": 0.42763739031204767,
+          "local_temperature": 0.4128223846254431,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 3.004529689049959,
+          "local_q90": 2.5969480031272223,
+          "q95": 4.337683717437654,
+          "local_q95": 3.671456589242994
+        },
+        "EgoStandard": {
+          "temperature": 0.4223176373048745,
+          "local_temperature": 0.41219111291433047,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 3.0909446768209548,
+          "local_q90": 3.029015870392644,
+          "q95": 4.398560253401008,
+          "local_q95": 4.219134599815137
+        }
+      }
+    }
+  },
+  "CV_R": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.2906363749273424,
+        "q90": 7.776927039486312,
+        "q95": 12.494794112275859
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.300342586386545,
+          "local_temperature": 1.3299013932407224,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 8.314843368366075,
+          "local_q90": 10.162304798181102,
+          "q95": 13.178718681332692,
+          "local_q95": 15.463415909215799
+        },
+        "EgoPro": {
+          "temperature": 1.3367117552115795,
+          "local_temperature": 1.4850441534051788,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 8.029853416284789,
+          "local_q90": 8.839066387944902,
+          "q95": 13.370144806657034,
+          "local_q95": 16.381630694253705
+        },
+        "EgoStandard": {
+          "temperature": 1.333279131941895,
+          "local_temperature": 1.3773308099826387,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 7.312108050891807,
+          "local_q90": 6.8750708186466944,
+          "q95": 12.120101922780345,
+          "local_q95": 11.756645951793704
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.8479311689591852,
+        "q90": 5.914191056588693,
+        "q95": 8.821921524691172
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.9510231682129053,
+          "local_temperature": 1.3417839390282287,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 6.598220653967482,
+          "local_q90": 9.162654039595092,
+          "q95": 9.448044814084264,
+          "local_q95": 11.60588352286005
+        },
+        "EgoPro": {
+          "temperature": 0.8358119971922221,
+          "local_temperature": 0.8004839039671956,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 5.812666233908143,
+          "local_q90": 5.518429447232486,
+          "q95": 8.693076852957411,
+          "local_q95": 8.317724007997871
+        },
+        "EgoStandard": {
+          "temperature": 0.8623060796058626,
+          "local_temperature": 0.8769246869860302,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 5.6721680094089395,
+          "local_q90": 5.440049132521573,
+          "q95": 8.438561370203807,
+          "local_q95": 8.071860285697655
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.6477799213283576,
+        "q90": 4.460492454922724,
+        "q95": 6.792177197628348
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.7681030631286649,
+          "local_temperature": 1.2805470525898615,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 5.25854611737837,
+          "local_q90": 8.616171224383345,
+          "q95": 7.670956345194222,
+          "local_q95": 11.050222491958667
+        },
+        "EgoPro": {
+          "temperature": 0.6293031334236917,
+          "local_temperature": 0.5769751775318379,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 4.324329074546694,
+          "local_q90": 3.940274838321068,
+          "q95": 6.51834663105596,
+          "local_q95": 5.761330426370798
+        },
+        "EgoStandard": {
+          "temperature": 0.6458152734564264,
+          "local_temperature": 0.643856584153345,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 4.10008709677243,
+          "local_q90": 3.7688022950396434,
+          "q95": 6.336585857727864,
+          "local_q95": 5.911553713053442
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.4312467577186427,
+        "q90": 3.172545358580414,
+        "q95": 4.585616278666923
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.5171040471057295,
+          "local_temperature": 0.8915264212478978,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 3.7617311246188803,
+          "local_q90": 6.270865440694536,
+          "q95": 5.46137315598518,
+          "local_q95": 9.226017498956697
+        },
+        "EgoPro": {
+          "temperature": 0.4248474669734364,
+          "local_temperature": 0.4062137354637757,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 3.023789142508927,
+          "local_q90": 2.618077468406378,
+          "q95": 4.337683717437654,
+          "local_q95": 3.671456589242994
+        },
+        "EgoStandard": {
+          "temperature": 0.42178563009724745,
+          "local_temperature": 0.41253207026451655,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 3.0999500384168446,
+          "local_q90": 3.029015870392644,
+          "q95": 4.398560253401008,
+          "local_q95": 4.219134599815137
+        }
+      }
+    }
+  },
+  "Damped6": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.4181702704437367,
+        "q90": 9.73608943045119,
+        "q95": 15.211756836249544
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.5369658518843945,
+          "local_temperature": 1.9564634699019152,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 11.017910247239294,
+          "local_q90": 15.967732839911681,
+          "q95": 16.6476879275503,
+          "local_q95": 21.821147305296765
+        },
+        "EgoPro": {
+          "temperature": 1.5121450085618722,
+          "local_temperature": 1.8331104378136605,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 10.073246253357768,
+          "local_q90": 11.156401632338767,
+          "q95": 15.91734347937154,
+          "local_q95": 18.236614951911168
+        },
+        "EgoStandard": {
+          "temperature": 1.349546585070981,
+          "local_temperature": 1.2842435236686216,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 8.760288300421628,
+          "local_q90": 7.882286995688334,
+          "q95": 13.760267380554733,
+          "local_q95": 12.44727748560577
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 1.5313028855036157,
+        "q90": 12.597370776772996,
+        "q95": 19.246407762811284
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.8031588444646958,
+          "local_temperature": 2.944100581424401,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 15.055915473339818,
+          "local_q90": 25.703302965079477,
+          "q95": 22.079439928416836,
+          "local_q95": 33.335207519273155
+        },
+        "EgoPro": {
+          "temperature": 1.5585252237768288,
+          "local_temperature": 1.6431304320420317,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 12.617187165068227,
+          "local_q90": 12.676823560081141,
+          "q95": 18.97249942196757,
+          "local_q95": 18.173942302281617
+        },
+        "EgoStandard": {
+          "temperature": 1.4204805415632547,
+          "local_temperature": 1.3176785520757597,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 11.435932058917958,
+          "local_q90": 10.381574407361288,
+          "q95": 17.557535886623384,
+          "local_q95": 16.01686248203234
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 1.9849292605430533,
+        "q90": 16.604244875188513,
+        "q95": 24.348735685091807
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 2.324871190918752,
+          "local_temperature": 3.7356009908644787,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 18.861959679586008,
+          "local_q90": 27.64966410319163,
+          "q95": 27.250128564537327,
+          "local_q95": 38.198382793205155
+        },
+        "EgoPro": {
+          "temperature": 2.037410324159779,
+          "local_temperature": 2.2033267569176673,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 16.72675026186111,
+          "local_q90": 17.099716181078488,
+          "q95": 24.49321422381907,
+          "local_q95": 24.931813987675103
+        },
+        "EgoStandard": {
+          "temperature": 1.8203669822313069,
+          "local_temperature": 1.6694478820324892,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 14.78652680948429,
+          "local_q90": 13.167799965074614,
+          "q95": 20.806071991039204,
+          "local_q95": 17.778854610564313
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 2.2192114450173706,
+        "q90": 14.831182443393947,
+        "q95": 23.68112760155473
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 2.4111899547112854,
+          "local_temperature": 3.0926420181279326,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 15.229915962308008,
+          "local_q90": 16.491596323353086,
+          "q95": 24.60578820911726,
+          "local_q95": 27.602091578629725
+        },
+        "EgoPro": {
+          "temperature": 2.331111538941217,
+          "local_temperature": 2.7018184684491198,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 16.351274576924283,
+          "local_q90": 21.911853405656473,
+          "q95": 24.494762706765783,
+          "local_q95": 27.107271934086633
+        },
+        "EgoStandard": {
+          "temperature": 2.0359774988774917,
+          "local_temperature": 1.8678726559573062,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 12.288430568503673,
+          "local_q90": 10.181624183592714,
+          "q95": 19.75667772282259,
+          "local_q95": 16.482589900738017
+        }
+      }
+    }
+  },
+  "RW3": {
+    "0.2": {
+      "pooled": {
+        "temperature": 4.771331000545767,
+        "q90": 41.03666580352443,
+        "q95": 63.59704135982369
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 5.742439801352474,
+          "local_temperature": 10.010762706681916,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 48.975323390676365,
+          "local_q90": 83.25168784555017,
+          "q95": 72.75547588639142,
+          "local_q95": 108.93112951763612
+        },
+        "EgoPro": {
+          "temperature": 5.416911314815914,
+          "local_temperature": 7.926624114947046,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 44.641852389584834,
+          "local_q90": 57.47151241103512,
+          "q95": 68.20485046182101,
+          "local_q95": 84.12988751743401
+        },
+        "EgoStandard": {
+          "temperature": 3.5267543191159034,
+          "local_temperature": 2.606818941293313,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 29.22724266284198,
+          "local_q90": 20.81630407700628,
+          "q95": 42.62644577897525,
+          "local_q95": 28.570729721017866
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 9.714682827878518,
+        "q90": 86.98889559440981,
+        "q95": 136.2389232530589
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 11.717422713293155,
+          "local_temperature": 20.56091854600916,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 102.02785539135263,
+          "local_q90": 164.62037266095248,
+          "q95": 151.7075342077566,
+          "local_q95": 209.4715230924843
+        },
+        "EgoPro": {
+          "temperature": 10.994419713483941,
+          "local_temperature": 15.936882504325814,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 95.15988289442356,
+          "local_q90": 124.57306338587665,
+          "q95": 144.17763674434104,
+          "local_q95": 170.87872806307385
+        },
+        "EgoStandard": {
+          "temperature": 7.21435576542744,
+          "local_temperature": 5.357553101043659,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 61.44960161820803,
+          "local_q90": 43.408454760048,
+          "q95": 89.89930064609801,
+          "local_q95": 59.32140436581183
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 14.845869263222065,
+        "q90": 131.05826797996005,
+        "q95": 196.8811096314705
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 17.364415712095063,
+          "local_temperature": 27.785857419969158,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 143.37846603243352,
+          "local_q90": 187.73378927816515,
+          "q95": 209.3614639217463,
+          "local_q95": 251.75310767499204
+        },
+        "EgoPro": {
+          "temperature": 17.040250043708337,
+          "local_temperature": 25.768370584331826,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 146.0929473066196,
+          "local_q90": 202.35956180431194,
+          "q95": 217.16483913355526,
+          "local_q95": 291.4378115593652
+        },
+        "EgoStandard": {
+          "temperature": 11.06111146019601,
+          "local_temperature": 8.241227547246076,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 89.65807166564228,
+          "local_q90": 61.33584655666758,
+          "q95": 121.58152654237695,
+          "local_q95": 75.08118795167461
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 17.270821921257706,
+        "q90": 131.71357807887395,
+        "q95": 243.21519601157064
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 18.5420437566888,
+          "local_temperature": 22.945175713251103,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 128.1235248969396,
+          "local_q90": 117.92988363316786,
+          "q95": 232.10039559751948,
+          "local_q95": 201.71184631860166
+        },
+        "EgoPro": {
+          "temperature": 20.222084899550776,
+          "local_temperature": 32.461209601932524,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 156.49560953483092,
+          "local_q90": 262.49255403106406,
+          "q95": 260.9108020131653,
+          "local_q95": 322.10400215983384
+        },
+        "EgoStandard": {
+          "temperature": 13.00292657898846,
+          "local_temperature": 9.78969619335013,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 76.64539890975168,
+          "local_q90": 44.60069538553673,
+          "q95": 135.59101332157107,
+          "local_q95": 75.59117684692615
+        }
+      }
+    }
+  },
+  "CA9": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.044794029676494,
+        "q90": 6.765207605536103,
+        "q95": 11.599241735363819
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.042132813033041,
+          "local_temperature": 1.03418976472682,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 7.0711079947756765,
+          "local_q90": 8.074330001237719,
+          "q95": 11.627956099309008,
+          "local_q95": 11.714526396458197
+        },
+        "EgoPro": {
+          "temperature": 1.053774945875119,
+          "local_temperature": 1.0811835473995184,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 6.765207605536103,
+          "local_q90": 6.765207605536103,
+          "q95": 12.001494530230074,
+          "local_q95": 13.293903675373755
+        },
+        "EgoStandard": {
+          "temperature": 1.1292724203955182,
+          "local_temperature": 1.2205814382963287,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 7.0105730307758884,
+          "local_q90": 7.264837546097377,
+          "q95": 12.021046239745623,
+          "local_q95": 12.458189595060608
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.5124583953278629,
+        "q90": 3.2505793516249266,
+        "q95": 5.731528311296048
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.5296622082229521,
+          "local_temperature": 0.5848171638287573,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 3.458887679475674,
+          "local_q90": 4.1673840064679455,
+          "q95": 5.930263324954582,
+          "local_q95": 6.568778023725904
+        },
+        "EgoPro": {
+          "temperature": 0.5139427066445725,
+          "local_temperature": 0.5184214858628016,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 3.2916025104643953,
+          "local_q90": 3.4178045423913472,
+          "q95": 5.79169133207577,
+          "local_q95": 5.9759961149790275
+        },
+        "EgoStandard": {
+          "temperature": 0.5463492772198879,
+          "local_temperature": 0.582481495942163,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 3.3426934007540714,
+          "local_q90": 3.437417753195062,
+          "q95": 6.233219319441319,
+          "local_q95": 6.778824246175766
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.2831853571149503,
+        "q90": 1.8258596206245756,
+        "q95": 3.1869422202329596
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.29919767266741937,
+          "local_temperature": 0.3528746532983622,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 1.9974873244268843,
+          "local_q90": 2.6153750460050285,
+          "q95": 3.3005937036277473,
+          "local_q95": 3.6664494211561864
+        },
+        "EgoPro": {
+          "temperature": 0.28296585140831537,
+          "local_temperature": 0.2823083546348423,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 1.8258596206245756,
+          "local_q90": 1.8258596206245756,
+          "q95": 3.175471419466301,
+          "local_q95": 3.1413061452571243
+        },
+        "EgoStandard": {
+          "temperature": 0.30037817096480834,
+          "local_temperature": 0.31861479884194277,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 1.8785870406940575,
+          "local_q90": 1.9328371303027407,
+          "q95": 3.3958177072979847,
+          "local_q95": 3.618383109674202
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.14798718278465825,
+        "q90": 1.000773916347338,
+        "q95": 1.6727004329944601
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.1538975537787956,
+          "local_temperature": 0.17308305772688512,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 1.0312449172567766,
+          "local_q90": 1.128338355504257,
+          "q95": 1.6989097362064207,
+          "local_q95": 1.7800275044537615
+        },
+        "EgoPro": {
+          "temperature": 0.14846652768403176,
+          "local_temperature": 0.14991389838402444,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 0.9995071305121704,
+          "local_q90": 0.9957163859225682,
+          "q95": 1.6754209894324268,
+          "local_q95": 1.6836092365690942
+        },
+        "EgoStandard": {
+          "temperature": 0.158290252801059,
+          "local_temperature": 0.16931063663995014,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 1.0544447765059661,
+          "local_q90": 1.1109939703053036,
+          "q95": 1.7670565586260727,
+          "local_q95": 1.8667352622092377
+        }
+      }
+    }
+  },
+  "Damped_tuned": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.3261452979202508,
+        "q90": 8.526969518502773,
+        "q95": 13.032873439972501
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.36980761661622,
+          "local_temperature": 1.509610742241324,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 9.343903027917174,
+          "local_q90": 12.295017720651986,
+          "q95": 13.669854525024535,
+          "local_q95": 15.773753056599768
+        },
+        "EgoPro": {
+          "temperature": 1.3976344165938777,
+          "local_temperature": 1.6360667441656462,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 8.847880189024773,
+          "local_q90": 9.884911854731303,
+          "q95": 13.836445518693234,
+          "local_q95": 16.556846246765584
+        },
+        "EgoStandard": {
+          "temperature": 1.3246862692235735,
+          "local_temperature": 1.323228845754273,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 7.820039606126343,
+          "local_q90": 7.1717178428617565,
+          "q95": 12.097942744397846,
+          "local_q95": 11.230080559044943
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 1.0190328155770634,
+        "q90": 7.750170058242048,
+        "q95": 12.023285118974322
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.170428015236119,
+          "local_temperature": 1.773431118744859,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 8.90750167045783,
+          "local_q90": 13.52352641012838,
+          "q95": 13.497506489397344,
+          "local_q95": 19.09610269903341
+        },
+        "EgoPro": {
+          "temperature": 1.0157752658473713,
+          "local_temperature": 1.0060649642096302,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 7.632232881904692,
+          "local_q90": 7.289080685717604,
+          "q95": 11.77078219420674,
+          "local_q95": 11.044647419100365
+        },
+        "EgoStandard": {
+          "temperature": 0.9988171927570746,
+          "local_temperature": 0.979002608451011,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 7.259021692700753,
+          "local_q90": 6.798998672172676,
+          "q95": 11.392154466412556,
+          "local_q95": 10.794153353461756
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 1.0022658850967892,
+        "q90": 7.764420370146099,
+        "q95": 11.837959537176484
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.1786359787105176,
+          "local_temperature": 1.9167696840072923,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 8.918048400500528,
+          "local_q90": 13.513012523939029,
+          "q95": 13.738748303346082,
+          "local_q95": 21.476233411369925
+        },
+        "EgoPro": {
+          "temperature": 0.9967822709391567,
+          "local_temperature": 0.9805107850318798,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 7.616786334913906,
+          "local_q90": 7.1905145772549695,
+          "q95": 11.697246293911942,
+          "local_q95": 11.285062897231109
+        },
+        "EgoStandard": {
+          "temperature": 0.9637965583655197,
+          "local_temperature": 0.9268037750556741,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 7.297503604098647,
+          "local_q90": 6.858665079056082,
+          "q95": 10.663154700480757,
+          "local_q95": 9.604938064647628
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.9288598179032849,
+        "q90": 6.452241616596398,
+        "q95": 9.69147693697974
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.0330598461572131,
+          "local_temperature": 1.4211875612937028,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 6.871087333642118,
+          "local_q90": 8.297934613524282,
+          "q95": 10.271088530345535,
+          "local_q95": 12.226326534832744
+        },
+        "EgoPro": {
+          "temperature": 0.9479012260792905,
+          "local_temperature": 1.0073996889004786,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 6.847211764850837,
+          "local_q90": 8.183200125265918,
+          "q95": 9.866739837408216,
+          "local_q95": 10.411775814604976
+        },
+        "EgoStandard": {
+          "temperature": 0.8854032848483651,
+          "local_temperature": 0.8439798575740528,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 5.811407364217008,
+          "local_q90": 5.234220532908512,
+          "q95": 8.97843802634776,
+          "local_q95": 8.317860107098348
+        }
+      }
+    }
+  },
+  "Conditional": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.567334421773661,
+        "q90": 10.411440328570443,
+        "q95": 17.194424902657936
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.720613856274317,
+          "local_temperature": 2.2764003776347863,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 11.724096994366594,
+          "local_q90": 16.74114537882834,
+          "q95": 18.925234924223762,
+          "local_q95": 25.234932819356967
+        },
+        "EgoPro": {
+          "temperature": 1.6785917622038686,
+          "local_temperature": 2.062031687317423,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 11.201281849919232,
+          "local_q90": 13.948851722820372,
+          "q95": 18.214821193198397,
+          "local_q95": 21.65392784451771
+        },
+        "EgoStandard": {
+          "temperature": 1.4782756791230063,
+          "local_temperature": 1.3942774133765339,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 9.464575048714133,
+          "local_q90": 8.603822144274043,
+          "q95": 15.636386412899729,
+          "local_q95": 14.2195264707993
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 1.9445836349374785,
+        "q90": 14.366763505093294,
+        "q95": 24.622872463127973
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 2.3793516114050624,
+          "local_temperature": 4.358676339443386,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 17.95966122636186,
+          "local_q90": 35.08453564059407,
+          "q95": 30.295648497338394,
+          "local_q95": 56.42932641952065
+        },
+        "EgoPro": {
+          "temperature": 1.9556022875914043,
+          "local_temperature": 1.9890342746091743,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 14.367718324193184,
+          "local_q90": 14.370583162254986,
+          "q95": 24.25240819681393,
+          "local_q95": 23.174124210870943
+        },
+        "EgoStandard": {
+          "temperature": 1.7962078238798942,
+          "local_temperature": 1.6591533984965774,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 13.562098493596352,
+          "local_q90": 12.802501794144638,
+          "q95": 23.607932982401763,
+          "local_q95": 22.634828675499392
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 3.2496720249601956,
+        "q90": 25.393666003182673,
+        "q95": 44.12141338748868
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 4.018378060739951,
+          "local_temperature": 7.597742680085707,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 31.03933892391773,
+          "local_q90": 56.6857168286982,
+          "q95": 55.49028859337922,
+          "local_q95": 110.38744601315172
+        },
+        "EgoPro": {
+          "temperature": 3.262739739729964,
+          "local_temperature": 3.3022590207204323,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 25.038606563208802,
+          "local_q90": 24.00293863740668,
+          "q95": 43.910358481308215,
+          "local_q95": 43.28323195897628
+        },
+        "EgoStandard": {
+          "temperature": 3.0611788806165188,
+          "local_temperature": 2.883619044370296,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 25.188439930579552,
+          "local_q90": 24.984872450354185,
+          "q95": 43.600920088990684,
+          "local_q95": 43.08656696717746
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 3.9005347812481572,
+        "q90": 30.73947543359789,
+        "q95": 47.62882860660994
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 4.572071188330609,
+          "local_temperature": 7.363418270531976,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 35.485996130021945,
+          "local_q90": 54.5932120581736,
+          "q95": 52.786981807173305,
+          "local_q95": 71.86172251323573
+        },
+        "EgoPro": {
+          "temperature": 4.212102810011477,
+          "local_temperature": 5.304242700438158,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 32.83629479260302,
+          "local_q90": 40.02462095571765,
+          "q95": 51.68500599767073,
+          "local_q95": 66.04631362565799
+        },
+        "EgoStandard": {
+          "temperature": 3.421077795553916,
+          "local_temperature": 3.0005560620810243,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 27.903204033166837,
+          "local_q90": 25.32862985897118,
+          "q95": 42.75950391207289,
+          "local_q95": 38.38799374866072
+        }
+      }
+    }
+  },
+  "Mix_history": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.141442372793801,
+        "q90": 7.045855044982845,
+        "q95": 10.593088909776903
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.151813313723583,
+          "local_temperature": 1.1834949399342924,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 7.7996511135671645,
+          "local_q90": 10.58033927548673,
+          "q95": 11.30497305221485,
+          "local_q95": 13.740744793919838
+        },
+        "EgoPro": {
+          "temperature": 1.225459136815991,
+          "local_temperature": 1.5164684015235084,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 7.404160792756814,
+          "local_q90": 8.592157983108779,
+          "q95": 11.083237821148847,
+          "local_q95": 12.694007687862186
+        },
+        "EgoStandard": {
+          "temperature": 1.130632827978151,
+          "local_temperature": 1.1199256503620254,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 6.557846815406275,
+          "local_q90": 6.103638888364178,
+          "q95": 9.813885067529421,
+          "local_q95": 9.091997710864614
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.8104053545373976,
+        "q90": 5.70027481291365,
+        "q95": 9.310153397878594
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.887445012839799,
+          "local_temperature": 1.1653567795974058,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 7.064982890530763,
+          "local_q90": 13.451077552063552,
+          "q95": 10.685708520389577,
+          "local_q95": 16.156332564343085
+        },
+        "EgoPro": {
+          "temperature": 0.8219208556834641,
+          "local_temperature": 0.8574584736347738,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 5.566168479066909,
+          "local_q90": 5.182484468832057,
+          "q95": 8.971304783635379,
+          "local_q95": 8.026975458606103
+        },
+        "EgoStandard": {
+          "temperature": 0.8140778724871007,
+          "local_temperature": 0.817767033204544,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 5.436479819946384,
+          "local_q90": 5.184892624076366,
+          "q95": 8.591265748476124,
+          "local_q95": 7.927887329735858
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.7358630558773536,
+        "q90": 5.139587546619638,
+        "q95": 7.6981818392893135
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.8444526875883217,
+          "local_temperature": 1.2761751685818434,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 6.266470440404381,
+          "local_q90": 11.358138946126953,
+          "q95": 8.82947482747383,
+          "local_q95": 13.322170722760966
+        },
+        "EgoPro": {
+          "temperature": 0.7315369906670908,
+          "local_temperature": 0.7187107928794535,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 4.869886823258363,
+          "local_q90": 4.142768531654096,
+          "q95": 7.411555334592898,
+          "local_q95": 6.614133027170158
+        },
+        "EgoStandard": {
+          "temperature": 0.7407094564433092,
+          "local_temperature": 0.7455877754460694,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 5.115753687535876,
+          "local_q90": 5.092030353437567,
+          "q95": 7.007965882971162,
+          "local_q95": 6.379634417861672
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 1.2005775597129826,
+        "q90": 2.2163933056339733,
+        "q95": 2.9278054795275072
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.3893617555595423,
+          "local_temperature": 2.1532313553732627,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 2.3309977721885637,
+          "local_q90": 2.711608237377567,
+          "q95": 3.144191953504863,
+          "local_q95": 3.894121968237046
+        },
+        "EgoPro": {
+          "temperature": 1.1839934409250021,
+          "local_temperature": 1.1356029739477647,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 2.313437679159325,
+          "local_q90": 2.6308175450281244,
+          "q95": 3.1194472859537496,
+          "local_q95": 3.772975165686322
+        },
+        "EgoStandard": {
+          "temperature": 1.198506249307481,
+          "local_temperature": 1.1964385124543595,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 2.0949488219161916,
+          "local_q90": 1.9801587359481172,
+          "q95": 2.6251233532394265,
+          "local_q95": 2.353733083673009
+        }
+      }
+    }
+  },
+  "Return": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.069319019760546,
+        "q90": 6.846324603458005,
+        "q95": 10.775723863771857
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.119286415119275,
+          "local_temperature": 1.2836394509266034,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 7.695706381682378,
+          "local_q90": 10.930033642238486,
+          "q95": 11.342587452585985,
+          "local_q95": 13.228456832398718
+        },
+        "EgoPro": {
+          "temperature": 1.150475928577298,
+          "local_temperature": 1.4328089003306412,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 7.3034293134174675,
+          "local_q90": 8.86614565892897,
+          "q95": 11.747966620573962,
+          "local_q95": 15.223392836282226
+        },
+        "EgoStandard": {
+          "temperature": 1.03768814719354,
+          "local_temperature": 1.0069929281413983,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 6.080630203621153,
+          "local_q90": 5.400571228322218,
+          "q95": 9.426081623292571,
+          "local_q95": 8.245479922485053
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.8125378142611952,
+        "q90": 6.29765859476664,
+        "q95": 9.616078894934866
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.942978117095914,
+          "local_temperature": 1.4739261145927198,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 7.334388963873571,
+          "local_q90": 11.58559687264382,
+          "q95": 10.88825823222434,
+          "local_q95": 15.806641217037203
+        },
+        "EgoPro": {
+          "temperature": 0.8293267893670204,
+          "local_temperature": 0.8818039362994108,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 6.323951745721368,
+          "local_q90": 6.403491687893689,
+          "q95": 9.660995817033085,
+          "local_q95": 9.797009355732987
+        },
+        "EgoStandard": {
+          "temperature": 0.7721079322797926,
+          "local_temperature": 0.7336897417278114,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 5.683582880575244,
+          "local_q90": 5.1293848140977225,
+          "q95": 8.82056073594443,
+          "local_q95": 8.090854135719058
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.7962787297523823,
+        "q90": 6.274757935506153,
+        "q95": 9.467068210199296
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.9443116096318692,
+          "local_temperature": 1.5749471006853852,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 7.214896688728867,
+          "local_q90": 10.968052927646402,
+          "q95": 11.07770783439713,
+          "local_q95": 17.74815073506422
+        },
+        "EgoPro": {
+          "temperature": 0.8114813169002898,
+          "local_temperature": 0.8588528404993888,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 6.285148874106438,
+          "local_q90": 6.316425047699333,
+          "q95": 9.57756987649753,
+          "local_q95": 9.916874066374332
+        },
+        "EgoStandard": {
+          "temperature": 0.7409383011876446,
+          "local_temperature": 0.689443966860136,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 5.701623928404657,
+          "local_q90": 5.180839763874375,
+          "q95": 8.193729523060368,
+          "local_q95": 7.091657312106529
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.7346927134488822,
+        "q90": 5.217277255805538,
+        "q95": 8.016302049004802
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.8236273894689005,
+          "local_temperature": 1.160395201471225,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 5.564448329210689,
+          "local_q90": 6.750822764240965,
+          "q95": 8.516994325383365,
+          "local_q95": 10.214643483288476
+        },
+        "EgoPro": {
+          "temperature": 0.7684754430640584,
+          "local_temperature": 0.8794330406197616,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 5.648682761226469,
+          "local_q90": 7.168973737733942,
+          "q95": 8.27829618487579,
+          "local_q95": 9.116783145652747
+        },
+        "EgoStandard": {
+          "temperature": 0.6774582952415242,
+          "local_temperature": 0.6246825827863401,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 4.4710182286924045,
+          "local_q90": 3.8315011875314555,
+          "q95": 7.019379949970946,
+          "local_q95": 6.146436920770848
+        }
+      }
+    }
+  },
+  "Intercept": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.1348441377795497,
+        "q90": 7.3931768171260375,
+        "q95": 11.525609846239304
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.1979695948677125,
+          "local_temperature": 1.409206139158351,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 8.317215041933354,
+          "local_q90": 11.841819642724976,
+          "q95": 12.285957176491554,
+          "local_q95": 14.881415626301898
+        },
+        "EgoPro": {
+          "temperature": 1.2186613604393728,
+          "local_temperature": 1.5091190791132238,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 7.841948204346631,
+          "local_q90": 9.358421437451758,
+          "q95": 12.568135413571119,
+          "local_q95": 16.296399499276582
+        },
+        "EgoStandard": {
+          "temperature": 1.0960712560287391,
+          "local_temperature": 1.0586230816180957,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 6.639519571230778,
+          "local_q90": 5.9626898188934545,
+          "q95": 10.107380526030212,
+          "local_q95": 8.863664696346481
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.9386332542993279,
+        "q90": 7.293079312606494,
+        "q95": 11.358650784146944
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.0943521265565204,
+          "local_temperature": 1.7343651373859292,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 8.667492818155894,
+          "local_q90": 14.549268283989214,
+          "q95": 12.871276739834249,
+          "local_q95": 18.728641182502116
+        },
+        "EgoPro": {
+          "temperature": 0.9570913351249886,
+          "local_temperature": 1.0146721215771635,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 7.409373684694853,
+          "local_q90": 7.769502031182106,
+          "q95": 11.242667550867889,
+          "local_q95": 10.901775434565854
+        },
+        "EgoStandard": {
+          "temperature": 0.8856817760060881,
+          "local_temperature": 0.8357174697958708,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 6.671340877194083,
+          "local_q90": 6.102605935299271,
+          "q95": 10.501363421239438,
+          "local_q95": 9.708779308442114
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 1.003549119556647,
+        "q90": 8.00291574501289,
+        "q95": 12.222065860340798
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.1853480328466524,
+          "local_temperature": 1.9532940648527939,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 9.245849492887226,
+          "local_q90": 14.257472556617968,
+          "q95": 14.042900872281127,
+          "local_q95": 21.300679699349693
+        },
+        "EgoPro": {
+          "temperature": 1.0252198629393072,
+          "local_temperature": 1.0930804936603213,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 8.07252390366812,
+          "local_q90": 8.28500213741618,
+          "q95": 12.274709341768562,
+          "local_q95": 12.434004188417696
+        },
+        "EgoStandard": {
+          "temperature": 0.929065596003047,
+          "local_temperature": 0.8601102475759524,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 7.269637951864872,
+          "local_q90": 6.603547711235958,
+          "q95": 10.48008086311197,
+          "local_q95": 8.9863772747092
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.9981089805039972,
+        "q90": 7.008175878546568,
+        "q95": 10.837140415976016
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.105767237924132,
+          "local_temperature": 1.5035607632647936,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 7.263749266372201,
+          "local_q90": 8.087762713574262,
+          "q95": 11.428883479971985,
+          "local_q95": 13.405132729554879
+        },
+        "EgoPro": {
+          "temperature": 1.0459140605086432,
+          "local_temperature": 1.2035111438817687,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 7.621785336553828,
+          "local_q90": 9.804193508042212,
+          "q95": 11.169007147615032,
+          "local_q95": 12.226838446184207
+        },
+        "EgoStandard": {
+          "temperature": 0.9185843744481594,
+          "local_temperature": 0.8453959131338936,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 5.845760762660173,
+          "local_q90": 4.8761502973787225,
+          "q95": 9.475585112972375,
+          "local_q95": 8.285092726197483
+        }
+      }
+    }
+  },
+  "Mix_constant": {
+    "0.2": {
+      "pooled": {
+        "temperature": 1.1456149198950472,
+        "q90": 7.1633241813146356,
+        "q95": 10.999762737205504
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.158822266142237,
+          "local_temperature": 1.1993649205811183,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 7.934554927843053,
+          "local_q90": 10.783170347186909,
+          "q95": 11.759084509049018,
+          "local_q95": 14.366272280886848
+        },
+        "EgoPro": {
+          "temperature": 1.234361244981149,
+          "local_temperature": 1.5440207344848074,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 7.53544529799053,
+          "local_q90": 8.771863568300734,
+          "q95": 11.531545266586939,
+          "local_q95": 13.286178403538324
+        },
+        "EgoStandard": {
+          "temperature": 1.131138269538546,
+          "local_temperature": 1.11684455447898,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 6.591335306752331,
+          "local_q90": 6.065019539303686,
+          "q95": 10.076156354770584,
+          "local_q95": 9.230101531406042
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.8060885041883907,
+        "q90": 5.898426664586921,
+        "q95": 9.331283532357341
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.8865179714093472,
+          "local_temperature": 1.1792394326103133,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 7.094227721539694,
+          "local_q90": 12.342750426145685,
+          "q95": 10.848342391509632,
+          "local_q95": 17.046270585161217
+        },
+        "EgoPro": {
+          "temperature": 0.82560829991395,
+          "local_temperature": 0.8870498327651872,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 5.84430107242682,
+          "local_q90": 5.684886135688739,
+          "q95": 9.153374964097514,
+          "local_q95": 8.6397436453464
+        },
+        "EgoStandard": {
+          "temperature": 0.8041504318209407,
+          "local_temperature": 0.8022170191459215,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 5.505219799929721,
+          "local_q90": 5.138225287685378,
+          "q95": 8.624039820945166,
+          "local_q95": 7.970400060757666
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.7074713566398902,
+        "q90": 4.952535131291635,
+        "q95": 7.3960896001432435
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.8281976452805034,
+          "local_temperature": 1.328646297653298,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 5.860259988614468,
+          "local_q90": 9.709231145126605,
+          "q95": 8.680822737200222,
+          "local_q95": 14.035796425932864
+        },
+        "EgoPro": {
+          "temperature": 0.7131504705174376,
+          "local_temperature": 0.7304628079997588,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 4.945485464745499,
+          "local_q90": 4.924396616911114,
+          "q95": 7.4368052188146185,
+          "local_q95": 7.560301858896029
+        },
+        "EgoStandard": {
+          "temperature": 0.7042901957645062,
+          "local_temperature": 0.7011233390505842,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 4.679621060632497,
+          "local_q90": 4.421746174550394,
+          "q95": 6.661832365887753,
+          "local_q95": 6.000469554929419
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 1.2029569811965006,
+        "q90": 2.1745264312007855,
+        "q95": 3.088083705775845
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.425696114375985,
+          "local_temperature": 2.373326963393934,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 2.2553312679330655,
+          "local_q90": 2.5162123609354006,
+          "q95": 3.2674248574659015,
+          "local_q95": 3.87039458365031
+        },
+        "EgoPro": {
+          "temperature": 1.2339900835134177,
+          "local_temperature": 1.3319759645896552,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 2.349239057933505,
+          "local_q90": 2.962202733144651,
+          "q95": 3.2392776640585765,
+          "local_q95": 3.7387421497627256
+        },
+        "EgoStandard": {
+          "temperature": 1.184018549907424,
+          "local_temperature": 1.165378270742902,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 2.0006746010280887,
+          "local_q90": 1.840722100116571,
+          "q95": 2.677853984832685,
+          "local_q95": 2.3221203332902154
+        }
+      }
+    }
+  },
+  "StopVariance": {
+    "0.2": {
+      "pooled": {
+        "temperature": 0.8455723040781236,
+        "q90": 6.103071196594134,
+        "q95": 9.370743713220744
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.9215515582794582,
+          "local_temperature": 1.192961154772113,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 6.9928597483489785,
+          "local_q90": 10.51898807473428,
+          "q95": 10.25707026484589,
+          "local_q95": 13.451513187875491
+        },
+        "EgoPro": {
+          "temperature": 0.9060793760918411,
+          "local_temperature": 1.1148404862837151,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 6.429094936772936,
+          "local_q90": 7.515433679412865,
+          "q95": 9.769413166843101,
+          "local_q95": 11.0701046842857
+        },
+        "EgoStandard": {
+          "temperature": 0.7711377819799572,
+          "local_temperature": 0.7032556245385577,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 5.509920251252059,
+          "local_q90": 4.974417010258664,
+          "q95": 8.34778773119114,
+          "local_q95": 7.436502601891588
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 1.0426283493241042,
+        "q90": 8.051274815913333,
+        "q95": 12.521330827032461
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.2469102163179084,
+          "local_temperature": 2.13280988574281,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 9.83517932368088,
+          "local_q90": 17.928137682403932,
+          "q95": 14.872223792261861,
+          "local_q95": 24.920237502197274
+        },
+        "EgoPro": {
+          "temperature": 1.0602270165933225,
+          "local_temperature": 1.1148254607931611,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 8.09592335966009,
+          "local_q90": 8.231360088419612,
+          "q95": 12.241756480736983,
+          "local_q95": 11.439932803696587
+        },
+        "EgoStandard": {
+          "temperature": 0.9502342495583584,
+          "local_temperature": 0.8660277937187121,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 7.1955843461452265,
+          "local_q90": 6.430836763906528,
+          "q95": 11.111036883409513,
+          "local_q95": 9.859586199731883
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 1.533600209781424,
+        "q90": 12.338642017646261,
+        "q95": 17.524370935486537
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.8468887693272489,
+          "local_temperature": 3.2257186402596334,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 14.688568046738082,
+          "local_q90": 24.78082413347866,
+          "q95": 20.998747469372326,
+          "local_q95": 36.12819391805448
+        },
+        "EgoPro": {
+          "temperature": 1.5812303107173518,
+          "local_temperature": 1.7331815021432544,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 12.503019127456978,
+          "local_q90": 13.009406668440487,
+          "q95": 17.99612636752165,
+          "local_q95": 19.488967197219726
+        },
+        "EgoStandard": {
+          "temperature": 1.3722271598519877,
+          "local_temperature": 1.2278345857189388,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 11.423117103594704,
+          "local_q90": 10.575523965750802,
+          "q95": 15.47536520112944,
+          "local_q95": 13.665935798207249
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 1.8266794865191676,
+        "q90": 12.69059742158077,
+        "q95": 20.81401392006139
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 2.018587651374867,
+          "local_temperature": 2.7239767315342367,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 13.164202418639546,
+          "local_q90": 14.693728267986684,
+          "q95": 20.62688201198697,
+          "local_q95": 20.075520564858312
+        },
+        "EgoPro": {
+          "temperature": 1.9616542544554354,
+          "local_temperature": 2.4294211212636974,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 14.258249807208253,
+          "local_q90": 20.221747129621264,
+          "q95": 21.76306985116106,
+          "local_q95": 24.877864719755202
+        },
+        "EgoStandard": {
+          "temperature": 1.617793404033633,
+          "local_temperature": 1.4327940492297564,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 10.342540877230048,
+          "local_q90": 8.428929564440496,
+          "q95": 15.732248566790757,
+          "local_q95": 11.891202048670484
+        }
+      }
+    }
+  },
+  "Damped6_Student4": {
+    "0.2": {
+      "pooled": {
+        "temperature": 0.5642238514402164,
+        "q90": 4.868044715225595,
+        "q95": 7.605878418124772
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.6318114340202452,
+          "local_temperature": 0.8871470264198044,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 208,
+          "q90": 5.508955123619648,
+          "local_q90": 7.983866419955841,
+          "q95": 8.323843963775154,
+          "local_q95": 10.910573652648383
+        },
+        "EgoPro": {
+          "temperature": 0.6175859569875584,
+          "local_temperature": 0.8099073223288432,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 945,
+          "q90": 5.036623126678883,
+          "local_q90": 5.5782008161693835,
+          "q95": 7.958671739685769,
+          "local_q95": 9.118307475955584
+        },
+        "EgoStandard": {
+          "temperature": 0.5200672080832734,
+          "local_temperature": 0.47936630157186677,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3227,
+          "q90": 4.380144150210813,
+          "local_q90": 3.941143497844167,
+          "q95": 6.880133690277366,
+          "local_q95": 6.223638742802885
+        }
+      }
+    },
+    "0.5": {
+      "pooled": {
+        "temperature": 0.6445360170732457,
+        "q90": 6.298685388386498,
+        "q95": 9.623203881405642
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 0.7697321398633256,
+          "local_temperature": 1.3110429210433379,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 204,
+          "q90": 7.5279577366699115,
+          "local_q90": 12.851651482539738,
+          "q95": 11.039719964208416,
+          "local_q95": 16.667603759636577
+        },
+        "EgoPro": {
+          "temperature": 0.6907384313647916,
+          "local_temperature": 0.8501839596889886,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 934,
+          "q90": 6.308593582534114,
+          "local_q90": 6.338411780040571,
+          "q95": 9.486249710983785,
+          "local_q95": 9.086971151140808
+        },
+        "EgoStandard": {
+          "temperature": 0.6072149039229071,
+          "local_temperature": 0.5720548266959062,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3207,
+          "q90": 5.717966029458978,
+          "local_q90": 5.190787203680644,
+          "q95": 8.778767943311692,
+          "local_q95": 8.00843124101617
+        }
+      }
+    },
+    "1.0": {
+      "pooled": {
+        "temperature": 0.812048893260493,
+        "q90": 8.302122437594257,
+        "q95": 12.174367842545903
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.0181073835837897,
+          "local_temperature": 2.0064475522524705,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 192,
+          "q90": 9.430979839793006,
+          "local_q90": 13.824832051595815,
+          "q95": 13.625064282268669,
+          "local_q95": 19.099191396602578
+        },
+        "EgoPro": {
+          "temperature": 0.8790206330237937,
+          "local_temperature": 1.1149354921377004,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 929,
+          "q90": 8.363375130930553,
+          "local_q90": 8.549858090539244,
+          "q95": 12.246607111909539,
+          "local_q95": 12.465906993837551
+        },
+        "EgoStandard": {
+          "temperature": 0.7541641025369836,
+          "local_temperature": 0.7004054783841238,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3195,
+          "q90": 7.393263404742145,
+          "local_q90": 6.583899982537307,
+          "q95": 10.403035995519607,
+          "local_q95": 8.889427305282156
+        }
+      }
+    },
+    "2.0": {
+      "pooled": {
+        "temperature": 0.9808635534830101,
+        "q90": 7.415591221696974,
+        "q95": 11.840563800777366
+      },
+      "sources": {
+        "EgoDemo": {
+          "temperature": 1.2204549790239747,
+          "local_temperature": 2.351046730693102,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 172,
+          "q90": 7.614957981154004,
+          "local_q90": 8.245798161676543,
+          "q95": 12.302894104558634,
+          "local_q95": 13.801045789314863
+        },
+        "EgoPro": {
+          "temperature": 1.0916865326383929,
+          "local_temperature": 1.5051022969235623,
+          "environments": 1,
+          "shrinkage_weight": 0.25,
+          "windows": 909,
+          "q90": 8.175637288462141,
+          "local_q90": 10.955926702828236,
+          "q95": 12.247381353382892,
+          "local_q95": 13.553635967043316
+        },
+        "EgoStandard": {
+          "temperature": 0.8785966532010008,
+          "local_temperature": 0.7869923153683276,
+          "environments": 3,
+          "shrinkage_weight": 0.5,
+          "windows": 3155,
+          "q90": 6.144215284251835,
+          "local_q90": 5.090812091796357,
+          "q95": 9.878338861411295,
+          "local_q95": 8.241294950369008
+        }
+      }
+    }
+  }
+}

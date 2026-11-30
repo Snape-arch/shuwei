@@ -1,0 +1,148 @@
+[
+  {
+    "key": "mandi",
+    "requested_url": "https://proceedings.mlr.press/v162/mandi22a.html",
+    "checked_at_utc": "2026-11-21T11:29:53.227316+00:00",
+    "http_status": 200,
+    "final_url": "https://proceedings.mlr.press/v162/mandi22a.html",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "ca40612c36c53528b15667f221bebc325dd641d3ae60c1be43d55f1738c4fbcb",
+    "snapshot": "audit/primary_pages/mandi.html"
+  },
+  {
+    "key": "trajectory",
+    "requested_url": "https://proceedings.mlr.press/v235/zhou24l.html",
+    "checked_at_utc": "2026-11-21T11:29:55.123059+00:00",
+    "http_status": 200,
+    "final_url": "https://proceedings.mlr.press/v235/zhou24l.html",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "d6ec18acc085e4bd9471e6dfebd3b5f0547265d69d9124e8bee26e20bcd0d43d",
+    "snapshot": "audit/primary_pages/trajectory.html"
+  },
+  {
+    "key": "randomsearch",
+    "requested_url": "https://jmlr.org/papers/v13/bergstra12a.html",
+    "checked_at_utc": "2026-11-21T11:29:56.584214+00:00",
+    "http_status": 200,
+    "final_url": "https://jmlr.org/papers/v13/bergstra12a.html",
+    "content_type": "text/html",
+    "sha256": "f053ddf302633cb7a1875cd8e47b989a04acbba8f53162c773d3c176199ba482",
+    "snapshot": "audit/primary_pages/randomsearch.html"
+  },
+  {
+    "key": "bo",
+    "requested_url": "https://papers.neurips.cc/paper_files/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html",
+    "checked_at_utc": "2026-11-21T11:29:58.682422+00:00",
+    "http_status": 200,
+    "final_url": "https://papers.neurips.cc/paper_files/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "1bf26451436d33fefd1c60588c35115f49cd41e45251fa73db4d32539a316544",
+    "snapshot": "audit/primary_pages/bo.html"
+  },
+  {
+    "key": "bo_bib",
+    "requested_url": "https://papers.neurips.cc/paper_files/paper/2012/file/05311655a15b75fab86956663e1819cd-Bibtex.bib",
+    "checked_at_utc": "2026-11-21T11:30:01.430071+00:00",
+    "http_status": 200,
+    "final_url": "https://papers.neurips.cc/paper_files/paper/2012/file/05311655a15b75fab86956663e1819cd-Bibtex.bib",
+    "content_type": "application/x-bibtex",
+    "sha256": "1aaa93fb92102207981498ff10d6d06286105064fe1b53f812b0722e157e48e6",
+    "snapshot": "audit/primary_pages/bo_bib.bib"
+  },
+  {
+    "key": "cpsat_citation",
+    "requested_url": "https://developers.google.com/optimization/support/cite",
+    "checked_at_utc": "2026-11-21T11:30:04.315498+00:00",
+    "http_status": 200,
+    "final_url": "https://developers.google.com/optimization/support/cite",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "8e1bc65f31143eb5d8649a2a9da8c0616aa109d4bbe735c3f872629805016251",
+    "snapshot": "audit/primary_pages/cpsat_citation.html"
+  },
+  {
+    "key": "cpsat_release",
+    "requested_url": "https://api.github.com/repos/google/or-tools/releases/tags/v9.15",
+    "checked_at_utc": "2026-11-21T11:30:07.262853+00:00",
+    "http_status": 200,
+    "final_url": "https://api.github.com/repos/google/or-tools/releases/tags/v9.15",
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "0fb963ffa0ffae0108889788b6d0f136c0ab949ddf4aba0cc0cebf21a718ad32",
+    "snapshot": "audit/primary_pages/cpsat_release.json"
+  },
+  {
+    "key": "cpsat_scheduling",
+    "requested_url": "https://raw.githubusercontent.com/google/or-tools/v9.15/ortools/sat/docs/scheduling.md",
+    "checked_at_utc": "2026-11-21T11:30:10.046989+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/google/or-tools/v9.15/ortools/sat/docs/scheduling.md",
+    "content_type": "text/plain; charset=utf-8",
+    "sha256": "dc440c42e648a4367a58c2c06797bf8e8a6ad477b12d8240d53cec1554b7fc1e",
+    "snapshot": "audit/primary_pages/cpsat_scheduling.txt"
+  },
+  {
+    "key": "cpsat_example",
+    "requested_url": "https://raw.githubusercontent.com/google/or-tools/v9.15/examples/python/single_machine_scheduling_with_setup_release_due_dates_sat.py",
+    "checked_at_utc": "2026-11-21T11:30:12.482795+00:00",
+    "http_status": 200,
+    "final_url": "https://raw.githubusercontent.com/google/or-tools/v9.15/examples/python/single_machine_scheduling_with_setup_release_due_dates_sat.py",
+    "content_type": "text/plain; charset=utf-8",
+    "sha256": "1f7dc9d115190657ac3713ff22a45e08d1ffd503fb1768e6cfb4a0f61e741f57",
+    "snapshot": "audit/primary_pages/cpsat_example.txt"
+  },
+  {
+    "key": "cpsatpaper",
+    "requested_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2023.3",
+    "checked_at_utc": "2026-11-21T11:33:20.621508+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+  },
+  {
+    "key": "cpsat_datacite",
+    "requested_url": "https://api.datacite.org/dois/10.4230/LIPIcs.CP.2023.3",
+    "checked_at_utc": "2026-11-21T11:31:04.724387+00:00",
+    "http_status": 200,
+    "final_url": "https://api.datacite.org/dois/10.4230/LIPIcs.CP.2023.3",
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "fed57286e2247686dc6bb60e28e2e193122cc8b9e5ba09e076618abad34e1cd6",
+    "snapshot": "audit/primary_pages/cpsat_datacite.html"
+  },
+  {
+    "key": "zaffran",
+    "requested_url": "https://proceedings.mlr.press/v162/zaffran22a.html",
+    "checked_at_utc": "2026-11-21T11:33:22.042638+00:00",
+    "http_status": 200,
+    "final_url": "https://proceedings.mlr.press/v162/zaffran22a.html",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "fa862ce5c305fcfe80313b3bb88984e0d2bf9496ca527c5929108a4b3dea3f62",
+    "snapshot": "audit/primary_pages/zaffran.html"
+  },
+  {
+    "key": "conformalrisk",
+    "requested_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+    "checked_at_utc": "2026-11-21T11:33:26.837716+00:00",
+    "http_status": 200,
+    "final_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "da3a13280db4a3dac79a4dbfc9c1ca294701f3cd718467cf5ce0830320844638",
+    "snapshot": "audit/primary_pages/conformalrisk.html"
+  },
+  {
+    "key": "fpp",
+    "requested_url": "https://otexts.com/fpp3/tscv.html",
+    "checked_at_utc": "2026-11-21T11:33:29.354689+00:00",
+    "http_status": 200,
+    "final_url": "https://otexts.com/fpp3/toolbox.html#sec-tscv",
+    "content_type": "text/html",
+    "sha256": "c379183a485eee2285cf1058480df29391b132932e5d911ca4c959fc5f998598",
+    "snapshot": "audit/primary_pages/fpp.html"
+  },
+  {
+    "key": "stanfordthesis",
+    "requested_url": "https://graphics.stanford.edu/papers/xcchen_thesis/",
+    "checked_at_utc": "2026-11-21T11:33:36.271463+00:00",
+    "http_status": 200,
+    "final_url": "https://graphics.stanford.edu/papers/xcchen_thesis/",
+    "content_type": "text/html",
+    "sha256": "cd211406d07e5b89b5df99f70e02a11468e9b35769b8a00d385a98d001590b04",
+    "snapshot": "audit/primary_pages/stanfordthesis.html"
+  }
+]

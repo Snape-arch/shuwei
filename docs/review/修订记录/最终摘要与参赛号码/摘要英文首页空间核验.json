@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "trial_translation_only": true,
+  "language_and_paragraph_order_preserved": true,
+  "results": {
+    "TimesNewRoman": {
+      "abstract_words_approx": 370,
+      "english_title_and_keywords": true,
+      "summary_one_page": true,
+      "blank_space_below_keywords_mm": 48.91440277777777,
+      "extra_space_before_normal_bottom_margin_mm": 23.514402777777764,
+      "font_size_not_reduced": true,
+      "visual_review_pending": false,
+      "visual_review_passed": true
+    },
+    "Overleaf": {
+      "abstract_words_approx": 370,
+      "english_title_and_keywords": true,
+      "summary_one_page": true,
+      "blank_space_below_keywords_mm": 48.90734722222222,
+      "extra_space_before_normal_bottom_margin_mm": 23.50734722222222,
+      "font_size_not_reduced": true,
+      "visual_review_pending": false,
+      "visual_review_passed": true
+    }
+  }
+}

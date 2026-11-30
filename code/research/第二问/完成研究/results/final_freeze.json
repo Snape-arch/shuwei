@@ -1,0 +1,14 @@
+{
+  "frozen_at": "2026-11-21T04:05:58.742232+00:00",
+  "before_this_round_evaluation": true,
+  "files": {
+    "第二问\\完成研究\\实验协议_v2.json": "57c1952d370897806b47d26ec2d5a47ff25e51fcd1b8b10e3851f2e1c6ce8d29",
+    "第二问\\完成研究\\资料\\资源切换候选_预验证补充.md": "b356fa0ce4a45fe3995dde407ffd1433f2bd8a49f54e2e5ff817ca10c4a10ce9",
+    "第二问\\完成研究\\scripts\\value_native.c": "e8e5f2ae4900a5d9d130c38d54d2552cd155f7754629785c622bf05adf0d1e1a",
+    "第二问\\完成研究\\scripts\\value_common.py": "8aac20727c23ecb4e25555d100f121537e43d968321bef0909d218bfd36f4cd0",
+    "第二问\\完成研究\\results\\final_policy.json": "e7fd1980504bc39195b45c94886c4f8ecd67ce80f369b4e6ee019d9c008be509",
+    "第二问\\完成研究\\results\\final_value_model.json": "1b2c677eb64bcca90166821778e6b2a9e443129a5c3d999eb534e16fb7568fb1",
+    "第二问\\完成研究\\results\\mde_heads.json": "fe31e64f8778479c5ff49f5809ee1f359aa8c7cd9d5a5ae681764c402290aa2b"
+  },
+  "training_seconds": 41.717570543289185
+}

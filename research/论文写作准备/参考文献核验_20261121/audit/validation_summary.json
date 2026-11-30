@@ -1,0 +1,25 @@
+{
+  "checked_date": "2026-11-21",
+  "unique_items": 40,
+  "core_items": 18,
+  "optional_items": 22,
+  "verified_dois": 30,
+  "successful_crossref_records": 29,
+  "datacite_doi_records": 1,
+  "existing_citation_keys_covered": true,
+  "bibtex_all_40": "passed; no BibTeX warnings",
+  "xelatex_bibtex": "passed; no missing characters",
+  "xelatex_manual_18": "passed; no missing characters",
+  "pdfs_for_compile_validation_only": [
+    "audit/latex_check/bibcheck.pdf",
+    "audit/latex_check/manualcheck.pdf"
+  ],
+  "frozen_manuscript_sha256_at_validation": "261fa75a6e8a0f64d58252a90fad7938a61a2a1cdf78d6bc68566b793f951ea5",
+  "sha256": {
+    "references_core.bib": "fc64282fd4187605a970e53b55a1dcbdc7b73d3aa6528827a827ed5890e1279c",
+    "references_verified_all.bib": "f015d0dc2307f86cf7cc56e370daf43a1a0f72d70eee2343077e55642b440e9c",
+    "references_optional.bib": "4144b99d5ed1f4f18351dab89f094644135bd030ad9ae3f369d20b156677899e",
+    "参考文献_可粘贴.tex": "cf5799a10c4fc799c453f4522dae3766b2a286c0ea24c6ecb7f9a88f28683a38",
+    "参考文献逐条核验.md": "628ca7dcd6c9028ed409a1942824bfa4446141a3c63d814f8050699c89b66886"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "train": {
+    "methods": 11,
+    "same_windows_all_models": true,
+    "finite_point_errors": true,
+    "total_model_predictions": 656029,
+    "fallbacks": 0
+  },
+  "validation": {
+    "methods": 11,
+    "same_windows_all_models": true,
+    "finite_point_errors": true,
+    "total_model_predictions": 94424,
+    "fallbacks": 0
+  },
+  "test": {
+    "methods": 11,
+    "same_windows_all_models": true,
+    "finite_point_errors": true,
+    "total_model_predictions": 173602,
+    "fallbacks": 0
+  },
+  "frozen_inputs_unchanged": true,
+  "independent_engine_verified": true
+}

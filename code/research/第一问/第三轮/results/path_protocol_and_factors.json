@@ -1,0 +1,14 @@
+{
+  "factors_squared": {
+    "P0": 1.5656887482083213,
+    "P3_r0.1": 1.6162921739868814
+  },
+  "checkpoint_count": 10,
+  "origin_frozen": true,
+  "qualified_observed_reference_proxy": true,
+  "continuous_time_guarantee": false,
+  "same_point_and_path_calibration_set": true,
+  "independent_test_confirmation": false,
+  "requires_second_question_dropout_policy_evaluation": true,
+  "script_sha256": "9b39a4738f36e5f88e4088fb5cbc344b480f07e473173555a42e328cfd26d61e"
+}

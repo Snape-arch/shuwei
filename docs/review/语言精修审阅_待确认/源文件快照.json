@@ -1,0 +1,502 @@
+[
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q1_means.csv",
+    "sha256": "14068778f21feca36803676fd756661e0ebc5b1132d2a7e00131ad05932f878e",
+    "bytes": 1014
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q1_memory.csv",
+    "sha256": "90b2a2a8843df2e5e43c7a4cfda2a052b40f824a12729c095d5f1a6e47de38fa",
+    "bytes": 49970
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q1_probability.csv",
+    "sha256": "617d98e37d5f4d161efca9885fa51a131dea5a77f86e1d762f8ea6b3e2d088dc",
+    "bytes": 10530
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_cv.csv",
+    "sha256": "318bb59648bb008bf0f332eb0868cf75fa142c77494893f79fb6b8497a4dc3ef",
+    "bytes": 7056
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_environment.csv",
+    "sha256": "d6b8e84deed7151592dfe4848eb42a8c6c5b3eb2dc37f5ef4144e654a76aab82",
+    "bytes": 45818
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_example.csv",
+    "sha256": "5b19cc9a0aaf931a7fa0302ba134b7c18c28d6947ea389c1708bba7cdaa99eb1",
+    "bytes": 35008
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_example_selection.json",
+    "sha256": "4838554a712f4034e7f1d2768a84bc5bf57d15f24779a9bf009137ab87889ad7",
+    "bytes": 316
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_grid.csv",
+    "sha256": "e2e558e7c4f110022416dcf9d95869ffec4926acacf71e275da8fa79100d9e9d",
+    "bytes": 5092
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_path.csv",
+    "sha256": "d9f5b4e4f1d05afb581cd9c1e3625cb9baa3ba29f7cb29dd7ae6d485664fdbbc",
+    "bytes": 74278
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_policy.json",
+    "sha256": "e7fd1980504bc39195b45c94886c4f8ecd67ce80f369b4e6ee019d9c008be509",
+    "bytes": 3991
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_search.csv",
+    "sha256": "a54bfc765b7a4d0fd975bbe83e719b4c4713693130102fcec99bf52eb8736510",
+    "bytes": 11421
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q2_summary.csv",
+    "sha256": "a99cbeb61540bb024c0d91dcdf8a574f0fc482b6cc6e5d7f0e9c904173a3bad5",
+    "bytes": 153395
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q3_clean_effects.csv",
+    "sha256": "97dca3d20d1b31077d83f1e2f90cea8ea8e9eee383d9bebb56efaa248949b18e",
+    "bytes": 20826
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q3_precision.csv",
+    "sha256": "769944a0ff840360d9f764608944b006155160ae6948befeec58c866d9b5c638",
+    "bytes": 1091
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q3_timing.csv",
+    "sha256": "d2c7238353389afa2855dfebd7951e8cd4eb71c4e602c060b83f7ed3e7c0b5db",
+    "bytes": 444
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q3_trace_adaptive_clean.csv",
+    "sha256": "664a4d96ef3226320876cb27471c94efa95b2c8726af8be2b02719d01f045e25",
+    "bytes": 1838
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q3_trace_feedback_adaptive.csv",
+    "sha256": "2ab08f5d1dc7cac1c51925a34e372c230fbe57d3aa9335e45c5e1988ba620041",
+    "bytes": 6542
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\q3_trials.csv",
+    "sha256": "7f851fc3b7182ed09a8cf65f3fca8d51f53dbcbe966c91fa2038f7a9339a76f7",
+    "bytes": 1759462
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figure_data\\tasks.csv",
+    "sha256": "0239280895139104feec55b7e8cd8e9903eda7122d0ad9e34d9960de6bf9dbd5",
+    "bytes": 1117
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\01_overall_framework.pdf",
+    "sha256": "7248080b85b1180c27a01d3fda437d83fc49ed5b8542cf1d1919c87acbff5d71",
+    "bytes": 59731
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\01_overall_framework.png",
+    "sha256": "7825757735fd4c29ed4108ba87fc3b016d98d2b7926580fc6963dbc17c522294",
+    "bytes": 253792
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\01_overall_framework.svg",
+    "sha256": "e33cfb7ec01ff63fef75090c8506892f9c3b61a3d3820f5178c27a95a651e6e6",
+    "bytes": 19367
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\02_motion_memory.pdf",
+    "sha256": "0494baeea921ed4177ca5416184a66357a57e5839f7ad41caafc599cd294e726",
+    "bytes": 48075
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\02_motion_memory.png",
+    "sha256": "d7404fcc483435572ac3156da7af97cf317f56ea5fc4a78aa6947e329e11eb2b",
+    "bytes": 138536
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\02_motion_memory.svg",
+    "sha256": "58b417869fd5d2c9c47dd86ded1149a4c301f9968028f0b9bc67f88779e7169e",
+    "bytes": 28234
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\03_state_density_results.pdf",
+    "sha256": "bb85c9b080fe7e2a1c7850d4b5c0e9d28cb650d7bac105b03fc181645470f09d",
+    "bytes": 51781
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\03_state_density_results.png",
+    "sha256": "85831c57a61d16b45c2373f8ba4eba753b1bb503b3d878e6ee7d62605dc9ebf5",
+    "bytes": 131680
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\03_state_density_results.svg",
+    "sha256": "66787b2817a0b34159e8a2208076a3dafbc4434a55553995a86b58772481121a",
+    "bytes": 28134
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\04_observation_mechanism.pdf",
+    "sha256": "464f646dc2a63db9af2beb388a13035edb0d37e0f65ecfb5acd5b19e5ad411b8",
+    "bytes": 58089
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\04_observation_mechanism.png",
+    "sha256": "b4d919c349678afbd518c24facdcdba55d82facf80361364ac270514b70e40da",
+    "bytes": 144346
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\04_observation_mechanism.svg",
+    "sha256": "29ca424c8c0387153b7e664631d80212ac9f3a55f610e4bc2e6ab06d1b532f78",
+    "bytes": 13381
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\05_observation_results.pdf",
+    "sha256": "2599ef28f3e109d87f7e8e39cf8a21f99e0b389dde48026fc17db3d19f512d75",
+    "bytes": 55870
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\05_observation_results.png",
+    "sha256": "01d90b2f12b7523dd106b1521fb7f10d2a0f5b68756f1e2843028e10be3ad5e2",
+    "bytes": 171948
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\05_observation_results.svg",
+    "sha256": "b2f8b864c4e8cf82dd40abea35db3de298beb51df903049cce584da3467ab9ad",
+    "bytes": 39884
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\06_resource_policy.pdf",
+    "sha256": "a8ff7e712d3d75acbeacdc8fc0aa36c4309c442304cd1e1676e690b4e0f3eaea",
+    "bytes": 47540
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\06_resource_policy.png",
+    "sha256": "dd73b258daf0a2c87d2ad22c3dd09c690d4a6da3443cfbadc2f7121e8d94d94b",
+    "bytes": 92095
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\06_resource_policy.svg",
+    "sha256": "707e9499bdb556283bc4e2657aca768b5f89f6703e437ee735f7f66a2c27951c",
+    "bytes": 24592
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\07_feedback_results.pdf",
+    "sha256": "6bafa415fff16443aaf74f4394cdc1985b042272f1c21954d4c578c5d79125f3",
+    "bytes": 50155
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\07_feedback_results.png",
+    "sha256": "85193bc4abb5bb7a88ba1bebd2fd8d80e0b17fe555896b1c5d2777f4f1a6e72b",
+    "bytes": 118973
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\07_feedback_results.svg",
+    "sha256": "88ee911ca9f6414ab70372503c4461b95b5a880c58a5f15521a79adf9384d79c",
+    "bytes": 23293
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\08_feedback_schedule.pdf",
+    "sha256": "c82924a92baaf4213f6f01270eb0a7b165db5b3407a2f1e6ff54fbdf10b84d42",
+    "bytes": 51943
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\08_feedback_schedule.png",
+    "sha256": "282341317e5ae945264a1f67d1c815abb8fa15f73b2b81d84cc43af58730240b",
+    "bytes": 93839
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\08_feedback_schedule.svg",
+    "sha256": "92493fc886c7327161705e187ca9cc26ddabaaf9e1a8ec96961461df54f3238d",
+    "bytes": 49126
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\09_search_diagnostics.pdf",
+    "sha256": "06a4ff93f797a486f0ddbd8f63b74457d402b8568670663e6b2983a3df0c5621",
+    "bytes": 50952
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\09_search_diagnostics.png",
+    "sha256": "ee4637f04b978748c497e873dde3226089328eb433e49866f851a4502677dfd6",
+    "bytes": 106720
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\09_search_diagnostics.svg",
+    "sha256": "8c563dd5fccd197c66a084d8705a1b907cdf3b025828cf4260500decc63bd918",
+    "bytes": 32684
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\10_mapping_sensitivity.pdf",
+    "sha256": "23f1a943158193703fcb18b0702f94c5d8eff94052c4c73985a6599663a8feb7",
+    "bytes": 30159
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\10_mapping_sensitivity.png",
+    "sha256": "d67a798075bcaa67040408cc7d3ae6ac1f8ad917f9387741ed5df6502f88fbc2",
+    "bytes": 63832
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\figures\\10_mapping_sensitivity.svg",
+    "sha256": "334f5be545a2ecb48725d23931ceff1b30fc97452a0bfb31f5eb7256422f0bdc",
+    "bytes": 13851
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\fonts\\times.ttf",
+    "sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+    "bytes": 1190952
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\fonts\\timesbd.ttf",
+    "sha256": "cb8f85dedb0ab01792baad20da28d26773485ac9c21e112bb5c511a8b2001eee",
+    "bytes": 1170312
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\fonts\\timesbi.ttf",
+    "sha256": "5d78b5c66ac8e9c3fc94bd4ead792e1127f5f3faa29f768ff9b599339afe95bf",
+    "bytes": 904428
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\fonts\\timesi.ttf",
+    "sha256": "11e6aae7436a5f2442eada66493d1767c78dde02acedc0afa6e7d0afeb0f3a14",
+    "bytes": 963084
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\main.tex",
+    "sha256": "66843338dbe704063c2c89739b62df51544044ca426615b7bad7b71ceb252704",
+    "bytes": 6568
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\references_core.bib",
+    "sha256": "738c29778a1a25fc91ff49451148100546563cfa34ff82fd7633a8b785aea893",
+    "bytes": 8206
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\01_introduction.tex",
+    "sha256": "f214b91e4733bd283ea79c31b0c89723ab916ea3c183e83a48f93623aa3480e0",
+    "bytes": 4442
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\02_assumptions.tex",
+    "sha256": "e3ac8b149dbc45e938f526fec2c0f4ffe002e57d0188807efd479ae412c4068c",
+    "bytes": 2077
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\03_notation.tex",
+    "sha256": "1a25d42df1bff63319016c1d716bef8a2d1ff6033c51be347756ffe3e14eadbd",
+    "bytes": 2265
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\04_problem_one.tex",
+    "sha256": "802ecece7e8bd6ef30057df4f73aa96f1ac5fbda1697bef73dfe757a5b123f87",
+    "bytes": 15447
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\05_problem_two.tex",
+    "sha256": "4601601458b1e5aa6af36ece0c40843c5b459bc49ee558941774b14034527f34",
+    "bytes": 14474
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\06_problem_three.tex",
+    "sha256": "53b47707085a50d1bd400caf226e2b75590288575cd61478c96394dc62a24484",
+    "bytes": 12586
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\07_discussion.tex",
+    "sha256": "ef5d9122af7d9b170a6aabf0d4ba61c1c9daf9244e153deb4e58cebc5fb9665e",
+    "bytes": 2240
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\09_q1_proofs.tex",
+    "sha256": "6ae122a0f040c7498141f55b7f547697b470cbb05bff7dca42cbbace9b8f1f9b",
+    "bytes": 5718
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\10_q2_proofs.tex",
+    "sha256": "6b6620aa19c334ea40092e948a3d598a7768ac42a52d508463b5600e3e735edb",
+    "bytes": 9951
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\11_additional_proofs.tex",
+    "sha256": "850dfa8fb3aca1dca2e0a071a103a4b26ba72743811e28a677398ea3a171b2b6",
+    "bytes": 7483
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\12_search_and_details.tex",
+    "sha256": "d17ea4155ae54e96fc4eae78cc9f0daf0f7e230b56ece614b3a2ffff8d91ef70",
+    "bytes": 893
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\sections\\13_common_evidence.tex",
+    "sha256": "bd95ae2c99d38e6afb247c45cae859112e6fe9b3094b1952f539b934618c6f8b",
+    "bytes": 4432
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\swmcmthesis.cfg",
+    "sha256": "4cfe8b505c776ed875d432e1a3ea6c5afcedbdf547e8446833b1fe21d4b782e2",
+    "bytes": 3567
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\swmcmthesis.cls",
+    "sha256": "93f7a2e799d139739c628ac7b60bb01674ddb2f81d372d2c91aa64a0f91c278c",
+    "bytes": 16729
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\tables\\mean_models.tex",
+    "sha256": "50225ca2c7ab1fabd3d8a7725799ac59dd0a697356861cf71e395e8d421a1b8c",
+    "bytes": 619
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\tables\\parameters.tex",
+    "sha256": "29b28d78574932edbc61d747bea77fff74e26f87086f8a3b9cf2ff4e4c7a3004",
+    "bytes": 576
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\英文终稿\\tables\\sensitivity.tex",
+    "sha256": "bd6f0de8f6b91b0d688e94b30fb664c97711c4aa5abc7f0820cb15ec53a06e3f",
+    "bytes": 510
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\CSWBMCM2635565.pdf",
+    "sha256": "29b392ed69feb08908937cccfd3fedcde089b346609adb90e75042f93d652c86",
+    "bytes": 747043
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\CSWBMCM2635565_Overleaf.zip",
+    "sha256": "8549d829370e03d57ce5b2b1932c7260a8a2288bd4871bb7f41cc400d2f6f1d2",
+    "bytes": 4765674
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\CSWBMCM2635565_EditableFigures.zip",
+    "sha256": "fe6a5e2d22cc14489cb962bbc906f6f4e567f442131de1fd8359ebbd391209a0",
+    "bytes": 2257717
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\CSWBMCM2635565fj.zip",
+    "sha256": "26d42d676bad389a8c57010da0585bdbdba820ee42ec0aa102bb8c16a69e4622",
+    "bytes": 17896758
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\figures\\q1_route.tex",
+    "sha256": "468ccb16c1aedef6b3a23116a1bf20a21cfcd2b8dac92dd9a227841613ae9107",
+    "bytes": 1246
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\main.tex",
+    "sha256": "b6c0d6c973ee7b33a8f3e0170bf73638510eb4350ea31e2f1f4d47b27ac9c159",
+    "bytes": 5586
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\references_core.bib",
+    "sha256": "52601ea074dba61fa44156c6716107b21e9a819c46d0248ad314b3358adbba09",
+    "bytes": 8227
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\01_introduction.tex",
+    "sha256": "26f03bb79a6c8fed95703b48f50a1cc863406a09fc0d1dd7e1a2434c525162d5",
+    "bytes": 5749
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\02_assumptions.tex",
+    "sha256": "2a3391a314e8c7deb7b46c32c068fb7606d7d51ba8604b33bfef110227c77b6c",
+    "bytes": 2198
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\03_notation.tex",
+    "sha256": "fbbe1ed257cd303f627c308ea928ceba046036df5cccc737365e1d30c6436709",
+    "bytes": 2251
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\04_problem_one.tex",
+    "sha256": "4cfb6d8a8a518870cea5d2babfff22b46b56ec47b8aff0eeda808e4fdc8ebd09",
+    "bytes": 21210
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\05_problem_two.tex",
+    "sha256": "47fdac6742398ae6d8521f7551000c5295ff0ac4f95e4ed7ed8e1995a9feb21b",
+    "bytes": 16442
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\06_problem_three.tex",
+    "sha256": "0c67bdb42352446cb04292586d52506795444221afc8c99b75684c909208f09b",
+    "bytes": 13037
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\07_discussion.tex",
+    "sha256": "abf860adfc99caebd916383e71e4fc8325fb3730202935f5bd2555870fc43d03",
+    "bytes": 2605
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\09_q1_proofs.tex",
+    "sha256": "74ed56d6ed2773f25b0595da858d705d3241454688d573652d9592d8c04eacba",
+    "bytes": 5183
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\10_q2_proofs.tex",
+    "sha256": "d0e5b92a7ed4280fecef795bd40604a425769dbc040b156753e17e46c86ad853",
+    "bytes": 10402
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\11_additional_proofs.tex",
+    "sha256": "2c2863028b98c92aa5ee01a994b233f2bfcb66149766c187c3aa6aac230050ba",
+    "bytes": 6339
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\12_search_and_details.tex",
+    "sha256": "c0b33fab6fd06ebba58829c7fc7756b1857eb315a7be3da76f4a9d0f368d8c33",
+    "bytes": 847
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\sections\\13_common_evidence.tex",
+    "sha256": "464cfc9f10c23edde139679e9c3e57b706e29d20910e854f5884d41cc992f8d6",
+    "bytes": 3257
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\data_roles.tex",
+    "sha256": "5bfa9ce18f441fbc266efd2f59e0f5368d3f48e7a232ebd3834276587b59b7af",
+    "bytes": 452
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\mean_models.tex",
+    "sha256": "1f4a3550cd0a43150e9a3eefa3056376425edc61cbf27979efa5511c88be666c",
+    "bytes": 533
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\parameters.tex",
+    "sha256": "6b17cd8a69a14e9ed160c9a68c074b81d95fd529c131a144bd0511ba28a431ef",
+    "bytes": 540
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\path.tex",
+    "sha256": "b46c58809f3a6d5dcd0941788815478b4b410ce5077176e9b59e95939c71e8a3",
+    "bytes": 485
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\probability.tex",
+    "sha256": "05f9de5bf82092120f2634b5e595a37eb9e6ced3d8de5ec090779d57c99f9f1d",
+    "bytes": 743
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\q2_main.tex",
+    "sha256": "a1acf1353dd0c79dd919936221667741a92570bbc1b98a065b99dd4c64350e00",
+    "bytes": 376
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\q2_regions.tex",
+    "sha256": "e08eb879c7f8b72a5bdc3d4f48ca0d41281015c83c78fff8e67b50edf077539e",
+    "bytes": 102
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\quality.tex",
+    "sha256": "49a8707d00e80eee5c1d27ed3f56129e31c7be0928c83bd9d7f34cfd044402a5",
+    "bytes": 440
+  },
+  {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\论文\\tables\\sensitivity.tex",
+    "sha256": "dbf4a54574be550764e50b20eeb058a211cc29780d01e823ccf1182aae957d58",
+    "bytes": 483
+  }
+]

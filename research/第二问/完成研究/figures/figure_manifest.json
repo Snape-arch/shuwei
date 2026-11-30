@@ -1,0 +1,61 @@
+{
+  "figures": [
+    {
+      "stem": "01_最终策略主要证据",
+      "title": "主要结果与配对效应",
+      "sources": [
+        "evaluation_summary.csv",
+        "paired_effects.csv",
+        "cost_summary.csv"
+      ]
+    },
+    {
+      "stem": "02_资源迁移与保守切换",
+      "title": "资源条件下的失效与回退",
+      "sources": [
+        "robust_cv_summary.csv",
+        "final_policy.json",
+        "evaluation_summary.csv"
+      ]
+    },
+    {
+      "stem": "03_行动价值与因果实例",
+      "title": "行动价值诊断与时间线",
+      "sources": [
+        "heldout_action_diagnostics.csv",
+        "primary_traces.parquet"
+      ]
+    },
+    {
+      "stem": "04_搜索效率与可选模块",
+      "title": "BO对照与可选模块消融",
+      "sources": [
+        "parameter_search.csv",
+        "candidate_selection.json",
+        "final_policy.json"
+      ]
+    },
+    {
+      "stem": "05_可靠性容忍度与开销",
+      "title": "校准、容忍度与自然质量",
+      "sources": [
+        "path_recalibration_summary.csv",
+        "tolerance_policy_summary.csv",
+        "runtime_summary.csv"
+      ]
+    },
+    {
+      "stem": "06_缺失时长与容忍度",
+      "title": "缺失期间误差增长与示例时长",
+      "sources": [
+        "../results/missing_duration_growth.parquet",
+        "../results/illustrative_tolerance_duration.csv"
+      ]
+    }
+  ],
+  "code_sha256": "e5d24fd614d5194920eb804f140b48e2c9e9c0dd1d29c3c3f1789de2d555a728",
+  "vector_page_width_inches": 7.5,
+  "font": "Microsoft YaHei embedded in PDF/SVG",
+  "smoothing": false,
+  "HTML_self_contained": true
+}

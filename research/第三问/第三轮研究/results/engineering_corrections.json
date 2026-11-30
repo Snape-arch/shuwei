@@ -1,0 +1,5 @@
+{
+  "frontier_features": "Budget/horizon guard depends only on frontier state, not simulated final state; initial precheck archived",
+  "active_candidates": "Leader must be selected within surviving candidates; stale eliminated estimates must never empty the active set; affected exploratory results archived",
+  "frozen_first_second_rounds_untouched": true
+}

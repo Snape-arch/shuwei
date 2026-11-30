@@ -1,0 +1,73 @@
+{
+  "labels": 668,
+  "training_environments": 16,
+  "crossfit_groups": 2,
+  "no_validation_or_test_labels": true,
+  "models": [
+    {
+      "kind": "direct",
+      "ridge": 1.0,
+      "enabled": true,
+      "mse": 0.0024536333885015822,
+      "raw_mse": 0.004187618821601589,
+      "zero_mse": 0.002217082761560213,
+      "crossfit_bias": -0.004906275803099922,
+      "raw_bias": 0.001789389970059881,
+      "folds": [
+        {
+          "fold": 0,
+          "mse": 0.0037141495258107746,
+          "raw_mse": 0.0054008533752042485,
+          "zero_mse": 0.003265420751633987
+        },
+        {
+          "fold": 1,
+          "mse": 0.0011470008071444915,
+          "raw_mse": 0.002929997637989075,
+          "zero_mse": 0.0011303909425813008
+        }
+      ],
+      "admission": "MSE improves raw by >=1% pooled and both environment crossfit folds improve; otherwise explicit raw fallback"
+    },
+    {
+      "kind": "residual",
+      "ridge": 1.0,
+      "enabled": true,
+      "mse": 0.0024544001983816794,
+      "raw_mse": 0.004187618821601589,
+      "zero_mse": 0.002217082761560213,
+      "crossfit_bias": -0.004910583866635227,
+      "raw_bias": 0.001789389970059881,
+      "folds": [
+        {
+          "fold": 0,
+          "mse": 0.003716916503491337,
+          "raw_mse": 0.0054008533752042485,
+          "zero_mse": 0.003265420751633987
+        },
+        {
+          "fold": 1,
+          "mse": 0.0011456942723533758,
+          "raw_mse": 0.002929997637989075,
+          "zero_mse": 0.0011303909425813008
+        }
+      ],
+      "admission": "MSE improves raw by >=1% pooled and both environment crossfit folds improve; otherwise explicit raw fallback"
+    }
+  ],
+  "features": [
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x10",
+    "x11"
+  ],
+  "label_continuation_particles": 32
+}

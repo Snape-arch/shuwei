@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "date": "2026-11-24",
+  "contents_page": 2,
+  "contents_pages": 1,
+  "appendices_group_heading": "Appendices",
+  "appendix_entries": [
+    {
+      "letter": "A",
+      "title": "Exact Discretization of the Damped State Equation",
+      "page": 28
+    },
+    {
+      "letter": "B",
+      "title": "Linear Observation Fusion and Difference Noise",
+      "page": 28
+    },
+    {
+      "letter": "C",
+      "title": "Student-t Scatter, Density Temperature and Empirical Regions",
+      "page": 29
+    },
+    {
+      "letter": "D",
+      "title": "Validity of a Conditional-Covariance Candidate",
+      "page": 29
+    },
+    {
+      "letter": "E",
+      "title": "Derivations for Observation Planning",
+      "page": 30
+    },
+    {
+      "letter": "F",
+      "title": "Search and Parameter Diagnostics",
+      "page": 33
+    },
+    {
+      "letter": "G",
+      "title": "Duration Error, Natural Degradation and Common Metrics",
+      "page": 34
+    },
+    {
+      "letter": "H",
+      "title": "Observability, Covariance and Action-Budget Conditions",
+      "page": 36
+    },
+    {
+      "letter": "I",
+      "title": "Statistical Comparisons and Additional Scheduling Results",
+      "page": 37
+    },
+    {
+      "letter": "J",
+      "title": "Software, Reproducibility and Assistance",
+      "page": 38
+    },
+    {
+      "letter": "K",
+      "title": "Evaluation History and the Scope of Frozen Results",
+      "page": 39
+    }
+  ],
+  "main_pages": 25,
+  "ai_report_pages": 2,
+  "appendix_pages": 13,
+  "total_pages": 40,
+  "appendix_content_was_present_before": true,
+  "only_contents_page_text_changed": true,
+  "all_other_39_pdf_pages_text_identical": true,
+  "all_source_files_unchanged_except_toc_control": true,
+  "ai_report_and_scientific_content_unchanged": true,
+  "contents_visual_review_passed": true
+}

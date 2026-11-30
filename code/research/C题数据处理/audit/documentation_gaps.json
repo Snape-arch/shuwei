@@ -1,0 +1,12 @@
+{
+  "absent_from_supplied_archives": [
+    "file_manifest.csv",
+    "Data_Documentation/record_index.csv",
+    "Data_Documentation/record_split.csv",
+    "Data_Documentation/attachment_guide.md",
+    "Data_Documentation/missing_observation_experiments.md",
+    "Restocking_Tasks_and_Constraints/tasks_and_evaluation.md"
+  ],
+  "available_protocol": "metadata/Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/Problem_3_Requirements.pdf",
+  "generated_manifest_is_not_official": true
+}

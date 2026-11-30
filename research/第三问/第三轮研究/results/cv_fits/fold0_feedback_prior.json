@@ -1,0 +1,17 @@
+{
+  "tau": {
+    "P": 0.7998825182961781,
+    "A": 0.6857656609147049,
+    "L": 0.7003306091486156
+  },
+  "training_environments": [
+    "logistics_x_courier_station_0021",
+    "retail_x_convenience_0014",
+    "retail_x_supermarket_0049",
+    "retail_x_supermarket_0054",
+    "retail_x_supermarket_0059",
+    "retail_x_supermarket_0087",
+    "retail_x_supermarket_0124",
+    "retail_x_supermarket_0125"
+  ]
+}

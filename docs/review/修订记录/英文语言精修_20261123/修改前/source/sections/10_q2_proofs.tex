@@ -1,0 +1,112 @@
+\FloatBarrier
+\section{Derivations for Observation Planning}\label{app:q2math}
+We derive future-reference variance, capture-time updates, moment planning and action-gap correction. State transitions follow Appendix~\ref{app:discretization}.
+\subsection{Variance of a Future Recorded Reference}
+Let $E_h=e^{-\gamma h}$, $a_h=(1-E_h)/\gamma$, and let a single-axis posterior be
+$P_\ell=\left[\begin{smallmatrix}P_{pp}&P_{pv}\\P_{pv}&P_{vv}\end{smallmatrix}\right]$.
+From $p_{\ell+h}=p_\ell+a_hv_\ell+w_p$ and independent future forcing,
+\begin{equation}
+P_{pp}(h)=P_{pp}+2a_hP_{pv}+a_h^2P_{vv}+Q_{pp}(h).
+\end{equation}
+If $z_{\ell+h}=p_{\ell+h}+\varepsilon_{\ell+h}$ has independent observation-noise variance $r_d$,
+\begin{equation}
+v^{\rm ref}(h)=P_{pp}(h)+r_d.
+\end{equation}
+This is the filter's working variance. Student4 scatter, density covariance and empirical-region shape are respectively $T_{d,h}V_{t,h}$, $2T_{d,h}V_{t,h}$ and $2V_{t,h}$, serving different evaluations.
+\subsection{Processing a Delayed Observation at Capture Time}
+The latest returned observation was captured at $\ell$. A new coordinate is captured at $c$ and returned at $a=c+\delta_{\rm obs}$, with no intervening update. Propagate to $c$ and update using $z_c$:
+\begin{align}
+\hat x_c^-&=F_{c-\ell}\hat x_\ell^+,&P_c^-&=F_{c-\ell}P_\ell^+F_{c-\ell}^{\top}+Q_{c-\ell},\\
+\nu_c&=z_c-H_{\rm obs}\hat x_c^-,&S_c&=H_{\rm obs}P_c^-H_{\rm obs}^{\top}+R_d,\\
+K_c&=P_c^-H_{\rm obs}^{\top}S_c^{-1},&\hat x_c^+&=\hat x_c^-+K_c\nu_c.
+\end{align}
+The Joseph covariance and propagation to current scoring time $t$ are
+\begin{align}
+P_c^+&=(I-K_cH_{\rm obs})P_c^-(I-K_cH_{\rm obs})^{\top}+K_cR_dK_c^{\top},\\
+\hat x_t&=F_{t-c}\hat x_c^+,\qquad P_t=F_{t-c}P_c^+F_{t-c}^{\top}+Q_{t-c}.
+\end{align}
+These operations are identical to sequential filtering in capture order over returned measurements. Arrival determines when the update is permitted, but the observation equation remains indexed by $c$. The single-in-transit constraint keeps successive capture times ordered. A request issued at checkpoint $k$ is first usable at $\min\{j>k:t_j\ge a\}$; even zero delay obeys scoring before the new request.
+\subsection{Covariance, Motion Information and Squared Loss}
+For fixed $F,Q,H,R$ and observation times,
+\begin{equation}
+P_k^-=F_kP_{k-1}^+F_k^\top+Q_k,\quad
+P_k^+=P_k^--P_k^-H^\top(HP_k^-H^\top+R_k)^{-1}HP_k^-.
+\end{equation}
+Coordinates do not appear on the right. Induction therefore gives identical covariance trajectories for identical initial covariances and observation schedules, despite different motions. For any conditional error $e$ with finite second moment, write $\mu_e=\mathbb E[e\mid\mathcal I]$:
+\begin{align}
+\mathbb E[\|e\|^2\mid\mathcal I]
+&=\mathbb E[\|e-\mu_e\|^2\mid\mathcal I]+\|\mu_e\|^2\\
+&=\operatorname{tr}\operatorname{Cov}(e\mid\mathcal I)+\|\mu_e\|^2.\label{eq:q2biasvariance}
+\end{align}
+The cross term vanishes because $\mathbb E[e-\mu_e\mid\mathcal I]=0$. Thus $3v^{\rm ref}$ gives unbiased, variance-matched risk; additional information is needed for conditional bias. The damped mean displacement $a_\omega\hat v_\ell$ motivates its squared norm as a training feature, with fitted nonnegative coefficients.
+\subsection{Moment Transitions for Unseen Future Observations}
+The working model uses $\widetilde{\mathbb E}\nu_c=0$ and
+$\widetilde{\mathbb E}\nu_c\nu_c^\top=S_c$. For the velocity gain block $K_{v,c}$,
+\begin{align}
+\widetilde{\mathbb E}\|\hat v_c^+\|^2
+&=\widetilde{\mathbb E}\|\hat v_c^-+K_{v,c}\nu_c\|^2\\
+&=\|\hat v_c^-\|^2+\operatorname{tr}(K_{v,c}S_cK_{v,c}^\top).
+\end{align}
+With independent identical axes, the increment is $3(P_{pv,c}^-)^2/S_c$. Between updates, the velocity squared moment decays by $e^{-2\gamma h}$. Covariance, this moment, budget and pending-request status define deterministic planning transition $\widetilde{\mathcal T}_k$. Future observation branches are compressed to moments; actual returned innovations reset the filter's state estimates.
+\subsection{Finite-Horizon Recursion and Action Differences}
+Let $U_k$ be the minimum remaining surrogate cost from checkpoint $k$, with $U_{N+1}=0$. Scoring precedes action, so
+\begin{equation}
+U_k(s)=\frac{\widehat L(s)}N+
+\min_{u\in\mathcal A_k(s)}\{\lambda_{\rm int}u+U_{k+1}(\widetilde{\mathcal T}_k(s,u))\}.
+\end{equation}
+\textbf{Backward-induction argument.} Only waiting is allowed at the final checkpoint, giving its scoring loss. If $U_{k+1}$ is minimal for every successor, the bracketed cost is minimal conditional on each current action. Minimizing over the finite legal action set gives $U_k$. Induction from $N$ solves the deterministic surrogate tree. Future-innovation moment compression distinguishes it from the original stochastic decision problem.
+
+Both actions share current loss, leaving request benefit
+\begin{equation}
+G_k^0=U_{k+1}(\widetilde{\mathcal T}_k(s,0))-
+\lambda_{\rm int}-U_{k+1}(\widetilde{\mathcal T}_k(s,1)).
+\end{equation}
+If arrival is after the window, removing the request leaves all within-window information unchanged, avoids nonnegative cost and preserves budget. Waiting is therefore weakly preferable. When costs are zero and values tie, choose waiting.
+\subsection{Paired Action Gaps and Wrong-Action Loss}
+Fix continuation rule $\pi_0$ in the main $\lambda_{\rm int}=0$ setting. Force waiting or requesting from the same legal state, then follow $\pi_0$ using each branch's returned history. The common recorded motion yields $G^{\rm replay}=C_W^{\pi_0}-C_R^{\pi_0}$, whose conditional expectation is $G^{\pi_0}$. The correction target is $G^{\rm replay}-G^0$.
+
+Center each of nine online features by its training median and divide by the larger of its IQR and 0.1, giving $\zeta_j$. Feature-wise training quartiles $\xi_{jm}$ form piecewise-linear bases
+\begin{equation}
+\psi(s)=\bigl(1,\zeta_1,\ldots,\zeta_9,
+\{(\zeta_j-\xi_{jm})_+\}_{j=1,\ldots,9;m=1,2,3}\bigr)^\top.
+\end{equation}
+Let $S_{\rm fit}$ be training no-request MSE. Normalize residuals by $S_{\rm fit}$ and clip to training 1\%/99\% quantiles, giving $\tilde r_i$. Weights balance resource condition, history policy, environment, record, hand, window and sampled time, and sum to one. With design matrix $\Psi$ and $W=\operatorname{diag}(w_i)$,
+\begin{equation}
+\hat\phi=\arg\min_\phi\{(\tilde r-\Psi\phi)^\top W(\tilde r-\Psi\phi)+\phi^\top\Lambda\phi\}
+=(\Psi^\top W\Psi+\Lambda)^{-1}\Psi^\top W\tilde r,
+\end{equation}
+Here $\Lambda=\operatorname{diag}(0.01,1,\ldots,1)$. Differentiation gives the closed form. Positive-definite $\Lambda$ makes the Hessian positive definite, so the solution is unique. Scale back by $g_\phi(s)=S_{\rm fit}\hat\phi^\top\psi(s)$.
+
+Let $u^*=\mathbf1\{G^{\pi_0}>0\}$ and $\hat u=\mathbf1\{\widehat G>0\}$. With the same continuation,
+\begin{equation}
+\mathcal R(s)=|G^{\pi_0}|\mathbf1\{\hat u\ne u^*\}
+\le |\widehat G-G^{\pi_0}|.
+\end{equation}
+\textbf{Proof.} Matching actions give zero left-hand side. If $G^{\pi_0}>0$ and $\widehat G\le0$, then $|G^{\pi_0}|\le G^{\pi_0}-\widehat G$. If $G^{\pi_0}\le0$ and $\widehat G>0$, then $|G^{\pi_0}|\le\widehat G-G^{\pi_0}$. These cover all wrong-action cases.
+
+This supports directly learning action differences, not a global improvement theorem for the final replanning policy. Its complete-window behavior is evaluated by replay. The gate uses environment-omission disagreement $\hat\sigma_g(s)=\operatorname{sd}_e[g_\phi^{(-e)}(s)]$; proposed flips require support and $|\widehat G|>\kappa\rho\hat\sigma_g$. This measures environmental fit agreement, not a strict confidence interval.
+\subsection{Empirical Path Regions}
+With base radius $r_{ik}^{(0)}=\sqrt{2c_{.95,d,h}v_{ik}^{\rm ref}}$, define
+\begin{equation}
+m_i=\max_{k\in\mathcal K_i}\frac{\|z_{ik}^{\rm ref}-\hat p_{ik}\|^2}{(r_{ik}^{(0)})^2},\quad
+c=\max\{1,\hat q_{.95}(m_i)\},\quad r_{ik}^{\rm path}=\sqrt c\,r_{ik}^{(0)}.
+\end{equation}
+Quantiles balance environment, record, hand and window. By the maximum's definition, $m_i\le c$ is equivalent to all scored checkpoints lying within the expanded regions. For coverage events $A_k$, inclusion $\cap_kA_k\subseteq A_j$ and the union bound imply
+\begin{equation}
+\max\{0,1-\textstyle\sum_k[1-P(A_k)]\}\le P(\cap_k A_k)\le\min_kP(A_k).
+\end{equation}
+Path calibration is therefore separate from marginal calibration. Four calibration environments set the multiplier; held-out replay reports actual coverage and radius at discrete checkpoints.
+\subsection{Search Criterion and Equivalent Lookahead}
+The outer objective $f(\theta)$ is full-window training-CV MSE. Let the GP posterior be $F_\theta\sim N(\mu_\theta,\sigma_\theta^2)$, current minimum $f_*$, and $a=f_*-\xi$. For positive $\sigma_\theta$, substitute $y=(f-\mu_\theta)/\sigma_\theta$:
+\begin{align}
+\operatorname{EI}(\theta)&=\mathbb E[(a-F_\theta)_+]
+=\int_{-\infty}^{a}(a-f)\frac1{\sigma_\theta}\varphi\!\left(\frac{f-\mu_\theta}{\sigma_\theta}\right)\,\mathrm df\\
+&=(a-\mu_\theta)\Phi(z)+\sigma_\theta\varphi(z),\qquad z=(a-\mu_\theta)/\sigma_\theta.
+\end{align}
+The last step uses $\int_{-\infty}^z y\varphi(y)\,\mathrm dy=-\varphi(z)$. For zero posterior SD, use $(a-\mu_\theta)_+$. Search uses a fixed Mat\'ern-$5/2$ kernel, unit-cube length scale 0.35, diagonal GP noise $10^{-6}$ and $\xi=0.005$. Each step maximizes EI over 512 random proposals; search methods share logical candidate-evaluation budgets.
+
+At most nine steps remain. For $8/9<r\le1$,
+\begin{equation}
+m-1<rm\le m\quad\Longrightarrow\quad\lceil rm\rceil=m,
+\end{equation}
+because $(m-1)/m\le8/9$. The selected $r=0.9083682$ is therefore equivalent to a full horizon. The separate grid uses $\rho\in\{0,0.1,\ldots,1\}$ and $\kappa\in\{0,0.25,0.5,0.75,1\}$: 55 points, minimum MSE 2.13174, and a 0.73\% gap for the frozen setting. This diagnostic is not pooled with the 12-candidate search comparison.

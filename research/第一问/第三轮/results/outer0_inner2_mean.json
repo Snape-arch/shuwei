@@ -1,0 +1,53 @@
+{
+  "scales": {
+    "EgoDemo": 0.04172325104737751,
+    "EgoPro": 0.023460392481660382,
+    "EgoStandard": 0.05124936003777526
+  },
+  "parameters": {
+    "EgoDemo": {
+      "q": 74.13284830513975,
+      "r": 0.0002448058477517664,
+      "vvar": 6.078552043510167,
+      "avar": 407.24528811101254,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -4.51980134617538,
+      "optimizer_success": true
+    },
+    "EgoPro": {
+      "q": 71.97303579476649,
+      "r": 0.0001321343791319048,
+      "vvar": 11.287184495597431,
+      "avar": 424.3327576559246,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -4.87404343789777,
+      "optimizer_success": true
+    },
+    "EgoStandard": {
+      "q": 76.59502687683305,
+      "r": 0.00014157220611959713,
+      "vvar": 15.328034938507017,
+      "avar": 433.42810157823317,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -4.77930943020326,
+      "optimizer_success": true
+    }
+  },
+  "fallback_sources": [
+    "EgoPro"
+  ],
+  "trained_environments": [
+    "retail_x_supermarket_0054",
+    "retail_x_supermarket_0058",
+    "retail_x_supermarket_0071",
+    "retail_x_supermarket_0087",
+    "retail_x_supermarket_0121",
+    "retail_x_supermarket_0125"
+  ]
+}

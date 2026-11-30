@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "main_pages": 25,
+  "total_pages": 40,
+  "ai_report_pages": 2,
+  "appendix_pages": 13,
+  "all_pages_visually_reviewed": true,
+  "q2_environment_bootstrap_comparisons_recomputed": 27,
+  "historical_test_reuse_remains_a_limitation": true,
+  "unchanged_artwork_data_fonts_bibliography_and_class_files": 56,
+  "displayed_math_blocks_preserved": 56,
+  "unchanged_original_support_files": 878,
+  "original_code_models_kernels_and_results_unchanged": true
+}

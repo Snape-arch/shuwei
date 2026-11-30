@@ -1,0 +1,510 @@
+{
+  "new_files": [
+    {
+      "name": "record_split.csv",
+      "sha256": "fc1b36dd42d1d60a9fb2a7086d377a678662ca24f76da4cc195491fbea2d68c5",
+      "bytes": 9409,
+      "rows": 69,
+      "columns": [
+        "episode_uuid",
+        "dataset",
+        "environment_id",
+        "scene_id",
+        "operator_id",
+        "split"
+      ],
+      "duplicates_full_rows": 0,
+      "original_copies": [
+        {
+          "path": "C题数据处理\\metadata\\Restocking_Problem_and_Data_EN\\Restocking_Tasks_and_Constraints\\record_split.csv",
+          "sha256": "fc1b36dd42d1d60a9fb2a7086d377a678662ca24f76da4cc195491fbea2d68c5",
+          "bytes": 9409,
+          "rows": 69,
+          "columns": [
+            "episode_uuid",
+            "dataset",
+            "environment_id",
+            "scene_id",
+            "operator_id",
+            "split"
+          ],
+          "byte_identical": true,
+          "same_columns": true,
+          "all_common_cells_equal": true
+        },
+        {
+          "path": "C_Problem_Data\\C_Problem_Data\\Restocking_Problem_and_Data_EN\\Restocking_Tasks_and_Constraints\\record_split.csv",
+          "sha256": "fc1b36dd42d1d60a9fb2a7086d377a678662ca24f76da4cc195491fbea2d68c5",
+          "bytes": 9409,
+          "rows": 69,
+          "columns": [
+            "episode_uuid",
+            "dataset",
+            "environment_id",
+            "scene_id",
+            "operator_id",
+            "split"
+          ],
+          "byte_identical": true,
+          "same_columns": true,
+          "all_common_cells_equal": true
+        }
+      ],
+      "split_counts": {
+        "train": 55,
+        "validation": 7,
+        "test": 7
+      },
+      "environment_split_conflicts": 0,
+      "environment_counts": {
+        "test": 4,
+        "train": 16,
+        "validation": 4
+      },
+      "processed_join_counts": {
+        "both": 69,
+        "left_only": 0,
+        "right_only": 0
+      },
+      "split_mismatches": 0,
+      "environment_id_mismatches": 0
+    },
+    {
+      "name": "source_segment_index.csv",
+      "sha256": "429f9074d27a36151bc9bcc7638dadc374fc3321bd15632cf59f0889e0c5652d",
+      "bytes": 84411,
+      "rows": 349,
+      "columns": [
+        "unit_id",
+        "dataset",
+        "sample",
+        "episode_uuid",
+        "environment_id",
+        "split",
+        "family_id",
+        "task",
+        "source_segment_index",
+        "start_s",
+        "end_s",
+        "duration_s",
+        "description",
+        "eligible",
+        "exclusion_reason"
+      ],
+      "duplicates_full_rows": 0,
+      "original_copies": [
+        {
+          "path": "C题数据处理\\metadata\\Restocking_Problem_and_Data_EN\\Restocking_Tasks_and_Constraints\\source_segment_index.csv",
+          "sha256": "429f9074d27a36151bc9bcc7638dadc374fc3321bd15632cf59f0889e0c5652d",
+          "bytes": 84411,
+          "rows": 349,
+          "columns": [
+            "unit_id",
+            "dataset",
+            "sample",
+            "episode_uuid",
+            "environment_id",
+            "split",
+            "family_id",
+            "task",
+            "source_segment_index",
+            "start_s",
+            "end_s",
+            "duration_s",
+            "description",
+            "eligible",
+            "exclusion_reason"
+          ],
+          "byte_identical": true,
+          "same_columns": true,
+          "all_common_cells_equal": true
+        },
+        {
+          "path": "C_Problem_Data\\C_Problem_Data\\Restocking_Problem_and_Data_EN\\Restocking_Tasks_and_Constraints\\source_segment_index.csv",
+          "sha256": "429f9074d27a36151bc9bcc7638dadc374fc3321bd15632cf59f0889e0c5652d",
+          "bytes": 84411,
+          "rows": 349,
+          "columns": [
+            "unit_id",
+            "dataset",
+            "sample",
+            "episode_uuid",
+            "environment_id",
+            "split",
+            "family_id",
+            "task",
+            "source_segment_index",
+            "start_s",
+            "end_s",
+            "duration_s",
+            "description",
+            "eligible",
+            "exclusion_reason"
+          ],
+          "byte_identical": true,
+          "same_columns": true,
+          "all_common_cells_equal": true
+        }
+      ],
+      "segment_record_join": {
+        "both": 349,
+        "left_only": 0,
+        "right_only": 0
+      },
+      "source_records": 69,
+      "eligible_segments": 343,
+      "sample_UUID_mismatches": 0,
+      "archive_folder_checks": [
+        {
+          "dataset": "EgoDemo",
+          "sample": "E001",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E002",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E003",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E004",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E005",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E006",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E007",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E008",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E009",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E010",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E011",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E012",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E013",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E014",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E015",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E016",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E017",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E018",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E019",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E020",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E021",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E022",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E023",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E024",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E025",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E026",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E027",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E028",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E029",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E030",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoDemo",
+          "sample": "E031",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "291aff24-8b62-4a5e-b470-85114bdf86dc",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "2bb0222e-a5e8-4f0b-b49a-81aa87411149",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "347600c2-2623-4180-aff6-538097e87ab7",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "3a3e6211-f2ef-44e0-aee9-bc98b8754234",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "478f3e70-4066-408b-93cf-831625320004",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "7d112e74-5837-42af-93e9-8321fbd1237e",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "83cee2e9-2153-4ac1-a042-f5500cecbb3f",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "a3a85c3e-79cd-4d76-a91c-a7405f4647c9",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "c6b52545-fbce-479d-8393-17bb8c5d0311",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "cc9d0407-3b74-4f82-92dc-a25c06eaf044",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "d58db8d6-2869-4d26-9217-9e0a0bfe4923",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "e1b42dfc-841c-400e-9beb-10bd19f17a22",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "efac6caf-deab-461b-b839-96423abff9b9",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoPro",
+          "sample": "fdbb7805-04f7-46c0-ae1e-1b454accd7a8",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "01e98c50-1164-448f-a7ff-b722d7a1c19b",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "03a51a05-58f0-4937-8f05-e0b697c7c5fd",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "045c1e70-ab63-404a-94ef-735e68c8fd6a",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "06a855ba-c079-46f7-b2a4-3a0ad1c72e90",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "0793b27b-acf5-40f2-8b19-cda2f3d868d1",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "09101133-d656-4ce4-921b-3cc6f5a5bcb1",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "0fd872a6-6e35-436d-a317-12fc025d5b38",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "11b6fab6-0b4a-45b7-9180-61d2dde0ec92",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "16827d3f-6d3c-40e5-aeea-451e008e1247",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "1a4aed15-de7a-4444-a87c-87d6195d7388",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "1d855c6c-e844-41b8-9339-d344dd71c7f1",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "1edd4d05-8bdd-4d3c-ae0f-fbc25447ffe8",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "1f88d4ce-f51e-440e-a072-e6986fae9da4",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "25702370-2103-4de3-ab02-59288316ec2b",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "2af40d05-034e-4d51-84dc-c4124c06d40d",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "2f290382-a060-4352-99cd-883e46698bc5",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "36de3405-6829-4882-a8ab-0ff472768480",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "39d35af4-d31f-4f8a-a55d-9251b1c6a87e",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "3c5b6818-d151-418a-ac00-c461bbebefc8",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "443485f0-29be-4389-a40d-3f50d1ed38d2",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "4a4d93ed-066f-4460-acbb-5c9034e24862",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "4b0fb52d-29ea-4014-a1e7-fc440037790f",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "7962fc83-dd18-4ddd-bcc6-9e23c007c7a2",
+          "folder_present": true
+        },
+        {
+          "dataset": "EgoStandard",
+          "sample": "bca969eb-9f5d-4842-b1c8-d60faaf03243",
+          "folder_present": true
+        }
+      ],
+      "split_internal_mismatches": 0,
+      "environment_id_internal_mismatches": 0
+    }
+  ],
+  "all_existing_copies_byte_identical": true,
+  "no_recorded_rule_file_supplied": true
+}

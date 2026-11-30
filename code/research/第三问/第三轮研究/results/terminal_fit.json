@@ -1,0 +1,28 @@
+{
+  "labels": 632,
+  "environment_groups": {
+    "office_x_corporate_office_0086": 0,
+    "retail_x_supermarket_0054": 1,
+    "retail_x_supermarket_0058": 0,
+    "retail_x_supermarket_0071": 0,
+    "logistics_x_courier_station_0021": 1,
+    "home_x_apartment_0342": 0,
+    "retail_x_supermarket_0087": 1,
+    "retail_x_supermarket_0037": 0,
+    "home_x_apartment_0701": 0,
+    "retail_x_supermarket_0059": 1,
+    "retail_x_supermarket_0124": 1,
+    "retail_x_supermarket_0125": 1,
+    "retail_x_supermarket_0121": 0,
+    "retail_x_convenience_0014": 1,
+    "retail_x_supermarket_0066": 0,
+    "retail_x_supermarket_0049": 1
+  },
+  "ridge": 300.0,
+  "fold_out_mse": 0.014298732818488624,
+  "zero_mse": 0.017416477454865534,
+  "admitted": true,
+  "teacher": "M128 portfolio [0,1,3,5], fitted duration model excludes all evaluation-pool environments",
+  "training_labels_only": true,
+  "target": "actual complete causal teacher return minus model-based expected baseline continuation return"
+}

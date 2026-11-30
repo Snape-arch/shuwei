@@ -1,0 +1,128 @@
+\section{Problem 1: Operational States and Observation Reliability}\label{sec:q1}
+\subsection{Analysis and Solution Strategy}
+Hand-position forecasts fail for two different reasons: the current motion trend may not persist, and occlusion or posture changes may degrade recorded coordinates. We therefore model motion states and short-term observation degradation separately. Position alone omits motion trends, while raw differences amplify noise. A joint position--velocity state permits recursive estimation, with three- and nine-dimensional alternatives testing whether additional states are useful. Quality flags describe recording conditions rather than known noise variances; their use in the main filter must be tested rather than assumed.
+\subsection{Preprocessing and Eligible Samples}
+CRC checks and acquisition-identifier deduplication yield 69 records in 24 environments, containing 66,070 source timestamps and 132,140 single-hand observations. All 21 keypoints, rotations and related fields are retained. Integer-nanosecond timestamps are centered on the record origin before conversion to seconds; EgoDemo's native second timestamps are preserved. We check monotonicity, paired hand channels and quality correspondence, retaining irregular intervals. Coordinates are translated within records and normalized by fixed source scales; different records do not form a shared spatial map.
+
+All positions are finite. The 1,000 flagged observations account for 0.7568\% of hand observations. The main filter uses finite coordinates returned on time; downweighting or skipping flagged updates are alternatives. Only eligible reference targets contribute coordinate error. Quality-based eligibility is fixed independently of model error. Natural degradation without an independent reference supports missingness and recovery analysis, not true-position error.
+
+The official split contains 16 training, four validation and four test environments. Training is further divided into 12 fitting environments (47 records) and four calibration environments (eight records); validation and test each contain seven records. Environments remain intact. Operator overlap across sources and splits prevents an interpretation as entirely unseen-operator generalization.
+
+Fitting scales use the corresponding fitting subset; common evaluation scales retain the earlier convention locked on official training data. Predictions are converted by their scale ratio before scoring. Errors are not labeled in metres because physical units and cross-source keypoint anatomy remain uncertain. At each origin, only captured and returned history is available. Training futures may form offline fitting/calibration targets; held-out futures are for evaluation only.
+\subsection{Constructing and Selecting the Operational State}
+We compare position-only (3D), position--velocity (6D), and position--velocity--acceleration (9D) representations. Keypoint 0 of each hand is the position target. Let $p_t$ and $v_t$ denote its position and latent velocity. With independent observation noise of per-axis variance $r$ at interval $\Delta$, differencing produces
+\[
+\operatorname{Cov}(\varepsilon_{\Delta v})
+=\frac{2r}{\Delta^2}I_3.
+\]
+Shorter intervals therefore amplify noise; further differences for acceleration amplify it again. Joint estimation avoids treating these noisy differences as exact velocity measurements. Define
+\[
+x_t=
+\begin{bmatrix}
+p_t\\
+v_t
+\end{bmatrix}
+=
+\begin{bmatrix}
+p_t^\top & v_t^\top
+\end{bmatrix}^{\top}
+\in\mathbb{R}^{6},
+\]
+\begin{equation}z_t=H_{\mathrm{obs}}x_t+\varepsilon_t,
+\qquad
+H_{\mathrm{obs}}=
+\begin{bmatrix}
+I_3 & 0
+\end{bmatrix}.\label{eq:observation}\end{equation}
+Here $p_t,v_t\in\R^3$, $z_t$ is the recorded position and $\varepsilon_t$ is observation noise. Position is observed directly, while velocity is inferred through history and dynamics. In an ideal differentiable, continuously and noiselessly observed path, velocity is the time derivative of position. Discrete noisy or missing records do not provide that derivative exactly. Six dimensions are a parsimonious candidate, not a proof of global optimality or statistical sufficiency. Matched three- and nine-dimensional comparisons test the value of the added components.
+\subsection{State Evolution with Finite Motion Memory}
+\subsubsection{From Constant Extrapolation to Velocity Damping}
+Smoothing the current velocity does not imply that it persists into the future. For a common set of eligible origins $\mathcal O$, project future displacement onto the estimated initial velocity:
+\begin{equation}\hat a_{\mathcal O}(h)=\frac{\sum_{t\in\mathcal O}(z_{t+h}-z_t)^\top\hat v_t}{\sum_{t\in\mathcal O}\|\hat v_t\|^2}.\label{eq:memory}\end{equation}
+For a nonzero denominator, this measures projected displacement contribution in seconds; it is not a velocity autocorrelation. Environment medians at leads $0.1,0.2,0.5,1,2$ seconds are approximately $0.094,0.156,0.265,0.264,0.154$ seconds. Eight of 12 comparable environments have a lower two-second value than their half-second value (Figure~\ref{fig:memory}). This motivates finite predictive memory, while remaining conditional on the velocity estimate used in the diagnostic.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/02_motion_memory.pdf}
+\caption{Empirical motivation for finite motion memory. Each thin line is one environment. The right panel pairs the 0.5- and 2-second projections; it describes motion persistence, not an independently measured physical autocorrelation.}\label{fig:memory}\end{figure}
+To obtain a recursive model, let $c(h)$ be the retained velocity contribution, with $c(0)=1$. Assume continuity, differentiability and the simplified multiplicative memory relation
+\[
+c(h+u)=c(h)c(u).
+\]
+Then $c'(h)=c'(0)c(h)$. Writing $c'(0)=-\gamma$, $\gamma\ge0$, gives
+\[
+c(h)=e^{-\gamma h}.
+\]
+Combining this deterministic retention with random forcing yields
+\begin{equation}\mathrm dp_t=v_t\,\mathrm dt,\qquad \mathrm dv_t=-\gamma v_t\,\mathrm dt+\sqrt{q_d}\,\mathrm dW_t,\quad R_d=r_dI_3.\label{eq:sde}\end{equation}
+The variance intensity is $q_d$, so the diffusion coefficient is $\sqrt{q_d}$, and $R_d=r_dI_3$ is the observation covariance. Process increments, observation noise and prior errors are independent; axes share noise intensities. These parameters describe the records statistically, rather than identified robot dynamics.
+\subsubsection{Exact Discretization and Recursive Fusion}
+Irregular observations require a transition for any interval $h$. For $\gamma>0$, set
+\[
+E_h=e^{-\gamma h},\qquad
+a_h=\frac{1-E_h}{\gamma},\qquad
+b_h=\frac{1-E_h^2}{2\gamma}.
+\]
+Integrating the state equations gives
+\begin{equation}F(h)=\begin{bmatrix}I_3&a_hI_3\\0&E_hI_3\end{bmatrix}.\label{eq:F}\end{equation}
+and the covariance of the integrated common forcing is
+\begin{equation}Q_d(h)=q_d\begin{bmatrix}(h-2a_h+b_h)/\gamma^2&(a_h-b_h)/\gamma\\(a_h-b_h)/\gamma&b_h\end{bmatrix}\otimes I_3.\label{eq:Q}\end{equation}
+The resulting position mean is
+\[
+\mu_{t,h}=\hat p_t+a_h\hat v_t,
+\]
+Since $a_h\to1/\gamma$, the initial velocity's mean contribution saturates, whereas constant-velocity extrapolation grows linearly. Shared forcing generates the position--velocity cross-covariance, which must be retained. As $\gamma\to0$, the model reduces to a constant-velocity state driven by white acceleration noise. Saturating mean displacement does not bound uncertainty: forcing continues to accumulate. Persistent straight motion, sudden stops and reversals can still violate a single exponential-memory approximation.
+
+At observation time $t_k$, let $\Delta_k=t_k-t_{k-1}$, $F_k=F(\Delta_k)$ and $Q_k=Q_d(\Delta_k)$. Prediction and update are
+\begin{align}
+\hat x_k^-&=F_k\hat x_{k-1}^+, &P_k^-&=F_kP_{k-1}^+F_k^\top+Q_k,\\
+K_k&=P_k^-H_{\rm obs}^\top S_k^{-1},&S_k&=H_{\rm obs}P_k^-H_{\rm obs}^\top+R_d,\\
+\hat x_k^+&=\hat x_k^-+K_k(z_k-H_{\rm obs}\hat x_k^-),&&\label{eq:kfupdate}\\[-6pt]
+P_k^+&=(I-K_kH_{\rm obs})P_k^-(I-K_kH_{\rm obs})^\top+K_kR_dK_k^\top.\label{eq:joseph}
+\end{align}
+Under the stated second-moment and unbiasedness conditions, the Kalman gain minimizes covariance within linear fusion; with a correct linear Gaussian model it also gives the conditional mean\cite{kalman}. Missing observations trigger prediction only. Returned observations update the state; missing coordinates are never filled with artificial zeros. Source-specific $Q_d,R_d$ are fitted and fixed in the final model, with adaptive and robust variants retained as comparisons.
+\subsection{Short-Term Observation-Quality Risk}
+A source's overall degradation rate cannot express dependence on its current quality. Let $B_t=1$ indicate a low-quality flag. For source $d$ and current flag $b$, estimate the probability that the next observation at nominal lead 0.2 seconds is flagged. A Beta$(1,1)$ prior smooths sparse events:
+\begin{equation}\hat\theta_{d,b}=\frac{N_{d,b,1}+1}{N_{d,b}+2}.\label{eq:quality}\end{equation}
+Here $N_{d,b}$ counts training pairs and $N_{d,b,1}$ counts flagged targets among them. The estimate conditions only on the current flag. It neither asserts a universal Markov process nor converts quality probability into a known coordinate-noise variance. We compare it with the source-wide event rate using Brier score and average precision (AP); overall classification accuracy alone would conceal rare-event performance.
+\subsection{Multi-Lead Predictive Distributions and Calibration}
+To predict future recorded coordinates, propagate the posterior and include future reference noise:
+\begin{equation}V_{t,h}=H_{\rm obs}\{F(h)P_tF(h)^\top+Q_d(h)\}H_{\rm obs}^\top+R_d.\label{eq:recordvar}\end{equation}
+$P_t$ is the origin posterior covariance. The additional $R_d$ is necessary because the scored target is a noisy future observation. A working covariance does not ensure Gaussian errors. We first calibrate scale at a fixed mean, then model heavy tails by
+\[
+Z_{t,h}\sim t_4
+\left(\mu_{t,h},T_{d,h}V_{t,h}\right).
+\]
+The source/lead temperature $T_{d,h}$ minimizes weighted calibration NLL, with shrinkage toward the pooled value at that lead. The second argument is scatter: actual Student covariance is $2T_{d,h}V_{t,h}$. This density adjustment does not modify filter updates.
+
+Coverage is assessed separately. Fix the region shape $C_0=2V_{t,h}$ and score
+\[
+u=(z-\mu_{t,h})^\top
+C_0^{-1}(z-\mu_{t,h}).
+\]
+An empirical calibration quantile defines
+\begin{equation}\mathcal R_{\tau,t,h}
+=
+\left\{z:u\leq c_{\tau,d,h}\right\}.\label{eq:region}\end{equation}
+The threshold $c_{\tau,d,h}$ targets coverage $\tau$ using hierarchical environment, record, hand and origin weights. It is distinct from a theoretical Student quantile. Density comparisons therefore keep means and region settings fixed, separating heavy-tail density gains from empirical coverage changes.
+\subsection{Parameter Estimation and Common Experimental Design}
+Fitting environments estimate source noise; calibration environments set density temperatures and region thresholds. State and mean models share targets, origins, fitting environments and computational budgets. The main score $J$ averages source-normalized mean distance error (MDE) over environments, then equally over leads 0.2, 0.5 and 1 second. NLL, coverage and equal-volume radius assess different aspects of uncertainty; results from different forecast budgets or calibration roles are not pooled.
+
+Complex candidates are preselected by environment cross-validation and accepted on validation only when score, coverage and size jointly meet the specified criteria. The already-used test set is a frozen-model re-evaluation, not a new independent confirmation, and isolated test improvements do not trigger reselection. Conditional parameter intervals use 100 whole-environment resamples per source, given the selected model, damping and scales; they omit model-selection uncertainty.
+\subsection{Results and Model Selection}
+\input{tables/mean_models}
+Table~\ref{tab:means} and Figure~\ref{fig:q1evidence} show why dimensionality alone is insufficient. The 9D acceleration model has no stable advantage. Fixed damping reduces validation $J$ from 3.9223 for RW3 to 3.3040. Conditional damping improves internal CV but attains 3.3238 on validation, so $\gamma=4$ is retained. These results support finite memory plus recursive noise handling, not universal superiority of every 6D model over every 3D or acceleration model.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/03_state_density_results.pdf}
+\caption{State and uncertainty evidence. (a) Matched state/dynamics comparisons. (b) Density calibration at fixed means. (c) Empirical P0 coverage versus the nominal 95\% target. Heavy-tail NLL gains do not imply better point forecasts or unchanged-size coverage guarantees.}\label{fig:q1evidence}\end{figure}
+Quality conditioning improves validation Brier score from 0.01348 to 0.01267 in Pro and 0.04605 to 0.04487 in Standard, but only 18 and eight positive pairs are observed; Demo has no validation positives. This sparsity limits inference. Quality-adaptive $R$ has limited early benefit, while history-adaptive $Q$ and robust updates give no stable gain. The quality model remains a separate auxiliary branch.
+
+Student-$t_4$ reduces validation NLL by 0.7694 nats/target against calibrated Gaussian densities with identical means and region settings. Nominal 95\% regions nevertheless cover only 91.99\%, 91.65\% and 92.29\% at the three main leads. A directional/history-conditioned covariance candidate, P3, improves nested-CV scoring but enlarges validation radius by 12.23\% and reduces one-second coverage by 2.0109 percentage points. It fails joint acceptance. The final P0 combines fixed-damping KF, Student density and lead-specific empirical regions; rejected candidates remain documented.
+\subsection{Robustness, Failure Analysis and Summary}
+For $\gamma\in\{3,4,5\}$ and one-factor multipliers 0.5/2 on $Q$ or $R$, validation $J$ changes by at most 0.8\% and 0.5\%, respectively. This establishes local point-score stability, not coverage stability. EgoPro has only two fitting environments and wide parameter intervals; Appendix~\ref{app:q2extras} reports estimates and perturbations.
+
+Marginal coverage does not ensure whole-path coverage. If $A_j$ is the event that eligible reference $j$ lies in its region, the union bound gives
+\begin{equation}\max\left\{0,1-\sum_j\Pr(A_j^c)\right\}
+\leq
+\Pr\left(\bigcap_j A_j\right)
+\leq
+\min_j\Pr(A_j).\label{eq:pathbound}\end{equation}
+Calibrating the maximum standardized score over ten checkpoints from 0.1 to 1 second enlarges P0 radii by 25.13\%. Joint coverage rises from 85.33\% to 93.67\% on validation and from 81.12\% to 90.39\% on the reused test set. This trades region size for coverage at specified discrete checkpoints; it is not a continuous-time, new-environment or physical-safety guarantee.
+
+Fixed damping and source scaling can fail at reversals, changes of observation regime or shifted motion. References themselves contain measurement error. The interface to Problem 2 therefore supplies the six-dimensional posterior, capture time and forecast functions from returned history only; observation budgets and delays must determine when that information should be refreshed.

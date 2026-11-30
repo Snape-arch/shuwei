@@ -1,0 +1,370 @@
+{
+  "passed": true,
+  "interface_comparisons": 60,
+  "maximum_normalized_mean_discrepancy": 1.5987211554602254e-14,
+  "maximum_normalized_variance_discrepancy": 4.440892098500626e-16,
+  "future_replacement_maximum_discrepancy": 0.0,
+  "timing_budget_cases": 72,
+  "scenario_cases": [
+    {
+      "B": 0,
+      "delay": 0.0,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.1,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.2,
+      "requests": 0
+    },
+    {
+      "B": 1,
+      "delay": 0.0,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.1,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.2,
+      "requests": 1
+    },
+    {
+      "B": 2,
+      "delay": 0.0,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.1,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.2,
+      "requests": 2
+    },
+    {
+      "B": 4,
+      "delay": 0.0,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.1,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.2,
+      "requests": 4
+    },
+    {
+      "B": 0,
+      "delay": 0.0,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.1,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.2,
+      "requests": 0
+    },
+    {
+      "B": 1,
+      "delay": 0.0,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.1,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.2,
+      "requests": 1
+    },
+    {
+      "B": 2,
+      "delay": 0.0,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.1,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.2,
+      "requests": 2
+    },
+    {
+      "B": 4,
+      "delay": 0.0,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.1,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.2,
+      "requests": 4
+    },
+    {
+      "B": 0,
+      "delay": 0.0,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.1,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.2,
+      "requests": 0
+    },
+    {
+      "B": 1,
+      "delay": 0.0,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.1,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.2,
+      "requests": 1
+    },
+    {
+      "B": 2,
+      "delay": 0.0,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.1,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.2,
+      "requests": 2
+    },
+    {
+      "B": 4,
+      "delay": 0.0,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.1,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.2,
+      "requests": 4
+    },
+    {
+      "B": 0,
+      "delay": 0.0,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.1,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.2,
+      "requests": 0
+    },
+    {
+      "B": 1,
+      "delay": 0.0,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.1,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.2,
+      "requests": 1
+    },
+    {
+      "B": 2,
+      "delay": 0.0,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.1,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.2,
+      "requests": 2
+    },
+    {
+      "B": 4,
+      "delay": 0.0,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.1,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.2,
+      "requests": 4
+    },
+    {
+      "B": 0,
+      "delay": 0.0,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.1,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.2,
+      "requests": 0
+    },
+    {
+      "B": 1,
+      "delay": 0.0,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.1,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.2,
+      "requests": 1
+    },
+    {
+      "B": 2,
+      "delay": 0.0,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.1,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.2,
+      "requests": 2
+    },
+    {
+      "B": 4,
+      "delay": 0.0,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.1,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.2,
+      "requests": 4
+    },
+    {
+      "B": 0,
+      "delay": 0.0,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.1,
+      "requests": 0
+    },
+    {
+      "B": 0,
+      "delay": 0.2,
+      "requests": 0
+    },
+    {
+      "B": 1,
+      "delay": 0.0,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.1,
+      "requests": 1
+    },
+    {
+      "B": 1,
+      "delay": 0.2,
+      "requests": 1
+    },
+    {
+      "B": 2,
+      "delay": 0.0,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.1,
+      "requests": 2
+    },
+    {
+      "B": 2,
+      "delay": 0.2,
+      "requests": 2
+    },
+    {
+      "B": 4,
+      "delay": 0.0,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.1,
+      "requests": 4
+    },
+    {
+      "B": 4,
+      "delay": 0.2,
+      "requests": 3
+    }
+  ]
+}

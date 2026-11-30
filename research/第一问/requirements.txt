@@ -1,0 +1,9 @@
+numpy==2.4.1
+pandas==3.0.0
+scipy==1.17.0
+pyarrow==25.0.0
+matplotlib==3.10.8
+scikit-learn==1.8.0
+# Executed with Python 3.14.2 on Windows x64.
+# Native core: LLVM clang 22.1.8 + local MinGW import/runtime libraries.
+# Compiler paths in scripts/q1_common.py must match the reproduction machine.

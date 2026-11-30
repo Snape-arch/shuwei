@@ -1,0 +1,17 @@
+{
+  "files": {
+    "第一问\\升级研究\\scripts\\predict_interface.py": "cf7e54925733b4800167a5be9797286348c70eb6e32d66481ba44f93d88a9099",
+    "第一问\\升级研究\\scripts\\region_sensitivity.py": "79b004a0ccae1f6d9251447160c00f0a0b27ef03bd780f291554c55f7783c70e",
+    "第一问\\升级研究\\scripts\\v2_ar.py": "56be118d28cdf8dbf1d899ecb6ca6a8528373117351d9b1e69663f14e5f6f68f",
+    "第一问\\升级研究\\scripts\\v2_data.py": "a0af291918ced1feb82115949c48a68a250e59fca6787a4616f4c418d3f002a2",
+    "第一问\\升级研究\\scripts\\v2_diagnostics.py": "16a00dae818a541b34210c3ac3dff95d62151a5365e50b1f1c2979001671c5b3",
+    "第一问\\升级研究\\scripts\\v2_experiments.py": "ef0078664114145013d4283eae29067cf02847a6b06f0e142ee8c2eb38d61499",
+    "第一问\\升级研究\\scripts\\v2_followup_checks.py": "28398c5303056722dc4d720c81415648261ea5435188bedac6b634b4fdf26006",
+    "第一问\\升级研究\\scripts\\v2_models.py": "5534af2109b4ce7b0ab67cf5895b742a2d8cd0a6e98026248421e8055fcd6af5",
+    "第一问\\升级研究\\scripts\\v2_report.py": "149429fc03654e0b474117dd55a79a12726368a40b13d58c672559eb8a414c20",
+    "第一问\\升级研究\\scripts\\verify_archive_and_interface.py": "1a4f26b782dfa4a5ed951e4955c86f4295c1b607fbe611a5830e2af00a3e6954",
+    "第一问\\升级研究\\scripts\\verify_v2_engine.py": "0a8d5089196e7e67934c030a460544f3b5039a59067048fd965b47826185e563"
+  },
+  "original_model_freeze_sha256": "aa1a23bb4489a7a19ae13b9c9a5d7c217224de437a06c3f539dcce07cfb16618",
+  "test_reuse_status": "exploratory_only"
+}

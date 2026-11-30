@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="656.1pt" height="269.424pt" viewBox="0 0 656.1 269.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-22T12:04:01.811761</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 269.424 
+L 656.1 269.424 
+L 656.1 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 20.034 81.667008 
+L 636.066 81.667008 
+Q 643.7664 81.667008 643.7664 78.60672 
+L 643.7664 22.50144 
+Q 643.7664 19.441152 636.066 19.441152 
+L 20.034 19.441152 
+Q 12.3336 19.441152 12.3336 22.50144 
+L 12.3336 78.60672 
+Q 12.3336 81.667008 20.034 81.667008 
+z
+" clip-path="url(#pe9408c1967)" style="fill: #f0f6f5; stroke: #536b87; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.034 191.327328 
+L 199.71 191.327328 
+Q 207.4104 191.327328 207.4104 188.26704 
+L 207.4104 116.86032 
+Q 207.4104 113.800032 199.71 113.800032 
+L 20.034 113.800032 
+Q 12.3336 113.800032 12.3336 116.86032 
+L 12.3336 188.26704 
+Q 12.3336 191.327328 20.034 191.327328 
+z
+" clip-path="url(#pe9408c1967)" style="fill: #f0f6f5; stroke: #008c87; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 238.212 191.327328 
+L 417.888 191.327328 
+Q 425.5884 191.327328 425.5884 188.26704 
+L 425.5884 116.86032 
+Q 425.5884 113.800032 417.888 113.800032 
+L 238.212 113.800032 
+Q 230.5116 113.800032 230.5116 116.86032 
+L 230.5116 188.26704 
+Q 230.5116 191.327328 238.212 191.327328 
+z
+" clip-path="url(#pe9408c1967)" style="fill: #f0f6f5; stroke: #008c87; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 456.39 191.327328 
+L 636.066 191.327328 
+Q 643.7664 191.327328 643.7664 188.26704 
+L 643.7664 116.86032 
+Q 643.7664 113.800032 636.066 113.800032 
+L 456.39 113.800032 
+Q 448.6896 113.800032 448.6896 116.86032 
+L 448.6896 188.26704 
+Q 448.6896 191.327328 456.39 191.327328 
+z
+" clip-path="url(#pe9408c1967)" style="fill: #f0f6f5; stroke: #008c87; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="328.05" y="41.203262" transform="rotate(-0 328.05 41.203262)">A shared information boundary</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="328.05" y="61.347841" transform="rotate(-0 328.05 61.347841)">Raw records  |  Environment split  |  Returned history only</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="109.872" y="139.846545" transform="rotate(-0 109.872 139.846545)">Q1  Recognize state</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(51.639891 159.351391)">Position-velocity posterior</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(29.674266 172.16486)">Quality events and forecast regions</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="328.05" y="139.889514" transform="rotate(-0 328.05 139.889514)">Q2  Acquire information</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(283.348828 159.351391)">Budget / latency DP</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(261.037266 172.16486)">Paired action-value correction</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="546.228" y="139.889514" transform="rotate(-0 546.228 139.889514)">Q3  Schedule work</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(486.138234 159.351391)">Prefix duration distribution</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(487.544484 172.16486)">Natural-feedback learning</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 109.872 83.160231 
+Q 109.872 97.737007 109.872 110.860338 
+" style="fill: none; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 112.072 106.460338 
+L 109.872 110.860338 
+L 107.672 106.460338 
+" style="fill: none; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 328.05 83.160231 
+Q 328.05 97.737007 328.05 110.860338 
+" style="fill: none; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 330.25 106.460338 
+L 328.05 110.860338 
+L 325.85 106.460338 
+" style="fill: none; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 546.228 83.160231 
+Q 546.228 97.737007 546.228 110.860338 
+" style="fill: none; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 548.428 106.460338 
+L 546.228 110.860338 
+L 544.028 106.460338 
+" style="fill: none; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 208.129179 152.56368 
+Q 218.961088 152.56368 227.892339 152.56368 
+" style="fill: none; stroke: #008c87; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 223.492339 150.36368 
+L 227.892339 152.56368 
+L 223.492339 154.76368 
+" style="fill: none; stroke: #008c87; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="218.961" y="106.65936" transform="rotate(-0 218.961 106.65936)">Direct posterior interface</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 426.307179 152.56368 
+Q 437.139088 152.56368 446.517552 152.56368 
+" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 442.117552 150.36368 
+L 446.517552 152.56368 
+L 442.117552 154.76368 
+" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #536b87; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(383.1965 209.91167)">Information-value principle</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #243c52" transform="translate(383.2315 218.86992)">Separate scenario protocol</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="109.872" y="231.62112" transform="rotate(-0 109.872 231.62112)">Record-based inference</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="321.633" y="231.62112" transform="rotate(-0 321.633 231.62112)">Artificial masking and replay</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #243c52" x="546.228" y="231.62112" transform="rotate(-0 546.228 231.62112)">Execution feedback updates beliefs</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe9408c1967">
+   <rect x="7.2" y="7.2" width="641.7" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,258 @@
+{
+  "base": {
+    "EgoDemo": {
+      "q": 95.41829662081707,
+      "r": 0.00035737420896483283,
+      "vvar": 7.757532588618456,
+      "lambda": 2.7315277986586652,
+      "ascale": 51.37993525450501,
+      "gamma": 0.0,
+      "train_NLL": -3.892646144748126,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 18,
+      "boundary_hit": false,
+      "quality_train_NLL": -3.893380486503407
+    },
+    "EgoPro": {
+      "q": 377.5021327509618,
+      "r": 0.0009311824360074441,
+      "vvar": 11.075608468585491,
+      "lambda": 50.131937119733024,
+      "ascale": 72.87514386531026,
+      "gamma": 0.0,
+      "train_NLL": -2.069800867728177,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 8,
+      "boundary_hit": false,
+      "quality_train_NLL": -2.155862889990301
+    },
+    "EgoStandard": {
+      "q": 63.528414776440435,
+      "r": 0.0001931301810229091,
+      "vvar": 8.213553776577067,
+      "lambda": 3.564187604244081,
+      "ascale": 42.2863802360285,
+      "gamma": 0.0,
+      "train_NLL": -4.625913698200571,
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 17,
+      "boundary_hit": false,
+      "quality_train_NLL": -4.627332130225569
+    }
+  },
+  "damped": {
+    "0.5": {
+      "EgoDemo": {
+        "q": 96.00618906709815,
+        "r": 0.0003563470003717746,
+        "vvar": 7.757532588618456,
+        "lambda": 1.0,
+        "ascale": 51.37993525450501,
+        "gamma": 0.5,
+        "train_NLL": -3.913715799743874,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 4,
+        "boundary_hit": false
+      },
+      "EgoPro": {
+        "q": 378.92745731364477,
+        "r": 0.0009287808424865372,
+        "vvar": 11.075608468585491,
+        "lambda": 1.0,
+        "ascale": 72.87514386531026,
+        "gamma": 0.5,
+        "train_NLL": -2.0922401060848994,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 4,
+        "boundary_hit": false
+      },
+      "EgoStandard": {
+        "q": 63.93507636337897,
+        "r": 0.00019238786277045824,
+        "vvar": 8.213553776577067,
+        "lambda": 1.0,
+        "ascale": 42.2863802360285,
+        "gamma": 0.5,
+        "train_NLL": -4.64685104730532,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 4,
+        "boundary_hit": false
+      }
+    },
+    "1.0": {
+      "EgoDemo": {
+        "q": 97.59577558497628,
+        "r": 0.0003535163241514683,
+        "vvar": 7.757532588618456,
+        "lambda": 1.0,
+        "ascale": 51.37993525450501,
+        "gamma": 1.0,
+        "train_NLL": -3.9280731261100224,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 5,
+        "boundary_hit": false
+      },
+      "EgoPro": {
+        "q": 382.53975156066156,
+        "r": 0.0009226026213553036,
+        "vvar": 11.075608468585491,
+        "lambda": 1.0,
+        "ascale": 72.87514386531026,
+        "gamma": 1.0,
+        "train_NLL": -2.110823288895029,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 5,
+        "boundary_hit": false
+      },
+      "EgoStandard": {
+        "q": 65.14554358184061,
+        "r": 0.00019019556539926353,
+        "vvar": 8.213553776577067,
+        "lambda": 1.0,
+        "ascale": 42.2863802360285,
+        "gamma": 1.0,
+        "train_NLL": -4.6597684323649595,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 5,
+        "boundary_hit": false
+      }
+    },
+    "2.0": {
+      "EgoDemo": {
+        "q": 103.68702270030494,
+        "r": 0.0003429400065496254,
+        "vvar": 7.757532588618456,
+        "lambda": 1.0,
+        "ascale": 51.37993525450501,
+        "gamma": 2.0,
+        "train_NLL": -3.938052782157132,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 5,
+        "boundary_hit": false
+      },
+      "EgoPro": {
+        "q": 396.184740883017,
+        "r": 0.0008995694707961319,
+        "vvar": 11.075608468585491,
+        "lambda": 1.0,
+        "ascale": 72.87514386531026,
+        "gamma": 2.0,
+        "train_NLL": -2.1368837831794343,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 5,
+        "boundary_hit": false
+      },
+      "EgoStandard": {
+        "q": 69.87620685973893,
+        "r": 0.00018197007772037223,
+        "vvar": 8.213553776577067,
+        "lambda": 1.0,
+        "ascale": 42.2863802360285,
+        "gamma": 2.0,
+        "train_NLL": -4.66346019969655,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 6,
+        "boundary_hit": false
+      }
+    },
+    "4.0": {
+      "EgoDemo": {
+        "q": 126.5346021898445,
+        "r": 0.00030716834591360096,
+        "vvar": 7.757532588618456,
+        "lambda": 1.0,
+        "ascale": 51.37993525450501,
+        "gamma": 4.0,
+        "train_NLL": -3.8989411132096023,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 6,
+        "boundary_hit": false
+      },
+      "EgoPro": {
+        "q": 447.67067896010013,
+        "r": 0.000818264299248134,
+        "vvar": 11.075608468585491,
+        "lambda": 1.0,
+        "ascale": 72.87514386531026,
+        "gamma": 4.0,
+        "train_NLL": -2.150268087838332,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 6,
+        "boundary_hit": false
+      },
+      "EgoStandard": {
+        "q": 87.54507243056806,
+        "r": 0.0001550884442339925,
+        "vvar": 8.213553776577067,
+        "lambda": 1.0,
+        "ascale": 42.2863802360285,
+        "gamma": 4.0,
+        "train_NLL": -4.60350071897494,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 6,
+        "boundary_hit": false
+      }
+    },
+    "8.0": {
+      "EgoDemo": {
+        "q": 207.426918316068,
+        "r": 0.00020631182903347998,
+        "vvar": 7.757532588618456,
+        "lambda": 1.0,
+        "ascale": 51.37993525450501,
+        "gamma": 8.0,
+        "train_NLL": -3.7078267045290563,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 8,
+        "boundary_hit": false
+      },
+      "EgoPro": {
+        "q": 633.4244867927403,
+        "r": 0.0005733880734488334,
+        "vvar": 11.075608468585491,
+        "lambda": 1.0,
+        "ascale": 72.87514386531026,
+        "gamma": 8.0,
+        "train_NLL": -2.077822028478086,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 8,
+        "boundary_hit": false
+      },
+      "EgoStandard": {
+        "q": 148.8123799680452,
+        "r": 8.380140420095623e-05,
+        "vvar": 8.213553776577067,
+        "lambda": 1.0,
+        "ascale": 42.2863802360285,
+        "gamma": 8.0,
+        "train_NLL": -4.366243479711184,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 10,
+        "boundary_hit": false
+      }
+    }
+  },
+  "source_scales": {
+    "EgoDemo": 0.027925427061278027,
+    "EgoPro": 0.023460392481660382,
+    "EgoStandard": 0.04880069046559793
+  }
+}

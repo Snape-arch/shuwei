@@ -1,0 +1,4233 @@
+{
+  "key": "decision50",
+  "requested_doi": "10.1016/j.ejor.2025.05.023",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2025.05.023",
+  "checked_at_utc": "2026-11-21T11:26:18.065369+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            4
+          ]
+        ],
+        "date-time": "2026-03-04T09:01:59Z",
+        "timestamp": 1772614919238,
+        "version": "3.50.1"
+      },
+      "reference-count": 353,
+      "publisher": "Elsevier BV",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                3,
+                1
+              ]
+            ],
+            "date-time": "2026-03-01T00:00:00Z",
+            "timestamp": 1772323200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                5,
+                24
+              ]
+            ],
+            "date-time": "2025-05-24T00:00:00Z",
+            "timestamp": 1748044800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "European Journal of Operational Research"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.ejor.2025.05.023",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            23
+          ]
+        ],
+        "date-time": "2025-05-23T11:27:02Z",
+        "timestamp": 1747999622000
+      },
+      "page": "355-377",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 2,
+      "title": [
+        "Fifty years of decision analysis in operational research: A review"
+      ],
+      "prefix": "10.1016",
+      "volume": "329",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8659-6017",
+          "authenticated-orcid": false,
+          "given": "Emanuele",
+          "family": "Borgonovo",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8078-368X",
+          "authenticated-orcid": false,
+          "given": "Victor Richmond R.",
+          "family": "Jose",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Morgan",
+          "family": "Knowlton",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-4693-4434",
+          "authenticated-orcid": false,
+          "given": "Ross",
+          "family": "Shachter",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1623-308X",
+          "authenticated-orcid": false,
+          "given": "Johannes Ulrich",
+          "family": "Siebert",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0498-1497",
+          "authenticated-orcid": false,
+          "given": "Canan",
+          "family": "Ulu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b1",
+          "doi-asserted-by": "crossref",
+          "first-page": "25",
+          "DOI": "10.1287/deca.1080.0133",
+          "article-title": "A Kullback–Leibler view of linear and log-linear pools",
+          "volume": "6",
+          "author": "Abbas",
+          "year": "2009",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b2",
+          "doi-asserted-by": "crossref",
+          "first-page": "257",
+          "DOI": "10.1287/deca.2013.0275",
+          "article-title": "Effects of risk aversion on the value of information in two-action decision problems",
+          "volume": "10",
+          "author": "Abbas",
+          "year": "2013",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b3",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.jet.2020.104991",
+          "article-title": "Savage for dummies and experts",
+          "volume": "186",
+          "author": "Abdellaoui",
+          "year": "2020",
+          "journal-title": "Journal of Economic Theory",
+          "ISSN": "https://id.crossref.org/issn/0022-0531",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b4",
+          "doi-asserted-by": "crossref",
+          "first-page": "188",
+          "DOI": "10.1016/0749-5978(86)90051-8",
+          "article-title": "An experimental investigation of the relative effectiveness of two techniques for structuring multiattributed hierarchies",
+          "volume": "37",
+          "author": "Adelman",
+          "year": "1986",
+          "journal-title": "Organizational Behavior and Human Decision Processes",
+          "ISSN": "https://id.crossref.org/issn/0749-5978",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b5",
+          "doi-asserted-by": "crossref",
+          "first-page": "62",
+          "DOI": "10.1016/j.jclepro.2017.03.221",
+          "article-title": "Structuring objectives based on value-focused thinking methodology: Creating alternatives for sustainability in the built environment",
+          "volume": "156",
+          "author": "Alencar",
+          "year": "2017",
+          "journal-title": "Journal of Cleaner Production",
+          "ISSN": "https://id.crossref.org/issn/0959-6526",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b6",
+          "doi-asserted-by": "crossref",
+          "first-page": "157",
+          "DOI": "10.1287/mnsc.1120.1576",
+          "article-title": "Diagnostic accuracy under congestion",
+          "volume": "59",
+          "author": "Alizamir",
+          "year": "2013",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b7",
+          "unstructured": "Andersen, S. K., Olesen, K. G., Jensen, F. V., & Jensen, F. (1989). HUGIN–a shell for building belief universes for expert systems. In 11th international joint conference on artificial intelligence (pp. 1080–1085)."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b8",
+          "doi-asserted-by": "crossref",
+          "first-page": "5",
+          "DOI": "10.1007/BF01013643",
+          "article-title": "Decision-making style: Impact on satisfaction of the commuter couples’ lifestyle",
+          "volume": "13",
+          "author": "Anderson",
+          "year": "1992",
+          "journal-title": "Journal of Family and Economic Issues",
+          "ISSN": "https://id.crossref.org/issn/1573-3475",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b9",
+          "doi-asserted-by": "crossref",
+          "first-page": "1969",
+          "DOI": "10.1287/opre.2021.2221",
+          "article-title": "Capacity games with supply function competition",
+          "volume": "70",
+          "author": "Anderson",
+          "year": "2022",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b10",
+          "doi-asserted-by": "crossref",
+          "first-page": "92",
+          "DOI": "10.1016/S0377-2217(02)00904-9",
+          "article-title": "Causal modeling alternatives in operations research: Overview and application",
+          "volume": "156",
+          "author": "Anderson",
+          "year": "2004",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b11",
+          "article-title": "German 2030 power use forecast up due to heat pumps, e-cars and hydrogen",
+          "author": "Appunn",
+          "year": "2021",
+          "journal-title": "Clean Energy Wire"
+        },
+        {
+          "issue": "52",
+          "key": "10.1016/j.ejor.2025.05.023_b12",
+          "doi-asserted-by": "crossref",
+          "first-page": "E12135",
+          "DOI": "10.1073/pnas.1813934115",
+          "article-title": "Robust forecast aggregation",
+          "volume": "115",
+          "author": "Arieli",
+          "year": "2018",
+          "journal-title": "Proceedings of the National Academy of Sciences"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b13",
+          "series-title": "Principles of forecasting: A handbook for researchers and practitioners",
+          "first-page": "443",
+          "article-title": "Evaluating forecasting methods",
+          "author": "Armstrong",
+          "year": "2001"
+        },
+        {
+          "issue": "7279",
+          "key": "10.1016/j.ejor.2025.05.023_b14",
+          "doi-asserted-by": "crossref",
+          "first-page": "294",
+          "DOI": "10.1038/463294a",
+          "article-title": "A route to more tractable expert advice",
+          "volume": "463",
+          "author": "Aspinall",
+          "year": "2010",
+          "journal-title": "Nature"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b15",
+          "doi-asserted-by": "crossref",
+          "first-page": "124",
+          "DOI": "10.1016/j.ejor.2013.02.005",
+          "article-title": "Forecasting accuracy of behavioural models for participation in the arts",
+          "volume": "229",
+          "author": "Ateca-Amestoy",
+          "year": "2013",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b16",
+          "article-title": "Forecast reconciliation: A review",
+          "author": "Athanasopoulos",
+          "year": "2023",
+          "journal-title": "International Journal of Forecasting"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b17",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.ejdp.2022.100021",
+          "article-title": "Gamifying and evaluating problem structuring: A card game workshop for generating decision objectives",
+          "volume": "10",
+          "author": "Aubert",
+          "year": "2022",
+          "journal-title": "EURO Journal on Decision Processes",
+          "ISSN": "https://id.crossref.org/issn/2193-9438",
+          "issn-type": "print"
+        },
+        {
+          "issue": "9",
+          "key": "10.1016/j.ejor.2025.05.023_b18",
+          "doi-asserted-by": "crossref",
+          "first-page": "1400",
+          "DOI": "10.1287/mnsc.1050.0393",
+          "article-title": "A partially observed Markov decision process for dynamic pricing",
+          "volume": "51",
+          "author": "Aviv",
+          "year": "2005",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b19",
+          "doi-asserted-by": "crossref",
+          "first-page": "26",
+          "DOI": "10.1287/opre.1050.0213",
+          "article-title": "Increasing risk and increasing informativeness: Equivalence theorems",
+          "volume": "54",
+          "author": "Baker",
+          "year": "2006",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b20",
+          "doi-asserted-by": "crossref",
+          "first-page": "752",
+          "DOI": "10.1016/j.ejor.2010.09.037",
+          "article-title": "Information and preference reversals in lotteries",
+          "volume": "210",
+          "author": "Bakır",
+          "year": "2011",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b21",
+          "doi-asserted-by": "crossref",
+          "first-page": "706",
+          "DOI": "10.1016/j.ejor.2014.05.037",
+          "article-title": "An options-based approach to coordinating distributed decision systems",
+          "volume": "240",
+          "author": "Ball",
+          "year": "2015",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b22",
+          "first-page": "363",
+          "article-title": "Estimating uncertainties using judgmental forecasts with expert heterogeneity",
+          "volume": "68",
+          "author": "Bansal",
+          "year": "2020",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b23",
+          "series-title": "Wisdom of crowds in operations: Forecasting using prediction markets",
+          "author": "Bassamboo",
+          "year": "2015"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b24",
+          "doi-asserted-by": "crossref",
+          "first-page": "451",
+          "DOI": "10.1057/jors.1969.103",
+          "article-title": "The combination of forecasts",
+          "volume": "20",
+          "author": "Bates",
+          "year": "1969",
+          "journal-title": "Journal of the Operational Research Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b25",
+          "series-title": "Engineering happiness: A new approach for building a joyful life",
+          "isbn-type": "print",
+          "author": "Baucells",
+          "year": "2012",
+          "ISBN": "https://id.crossref.org/isbn/9780520951426"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b26",
+          "doi-asserted-by": "crossref",
+          "first-page": "135",
+          "DOI": "10.1287/deca.2013.0270",
+          "article-title": "Determinants of experienced utility: Laws and implications",
+          "volume": "10",
+          "author": "Baucells",
+          "year": "2013",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b27",
+          "series-title": "Search in the dark: The normal case",
+          "author": "Baucells",
+          "year": "2023"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.05.023_b28",
+          "doi-asserted-by": "crossref",
+          "first-page": "797",
+          "DOI": "10.1287/mnsc.34.6.797",
+          "article-title": "The value of pre-decision side bets for utility maximizers",
+          "volume": "34",
+          "author": "Bell",
+          "year": "1988",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b29",
+          "series-title": "Decision making: Descriptive, normative, and prescriptive interactions",
+          "isbn-type": "print",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1017/CBO9780511598951",
+          "author": "Bell",
+          "year": "1988",
+          "ISBN": "https://id.crossref.org/isbn/9780521368513"
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.ejor.2025.05.023_b30",
+          "doi-asserted-by": "crossref",
+          "first-page": "2295",
+          "DOI": "10.3390/su10072295",
+          "article-title": "A combined value focused thinking-soft systems methodology approach to structure decision support for energy performance assessment of school buildings",
+          "volume": "10",
+          "author": "Bernardo",
+          "year": "2018",
+          "journal-title": "Sustainability",
+          "ISSN": "https://id.crossref.org/issn/2071-1050",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b31",
+          "doi-asserted-by": "crossref",
+          "first-page": "341",
+          "DOI": "10.1287/deca.2013.0277",
+          "article-title": "The value of information in portfolio problems with dependent projects",
+          "volume": "10",
+          "author": "Bhattacharjya",
+          "year": "2013",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b32",
+          "unstructured": "Bhattacharjya, D., & Shachter, R. D. (2007). Evaluating influence diagrams with decision circuits. In Proceedings of the 23rd conference on uncertainty in artificial intelligence (pp. 9–16)."
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b33",
+          "doi-asserted-by": "crossref",
+          "first-page": "138",
+          "DOI": "10.1287/deca.1110.0226",
+          "article-title": "Formulating asymmetric decision problems as decision circuits",
+          "volume": "9",
+          "author": "Bhattacharjya",
+          "year": "2012",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b34",
+          "doi-asserted-by": "crossref",
+          "first-page": "1831",
+          "DOI": "10.4054/DemRes.2008.19.54",
+          "article-title": "How can economic schemes curtail the increasing sex ratio at birth in China?",
+          "volume": "19",
+          "author": "Bhattacharjya",
+          "year": "2008",
+          "journal-title": "Demographic Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b35",
+          "doi-asserted-by": "crossref",
+          "first-page": "24",
+          "DOI": "10.1016/0377-2217(92)90302-P",
+          "article-title": "Expert opinion in project management",
+          "volume": "57",
+          "author": "Bhola",
+          "year": "1992",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b36",
+          "doi-asserted-by": "crossref",
+          "first-page": "16",
+          "DOI": "10.1287/deca.1050.0052",
+          "article-title": "Optimal sequential exploration: A binary learning model",
+          "volume": "3",
+          "author": "Bickel",
+          "year": "2006",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b37",
+          "series-title": "Proc. second berkeley sympos. math. statist. probab.",
+          "first-page": "93",
+          "article-title": "The comparison of experiments",
+          "author": "Blackwell",
+          "year": "1951"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b38",
+          "doi-asserted-by": "crossref",
+          "first-page": "249",
+          "DOI": "10.1016/j.ejor.2023.09.026",
+          "article-title": "Explainable AI for operational research: A defining framework, methods, applications, and a research agenda",
+          "volume": "317",
+          "author": "Bock",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b39",
+          "doi-asserted-by": "crossref",
+          "first-page": "56",
+          "DOI": "10.1287/mnsc.1070.0754",
+          "article-title": "Generating objectives: Can decision makers articulate what they want?",
+          "volume": "54",
+          "author": "Bond",
+          "year": "2008",
+          "journal-title": "Management Science",
+          "ISSN": "https://id.crossref.org/issn/0025-1909",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b40",
+          "doi-asserted-by": "crossref",
+          "first-page": "238",
+          "DOI": "10.1287/deca.1100.0172",
+          "article-title": "Improving the generation of decision objectives",
+          "volume": "7",
+          "author": "Bond",
+          "year": "2010",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b41",
+          "series-title": "Sensitivity analysis: An introduction for the management scientist",
+          "first-page": "293",
+          "author": "Borgonovo",
+          "year": "2017"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b42",
+          "first-page": "52",
+          "article-title": "Sensitivity analysis",
+          "volume": "forthcomin",
+          "author": "Borgonovo",
+          "year": "2023",
+          "journal-title": "INFORMS TutORials"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b43",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1111/risa.70003",
+          "article-title": "Direction of impact for explainable risk assessment modeling",
+          "author": "Borgonovo",
+          "year": "2025",
+          "journal-title": "Risk Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b44",
+          "doi-asserted-by": "crossref",
+          "first-page": "280",
+          "DOI": "10.1016/j.ejor.2017.06.059",
+          "article-title": "Risk analysis and decisin theory: A bridge",
+          "volume": "264",
+          "author": "Borgonovo",
+          "year": "2018",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b45",
+          "doi-asserted-by": "crossref",
+          "first-page": "3809",
+          "DOI": "10.1287/mnsc.2023.01796",
+          "article-title": "Global sensitivity analysis via optimal transport",
+          "author": "Borgonovo",
+          "year": "2024",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b46",
+          "doi-asserted-by": "crossref",
+          "first-page": "595",
+          "DOI": "10.1016/j.ejor.2020.07.010",
+          "article-title": "Probabilistic sensitivity measures as information value",
+          "volume": "289",
+          "author": "Borgonovo",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b47",
+          "doi-asserted-by": "crossref",
+          "first-page": "1871",
+          "DOI": "10.1111/risa.12555",
+          "article-title": "A common rationale for global sensitivity measures and their estimation",
+          "volume": "36",
+          "author": "Borgonovo",
+          "year": "2016",
+          "journal-title": "Risk Analysis"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b48",
+          "doi-asserted-by": "crossref",
+          "first-page": "148",
+          "DOI": "10.1016/j.ejor.2013.01.005",
+          "article-title": "Comparing the validity of numerical judgements elicited by direct rating and point allocation: Insights from objectively verifiable perceptual tasks",
+          "volume": "228",
+          "author": "Bottomley",
+          "year": "2013",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b49",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1155/2017/2720470",
+          "article-title": "Application of multi-attribute value theory to improve cargo delivery planning in disaster aftermath",
+          "volume": "2017",
+          "author": "Brandão Cavalcanti",
+          "year": "2017",
+          "journal-title": "Mathematical Problems in Engineering",
+          "ISSN": "https://id.crossref.org/issn/1024-123X",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b50",
+          "doi-asserted-by": "crossref",
+          "first-page": "630",
+          "DOI": "10.2118/110378-PA",
+          "article-title": "Value of information in the oil and gas industry: Past, present and future",
+          "volume": "12",
+          "author": "Bratvold",
+          "year": "2009",
+          "journal-title": "SPE Reservoir Evaluation and Engineering"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b51",
+          "doi-asserted-by": "crossref",
+          "first-page": "1073",
+          "DOI": "10.1016/j.ejor.2018.07.015",
+          "article-title": "The wisdom of amateur crowds: Evidence from an online community of sports tipsters",
+          "volume": "272",
+          "author": "Brown",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b52",
+          "doi-asserted-by": "crossref",
+          "first-page": "644",
+          "DOI": "10.1287/opre.2013.1164",
+          "article-title": "Optimal sequential exploration: Bandits, clairvoyants, and wildcats",
+          "volume": "61",
+          "author": "Brown",
+          "year": "2013",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b53",
+          "doi-asserted-by": "crossref",
+          "first-page": "267",
+          "DOI": "10.1287/mnsc.2014.1909",
+          "article-title": "Identifying expertise to extract the wisdom of crowds",
+          "volume": "61",
+          "author": "Budescu",
+          "year": "2015",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b54",
+          "doi-asserted-by": "crossref",
+          "first-page": "184",
+          "DOI": "10.1006/obhd.1997.2737",
+          "article-title": "The effects of elicitation aids, knowledge, and problem content on option quantity and quality",
+          "volume": "72",
+          "author": "Butler",
+          "year": "1997",
+          "journal-title": "Organizational Behavior and Human Decision Processes",
+          "ISSN": "https://id.crossref.org/issn/0749-5978",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b55",
+          "doi-asserted-by": "crossref",
+          "first-page": "276",
+          "DOI": "10.1287/mnsc.1060.0613",
+          "article-title": "Dynamic assortment with demand learning for seasonal consumer goods",
+          "volume": "53",
+          "author": "Caro",
+          "year": "2007",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b56",
+          "doi-asserted-by": "crossref",
+          "first-page": "223",
+          "DOI": "10.1287/deca.2016.0337",
+          "article-title": "An overview of applications of proper scoring rules",
+          "volume": "13",
+          "author": "Carvalho",
+          "year": "2016",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b57",
+          "doi-asserted-by": "crossref",
+          "first-page": "358",
+          "DOI": "10.1016/j.ejor.2020.07.058",
+          "article-title": "Predicting mortgage early delinquency with machine learning methods",
+          "volume": "290",
+          "author": "Chen",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b58",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.jbi.2017.02.012",
+          "article-title": "Dynamic strategy for personalized medicine: An application to metastatic breast cancer",
+          "volume": "68",
+          "author": "Chen",
+          "year": "2017",
+          "journal-title": "Journal of Biomedical Informatics",
+          "ISSN": "https://id.crossref.org/issn/1532-0464",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b59",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.9744/jirae.4.2.33-39",
+          "article-title": "A novel, Value-Focused-Thinking based approach for modelling agro-industrial decisions under scarce information",
+          "volume": "4",
+          "author": "Chew Hernández",
+          "year": "2020",
+          "journal-title": "International Journal of Industrial Research and Applied Engineering"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b60",
+          "doi-asserted-by": "crossref",
+          "first-page": "559",
+          "DOI": "10.1016/0169-2070(89)90012-5",
+          "article-title": "Combining forecasts: A review and annotated bibliography",
+          "volume": "5",
+          "author": "Clemen",
+          "year": "1989",
+          "journal-title": "International Journal of Forecasting"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b61",
+          "series-title": "Making hard decisions: An introduction to decision analysis",
+          "isbn-type": "print",
+          "first-page": "664",
+          "author": "Clemen",
+          "year": "1997",
+          "ISBN": "https://id.crossref.org/isbn/9780534260347"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b62",
+          "doi-asserted-by": "crossref",
+          "first-page": "133",
+          "DOI": "10.1016/0169-2070(94)02007-C",
+          "article-title": "Screening probability forecasts: Contrasts between choosing and combining",
+          "volume": "11",
+          "author": "Clemen",
+          "year": "1995",
+          "journal-title": "International Journal of Forecasting"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b63",
+          "doi-asserted-by": "crossref",
+          "first-page": "427",
+          "DOI": "10.1287/opre.33.2.427",
+          "article-title": "Limits for the precision and value of information from dependent sources",
+          "volume": "33",
+          "author": "Clemen",
+          "year": "1985",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b64",
+          "doi-asserted-by": "crossref",
+          "first-page": "208",
+          "DOI": "10.1016/j.ijforecast.2009.12.016",
+          "article-title": "Combining probability forecasts",
+          "volume": "27",
+          "author": "Clements",
+          "year": "2011",
+          "journal-title": "International Journal of Forecasting"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b65",
+          "doi-asserted-by": "crossref",
+          "first-page": "523",
+          "DOI": "10.1016/j.ejor.2021.10.046",
+          "article-title": "The wisdom of crowds and transfer market values",
+          "volume": "301",
+          "author": "Coates",
+          "year": "2022",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b66",
+          "doi-asserted-by": "crossref",
+          "first-page": "261",
+          "DOI": "10.1016/j.ejor.2007.01.036",
+          "article-title": "Decision making with hybrid influence diagrams using mixtures of truncated exponentials",
+          "volume": "186",
+          "author": "Cobb",
+          "year": "2008",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b67",
+          "article-title": "How good are large language models at product risk assessment?",
+          "author": "Collier",
+          "year": "2024",
+          "journal-title": "Risk Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b68",
+          "series-title": "Experts in uncertainty: Opinion and subjective probability in science",
+          "author": "Cooke",
+          "year": "1991"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b69",
+          "doi-asserted-by": "crossref",
+          "first-page": "304",
+          "DOI": "10.1016/0377-2217(92)90314-Y",
+          "article-title": "The optimisation of defence expenditure",
+          "volume": "56",
+          "author": "Coyle",
+          "year": "1992",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b70",
+          "doi-asserted-by": "crossref",
+          "first-page": "816",
+          "DOI": "10.1287/opre.2022.2413",
+          "article-title": "Equilibrium identification and selection in finite games",
+          "volume": "72",
+          "author": "Crönert",
+          "year": "2024",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b71",
+          "doi-asserted-by": "crossref",
+          "first-page": "259",
+          "DOI": "10.1002/for.2489",
+          "article-title": "Robust forecast aggregation: Fourier L2E regression",
+          "volume": "37",
+          "author": "Cross",
+          "year": "2018",
+          "journal-title": "Journal of Forecasting"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b72",
+          "series-title": "Modeling and reasoning with Bayesian networks",
+          "first-page": "562",
+          "author": "Darwiche",
+          "year": "2009"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b73",
+          "doi-asserted-by": "crossref",
+          "first-page": "79",
+          "DOI": "10.1037/dec0000004",
+          "article-title": "When is a crowd wise?",
+          "volume": "1",
+          "author": "Davis-Stober",
+          "year": "2014",
+          "journal-title": "Decision"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b74",
+          "doi-asserted-by": "crossref",
+          "first-page": "882",
+          "DOI": "10.1016/j.ejor.2020.01.028",
+          "article-title": "Using judgment to select and adjust forecasts from statistical models",
+          "volume": "284",
+          "author": "de Baets",
+          "year": "2020",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b75",
+          "first-page": "1",
+          "article-title": "La prevision: ses lois logiques, ses sources subjectives. Translated to English by H.E. Kyburg and reprinted in Kyburg and Smokler (1964)",
+          "volume": "7",
+          "author": "de Finetti",
+          "year": "1937",
+          "journal-title": "Annales de l’ Istitute Henri Poincaré"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b76",
+          "doi-asserted-by": "crossref",
+          "first-page": "129",
+          "DOI": "10.1016/0001-6918(70)90012-0",
+          "article-title": "Logical foundations and measurement of subjective probability",
+          "volume": "34",
+          "author": "de Finetti",
+          "year": "1970",
+          "journal-title": "Acta Psychologica"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b77",
+          "doi-asserted-by": "crossref",
+          "first-page": "55",
+          "DOI": "10.1093/bjps/32.1.55",
+          "article-title": "The role of ‘Dutch books’ and ‘proper scoring rules’",
+          "volume": "32",
+          "author": "de Finetti",
+          "year": "1981",
+          "journal-title": "The British Journal for the Philosophy of Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b78",
+          "doi-asserted-by": "crossref",
+          "first-page": "341",
+          "DOI": "10.1016/j.ejor.2006.07.047",
+          "article-title": "Project options valuation with net present value and decision tree analysis",
+          "volume": "184",
+          "author": "De Reyck",
+          "year": "2008",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b79",
+          "series-title": "Innovations in mechatronics engineering II",
+          "isbn-type": "print",
+          "doi-asserted-by": "crossref",
+          "first-page": "245",
+          "DOI": "10.1007/978-3-031-09385-2_22",
+          "article-title": "Multimethodology exploitation based on value-focused thinking: Drones feasibility analysis for national defense",
+          "author": "de Souza",
+          "year": "2022",
+          "ISBN": "https://id.crossref.org/isbn/9783031093852"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b80",
+          "doi-asserted-by": "crossref",
+          "first-page": "546",
+          "DOI": "10.1287/mnsc.37.5.546",
+          "article-title": "Optimal linear opinion pools",
+          "volume": "37",
+          "author": "DeGroot",
+          "year": "1991",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b81",
+          "doi-asserted-by": "crossref",
+          "first-page": "129",
+          "DOI": "10.1287/deca.1080.0116",
+          "article-title": "The value of information and intensity of preference",
+          "volume": "5",
+          "author": "Delquié",
+          "year": "2008",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b82",
+          "doi-asserted-by": "crossref",
+          "first-page": "286",
+          "DOI": "10.1016/j.ejor.2004.06.009",
+          "article-title": "Sequential valuation networks for asymmetric decision problems",
+          "volume": "169",
+          "author": "Demirer",
+          "year": "2006",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b83",
+          "doi-asserted-by": "crossref",
+          "first-page": "207",
+          "DOI": "10.1287/deca.1050.0047",
+          "article-title": "Influence diagrams for team decision analysis",
+          "volume": "4",
+          "author": "Detwarasiti",
+          "year": "2005",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b84",
+          "unstructured": "Dhillon, G., Carter, L., & Abed, J. (2016). Defining objectives for securing the internet of things: A value-focused thinking approach. In WISP 2016 Proceedings."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b85",
+          "doi-asserted-by": "crossref",
+          "first-page": "713",
+          "DOI": "10.1111/j.1539-6924.2011.01747.x",
+          "article-title": "Differentiating conflicts in beliefs versus value tradeoffs in the domestic intelligence policy debate",
+          "volume": "32",
+          "author": "Dillon",
+          "year": "2012",
+          "journal-title": "Risk Analysis",
+          "ISSN": "https://id.crossref.org/issn/1539-6924",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b86",
+          "doi-asserted-by": "crossref",
+          "first-page": "517",
+          "DOI": "10.1287/opre.50.3.517.7752",
+          "article-title": "The censored newsvendor and the optimal acquisition of information",
+          "volume": "50",
+          "author": "Ding",
+          "year": "2002",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b87",
+          "doi-asserted-by": "crossref",
+          "first-page": "58",
+          "DOI": "10.1080/0960085X.2021.1978344",
+          "article-title": "Beyond technical measures: A value-focused thinking appraisal of strategic drivers in improving information security policy compliance",
+          "volume": "31",
+          "author": "Donalds",
+          "year": "2022",
+          "journal-title": "European Journal of Information Systems",
+          "ISSN": "https://id.crossref.org/issn/0960-085X",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b88",
+          "doi-asserted-by": "crossref",
+          "first-page": "386",
+          "DOI": "10.1287/opre.38.3.386",
+          "article-title": "A decision support system for prioritizing oil and gas exploration activities",
+          "volume": "38",
+          "author": "Dyer",
+          "year": "1990",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b89",
+          "doi-asserted-by": "crossref",
+          "first-page": "693",
+          "DOI": "10.1016/j.ejor.2020.09.046",
+          "article-title": "Forecasting swiss exports using Bayesian forecast reconciliation",
+          "volume": "291",
+          "author": "Eckert",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b90",
+          "doi-asserted-by": "crossref",
+          "first-page": "505",
+          "DOI": "10.1111/rssb.12154",
+          "article-title": "Of quantiles and expectiles: Consistent scoring functions, Choquet representations and forecast rankings",
+          "volume": "78",
+          "author": "Ehm",
+          "year": "2016",
+          "journal-title": "Journal of the Royal Statistical Society. Series B. Statistical Methodology"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b91",
+          "series-title": "Country energy demand forecast",
+          "author": "Enerdata",
+          "year": "2024"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b92",
+          "doi-asserted-by": "crossref",
+          "first-page": "40",
+          "DOI": "10.1287/inte.22.6.40",
+          "article-title": "Spiderplots versus tornado diagrams for sensitivity analysis",
+          "volume": "22",
+          "author": "Eschenbach",
+          "year": "1992",
+          "journal-title": "Interfaces"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b93",
+          "doi-asserted-by": "crossref",
+          "first-page": "289",
+          "DOI": "10.17705/1thci.00170",
+          "article-title": "Deriving value from big data analytics in healthcare: A value-focused thinking approach",
+          "volume": "14",
+          "author": "Eschenbrenner",
+          "year": "2022",
+          "journal-title": "AIS Transactions on Human-Computer Interaction"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b94",
+          "doi-asserted-by": "crossref",
+          "first-page": "389",
+          "DOI": "10.1016/S0377-2217(97)00127-6",
+          "article-title": "Negotiation support systems: A multi-criteria and multi-agent approach",
+          "volume": "103",
+          "author": "Espinasse",
+          "year": "1997",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b95",
+          "doi-asserted-by": "crossref",
+          "first-page": "601",
+          "DOI": "10.1016/j.ejor.2020.02.037",
+          "article-title": "Decision analysis for sustainable development: The case of renewable energy planning under uncertainty",
+          "volume": "291",
+          "author": "Ezbakhe",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b96",
+          "doi-asserted-by": "crossref",
+          "first-page": "95",
+          "DOI": "10.1177/0272989X9801800117",
+          "article-title": "Sensitivity analysis and the expected value of perfect information",
+          "volume": "18",
+          "author": "Felli",
+          "year": "1998",
+          "journal-title": "Medical Decision Making"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b97",
+          "doi-asserted-by": "crossref",
+          "first-page": "263",
+          "DOI": "10.1002/(SICI)1099-1050(199905)8:3<263::AID-HEC426>3.0.CO;2-S",
+          "article-title": "A Bayesian approach to sensitivity analysis",
+          "volume": "8",
+          "author": "Felli",
+          "year": "1999",
+          "journal-title": "Health Economics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b98",
+          "doi-asserted-by": "crossref",
+          "first-page": "93",
+          "DOI": "10.1287/deca.1030.0006",
+          "article-title": "Javelin diagrams: A graphical tool for probabilistic sensitivity analysis",
+          "volume": "1",
+          "author": "Felli",
+          "year": "2004",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b99",
+          "doi-asserted-by": "crossref",
+          "first-page": "661",
+          "DOI": "10.1016/j.ejor.2022.04.008",
+          "article-title": "Testing the effectiveness of debiasing techniques to reduce overprecision in the elicitation of subjective continuous probability distributions",
+          "volume": "304",
+          "author": "Ferretti",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b100",
+          "doi-asserted-by": "crossref",
+          "first-page": "353",
+          "DOI": "10.1016/j.ejor.2018.07.054",
+          "article-title": "Studying the generation of alternatives in public policy making processes",
+          "volume": "273",
+          "author": "Ferretti",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b101",
+          "doi-asserted-by": "crossref",
+          "first-page": "335",
+          "DOI": "10.1287/mnsc.14.5.335",
+          "article-title": "Utility theory",
+          "volume": "14",
+          "author": "Fishburn",
+          "year": "1968",
+          "journal-title": "Management Science",
+          "ISSN": "https://id.crossref.org/issn/0025-1909",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b102",
+          "doi-asserted-by": "crossref",
+          "first-page": "1408",
+          "DOI": "10.1016/j.ejor.2022.10.002",
+          "article-title": "Sensitivity measures based on scoring functions",
+          "volume": "307",
+          "author": "Fissler",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b103",
+          "doi-asserted-by": "crossref",
+          "first-page": "641",
+          "DOI": "10.1016/j.ejor.2015.05.076",
+          "article-title": "What is a good result in the first leg of a two-legged football match?",
+          "volume": "247",
+          "author": "Flores",
+          "year": "2015",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b104",
+          "doi-asserted-by": "crossref",
+          "first-page": "994",
+          "DOI": "10.1080/01605682.2021.1880298",
+          "article-title": "Combining value-focused thinking and soft systems methodology: A systemic framework to structure the planning process at a special educational needs school in Brazil",
+          "volume": "73",
+          "author": "Françozo",
+          "year": "2022",
+          "journal-title": "Journal of the Operational Research Society",
+          "ISSN": "https://id.crossref.org/issn/0160-5682",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b105",
+          "doi-asserted-by": "crossref",
+          "first-page": "378",
+          "DOI": "10.1287/deca.1100.0190",
+          "article-title": "Paradoxes in learning and the marginal value of information",
+          "volume": "7",
+          "author": "Frazier",
+          "year": "2010",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b106",
+          "series-title": "Bayesian models in economic theory",
+          "first-page": "62",
+          "article-title": "Risk aversion and information demand",
+          "author": "Freixas",
+          "year": "1984"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b107",
+          "doi-asserted-by": "crossref",
+          "first-page": "471",
+          "DOI": "10.1016/j.ejor.2013.09.036",
+          "article-title": "Recent advances in robust optimization: An overview",
+          "volume": "235",
+          "author": "Gabrel",
+          "year": "2014",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1949",
+          "key": "10.1016/j.ejor.2025.05.023_b108",
+          "doi-asserted-by": "crossref",
+          "first-page": "450",
+          "DOI": "10.1038/075450a0",
+          "article-title": "Vox populi",
+          "volume": "75",
+          "author": "Galton",
+          "year": "1907",
+          "journal-title": "Nature"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b109",
+          "doi-asserted-by": "crossref",
+          "first-page": "507",
+          "DOI": "10.1002/net.3230200504",
+          "article-title": "Identifying independence in Bayesian networks",
+          "volume": "20",
+          "author": "Geiger",
+          "year": "1990",
+          "journal-title": "Networks"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b110",
+          "doi-asserted-by": "crossref",
+          "first-page": "53",
+          "DOI": "10.1002/for.3980090106",
+          "article-title": "Allocating the weights in the linear opinion pool",
+          "volume": "9",
+          "author": "Genest",
+          "year": "1990",
+          "journal-title": "Journal of Forecasting"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b111",
+          "first-page": "487",
+          "article-title": "Characterization of externally Bayesian pooling operators",
+          "author": "Genest",
+          "year": "1986",
+          "journal-title": "The Annals of Statistics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b112",
+          "first-page": "114",
+          "article-title": "Combining probability distributions: A critique and an annotated bibliography",
+          "author": "Genest",
+          "year": "1986",
+          "journal-title": "Statistical Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b113",
+          "doi-asserted-by": "crossref",
+          "first-page": "108",
+          "DOI": "10.1016/j.ijforecast.2012.06.004",
+          "article-title": "Combining expert forecasts: Can anything beat the simple average?",
+          "volume": "29",
+          "author": "Genre",
+          "year": "2013",
+          "journal-title": "International Journal of Forecasting"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b114",
+          "doi-asserted-by": "crossref",
+          "first-page": "23",
+          "DOI": "10.1016/0749-5978(87)90044-6",
+          "article-title": "An evaluation of human act generation performance",
+          "volume": "39",
+          "author": "Gettys",
+          "year": "1987",
+          "journal-title": "Organizational Behavior and Human Decision Processes",
+          "ISSN": "https://id.crossref.org/issn/0749-5978",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b115",
+          "doi-asserted-by": "crossref",
+          "first-page": "391",
+          "DOI": "10.1214/aos/1176349032",
+          "article-title": "On reaching a consensus using DeGroot’s iterative pooling",
+          "volume": "21",
+          "author": "Gilardoni",
+          "year": "1993",
+          "journal-title": "The Annals of Statistics"
+        },
+        {
+          "issue": "494",
+          "key": "10.1016/j.ejor.2025.05.023_b116",
+          "doi-asserted-by": "crossref",
+          "first-page": "746",
+          "DOI": "10.1198/jasa.2011.r10138",
+          "article-title": "Making and evaluating point forecasts",
+          "volume": "106",
+          "author": "Gneiting",
+          "year": "2011",
+          "journal-title": "Journal of the American Statistical Association"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b117",
+          "doi-asserted-by": "crossref",
+          "first-page": "243",
+          "DOI": "10.1111/j.1467-9868.2007.00587.x",
+          "article-title": "Probabilistic forecasts, calibration and sharpness",
+          "volume": "69",
+          "author": "Gneiting",
+          "year": "2007",
+          "journal-title": "Journal of the Royal Statistical Society. Series B. Statistical Methodology"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b118",
+          "doi-asserted-by": "crossref",
+          "first-page": "359",
+          "DOI": "10.1198/016214506000001437",
+          "article-title": "Strictly proper scoring rules, prediction, and estimation",
+          "volume": "102",
+          "author": "Gneiting",
+          "year": "2007",
+          "journal-title": "Journal of the American Statistical Association"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b119",
+          "doi-asserted-by": "crossref",
+          "first-page": "597",
+          "DOI": "10.1146/annurev-statistics-032921-020240",
+          "article-title": "Model diagnostics and forecast evaluation for quantiles",
+          "volume": "10",
+          "author": "Gneiting",
+          "year": "2023",
+          "journal-title": "Annual Review of Statistics and its Application"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b120",
+          "doi-asserted-by": "crossref",
+          "first-page": "1085",
+          "DOI": "10.1016/j.ejor.2018.09.015",
+          "article-title": "Adversarial risk analysis for bi-agent influence diagrams: An algorithmic approach",
+          "volume": "273",
+          "author": "González-Ortega",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b121",
+          "doi-asserted-by": "crossref",
+          "first-page": "64",
+          "DOI": "10.1016/0022-0531(74)90006-4",
+          "article-title": "Risk, stochastic preference, and the value of information",
+          "volume": "8",
+          "author": "Gould",
+          "year": "1974",
+          "journal-title": "Journal of Economic Theory"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b122",
+          "doi-asserted-by": "crossref",
+          "first-page": "3",
+          "DOI": "10.1016/j.riob.2008.04.002",
+          "article-title": "The dynamics of proactivity at work",
+          "volume": "28",
+          "author": "Grant",
+          "year": "2008",
+          "journal-title": "Research in Organizational Behavior",
+          "ISSN": "https://id.crossref.org/issn/0191-3085",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b123",
+          "doi-asserted-by": "crossref",
+          "first-page": "351",
+          "DOI": "10.1016/j.ejor.2024.07.038",
+          "article-title": "Fifty years of multiple criteria decision analysis: From classical methods to robust ordinal regression",
+          "volume": "323",
+          "author": "Greco",
+          "year": "2024",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b124",
+          "series-title": "Beyond coping",
+          "first-page": "37",
+          "article-title": "Proactive coping and quality of life management",
+          "author": "Greenglass",
+          "year": "2002"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b125",
+          "series-title": "Structured decision making: A practical guide to environmental management choices",
+          "isbn-type": "print",
+          "author": "Gregory",
+          "year": "2012",
+          "ISBN": "https://id.crossref.org/isbn/9781444398533"
+        },
+        {
+          "issue": "8",
+          "key": "10.1016/j.ejor.2025.05.023_b126",
+          "doi-asserted-by": "crossref",
+          "first-page": "1035",
+          "DOI": "10.1287/mnsc.40.8.1035",
+          "article-title": "Creating policy alternatives using stakeholder values",
+          "volume": "40",
+          "author": "Gregory",
+          "year": "1994",
+          "journal-title": "Management Science",
+          "ISSN": "https://id.crossref.org/issn/0025-1909",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b127",
+          "doi-asserted-by": "crossref",
+          "first-page": "1110",
+          "DOI": "10.1287/mnsc.2015.2389",
+          "article-title": "Ensembles of overfit and overconfident forecasts",
+          "volume": "63",
+          "author": "Grushka-Cockayne",
+          "year": "2017",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b128",
+          "doi-asserted-by": "crossref",
+          "first-page": "628",
+          "DOI": "10.1016/0377-2217(95)00086-0",
+          "article-title": "A note on Kirkwood’s algebraic method for decision problems",
+          "volume": "93",
+          "author": "Guo",
+          "year": "1996",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b129",
+          "doi-asserted-by": "crossref",
+          "first-page": "912",
+          "DOI": "10.1016/j.ejor.2019.06.002",
+          "article-title": "Enhancing the elicitation of diverse decision objectives for public planning",
+          "volume": "279",
+          "author": "Haag",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b130",
+          "doi-asserted-by": "crossref",
+          "first-page": "66",
+          "DOI": "10.1016/0377-2217(90)90062-G",
+          "article-title": "A decision aid in the public debate on nuclear power",
+          "volume": "48",
+          "author": "Hämäläinen",
+          "year": "1990",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b131",
+          "doi-asserted-by": "crossref",
+          "first-page": "464",
+          "DOI": "10.1016/0301-4215(91)90023-H",
+          "article-title": "Facts or values—how do parliamentarians and experts see nuclear power?",
+          "volume": "19",
+          "author": "Hämäläinen",
+          "year": "1991",
+          "journal-title": "Energy Policy"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b132",
+          "doi-asserted-by": "crossref",
+          "first-page": "172",
+          "DOI": "10.1016/0377-2217(92)90220-4",
+          "article-title": "Decision support for risk analysis in energy policy",
+          "volume": "56",
+          "author": "Hämäläinen",
+          "year": "1992",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b133",
+          "series-title": "Smart choices: A practical guide to making better decisions",
+          "isbn-type": "print",
+          "author": "Hammond",
+          "year": "2015",
+          "ISBN": "https://id.crossref.org/isbn/9781633691056"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b134",
+          "doi-asserted-by": "crossref",
+          "first-page": "570",
+          "DOI": "10.1287/mnsc.1110.1426",
+          "article-title": "Bayesian dynamic pricing policies: Learning and earning under a binary prior distribution",
+          "volume": "58",
+          "author": "Harrison",
+          "year": "2012",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b135",
+          "doi-asserted-by": "crossref",
+          "first-page": "230",
+          "DOI": "10.1016/j.enpol.2012.11.027",
+          "article-title": "Uncovering the multiple objectives behind national energy efficiency planning",
+          "volume": "54",
+          "author": "Haydt",
+          "year": "2013",
+          "journal-title": "Energy Policy",
+          "ISSN": "https://id.crossref.org/issn/0301-4215",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b136",
+          "doi-asserted-by": "crossref",
+          "first-page": "89",
+          "DOI": "10.1287/deca.2022.0465",
+          "article-title": "Information density in decision analysis",
+          "volume": "20",
+          "author": "Hazen",
+          "year": "2023",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b137",
+          "doi-asserted-by": "crossref",
+          "first-page": "125",
+          "DOI": "10.1023/A:1007834413032",
+          "article-title": "Lottery acquisition versus information acquisition: {p}rices and preference reversals",
+          "volume": "18",
+          "author": "Hazen",
+          "year": "1999",
+          "journal-title": "Journal of Risk and Uncertainty"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b138",
+          "doi-asserted-by": "crossref",
+          "first-page": "405",
+          "DOI": "10.1613/jair.202",
+          "article-title": "Decision-theoretic foundations for causal reasoning",
+          "volume": "3",
+          "author": "Heckerman",
+          "year": "1995",
+          "journal-title": "Journal of Artificial Intelligence Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b139",
+          "doi-asserted-by": "crossref",
+          "first-page": "216",
+          "DOI": "10.1198/jbes.2009.07112",
+          "article-title": "Combining disaggregate forecasts or combining disaggregate information to forecast an aggregate",
+          "volume": "29",
+          "author": "Hendry",
+          "year": "2011",
+          "journal-title": "Journal of Business & Economic Statistics"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b140",
+          "doi-asserted-by": "crossref",
+          "first-page": "231",
+          "DOI": "10.1016/0022-0531(82)90026-6",
+          "article-title": "Risk and the gain from information",
+          "volume": "27",
+          "author": "Hess",
+          "year": "1982",
+          "journal-title": "Journal of Economic Theory"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b141",
+          "doi-asserted-by": "crossref",
+          "first-page": "57",
+          "DOI": "10.1287/mnsc.27.1.57",
+          "article-title": "The determinants of information value: Synthesizing some general results",
+          "volume": "27",
+          "author": "Hilton",
+          "year": "1981",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b142",
+          "doi-asserted-by": "crossref",
+          "first-page": "330",
+          "DOI": "10.1287/deca.2020.0416",
+          "article-title": "Using value-focused thinking and multicriteria decision making to evaluate energy transition alternatives",
+          "volume": "17",
+          "author": "Höfer",
+          "year": "2020",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b143",
+          "doi-asserted-by": "crossref",
+          "first-page": "149",
+          "DOI": "10.1016/j.ejor.2021.01.017",
+          "article-title": "Understanding forecast reconciliation",
+          "volume": "294",
+          "author": "Hollyman",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b144",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/0951-8320(96)00002-6",
+          "article-title": "Importance measures in global sensitivity analysis of nonlinear models",
+          "volume": "52",
+          "author": "Homma",
+          "year": "1996",
+          "journal-title": "Reliability Engineering & System Safety"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b145",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1186/s13705-017-0107-2",
+          "article-title": "Are decisions well supported for the energy transition? A review on modeling approaches for renewable energy policy evaluation",
+          "volume": "7",
+          "author": "Horschig",
+          "year": "2017",
+          "journal-title": "Energy, Sustainability and Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b146",
+          "series-title": "Proc. fourth internat. conf. oper. res.",
+          "article-title": "Decision analysis: Applied decision theory",
+          "author": "Howard",
+          "year": "1966"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b147",
+          "doi-asserted-by": "crossref",
+          "first-page": "211",
+          "DOI": "10.1109/TSSC.1968.300115",
+          "article-title": "The foundations of decision analysis",
+          "volume": "4",
+          "author": "Howard",
+          "year": "1968",
+          "journal-title": "IEEE Transactions on Systems Science and Cybernetics"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.05.023_b148",
+          "doi-asserted-by": "crossref",
+          "first-page": "679",
+          "DOI": "10.1287/mnsc.34.6.679",
+          "article-title": "Decision analysis: Practice and promise",
+          "volume": "34",
+          "author": "Howard",
+          "year": "1988",
+          "journal-title": "Management Science",
+          "ISSN": "https://id.crossref.org/issn/0025-1909",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b149",
+          "first-page": "719",
+          "article-title": "Influence diagrams",
+          "volume": "vol. II",
+          "author": "Howard",
+          "year": "1984"
+        },
+        {
+          "issue": "5–6",
+          "key": "10.1016/j.ejor.2025.05.023_b150",
+          "doi-asserted-by": "crossref",
+          "first-page": "534",
+          "DOI": "10.1080/07474938.2010.481553",
+          "article-title": "To combine forecasts or to combine information?",
+          "volume": "29",
+          "author": "Huang",
+          "year": "2010",
+          "journal-title": "Econometric Reviews"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b151",
+          "series-title": "Foundations for financial economics",
+          "author": "Huang",
+          "year": "1988"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b152",
+          "series-title": "Proceedings of the annual Hawaii international conference on system sciences",
+          "isbn-type": "print",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.24251/HICSS.2019.342",
+          "article-title": "Investing in cyber defense: A value-focused analysis of investment decisions for microgrids",
+          "author": "Hudgens",
+          "year": "2019",
+          "ISBN": "https://id.crossref.org/isbn/9780998133126"
+        },
+        {
+          "issue": "9",
+          "key": "10.1016/j.ejor.2025.05.023_b153",
+          "doi-asserted-by": "crossref",
+          "first-page": "2579",
+          "DOI": "10.1016/j.csda.2011.03.006",
+          "article-title": "Optimal combination forecasts for hierarchical time series",
+          "volume": "55",
+          "author": "Hyndman",
+          "year": "2011",
+          "journal-title": "Computational Statistics & Data Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b154",
+          "series-title": "Model for analysis of energy demand",
+          "author": "IAEA",
+          "year": "2024"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b155",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/j.ejor.2019.03.018",
+          "article-title": "Advances in Bayesian decision making in reliability",
+          "volume": "282",
+          "author": "Insua",
+          "year": "2020",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b156",
+          "doi-asserted-by": "crossref",
+          "first-page": "182",
+          "DOI": "10.1016/0022-0531(82)90021-7",
+          "article-title": "Adoption and diffusion of an innovation of uncertain profitability",
+          "volume": "27",
+          "author": "Jensen",
+          "year": "1982",
+          "journal-title": "Journal of Economic Theory"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b157",
+          "doi-asserted-by": "crossref",
+          "first-page": "230",
+          "DOI": "10.1287/mnsc.34.2.230",
+          "article-title": "Information cost and innovation adoption policies",
+          "volume": "34",
+          "author": "Jensen",
+          "year": "1988",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b158",
+          "doi-asserted-by": "crossref",
+          "first-page": "364",
+          "DOI": "10.1016/j.ejor.2019.05.020",
+          "article-title": "Probabilistic forecast reconciliation with applications to wind power and electric load",
+          "volume": "279",
+          "author": "Jeon",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b159",
+          "doi-asserted-by": "crossref",
+          "first-page": "13",
+          "DOI": "10.2307/2297702",
+          "article-title": "Flexibility and uncertainty",
+          "volume": "51",
+          "author": "Jones",
+          "year": "1984",
+          "journal-title": "Review of Economic Studies"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b160",
+          "series-title": "Wiley encyclopedia of operations research and management science",
+          "article-title": "Assessing probability distributions from data",
+          "author": "Jose",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b161",
+          "series-title": "Bayesian decision analysis",
+          "article-title": "Behavioral biases in the uncertainty quantification process",
+          "author": "Jose",
+          "year": "2024"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b162",
+          "doi-asserted-by": "crossref",
+          "first-page": "1146",
+          "DOI": "10.1287/opre.1070.0498",
+          "article-title": "Scoring rules, generalized entropy, and utility maximization",
+          "volume": "56",
+          "author": "Jose",
+          "year": "2008",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b163",
+          "doi-asserted-by": "crossref",
+          "first-page": "163",
+          "DOI": "10.1016/j.ijforecast.2007.06.001",
+          "article-title": "Simple robust averages of forecasts: Some empirical results",
+          "volume": "24",
+          "author": "Jose",
+          "year": "2008",
+          "journal-title": "International Journal of Forecasting"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b164",
+          "doi-asserted-by": "crossref",
+          "first-page": "1287",
+          "DOI": "10.1287/opre.1080.0665",
+          "article-title": "Evaluating quantile assessments",
+          "volume": "57",
+          "author": "Jose",
+          "year": "2009",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b165",
+          "doi-asserted-by": "crossref",
+          "first-page": "430",
+          "DOI": "10.1016/0010-0285(72)90016-3",
+          "article-title": "Subjective probability: A judgment of representativeness",
+          "volume": "3",
+          "author": "Kahneman",
+          "year": "1972",
+          "journal-title": "Cognitive Psychology"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b166",
+          "doi-asserted-by": "crossref",
+          "first-page": "263",
+          "DOI": "10.2307/1914185",
+          "article-title": "Prospect theory: An analysis of decision under risk",
+          "volume": "47",
+          "author": "Kahneman",
+          "year": "1979",
+          "journal-title": "Econometrica"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b167",
+          "doi-asserted-by": "crossref",
+          "first-page": "11",
+          "DOI": "10.1111/j.1539-6924.1981.tb01350.x",
+          "article-title": "On the quantitative definition of risk",
+          "volume": "1",
+          "author": "Kaplan",
+          "year": "1981",
+          "journal-title": "Risk Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b168",
+          "doi-asserted-by": "crossref",
+          "first-page": "54",
+          "DOI": "10.1016/j.eiar.2012.12.001",
+          "article-title": "Integrating ecosystem services into environmental impact assessment: An analytic–deliberative approach",
+          "volume": "40",
+          "author": "Karjalainen",
+          "year": "2013",
+          "journal-title": "Environmental Impact Assessment Review",
+          "ISSN": "https://id.crossref.org/issn/0195-9255",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b169",
+          "series-title": "The new palgrave dictionary of economics",
+          "first-page": "1",
+          "article-title": "Savage’s subjective expected utility model",
+          "author": "Karni",
+          "year": "2008"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b170",
+          "doi-asserted-by": "crossref",
+          "first-page": "4",
+          "DOI": "10.1287/deca.1030.0004",
+          "article-title": "Perspective on decision analysis applications, 1990–2001",
+          "volume": "1",
+          "author": "Keefer",
+          "year": "2004",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b171",
+          "doi-asserted-by": "crossref",
+          "first-page": "149",
+          "DOI": "10.1016/0377-2217(88)90324-4",
+          "article-title": "Building models of values",
+          "volume": "37",
+          "author": "Keeney",
+          "year": "1988",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b172",
+          "series-title": "Value-focused thinking: A path to creative decision-making",
+          "isbn-type": "print",
+          "author": "Keeney",
+          "year": "1992",
+          "ISBN": "https://id.crossref.org/isbn/9780674931978"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b173",
+          "doi-asserted-by": "crossref",
+          "first-page": "793",
+          "DOI": "10.1287/opre.42.5.793",
+          "article-title": "Using values in operations research",
+          "volume": "42",
+          "author": "Keeney",
+          "year": "1994",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b174",
+          "doi-asserted-by": "crossref",
+          "first-page": "537",
+          "DOI": "10.1016/0377-2217(96)00004-5",
+          "article-title": "Value-focused thinking: Identifying decision opportunities and creating alternatives",
+          "volume": "92",
+          "author": "Keeney",
+          "year": "1996",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b175",
+          "doi-asserted-by": "crossref",
+          "first-page": "533",
+          "DOI": "10.1287/mnsc.45.4.533",
+          "article-title": "The value of internet commerce to the customer",
+          "volume": "45",
+          "author": "Keeney",
+          "year": "1999",
+          "journal-title": "Management Science",
+          "ISSN": "https://id.crossref.org/issn/0025-1909",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b176",
+          "doi-asserted-by": "crossref",
+          "first-page": "303",
+          "DOI": "10.1287/deca.1120.0251",
+          "article-title": "Value-focused brainstorming",
+          "volume": "9",
+          "author": "Keeney",
+          "year": "2012",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b177",
+          "series-title": "Give yourself a nudge: Helping smart people make smarter personal and business decisions",
+          "author": "Keeney",
+          "year": "2020"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b178",
+          "doi-asserted-by": "crossref",
+          "first-page": "191",
+          "DOI": "10.1109/17.83752",
+          "article-title": "Eliciting probabilities from experts in complex technical problems",
+          "volume": "38",
+          "author": "Keeney",
+          "year": "1991",
+          "journal-title": "IEEE Transactions on Engineering Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b179",
+          "series-title": "M13 practical value models",
+          "author": "Keeney",
+          "year": "2007"
+        },
+        {
+          "issue": "9",
+          "key": "10.1016/j.ejor.2025.05.023_b180",
+          "doi-asserted-by": "crossref",
+          "first-page": "1470",
+          "DOI": "10.1111/j.1539-6924.2011.01597.x",
+          "article-title": "A value model for evaluating homeland security decisions",
+          "volume": "31",
+          "author": "Keeney",
+          "year": "2011",
+          "journal-title": "Risk Analysis",
+          "ISSN": "https://id.crossref.org/issn/1539-6924",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b181",
+          "doi-asserted-by": "crossref",
+          "first-page": "351",
+          "DOI": "10.1111/j.1539-6924.2005.00594.x",
+          "article-title": "Additivity of information value in two-act linear loss decisions with normal priors",
+          "volume": "25",
+          "author": "Keisler",
+          "year": "2005",
+          "journal-title": "Risk Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b182",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1007/s10669-014-9493-6",
+          "article-title": "Value of information: Facilitating targeted information acquisition in decision processes",
+          "volume": "34",
+          "author": "Keisler",
+          "year": "2014",
+          "journal-title": "Environment Systems and Decisions"
+        },
+        {
+          "issue": "3–4",
+          "key": "10.1016/j.ejor.2025.05.023_b183",
+          "doi-asserted-by": "crossref",
+          "first-page": "221",
+          "DOI": "10.1007/s40070-014-0032-y",
+          "article-title": "Value-focused thinking for community-based organizations: objectives and acceptance in local development",
+          "volume": "2",
+          "author": "Keisler",
+          "year": "2014",
+          "journal-title": "EURO Journal on Decision Processes",
+          "ISSN": "https://id.crossref.org/issn/2193-9438",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b184",
+          "series-title": "Thinking",
+          "isbn-type": "print",
+          "doi-asserted-by": "crossref",
+          "first-page": "347",
+          "DOI": "10.1002/047001332X.ch16",
+          "article-title": "On the assessment of decision quality: Considerations regarding utility, conflict and accountability",
+          "author": "Keren",
+          "year": "2003",
+          "ISBN": "https://id.crossref.org/isbn/9780471494577"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b185",
+          "doi-asserted-by": "crossref",
+          "first-page": "699",
+          "DOI": "10.1016/j.ejor.2021.06.055",
+          "article-title": "Understanding housing preferences of slum dwellers in India: A community-based operations research approach",
+          "volume": "298",
+          "author": "Killemsetty",
+          "year": "2022",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b186",
+          "unstructured": "Kim, J. H., & Pearl, J. (1983). A computational model for causal and diagnostic reasoning in inference engines. In 8th international joint conference on artificial intelligence."
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.ejor.2025.05.023_b187",
+          "doi-asserted-by": "crossref",
+          "first-page": "900",
+          "DOI": "10.1287/mnsc.39.7.900",
+          "article-title": "An algebraic approach to formulating and solving large models for sequential decisions under uncertainty",
+          "volume": "39",
+          "author": "Kirkwood",
+          "year": "1993",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b188",
+          "doi-asserted-by": "crossref",
+          "first-page": "1849",
+          "DOI": "10.1111/j.1468-0262.2005.00640.x",
+          "article-title": "A smooth model of decision making under ambiguity",
+          "volume": "73",
+          "author": "Klibanoff",
+          "year": "2005",
+          "journal-title": "Econometrica"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b189",
+          "doi-asserted-by": "crossref",
+          "first-page": "181",
+          "DOI": "10.1016/S0899-8256(02)00544-4",
+          "article-title": "Multi-agent influence diagrams for representing and solving games",
+          "volume": "45",
+          "author": "Koller",
+          "year": "2003",
+          "journal-title": "Games and Economic Behavior"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b190",
+          "doi-asserted-by": "crossref",
+          "first-page": "527",
+          "DOI": "10.1287/opre.1070.0436",
+          "article-title": "Repeated commit-or-defer decisions with a deadline: The influenza vaccine composition",
+          "volume": "56",
+          "author": "Kornish",
+          "year": "2008",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b191",
+          "series-title": "Notes on the theory of choice",
+          "author": "Kreps",
+          "year": "1988"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b192",
+          "doi-asserted-by": "crossref",
+          "first-page": "239",
+          "DOI": "10.1111/j.1467-985X.2007.00499.x",
+          "article-title": "The ‘heuristics and biases’ bias in expert elicitation",
+          "volume": "171",
+          "author": "Kynn",
+          "year": "2008",
+          "journal-title": "Journal of the Royal Statistical Society Series A: Statistics in Society"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b193",
+          "doi-asserted-by": "crossref",
+          "first-page": "483",
+          "DOI": "10.1016/0022-0531(76)90041-7",
+          "article-title": "Risk, stochastic preference, and the value of information: A comment",
+          "volume": "12",
+          "author": "Laffont",
+          "year": "1976",
+          "journal-title": "Journal of Economic Theory"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b194",
+          "series-title": "Handbook of principles of organizational behavior",
+          "isbn-type": "print",
+          "first-page": "461",
+          "article-title": "Broaden the decision frame to make effective decisions",
+          "author": "Larrick",
+          "year": "2009",
+          "ISBN": "https://id.crossref.org/isbn/9780470740958"
+        },
+        {
+          "issue": "9",
+          "key": "10.1016/j.ejor.2025.05.023_b195",
+          "doi-asserted-by": "crossref",
+          "first-page": "1235",
+          "DOI": "10.1287/mnsc.47.9.1235.9779",
+          "article-title": "Representing and solving decision problems with limited information",
+          "volume": "47",
+          "author": "Lauritzen",
+          "year": "2001",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b196",
+          "doi-asserted-by": "crossref",
+          "first-page": "157",
+          "DOI": "10.1111/j.2517-6161.1988.tb01721.x",
+          "article-title": "Local computations with probabilities on graphical structures and their application to expert systems",
+          "volume": "50",
+          "author": "Lauritzen",
+          "year": "1988",
+          "journal-title": "Journal of the Royal Statistical Society Series B"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b197",
+          "first-page": "252",
+          "article-title": "On cash equivalents and information evaluation in decisions under uncertainty: Part I: Basic theory",
+          "volume": "63",
+          "author": "LaValle",
+          "year": "1968",
+          "journal-title": "Journal of the American Statistical Association"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b198",
+          "first-page": "277",
+          "article-title": "On cash equivalents and information evaluation in decisions under uncertainty: Part II: Incremental information decisions",
+          "volume": "63",
+          "author": "LaValle",
+          "year": "1968",
+          "journal-title": "Journal of the American Statistical Association"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b199",
+          "doi-asserted-by": "crossref",
+          "first-page": "452",
+          "DOI": "10.1007/978-3-642-35267-6_60",
+          "article-title": "Towards a framework for ubiquitous computing technologies: Analyzing users’ values using value focused thinking approach",
+          "volume": "340",
+          "author": "Lee",
+          "year": "2012",
+          "journal-title": "Computer Applications for Software Engineering, Disaster Recovery, and Business Continuity",
+          "ISSN": "https://id.crossref.org/issn/1865-0937",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b200",
+          "doi-asserted-by": "crossref",
+          "first-page": "146",
+          "DOI": "10.1287/deca.1120.0239",
+          "article-title": "Game theoretical approach for reliable enhanced indexation",
+          "volume": "9",
+          "author": "Lejeune",
+          "year": "2012",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b201",
+          "doi-asserted-by": "crossref",
+          "first-page": "221",
+          "DOI": "10.1007/BF01764428",
+          "article-title": "The values of information in some nonzero-sum games",
+          "volume": "6",
+          "author": "Levine",
+          "year": "1977",
+          "journal-title": "International Journal of Game Theory"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b202",
+          "doi-asserted-by": "crossref",
+          "first-page": "213",
+          "DOI": "10.1016/0377-2217(82)90029-7",
+          "article-title": "The subjectivist view of decision-making",
+          "volume": "9",
+          "author": "Lindley",
+          "year": "1982",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "8",
+          "key": "10.1016/j.ejor.2025.05.023_b203",
+          "doi-asserted-by": "crossref",
+          "first-page": "1058",
+          "DOI": "10.1287/mnsc.33.8.1058",
+          "article-title": "Does cheaper, faster, or better imply sooner in the timing of innovation decisions?",
+          "volume": "33",
+          "author": "Lippman",
+          "year": "1987",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.ejor.2025.05.023_b204",
+          "doi-asserted-by": "crossref",
+          "first-page": "1474",
+          "DOI": "10.1287/mnsc.37.11.1474",
+          "article-title": "Uncertain search: A model of search among technologies of uncertain values",
+          "volume": "37",
+          "author": "Lippman",
+          "year": "1991",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b205",
+          "doi-asserted-by": "crossref",
+          "first-page": "142",
+          "DOI": "10.1177/1937586719831450",
+          "article-title": "A framework for designing impatient stroke rehabilitation facilities: A new approach using interdisciplinary value-focused thinking",
+          "volume": "12",
+          "author": "Lipson-Smith",
+          "year": "2019",
+          "journal-title": "HERD"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b206",
+          "doi-asserted-by": "crossref",
+          "first-page": "736",
+          "DOI": "10.1287/opre.35.5.736",
+          "article-title": "Some monotonicity results for partially observed Markov decision processes",
+          "volume": "35",
+          "author": "Lovejoy",
+          "year": "1987",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b207",
+          "doi-asserted-by": "crossref",
+          "first-page": "47",
+          "DOI": "10.1007/BF02055574",
+          "article-title": "A survey of algorithmic methods for partially observed Markov decision processes",
+          "volume": "28",
+          "author": "Lovejoy",
+          "year": "1991",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b208",
+          "doi-asserted-by": "crossref",
+          "first-page": "873",
+          "DOI": "10.1016/j.ejor.2009.01.056",
+          "article-title": "Interactive construction of graphical decision models based on causal mechanisms",
+          "volume": "199",
+          "author": "Lu",
+          "year": "2009",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b209",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1002/(SICI)1099-0771(199703)10:1<1::AID-BDM242>3.0.CO;2-X",
+          "article-title": "The melbourne decision making questionnaire: an instrument for measuring patterns for coping with decisional conflict",
+          "volume": "10",
+          "author": "Mann",
+          "year": "1997",
+          "journal-title": "Journal of Behavioral Decision Making",
+          "ISSN": "https://id.crossref.org/issn/0894-3257",
+          "issn-type": "print"
+        },
+        {
+          "issue": "8",
+          "key": "10.1016/j.ejor.2025.05.023_b210",
+          "doi-asserted-by": "crossref",
+          "first-page": "1267",
+          "DOI": "10.1287/mnsc.1090.1031",
+          "article-title": "Are we wise about the wisdom of crowds? The use of group judgments in belief revision",
+          "volume": "55",
+          "author": "Mannes",
+          "year": "2009",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b211",
+          "doi-asserted-by": "crossref",
+          "first-page": "276",
+          "DOI": "10.1037/a0036677",
+          "article-title": "The wisdom of select crowds",
+          "volume": "107",
+          "author": "Mannes",
+          "year": "2014",
+          "journal-title": "Journal of Personality and Social Psychology"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b212",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1111/cobi.14109",
+          "article-title": "Creating conservation strategies with value-focused thinking",
+          "volume": "37",
+          "author": "Martin",
+          "year": "2023",
+          "journal-title": "Conservation Biology"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b213",
+          "doi-asserted-by": "crossref",
+          "first-page": "604",
+          "DOI": "10.1016/j.ejor.2019.02.039",
+          "article-title": "Methods to inform the development of concise objectives hierarchies in multi-criteria decision analysis",
+          "volume": "277",
+          "author": "Marttunen",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.ejor.2025.05.023_b214",
+          "doi-asserted-by": "crossref",
+          "first-page": "1372",
+          "DOI": "10.1287/mnsc.31.11.1372",
+          "article-title": "Information acquisition and the adoption of new technology",
+          "volume": "31",
+          "author": "McCardle",
+          "year": "1985",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b215",
+          "doi-asserted-by": "crossref",
+          "first-page": "807",
+          "DOI": "10.1287/mnsc.38.6.807",
+          "article-title": "Repeated gambles, learning, and risk aversion",
+          "volume": "38",
+          "author": "McCardle",
+          "year": "1992",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b216",
+          "doi-asserted-by": "crossref",
+          "first-page": "410",
+          "DOI": "10.1080/01621459.1981.10477661",
+          "article-title": "Marginalization and linear opinion pools",
+          "author": "McConway",
+          "year": "1981",
+          "journal-title": "Journal of the American Statistical Association"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b217",
+          "doi-asserted-by": "crossref",
+          "first-page": "53",
+          "DOI": "10.1504/IJNSS.2019.100128",
+          "article-title": "Developing a consequence management assessment framework",
+          "volume": "1",
+          "author": "McDonald",
+          "year": "2019",
+          "journal-title": "International Journal of Nuclear Safety and Security",
+          "ISSN": "https://id.crossref.org/issn/2043-0329",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b218",
+          "doi-asserted-by": "crossref",
+          "first-page": "40",
+          "DOI": "10.1016/0377-2217(94)90027-2",
+          "article-title": "Using case based reasoning for basis development in intelligent decision systems",
+          "volume": "77",
+          "author": "McGovern",
+          "year": "1994",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b219",
+          "doi-asserted-by": "crossref",
+          "first-page": "41",
+          "DOI": "10.1287/deca.1110.0221",
+          "article-title": "Robust adversarial risk analysis: A level-k approach",
+          "volume": "9",
+          "author": "McLay",
+          "year": "2012",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b220",
+          "doi-asserted-by": "crossref",
+          "first-page": "455",
+          "DOI": "10.1287/opre.33.2.455",
+          "article-title": "The effect of risk aversion on the expected value of perfect information",
+          "volume": "33",
+          "author": "Mehrez",
+          "year": "1985",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "9",
+          "key": "10.1016/j.ejor.2025.05.023_b221",
+          "doi-asserted-by": "crossref",
+          "first-page": "827",
+          "DOI": "10.1057/jors.1982.178",
+          "article-title": "Some aspects of the distributional properties of the expected value of perfect information (EVPI)",
+          "volume": "33",
+          "author": "Mehrez",
+          "year": "1982",
+          "journal-title": "Journal of the Operational Research Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b222",
+          "article-title": "Human and algorithmic predictions in geopolitical forecasting: Quantifying uncertainty in hard-to-quantify domains",
+          "author": "Mellers",
+          "year": "2023",
+          "journal-title": "Perspectives on Psychological Science"
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.ejor.2025.05.023_b223",
+          "doi-asserted-by": "crossref",
+          "first-page": "716",
+          "DOI": "10.1287/mnsc.23.7.716",
+          "article-title": "The value of information given decision flexibility",
+          "volume": "23",
+          "author": "Merkhofer",
+          "year": "1977",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b224",
+          "doi-asserted-by": "crossref",
+          "first-page": "105",
+          "DOI": "10.1287/deca.2014.0291",
+          "article-title": "Decision performance and safety performance: A value-focused thinking study in the oil industry",
+          "volume": "11",
+          "author": "Merrick",
+          "year": "2014",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b225",
+          "doi-asserted-by": "crossref",
+          "first-page": "47",
+          "DOI": "10.1287/deca.2017.0359",
+          "article-title": "Kelly betting on horse races with uncertainty in probability estimates",
+          "volume": "15",
+          "author": "Metel",
+          "year": "2018",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b226",
+          "doi-asserted-by": "crossref",
+          "first-page": "337",
+          "DOI": "10.1287/deca.2022.0452",
+          "article-title": "Supporting innovation in early-stage pharmaceutical development decisions",
+          "volume": "19",
+          "author": "Methling",
+          "year": "2022",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b227",
+          "series-title": "Eliciting and analyzing expert judgment: A practical guide",
+          "author": "Meyer",
+          "year": "2001"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.05.023_b228",
+          "doi-asserted-by": "crossref",
+          "first-page": "729",
+          "DOI": "10.1016/j.omega.2011.01.005",
+          "article-title": "Soft OR comes of age—but not everywhere!",
+          "volume": "39",
+          "author": "Mingers",
+          "year": "2011",
+          "journal-title": "Omega"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.05.023_b229",
+          "doi-asserted-by": "crossref",
+          "first-page": "1023",
+          "DOI": "10.1002/jae.1192",
+          "article-title": "Evaluating density forecasts: Forecast combinations, model mixtures, calibration and sharpness",
+          "volume": "26",
+          "author": "Mitchell",
+          "year": "2011",
+          "journal-title": "Journal of Applied Econometrics"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.05.023_b230",
+          "doi-asserted-by": "crossref",
+          "first-page": "1533",
+          "DOI": "10.1287/mnsc.2015.2207",
+          "article-title": "Wisdom or madness? Comparing crowds with expert evaluation in funding the arts",
+          "volume": "62",
+          "author": "Mollick",
+          "year": "2016",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b231",
+          "series-title": "Model-agnostic feature importance and effects with dependent features: A conditional subgroup approach",
+          "first-page": "1",
+          "author": "Molnar",
+          "year": "2020"
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.ejor.2025.05.023_b232",
+          "doi-asserted-by": "crossref",
+          "first-page": "1230",
+          "DOI": "10.1111/risa.12360",
+          "article-title": "Cognitive and motivational biases in decision and risk analysis",
+          "volume": "35",
+          "author": "Montibeller",
+          "year": "2015",
+          "journal-title": "Risk Analysis",
+          "ISSN": "https://id.crossref.org/issn/1539-6924",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b233",
+          "doi-asserted-by": "crossref",
+          "first-page": "383",
+          "DOI": "10.1287/mnsc.21.4.383",
+          "article-title": "The logarithmic investor’s decision to acquire costly information",
+          "volume": "21",
+          "author": "Morris",
+          "year": "1974",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b234",
+          "doi-asserted-by": "crossref",
+          "first-page": "611",
+          "DOI": "10.1016/j.ejor.2017.05.005",
+          "article-title": "Beyond crowd judgments: Data-driven estimation of market value in association football",
+          "volume": "263",
+          "author": "Müller",
+          "year": "2017",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b235",
+          "doi-asserted-by": "crossref",
+          "first-page": "875",
+          "DOI": "10.1016/j.ejor.2017.12.009",
+          "article-title": "Strategies for community improvement to tackle poverty and gender issues: An ethnography of community based organizations (‘Chamas’) and women’s interventions in the Nairobi slums",
+          "volume": "268",
+          "author": "Mwiti",
+          "year": "2018",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b236",
+          "doi-asserted-by": "crossref",
+          "first-page": "134",
+          "DOI": "10.1287/deca.2019.0405",
+          "article-title": "Value of information analysis for complex simulator models: Application to wind farm maintenance",
+          "volume": "17",
+          "author": "Myklebust",
+          "year": "2020",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b237",
+          "doi-asserted-by": "crossref",
+          "first-page": "18",
+          "DOI": "10.1504/IJEM.2013.054099",
+          "article-title": "Transportation readiness assessment and valuation for emergency logistics",
+          "volume": "9",
+          "author": "Nachtmann",
+          "year": "2013",
+          "journal-title": "International Journal of Emergency Management",
+          "ISSN": "https://id.crossref.org/issn/1471-4825",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b238",
+          "doi-asserted-by": "crossref",
+          "first-page": "479",
+          "DOI": "10.1016/S0377-2217(99)00368-9",
+          "article-title": "Bayesian network approach to making inferences in causal maps",
+          "volume": "128",
+          "author": "Nadkarni",
+          "year": "2001",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b239",
+          "series-title": "Value focused approach to information systems risk management",
+          "author": "Nunes",
+          "year": "2015"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b240",
+          "doi-asserted-by": "crossref",
+          "first-page": "876",
+          "DOI": "10.1016/j.ejor.2019.07.061",
+          "article-title": "Temporal hierarchies with autocorrelation for load forecasting",
+          "volume": "280",
+          "author": "Nystrup",
+          "year": "2020",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b241",
+          "doi-asserted-by": "crossref",
+          "first-page": "121",
+          "DOI": "10.1198/TECH.2009.0014",
+          "article-title": "Decision-theoretic sensitivity analysis for complex computer models",
+          "volume": "51",
+          "author": "Oakley",
+          "year": "2009",
+          "journal-title": "Technometrics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b242",
+          "doi-asserted-by": "crossref",
+          "first-page": "468",
+          "DOI": "10.1016/j.jhealeco.2010.03.006",
+          "article-title": "Sample sizes for Monte Carlo partial EVPI calculations",
+          "volume": "29",
+          "author": "Oakley",
+          "year": "2010",
+          "journal-title": "Journal of Health Economics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b243",
+          "series-title": "Uncertain judgements: Eliciting experts’ probabilities",
+          "author": "O’Hagan",
+          "year": "2006"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b244",
+          "doi-asserted-by": "crossref",
+          "first-page": "267",
+          "DOI": "10.2307/2490364",
+          "article-title": "The complete ordering of information alternatives for a class of portfolio-selection models",
+          "author": "Ohlson",
+          "year": "1975",
+          "journal-title": "Journal of Accounting Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b245",
+          "doi-asserted-by": "crossref",
+          "first-page": "715",
+          "DOI": "10.1016/j.ejor.2016.12.043",
+          "article-title": "Crowd performance in prediction of the World Cup 2014",
+          "volume": "260",
+          "author": "O’Leary",
+          "year": "2017",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b246",
+          "series-title": "On representing and solving decision problems",
+          "author": "Olmsted",
+          "year": "1983"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b247",
+          "doi-asserted-by": "crossref",
+          "first-page": "350",
+          "DOI": "10.1016/0377-2217(94)90102-3",
+          "article-title": "Evaluating probabilistic forecasts of stock prices in a developing stock market",
+          "volume": "74",
+          "author": "Önkal",
+          "year": "1994",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b248",
+          "doi-asserted-by": "crossref",
+          "first-page": "1156",
+          "DOI": "10.1016/j.eswa.2011.07.117",
+          "article-title": "A context-aware data mining process model based framework for supporting evaluation of data mining results",
+          "volume": "39",
+          "author": "Osei-Bryson",
+          "year": "2012",
+          "journal-title": "Expert Systems with Applications",
+          "ISSN": "https://id.crossref.org/issn/0957-4174",
+          "issn-type": "print"
+        },
+        {
+          "issue": "581",
+          "key": "10.1016/j.ejor.2025.05.023_b249",
+          "doi-asserted-by": "crossref",
+          "first-page": "747",
+          "DOI": "10.1256/0035900021643593",
+          "article-title": "The economic value of ensemble forecasts as a tool for risk assessment: From days to decades",
+          "volume": "128",
+          "author": "Palmer",
+          "year": "2002",
+          "journal-title": "Quarterly Journal of the Royal Meteorological Society"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b250",
+          "doi-asserted-by": "crossref",
+          "first-page": "649",
+          "DOI": "10.17559/TV-20140205170207",
+          "article-title": "Development of an integrated transport system in distribution centres: a FA’WOT analysis",
+          "volume": "22",
+          "author": "Pamučar",
+          "year": "2015",
+          "journal-title": "Tehnicki Vjesnik-Technical Gazette",
+          "ISSN": "https://id.crossref.org/issn/1330-3651",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b251",
+          "doi-asserted-by": "crossref",
+          "first-page": "693",
+          "DOI": "10.1016/j.ejor.2022.07.040",
+          "article-title": "Probabilistic forecast reconciliation: Properties, evaluation and score optimisation",
+          "volume": "306",
+          "author": "Panagiotelis",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b252",
+          "doi-asserted-by": "crossref",
+          "first-page": "1368",
+          "DOI": "10.1287/opre.2020.2068",
+          "article-title": "The effect of social preferences on sales and operations planning",
+          "volume": "69",
+          "author": "Papier",
+          "year": "2021",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b253",
+          "doi-asserted-by": "crossref",
+          "first-page": "69",
+          "DOI": "10.1007/s40558-020-00180-4",
+          "article-title": "Disintermediation in medical tourism through blockchain technology: An analysis using value-focused thinking approach",
+          "volume": "23",
+          "author": "Parekh",
+          "year": "2021",
+          "journal-title": "Information Technology & Tourism",
+          "ISSN": "https://id.crossref.org/issn/1943-4294",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b254",
+          "doi-asserted-by": "crossref",
+          "first-page": "827",
+          "DOI": "10.1177/0149206310363732",
+          "article-title": "Making things happen: A model of proactive motivation",
+          "volume": "36",
+          "author": "Parker",
+          "year": "2010",
+          "journal-title": "Journal of Management"
+        },
+        {
+          "issue": "10",
+          "key": "10.1016/j.ejor.2025.05.023_b255",
+          "doi-asserted-by": "crossref",
+          "first-page": "1336",
+          "DOI": "10.1287/mnsc.44.10.1336",
+          "article-title": "Foundations 2025: A value model for evaluating future air and space forces",
+          "volume": "44",
+          "author": "Parnell",
+          "year": "1998",
+          "journal-title": "Management Science",
+          "ISSN": "https://id.crossref.org/issn/0025-1909",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1–2",
+          "key": "10.1016/j.ejor.2025.05.023_b256",
+          "doi-asserted-by": "crossref",
+          "first-page": "49",
+          "DOI": "10.1002/mcda.1483",
+          "article-title": "Invited review-survey of value-focused thinking: Applications, research developments and areas for future research",
+          "volume": "20",
+          "author": "Parnell",
+          "year": "2013",
+          "journal-title": "Journal of Multi-Criteria Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1057-9214",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b257",
+          "doi-asserted-by": "crossref",
+          "first-page": "725",
+          "DOI": "10.1016/j.ejor.2018.06.050",
+          "article-title": "A flexible multicriteria decision-making methodology to support the strategic management of Science, Technology and Innovation research funding programs",
+          "volume": "272",
+          "author": "Parreiras",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b258",
+          "doi-asserted-by": "crossref",
+          "first-page": "64",
+          "DOI": "10.1287/inte.24.1.64",
+          "article-title": "Risk management for the tiles of the space shuttle",
+          "volume": "24",
+          "author": "Paté-Cornell",
+          "year": "1994",
+          "journal-title": "Interfaces"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b259",
+          "series-title": "Probabilistic reasoning in intelligent systems",
+          "author": "Pearl",
+          "year": "1991"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b260",
+          "series-title": "Causality: Models, reasoning, and inference",
+          "author": "Pearl",
+          "year": "2000"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b261",
+          "series-title": "The sure-thing principle",
+          "first-page": "1",
+          "author": "Pearl",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b262",
+          "series-title": "On the general theory of skew correlation and non-linear regression",
+          "author": "Pearson",
+          "year": "1905"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b263",
+          "series-title": "Uncertainty in artificial intelligence: proceedings of the ninth conference",
+          "first-page": "183",
+          "article-title": "Mixtures of Gaussians and minimum relative entropy techniques for modeling continuous uncertainties",
+          "author": "Poland",
+          "year": "1993"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.ejor.2025.05.023_b264",
+          "doi-asserted-by": "crossref",
+          "first-page": "2279",
+          "DOI": "10.1108/MD-09-2019-1293",
+          "article-title": "Integrating value-focused thinking and FITradeoff to support information technology outsourcing decisions",
+          "volume": "58",
+          "author": "Poleto",
+          "year": "2020",
+          "journal-title": "Management Decision",
+          "ISSN": "https://id.crossref.org/issn/0025-1747",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b265",
+          "doi-asserted-by": "crossref",
+          "first-page": "795",
+          "DOI": "10.1016/j.ejor.2018.07.014",
+          "article-title": "A unified framework for stochastic optimization",
+          "volume": "275",
+          "author": "Powell",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b266",
+          "series-title": "Introduction to statistical decision theory",
+          "isbn-type": "print",
+          "author": "Pratt",
+          "year": "1995",
+          "ISBN": "https://id.crossref.org/isbn/9780262662062"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b267",
+          "doi-asserted-by": "crossref",
+          "first-page": "3",
+          "DOI": "10.1007/978-3-319-69474-0_1",
+          "article-title": "Coping with climate change effects on urban infrastructure—problem structuring based on value-focused thinking methodology",
+          "author": "Priori",
+          "year": "2018",
+          "journal-title": "Lifelong Learning and Education in Healthy and Sustainable Cities",
+          "ISSN": "https://id.crossref.org/issn/2199-7381",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b268",
+          "first-page": "33",
+          "article-title": "A nonconcavity in the value of information",
+          "volume": "5",
+          "author": "Radner",
+          "year": "1984",
+          "journal-title": "Bayesian Models in Economic Theory"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b269",
+          "series-title": "Lecture notes in decision analysis",
+          "author": "Raiffa",
+          "year": "1968"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b270",
+          "series-title": "Applied statistical decision theory",
+          "author": "Raiffa",
+          "year": "1961"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b271",
+          "series-title": "Weight or the value of knowledge",
+          "first-page": "1",
+          "author": "Ramsey",
+          "year": "1926"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b272",
+          "first-page": "156",
+          "article-title": "Truth and probability",
+          "volume": "vol. 1",
+          "author": "Ramsey",
+          "year": "1931"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b273",
+          "doi-asserted-by": "crossref",
+          "first-page": "71",
+          "DOI": "10.1111/j.1467-9868.2009.00726.x",
+          "article-title": "Combining probability forecasts",
+          "volume": "72",
+          "author": "Ranjan",
+          "year": "2010",
+          "journal-title": "Journal of the Royal Statistical Society. Series B. Statistical Methodology"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b274",
+          "doi-asserted-by": "crossref",
+          "first-page": "116",
+          "DOI": "10.1016/0377-2217(94)00321-3",
+          "article-title": "R&D Decision Advisor: An interactive approach to normative decision system model construction",
+          "volume": "84",
+          "author": "Regan",
+          "year": "1995",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b275",
+          "series-title": "Stanford encyclopedia of philosophy",
+          "article-title": "Game theory",
+          "author": "Ross",
+          "year": "2024"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b276",
+          "series-title": "Uncertainty in economics",
+          "first-page": "99",
+          "article-title": "Increasing risk: I. A definition",
+          "author": "Rothschild",
+          "year": "1978"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b277",
+          "series-title": "Managing with style: A guide to understanding, assessing, and improving decision making",
+          "author": "Rowe",
+          "year": "1987"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b278",
+          "doi-asserted-by": "crossref",
+          "first-page": "1268",
+          "DOI": "10.1016/j.ejor.2005.06.036",
+          "article-title": "A Bayesian causal map for inflation analysis: The case of Turkey",
+          "volume": "175",
+          "author": "Sahin",
+          "year": "2006",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b279",
+          "doi-asserted-by": "crossref",
+          "first-page": "36",
+          "DOI": "10.1016/0022-0531(85)90078-X",
+          "article-title": "The value of information in a simple duopoly model",
+          "volume": "36",
+          "author": "Sakai",
+          "year": "1985",
+          "journal-title": "Journal of Economic Theory"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b280",
+          "doi-asserted-by": "crossref",
+          "first-page": "550",
+          "DOI": "10.1016/j.ejor.2021.12.013",
+          "article-title": "Decision programming for mixed-integer multi-stage optimization under uncertainty",
+          "volume": "299",
+          "author": "Salo",
+          "year": "2022",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b281",
+          "first-page": "N/A",
+          "article-title": "Fifty years of portfolio optimization",
+          "volume": "forthcomin",
+          "author": "Salo",
+          "year": "2024",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b282",
+          "doi-asserted-by": "crossref",
+          "first-page": "254",
+          "DOI": "10.1016/0377-2217(89)90163-X",
+          "article-title": "The value of information from multiple sources of uncertainty in decision analysis",
+          "volume": "39",
+          "author": "Samson",
+          "year": "1989",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "336",
+          "key": "10.1016/j.ejor.2025.05.023_b283",
+          "doi-asserted-by": "crossref",
+          "first-page": "783",
+          "DOI": "10.1080/01621459.1971.10482346",
+          "article-title": "Elicitation of personal probabilities and expectations",
+          "volume": "66",
+          "author": "Savage",
+          "year": "1971",
+          "journal-title": "Journal of the American Statistical Association"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b284",
+          "series-title": "The foundations of statistics",
+          "author": "Savage",
+          "year": "1972"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b285",
+          "series-title": "Medical thinking: The psychology of medical judgment and decision making",
+          "author": "Schwartz",
+          "year": "2012"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b286",
+          "doi-asserted-by": "crossref",
+          "first-page": "818",
+          "DOI": "10.1177/0013164495055005017",
+          "article-title": "Decision-making style: The development and assessment of a new measure",
+          "volume": "55",
+          "author": "Scott",
+          "year": "1995",
+          "journal-title": "Educational and Psychological Measurement"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b287",
+          "doi-asserted-by": "crossref",
+          "first-page": "196",
+          "DOI": "10.1111/j.1467-8691.2011.00602.x",
+          "article-title": "Understanding the role of value-focused thinking in idea management",
+          "volume": "20",
+          "author": "Selart",
+          "year": "2011",
+          "journal-title": "Creativity and Innovation Management",
+          "ISSN": "https://id.crossref.org/issn/1467-8691",
+          "issn-type": "print"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.05.023_b288",
+          "doi-asserted-by": "crossref",
+          "first-page": "871",
+          "DOI": "10.1287/opre.34.6.871",
+          "article-title": "Evaluating influence diagrams",
+          "volume": "34",
+          "author": "Shachter",
+          "year": "1986",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b289",
+          "series-title": "Uncertainty in artificial intelligence: proceedings of the fifteenth conference",
+          "first-page": "594",
+          "article-title": "Efficient value of information computation",
+          "author": "Shachter",
+          "year": "1999"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b290",
+          "series-title": "Uncertainty in artificial intelligence: proceedings of the tenth conference",
+          "first-page": "514",
+          "article-title": "Global conditioning for probabilistic inference in belief networks",
+          "author": "Shachter",
+          "year": "1994"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b291",
+          "unstructured": "Shachter, R., & Bhattacharjya, D. (2010). Dynamic programming in influence diagrams with decision circuits. In Proceedings of the 26th conference on uncertainty in artificial intelligence. ISBN: 9780974903965."
+        },
+        {
+          "issue": "May",
+          "key": "10.1016/j.ejor.2025.05.023_b292",
+          "doi-asserted-by": "crossref",
+          "first-page": "527",
+          "DOI": "10.1287/mnsc.35.5.527",
+          "article-title": "Gaussian influence diagrams",
+          "volume": "35",
+          "author": "Shachter",
+          "year": "1989",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b293",
+          "doi-asserted-by": "crossref",
+          "first-page": "463",
+          "DOI": "10.1287/opre.40.3.463",
+          "article-title": "Valuation-based systems for Bayesian decision analysis",
+          "volume": "40",
+          "author": "Shenoy",
+          "year": "1992",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b294",
+          "doi-asserted-by": "crossref",
+          "first-page": "579",
+          "DOI": "10.1016/S0377-2217(99)00055-7",
+          "article-title": "Valuation network representation and solution of asymmetric decision problems",
+          "volume": "121",
+          "author": "Shenoy",
+          "year": "2000",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b295",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.hitech.2021.100415",
+          "article-title": "Leveraging blockchain technology for Indian healthcare system: An assessment using value-focused thinking approach",
+          "volume": "32",
+          "author": "Shukla",
+          "year": "2021",
+          "journal-title": "Journal of High Technology Management Research",
+          "ISSN": "https://id.crossref.org/issn/1047-8310",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b296",
+          "doi-asserted-by": "crossref",
+          "first-page": "278",
+          "DOI": "10.1287/deca.2016.0339",
+          "article-title": "Can novices create alternatives of the same quality as experts?",
+          "volume": "13",
+          "author": "Siebert",
+          "year": "2016",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b297",
+          "series-title": "How to become your own decision architect and make better career decisions",
+          "author": "Siebert",
+          "year": "2023"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b298",
+          "doi-asserted-by": "crossref",
+          "first-page": "10",
+          "DOI": "10.1111/dsji.12280",
+          "article-title": "Making a good career choice: A decision–analytical intervention to enhance proactive decision–making and career choice self–efficacy in high school students",
+          "volume": "21",
+          "author": "Siebert",
+          "year": "2023",
+          "journal-title": "Decision Sciences Journal of Innovative Education",
+          "ISSN": "https://id.crossref.org/issn/1540-4595",
+          "issn-type": "print"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b299",
+          "doi-asserted-by": "crossref",
+          "first-page": "1144",
+          "DOI": "10.1287/opre.2015.1411",
+          "article-title": "Creating more and better alternatives for decisions using objectives",
+          "volume": "63",
+          "author": "Siebert",
+          "year": "2015",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b300",
+          "series-title": "Decisions: Problems or opportunities? How you can prevent unpleasant decision situations, scientific contributions",
+          "author": "Siebert",
+          "year": "2020"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b301",
+          "doi-asserted-by": "crossref",
+          "first-page": "864",
+          "DOI": "10.1016/j.ejor.2015.06.066",
+          "article-title": "Developing and validating the multidimensional proactive decision-making scale",
+          "volume": "249",
+          "author": "Siebert",
+          "year": "2016",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b302",
+          "doi-asserted-by": "crossref",
+          "first-page": "1171",
+          "DOI": "10.1016/j.ejor.2019.08.011",
+          "article-title": "Effects of proactive decision making on life satisfaction",
+          "volume": "280",
+          "author": "Siebert",
+          "year": "2020",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b303",
+          "doi-asserted-by": "crossref",
+          "first-page": "264",
+          "DOI": "10.1016/j.ejor.2021.01.010",
+          "article-title": "Effects of decision training on individuals’ decision-making proactivity",
+          "volume": "294",
+          "author": "Siebert",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b304",
+          "doi-asserted-by": "crossref",
+          "first-page": "97",
+          "DOI": "10.1287/deca.2019.0400",
+          "article-title": "Comparative analysis of terrorists’ objectives hierarchies",
+          "volume": "17",
+          "author": "Siebert",
+          "year": "2020",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b305",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1287/deca.2015.0324",
+          "article-title": "Identifying and structuring the objectives of the Islamic State of Iraq and the Levant (ISIL) and ots followers",
+          "author": "Siebert",
+          "year": "2016",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b306",
+          "doi-asserted-by": "crossref",
+          "first-page": "117",
+          "DOI": "10.1287/deca.2014.0292",
+          "article-title": "A value-focused approach to energy transformation in the United States Department of Defense",
+          "volume": "11",
+          "author": "Simon",
+          "year": "2014",
+          "journal-title": "Decision Analysis",
+          "ISSN": "https://id.crossref.org/issn/1545-8504",
+          "issn-type": "print"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b307",
+          "doi-asserted-by": "crossref",
+          "first-page": "1371",
+          "DOI": "10.1002/j.2334-5837.2017.00434.x",
+          "article-title": "Engineered resilient systems with value focused thinking",
+          "volume": "27",
+          "author": "Small",
+          "year": "2017",
+          "journal-title": "INCOSE International Symposium",
+          "ISSN": "https://id.crossref.org/issn/2334-5837",
+          "issn-type": "print"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.05.023_b308",
+          "doi-asserted-by": "crossref",
+          "first-page": "1071",
+          "DOI": "10.1287/opre.21.5.1071",
+          "article-title": "The optimal control of partially observable Markov processes over a finite horizon",
+          "volume": "21",
+          "author": "Smallwood",
+          "year": "1973",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b309",
+          "doi-asserted-by": "crossref",
+          "first-page": "363",
+          "DOI": "10.1016/0377-2217(89)90429-3",
+          "article-title": "Influence diagrams for Bayesian decision analysis",
+          "volume": "40",
+          "author": "Smith",
+          "year": "1989",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b310",
+          "doi-asserted-by": "crossref",
+          "first-page": "189",
+          "DOI": "10.1016/0377-2217(94)00338-D",
+          "article-title": "Handling multiple sources of variation using influence diagrams",
+          "volume": "86",
+          "author": "Smith",
+          "year": "1995",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b311",
+          "doi-asserted-by": "crossref",
+          "first-page": "5364",
+          "DOI": "10.1287/mnsc.2020.3652",
+          "article-title": "Innovations in the science and practice of decision analysis: The role of management science",
+          "volume": "67",
+          "author": "Smith",
+          "year": "2021",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b312",
+          "doi-asserted-by": "crossref",
+          "first-page": "403",
+          "DOI": "10.1016/j.ejor.2018.05.003",
+          "article-title": "The characteristics of problem structuring methods: A literature review",
+          "volume": "274",
+          "author": "Smith",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research",
+          "ISSN": "https://id.crossref.org/issn/0377-2217",
+          "issn-type": "print"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b313",
+          "doi-asserted-by": "crossref",
+          "first-page": "1011",
+          "DOI": "10.1287/opre.2017.1601",
+          "article-title": "Risk aversion, information acquisition, and technology adoption",
+          "volume": "65",
+          "author": "Smith",
+          "year": "2017",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b314",
+          "doi-asserted-by": "crossref",
+          "first-page": "331",
+          "DOI": "10.1111/j.1468-0084.2008.00541.x",
+          "article-title": "A simple explanation of the forecast combination puzzle",
+          "volume": "71",
+          "author": "Smith",
+          "year": "2009",
+          "journal-title": "Oxford Bulletin of Economics and Statistics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b315",
+          "series-title": "Analytical approaches to strategic decision-making",
+          "isbn-type": "print",
+          "doi-asserted-by": "crossref",
+          "first-page": "108",
+          "DOI": "10.4018/978-1-4666-5958-2.ch007",
+          "article-title": "A multi-criteria vendor selection and order allocation GDSS using a mixed alternative and value focused thinking approach",
+          "author": "Sodenkamp",
+          "year": "2014",
+          "ISBN": "https://id.crossref.org/isbn/9781466659582"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b316",
+          "series-title": "Proceedings of the 56th annual Hawaii international conference on system sciences",
+          "author": "Soja",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b317",
+          "article-title": "Artificial intelligence for risk analysis—A risk characterization perspective on advances, opportunities, and limitations",
+          "author": "Stødle",
+          "year": "2024",
+          "journal-title": "Risk Analysis"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b318",
+          "doi-asserted-by": "crossref",
+          "first-page": "1339",
+          "DOI": "10.1214/aoms/1177704873",
+          "article-title": "The linear opinion pool",
+          "volume": "32",
+          "author": "Stone",
+          "year": "1961",
+          "journal-title": "Annals of Mathematical Statististics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b319",
+          "doi-asserted-by": "crossref",
+          "first-page": "755",
+          "DOI": "10.1177/0272989X12465123",
+          "article-title": "An efficient method for computing partial expected value of perfect information for correlated inputs",
+          "volume": "33",
+          "author": "Strong",
+          "year": "2013",
+          "journal-title": "Medical Decision-Making"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b320",
+          "doi-asserted-by": "crossref",
+          "first-page": "570",
+          "DOI": "10.1177/0272989X15575286",
+          "article-title": "Estimating the expected value of sample information using the probabilistic sensitivity analysis sample: A fast, nonparametric regression-based method",
+          "volume": "35",
+          "author": "Strong",
+          "year": "2015",
+          "journal-title": "Medical Decision Making"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b321",
+          "doi-asserted-by": "crossref",
+          "first-page": "511",
+          "DOI": "10.1016/j.ejor.2020.05.057",
+          "article-title": "The value of information for price dependent demand",
+          "volume": "288",
+          "author": "Sun",
+          "year": "2021",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b322",
+          "series-title": "The wisdom of crowds",
+          "author": "Surowiecki",
+          "year": "2005"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b323",
+          "series-title": "Handbook of decision analysis",
+          "first-page": "149",
+          "article-title": "Design creative alternatives",
+          "author": "Tani",
+          "year": "2013"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b324",
+          "doi-asserted-by": "crossref",
+          "first-page": "365",
+          "DOI": "10.1109/21.52548",
+          "article-title": "Dynamic programming and influence diagrams",
+          "volume": "20",
+          "author": "Tatman",
+          "year": "1990",
+          "journal-title": "IEEE Transactions on Systems, Man and Cybernetics"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b325",
+          "doi-asserted-by": "crossref",
+          "first-page": "877",
+          "DOI": "10.1016/j.ejor.2017.12.021",
+          "article-title": "Probabilistic forecasting of wave height for offshore wind turbine maintenance",
+          "volume": "267",
+          "author": "Taylor",
+          "year": "2018",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b326",
+          "doi-asserted-by": "crossref",
+          "first-page": "25",
+          "DOI": "10.1016/j.ejor.2021.06.044",
+          "article-title": "Combining probabilistic forecasts of COVID-19 mortality in the united states",
+          "volume": "304",
+          "author": "Taylor",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b327",
+          "doi-asserted-by": "crossref",
+          "first-page": "73",
+          "DOI": "10.1080/10429247.2015.1035966",
+          "article-title": "Value-focused assessment of cargo value decreasing rates",
+          "volume": "27",
+          "author": "Tong",
+          "year": "2015",
+          "journal-title": "Engineering Management Journal",
+          "ISSN": "https://id.crossref.org/issn/1042-9247",
+          "issn-type": "print"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b328",
+          "doi-asserted-by": "crossref",
+          "first-page": "519",
+          "DOI": "10.1108/JEIM-06-2018-0138",
+          "article-title": "Understanding security in the government’s use of blockchain technology with value focused thinking approach",
+          "volume": "33",
+          "author": "Tshering",
+          "year": "2020",
+          "journal-title": "Journal of Enterprise Information Management",
+          "ISSN": "https://id.crossref.org/issn/1741-0398",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b329",
+          "doi-asserted-by": "crossref",
+          "first-page": "297",
+          "DOI": "10.1007/BF00122574",
+          "article-title": "Advances in prospect theory: Cumulative representation of uncertainty",
+          "volume": "5",
+          "author": "Tversky",
+          "year": "1992",
+          "journal-title": "Journal of Risk and Uncertainty"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b330",
+          "doi-asserted-by": "crossref",
+          "first-page": "740",
+          "DOI": "10.1287/opre.1080.0611",
+          "article-title": "Uncertainty, information acquisition, and technology adoption",
+          "volume": "57",
+          "author": "Ulu",
+          "year": "2009",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b331",
+          "doi-asserted-by": "crossref",
+          "first-page": "225",
+          "DOI": "10.1016/S0377-2217(87)80144-3",
+          "article-title": "Expert opinion use for probability assessment in safety studies: Main topics and elements of an application-oriented research program",
+          "volume": "32",
+          "author": "van Steen",
+          "year": "1987",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b332",
+          "doi-asserted-by": "crossref",
+          "first-page": "565",
+          "DOI": "10.1016/j.ejor.2005.08.005",
+          "article-title": "Strategies for detecting fraudulent claims in the automobile insurance industry",
+          "volume": "176",
+          "author": "Viaene",
+          "year": "2007",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b333",
+          "series-title": "Theory of Games and Economic Behavior",
+          "author": "von Neumann",
+          "year": "1944"
+        },
+        {
+          "issue": "1–3",
+          "key": "10.1016/j.ejor.2025.05.023_b334",
+          "doi-asserted-by": "crossref",
+          "first-page": "71",
+          "DOI": "10.1016/0001-6918(80)90022-0",
+          "article-title": "Structuring decision problems for decision analysis",
+          "volume": "45",
+          "author": "von Winterfeldt",
+          "year": "1980",
+          "journal-title": "Acta Psychologica",
+          "ISSN": "https://id.crossref.org/issn/0001-6918",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b335",
+          "series-title": "Decision analysis and behavioral research",
+          "author": "von Winterfeldt",
+          "year": "1993"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b336",
+          "doi-asserted-by": "crossref",
+          "first-page": "243",
+          "DOI": "10.1002/(SICI)1099-0771(199709)10:3<243::AID-BDM268>3.0.CO;2-M",
+          "article-title": "Evaluating and combining subjective probability estimates",
+          "volume": "10",
+          "author": "Wallsten",
+          "year": "1997",
+          "journal-title": "Journal of Behavioral Decision Making"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b337",
+          "doi-asserted-by": "crossref",
+          "first-page": "801",
+          "DOI": "10.1016/j.ejor.2016.10.018",
+          "article-title": "Expert judgement for dependence in probabilistic modelling: A systematic literature review and future research directions",
+          "volume": "258",
+          "author": "Werner",
+          "year": "2017",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b338",
+          "doi-asserted-by": "crossref",
+          "first-page": "828",
+          "DOI": "10.1016/j.ejor.2009.06.022",
+          "article-title": "Multiscale decision-making: Bridging organizational scales in systems with distributed decision-makers",
+          "volume": "202",
+          "author": "Wernz",
+          "year": "2010",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b339",
+          "article-title": "Fifty years of soft operational research: The contribution of euro and ejor to its foundation and development",
+          "author": "White",
+          "year": "2025",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b340",
+          "doi-asserted-by": "crossref",
+          "first-page": "104",
+          "DOI": "10.2307/253017",
+          "article-title": "Risk aversion and the value of information",
+          "author": "Willinger",
+          "year": "1989",
+          "journal-title": "Journal of Risk and Insurance"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b341",
+          "doi-asserted-by": "crossref",
+          "first-page": "479",
+          "DOI": "10.1287/mnsc.27.4.479",
+          "article-title": "Combining probability distributions from dependent information sources",
+          "volume": "27",
+          "author": "Winkler",
+          "year": "1981",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b342",
+          "doi-asserted-by": "crossref",
+          "first-page": "609",
+          "DOI": "10.1287/opre.40.3.609",
+          "article-title": "Sensitivity of weights in combining forecasts",
+          "volume": "40",
+          "author": "Winkler",
+          "year": "1992",
+          "journal-title": "Operations Research"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.05.023_b343",
+          "doi-asserted-by": "crossref",
+          "first-page": "239",
+          "DOI": "10.1287/deca.2019.0391",
+          "article-title": "Probability forecasts and their combination: A research perspective",
+          "volume": "16",
+          "author": "Winkler",
+          "year": "2019",
+          "journal-title": "Decision Analysis"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b344",
+          "doi-asserted-by": "crossref",
+          "first-page": "251",
+          "DOI": "10.1007/s11749-008-0121-y",
+          "article-title": "Comments on: Assessing probabilistic forecasts of multivariate quantities, with an application to ensemble predictions of surface winds",
+          "volume": "17",
+          "author": "Winkler",
+          "year": "2008",
+          "journal-title": "Test"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b345",
+          "series-title": "Wiley encyclopedia of operations research and management science",
+          "article-title": "Scoring rules",
+          "author": "Winkler",
+          "year": "2010"
+        },
+        {
+          "issue": "12",
+          "key": "10.1016/j.ejor.2025.05.023_b346",
+          "doi-asserted-by": "crossref",
+          "first-page": "1526",
+          "DOI": "10.1287/mnsc.39.12.1526",
+          "article-title": "Evaluating and combining physicians’ probabilities of survival in an intensive care unit",
+          "volume": "39",
+          "author": "Winkler",
+          "year": "1993",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.05.023_b347",
+          "doi-asserted-by": "crossref",
+          "first-page": "19",
+          "DOI": "10.1287/opre.43.1.19",
+          "article-title": "An assessment of the risk of chronic lung injury attributable to long-term ozone exposure",
+          "volume": "43",
+          "author": "Winkler",
+          "year": "1995",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b348",
+          "doi-asserted-by": "crossref",
+          "first-page": "161",
+          "DOI": "10.1214/aoms/1177732676",
+          "article-title": "The method of path coefficients",
+          "volume": "5",
+          "author": "Wright",
+          "year": "1934",
+          "journal-title": "Annals of Mathematical Statistics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b349",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1186/s12302-019-0194-0",
+          "article-title": "Value of information analysis for assessing risks and benefits of nanotechnology innovation",
+          "volume": "31",
+          "author": "Zabeo",
+          "year": "2019",
+          "journal-title": "Environmental Sciences Europe"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.05.023_b350",
+          "doi-asserted-by": "crossref",
+          "first-page": "208",
+          "DOI": "10.1177/0272989X19832914",
+          "article-title": "A probabilistic model to support radiologists’ classification decisions in mammography practice",
+          "volume": "39",
+          "author": "Zeng",
+          "year": "2019",
+          "journal-title": "Medical Decision Making"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.05.023_b351",
+          "doi-asserted-by": "crossref",
+          "first-page": "650",
+          "DOI": "10.1016/j.ejor.2022.11.035",
+          "article-title": "Optimal reconciliation with immutable forecasts",
+          "volume": "308",
+          "author": "Zhang",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b352",
+          "doi-asserted-by": "crossref",
+          "first-page": "343",
+          "DOI": "10.1016/j.ejor.2013.10.053",
+          "article-title": "Preface to the special issue: 60 years following Harry Markowitz’s contributions in portfolio theory and operations research",
+          "volume": "234",
+          "author": "Zopounidis",
+          "year": "2014",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.05.023_b353",
+          "series-title": "New methods of thought and procedure",
+          "first-page": "273",
+          "article-title": "The morphogical approach to discovery, invention, research and construction",
+          "author": "Zwicky",
+          "year": "1967"
+        }
+      ],
+      "container-title": [
+        "European Journal of Operational Research"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0377221725004047?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0377221725004047?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            18
+          ]
+        ],
+        "date-time": "2025-11-18T12:33:37Z",
+        "timestamp": 1763469217000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0377221725004047"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "references-count": 353,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              3
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "S0377221725004047"
+      ],
+      "URL": "https://doi.org/10.1016/j.ejor.2025.05.023",
+      "relation": {},
+      "ISSN": [
+        "0377-2217"
+      ],
+      "issn-type": [
+        {
+          "value": "0377-2217",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Fifty years of decision analysis in operational research: A review",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "European Journal of Operational Research",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.ejor.2025.05.023",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "© 2025 The Authors. Published by Elsevier B.V.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  }
+}

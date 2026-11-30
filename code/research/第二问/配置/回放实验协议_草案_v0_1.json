@@ -1,0 +1,22 @@
+{
+  "version": "q2-replay-draft-v0.1",
+  "date": "2026-11-21",
+  "status": "proposed_not_frozen_not_executed",
+  "authority": "local experimental design candidates, not official numeric requirements",
+  "missing_attachment": "Data_Documentation/missing_observation_experiments.md not found in current package",
+  "state": "same per-hand keypoint-0 position/velocity 6D as Q1",
+  "base_model": "frozen FinalPredictor P0; do not retrain or reselect Q1 here",
+  "roles": "official environment splits; reuse Q1 training roles provisionally; all validation/test previously seen in Q1",
+  "proposed_pilot": {"window_s": 1.0, "latency_s": 0.1, "maximum_requests": 2, "request_cost_abstract": 1.0},
+  "proposed_sensitivity": {"window_s": [0.5, 1.0, 2.0], "latency_s": [0.0, 0.1, 0.2], "maximum_requests": [1, 2, 4]},
+  "candidate_generation": {"warmup_s": 0.5, "origin_stride_s": 0.2, "reference": "complete qualified observed-reference window; never physical ground truth"},
+  "payload": {"channel": "one hand, recorded keypoint 0, original coordinates and quality", "request_mapping": "proposed first recorded sample at or after request", "arrival": "proposed capture_time + latency", "maximum_pending": 1, "charge": "proposed charged on request including a return beyond window", "after_window": "record charge/arrival but no within-window use"},
+  "access": {"hidden_available_time": "positive infinity", "policy_sees_future_positions": false, "policy_sees_future_quality": false, "precomputed_hidden_derivatives_allowed": false, "waiting_reveals_information": false, "source_metadata": "only if legally visible and allowed by common protocol"},
+  "baselines": ["hold_without_requests", "causal_CV_without_requests", "fixed_interval_requests_with_P0"],
+  "later_candidate": "P0 empirical-region or maximum-risk trigger selected only after common replay passes",
+  "evaluation": ["environment-macro MDE/RMSE", "point and checkpoint joint empirical coverage", "region size", "requests and cost", "waiting time", "delay/budget violations", "source/environment breakdown"],
+  "tolerance": "define in locked normalized or confirmed original units; choose only from training evidence; no unsupported metre thresholds",
+  "seed": 20261121,
+  "claims": {"continuous_time_guarantee": false, "physical_safety_guarantee": false, "fresh_independent_test_confirmation": false},
+  "prerequisites": ["verify common protocol and any new official clarification", "freeze window roster and information contract", "pass causal/budget/latency replay checks", "only then run policy comparisons"]
+}

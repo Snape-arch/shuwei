@@ -1,0 +1,53 @@
+{
+  "post_freeze": true,
+  "reselection": false,
+  "not_global_Sobol": true,
+  "perturbations": [
+    [
+      "baseline",
+      4.0,
+      1.0,
+      1.0
+    ],
+    [
+      "gamma3",
+      3.0,
+      1.0,
+      1.0
+    ],
+    [
+      "gamma5",
+      5.0,
+      1.0,
+      1.0
+    ],
+    [
+      "q_half",
+      4.0,
+      0.5,
+      1.0
+    ],
+    [
+      "q_double",
+      4.0,
+      2.0,
+      1.0
+    ],
+    [
+      "r_half",
+      4.0,
+      1.0,
+      0.5
+    ],
+    [
+      "r_double",
+      4.0,
+      1.0,
+      2.0
+    ]
+  ],
+  "probability_recalibration": "same four training calibration environments for every perturbation",
+  "no_test_parameter_sweep": true,
+  "bootstrap_replicates": 100,
+  "bootstrap_unit": "source environment; fixed fitted source scale and gamma"
+}

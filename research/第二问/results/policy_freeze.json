@@ -1,0 +1,10 @@
+{
+  "files": {
+    "第二问\\配置\\回放实验协议_v1.json": "08774e12f8de4e4b3cf85871eea5cb76abbda33b28b9494ffea320893ffdf8d0",
+    "第二问\\scripts\\q2_common.py": "6e899d2b56f48a9f30d62109530395756e23a87b0e3e9fafff6da0e6cedb8222",
+    "第二问\\scripts\\q2_native.c": "fd70bb2cf6353f57a253e8dcc23328750a9141e08c8f52f041f0d1f532adae5d",
+    "第二问\\results\\frozen_policy_parameters.json": "45a3b92f2023697ef1b4825b6ab12d51b4138146f724853cee702b598b79c0c3"
+  },
+  "before_q2_test": true,
+  "training_seconds": 11.683836936950684
+}

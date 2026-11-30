@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-20",
+  "language": "Chinese working draft; translate after review",
+  "pages": 15,
+  "page_size": "A4",
+  "xelatex_passes": 3,
+  "all_pages_visually_reviewed": true,
+  "review_dpi": 100,
+  "latest_edited_pages_rechecked": [
+    7,
+    8,
+    9
+  ],
+  "cover_team_slot_overlap_fixed": true,
+  "toc_one_page": true,
+  "no_overfull_undefined_missing_glyph_or_warning": true,
+  "Times_New_Roman_and_SimSun_embedded": true,
+  "official_class_and_cfg_unchanged": true,
+  "original_template_files_unchanged": {
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\demo.pdf": true,
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\demo.tex": true,
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\swmcmthesis.cfg": true,
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\swmcmthesis.cls": true,
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\figures\\cat.pdf": true,
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\figures\\gongzhonghao-n.jpg": true
+  },
+  "pdf_bytes": 356202,
+  "pdf_sha256": "fcb75a168c2df8287db5c87d96e40730f2294f525c45110c02c901d37552a915",
+  "version_role": "Expanded Q1 draft plus Q2/Q3 placeholders and appendices; not a submission-ready full paper",
+  "subsequent_work": [
+    "Team review and logic polishing",
+    "Q2/Q3 experiments and writing",
+    "Compress into full-paper page budget",
+    "Unified English translation and final figure typography check"
+  ]
+}

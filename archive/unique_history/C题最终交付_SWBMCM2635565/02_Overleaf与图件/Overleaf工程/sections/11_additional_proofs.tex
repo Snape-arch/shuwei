@@ -1,0 +1,52 @@
+\section{Observability, Covariance and Action-Budget Conditions}\label{app:extra}
+\subsection{Structural Observability from Position}
+\textsuperscript{AI} For fixed $h>0$ and $\gamma>0$, $a_h=(1-e^{-\gamma h})/\gamma>0$. The first two blocks of the observability matrix are
+\begin{equation}\mathcal O_2=\begin{bmatrix}H_{\rm obs}\\H_{\rm obs}F(h)\end{bmatrix}
+=\begin{bmatrix}I_3&0\\I_3&a_hI_3\end{bmatrix}.
+\end{equation}
+Subtracting the first block row leaves diagonal blocks $I_3$ and $a_hI_3$, giving rank six. This is structural observability, not a velocity-accuracy guarantee: short intervals can be ill-conditioned and missing or anomalous measurements affect estimation. Position directions have unit eigenvalues, so velocity damping does not establish full-state open-loop asymptotic stability.
+
+If $P\succeq0,Q\succeq0,R\succ0$, both the prediction step and the Joseph-form update preserve positive semidefiniteness because they consist of sums of positive-semidefinite congruence terms. This property does not require empirical errors to be Gaussian. Irregular sampling and missingness do not justify a blanket time-invariant Riccati convergence claim.
+\subsection{Minimum Reservations and the 200-Action Limit}
+\textbf{Proposition.} Fix the realized task durations. If enough action budget remains for waits until the original equipment-availability times, reducing each reservation to 0.2 seconds allows a nonanticipative policy to mimic the original feasible policy. On-time completion is unchanged and cost is no greater.
+
+\textbf{Proof.} Completion $s_i+L_i$ is unchanged. Availability $s_i+\max(L_i,b_i)$ is no later, while admission $s_i+b_i\le H_{\rm sc}$ and cost are relaxed. If free early, wait until the original availability time, using only returned information and ignoring any newly disclosed extra prefixes. Induction preserves subsequent original decision times, equipment zones and feasible completions; executing the same tasks costs no more. These additional waits must be permitted under the 200-action rule.
+
+Our event-driven class explicitly waits for future releases at most $n$ times, executes each job at most once, and reviews it at most twice. Mimicking larger reservations adds at most one wait per executed job. Including stop, at most $5n+1\le81$ commands suffice for $n\le16$. Thus the cap does not prevent this construction. This argument does not cover arbitrary policies that divide waiting into many separate commands and thereby exhaust the 200-action budget. Mimicking waits are permitted by the official rules but need not be candidates of the particular rolling heuristic; feasible-policy existence does not prove that every earlier heuristic rescheduling improves realized reward.
+\subsection{Finite-Grid Posterior and Nonanticipation}
+Prior grid weights are positive. For finite $\theta$, positive $\sigma_j$ and eligible returned feedback, the truncated-normal likelihood is positive, and its finite product sums can be normalized. Log-domain evaluation avoids underflow. The priors are fixed, the conditional parameters come from disclosed prefixes, and complete feedback has already returned. Under these conditions, multiplication, summation and normalization are measurable functions of admissible history. Resetting at each trial prevents learning from other validation/test trials' truths.
+
+Posterior-mean substitution changes only the joint model's log-duration mean, preserving covariance. It is not full posterior integration of a shared parameter. Truncation destroys ordinary normal conjugacy; grid computation does not use an untruncated closed-form update or imply that every observation reduces posterior variance.
+\subsection{Free Information and Algorithmic Benefits}
+The feasible policy class that permits free feedback includes every policy that ignores it. Allowing free feedback therefore cannot decrease Bayes-optimal expected return. This does not establish nondecreasing performance for finite scenarios, mean substitution or heuristic continuation; frozen experiments test the actual algorithm. Paid, time-consuming reviews require accounting for opportunity cost and do not inherit an unconditional free-information conclusion.
+
+\section{Statistical Comparisons and Additional Scheduling Results}\label{app:q3stats}
+\textsuperscript{AI} Candidate actions are evaluated on the same set of independent simulation scenarios. When at least two actions compete, let return difference $D_m\in[-1,1]$, candidate count $A\ge2$, scheduled sample sizes 16/32/64, $K=3A(A-1)/2$, and failure probability $\alpha_0=0.05$. The statistical control uses
+\begin{align}
+h_n=\min\Bigg\{&\sqrt{\frac{2\log(4K/\alpha_0)}n},\\[-4pt]
+&\sqrt{\frac{2s_D^2\log(8K/\alpha_0)}n}+\frac{14\log(8K/\alpha_0)}{3(n-1)}\Bigg\}.\notag
+\end{align}
+A union bound covers pairs, scheduled looks, tails and choice of bounds within one decision~\cite{maurer2009}. If the scenario cap is reached before near-optimality can be certified, we report budget termination rather than certification. The final empirical 1.5SE rule does not inherit this guarantee. A finite scheduled-look bound is not a time-uniform confidence sequence~\cite{howard2021} and does not control unknown-environment model error.
+
+For a fixed state, finite candidate set and fixed continuation, independent scenarios with returns in $[0,1]$ give the fixed-$M$ SAA bound
+\begin{equation}\Pr\{\max_a|\widehat Q_M(a)-Q(a)|>\epsilon\}\le2A\exp(-2M\epsilon^2).\end{equation}
+This combines per-action Hoeffding bounds and requires no independence between actions within a scenario. If all empirical values are within $\epsilon$, the chosen candidate is within $2\epsilon$ of the best true candidate: $Q(a^*)-Q(\hat a)\le[Q(a^*)-\widehat Q(a^*)]+[\widehat Q(\hat a)-Q(\hat a)]$. The bound concerns finite-candidate estimation under the assumed simulator. It does not establish globally optimal continuation or performance in unknown environments. The empirical adaptive elimination rule cannot directly use this fixed-$M$ result.
+\begin{figure}[htbp]\centering\includegraphics[width=.95\linewidth]{figures/10_mapping_sensitivity.pdf}
+\caption{Final versus previous adaptive scheduling across the five official mappings and three cases; values are paired percentage-point gains. \textsuperscript{AI}}\end{figure}
+
+\FloatBarrier\section{Software, Reproducibility and Assistance}\label{app:software}
+Implementation uses Python, NumPy, SciPy, pandas and scikit-learn, with C/C++ kernels for state recursion and scenario continuation. Matplotlib generates editable vector PDF/SVG figures; the official LaTeX class and XeLaTeX generate this report. Supporting material includes authored source code, frozen configurations, principal results, event-log indexes and environment details; complete research records are archived separately. Data can be regenerated from the official raw archives. Evaluation tables containing future targets are not policy inputs.
+
+After installing the pinned Python dependencies, run from the supporting archive's root directory:
+\begin{verbatim}
+python -X utf8 run_delivery.py --mode verify
+python -X utf8 run_delivery.py --mode all
+\end{verbatim}
+In the paper project, rebuild the figures from bundled frozen tables and compile the PDF with:
+\begin{verbatim}
+python scripts/make_figures.py
+python scripts/build_english.py
+\end{verbatim}
+The verify mode checks causal interfaces and one admissible scheduling trial. The all mode replays the final models and principal comparisons, including 2,250 scheduling trials, and rebuilds all ten figure groups. The supplied lossless observation caches suffice for these runs. Full raw-data preprocessing or retraining of every historical candidate requires the official archives and the research-stage preparation steps; neither is claimed by the all mode.
+
+OpenAI Codex assisted discussion organization, implementation and execution, numerical and information-access checks, figure generation, English translation and typesetting. Records of Codex use are retained; reproducible code and frozen results determine the reported model facts and numerical claims.

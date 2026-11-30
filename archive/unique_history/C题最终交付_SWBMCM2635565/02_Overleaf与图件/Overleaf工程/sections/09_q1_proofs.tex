@@ -1,0 +1,67 @@
+\section{Exact Discretization of the Damped State Equation}\label{app:discretization}
+\textsuperscript{AI} We first derive the one-dimensional case and then extend it to three dimensions using $I_3$, assuming independent axes with equal noise intensity. Applying an integrating factor to $\mathrm dv=-\gamma v\,\mathrm dt+\sqrt q\,\mathrm dW$ and integrating $\mathrm dp=v\,\mathrm dt$ gives
+\begin{align}
+v_{t+h}&=e^{-\gamma h}v_t+\sqrt q\int_0^h e^{-\gamma(h-s)}\,\mathrm dW_{t+s},\\
+p_{t+h}&=p_t+a_hv_t+
+\frac{\sqrt q}{\gamma}\int_0^h(1-e^{-\gamma(h-s)})\,\mathrm dW_{t+s}.
+\end{align}
+The stochastic integrals have zero mean. With
+$g(u)=((1-e^{-\gamma u})/\gamma,e^{-\gamma u})^\top$, It\^o's isometry and the corresponding cross-covariance identity give
+\begin{align}
+Q_{vv}&=q\int_0^h e^{-2\gamma u}\,\mathrm du=qb_h,\\
+Q_{pv}&=\frac q\gamma\int_0^h(1-e^{-\gamma u})e^{-\gamma u}\,\mathrm du
+=\frac q\gamma(a_h-b_h),\\
+Q_{pp}&=\frac q{\gamma^2}\int_0^h(1-e^{-\gamma u})^2\,\mathrm du
+=\frac q{\gamma^2}(h-2a_h+b_h).
+\end{align}
+These are the entries of~\eqref{eq:Q}, including the common-forcing position--velocity covariance. For any vector $y$,
+$y^\top Q(h)y=q\int_0^h(y^\top g(u))^2\,\mathrm du\ge0$,
+so $Q$ is positive semidefinite. For finite $h$, $g(u)\to(u,1)^\top$ as $\gamma\to0$. The integral limit gives the constant-velocity covariance entries $h^3/3,h^2/2,h$. This establishes exactness relative to the assumed SDE, not that real movements follow it exactly.
+
+\section{Linear Observation Fusion and Difference Noise}\label{app:kf}
+\textsuperscript{AI} When prediction errors and observation noise are uncorrelated, the covariance of the linear update
+$\hat x=\hat x^-+K(z-H_{\mathrm{obs}}\hat x^-)$ has Joseph form. Let
+$S=H_{\mathrm{obs}}P^-H_{\mathrm{obs}}^\top+R\succ0$ and
+$K_*=P^-H_{\mathrm{obs}}^\top S^{-1}$. Completing the square gives
+\begin{equation}
+P(K)=P^- -P^-H_{\mathrm{obs}}^\top S^{-1}H_{\mathrm{obs}}P^-
+ +(K-K_*)S(K-K_*)^\top.
+\end{equation}
+The last term is positive semidefinite. Thus $K_*$ minimizes error covariance and its trace in this unbiased linear fusion class. With a correct Gaussian model, the linear mean is the conditional mean. The optimality result need not hold empirically when the model or parameters are mismatched.
+
+For the two-frame illustration, suppose the true position is locally constant-velocity and independent per-axis noise has variance $r$. Holding the latest observation has MSE $h^2\|v\|^2+3r$. Two-frame extrapolation has noise
+$(1+h/\Delta)\varepsilon_t-(h/\Delta)\varepsilon_{t-\Delta}$,
+and MSE $3r\{(1+h/\Delta)^2+(h/\Delta)^2\}$. The first method incurs motion bias; the second amplifies noise. Neither dominates unconditionally. This illustration motivates noisy-state estimation; it is not the complete risk of the implemented local regression or KF.
+
+\section{Student-t Scatter, Density Temperature and Empirical Regions}\label{app:student}
+\subsection{Scatter and Covariance}
+\textsuperscript{AI} For independent $G\sim N(0,\Sigma)$ and $U\sim\chi^2_\nu$, let $Z=\mu+G/\sqrt{U/\nu}$. Then $Z$ has multivariate $t_\nu(\mu,\Sigma)$ distribution. Its Gamma representation gives
+$\mathbb E(U^{-1})=\Gamma(\nu/2-1)/(2\Gamma(\nu/2))=1/(\nu-2)$ for $\nu>2$. Hence
+\begin{equation}
+\operatorname{Cov}(Z)
+=\mathbb E\{\operatorname{Cov}(Z\mid U)\}
+=\frac{\nu}{\nu-2}\Sigma.
+\end{equation}
+For $\nu=4$, covariance is $2\Sigma$, or $2T_{d,h}V_{t,h}$ here. This identity does not establish empirical reference coverage.
+\subsection{Fitting a Single-Group Temperature}\label{app:temperature}
+Fix $\mu_i,V_i\succ0$, define $D_i=(y_i-\mu_i)^\top V_i^{-1}(y_i-\mu_i)$, and use nonnegative weights summing to one. Up to temperature-independent terms, Gaussian NLL for covariance $\kappa V_i$ is
+\begin{equation}
+L_G(\kappa)=\tfrac32\log\kappa+\frac{m}{2\kappa},
+\qquad m=\sum_iw_iD_i.
+\end{equation}
+If $m>0$, setting $\eta=\log\kappa$ gives $L_G''(\eta)=m e^{-\eta}/2>0$. The unique unrestricted solution is $\kappa_*=m/3$, clipped to $[0.05,100]$ when constrained. If $m=0$, select the lower bound. For Student-t scatter $TV_i$ with 4 degrees of freedom,
+\begin{equation}
+\frac{\mathrm dL_t}{\mathrm d\log T}
+=\frac32-\frac72\sum_iw_i\frac{D_i}{4T+D_i},\qquad
+\frac{\mathrm d^2L_t}{\mathrm d(\log T)^2}
+=\frac72\sum_iw_i\frac{4TD_i}{(4T+D_i)^2}.
+\end{equation}
+A positive weighted residual gives positive second derivative, so there is at most one interior root; if no root lies in the feasible interval, select the appropriate boundary. This is the pre-shrinkage single-group solution. The implementation additionally shrinks source log-temperatures toward the pooled value at that lead, so the resulting source temperatures are not independent exact NLL minimizers.
+\subsection{Empirical and Theoretical Probability Regions}
+For a three-dimensional $t_\nu$, the theoretical $\tau$ threshold relative to actual covariance is $3(\nu-2)F_{3,\nu}^{-1}(\tau)/\nu$. We instead use empirical calibration threshold $c_{\tau,d,h}$. Ellipsoid volume is $\tfrac{4\pi}{3}c^{3/2}\det(C_0)^{1/2}$; its equal-volume ball radius is $\sqrt c\det(C_0)^{1/6}$. Multiplying the path threshold by $k_{\mathrm{path}}$ multiplies radius by $\sqrt{k_{\mathrm{path}}}$. The joint-coverage bound requires no independence between checkpoints.
+
+\section{Validity of a Conditional-Covariance Candidate}
+\textsuperscript{AI} For candidate P3, let $U=vv^\top/(\|v\|^2+v_0^2)$,
+$A=a_\perp I+(a_\parallel-a_\perp)U$, and $C=A C_0 A^\top+\epsilon I$, with positive scales and $\epsilon$. The eigenvalues of $U$ are $0,0,\rho$, $0\le\rho<1$. The longitudinal eigenvalue of $A$ is $(1-\rho)a_\perp+\rho a_\parallel>0$; transverse eigenvalues are $a_\perp>0$. For $C_0\succeq0$ and nonzero $y$,
+$y^\top Cy=(A^\top y)^\top C_0(A^\top y)+\epsilon\|y\|^2>0$.
+Matrix validity does not imply transfer benefit; P3 fails the main acceptance criteria.

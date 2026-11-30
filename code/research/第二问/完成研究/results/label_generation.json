@@ -1,0 +1,16 @@
+{
+  "seconds": 36.08632278442383,
+  "final_rows": 45090,
+  "final_environments": 12,
+  "counts": {
+    "L0.5_B2_D0.1": 6564,
+    "L1_B1_D0.1": 6468,
+    "L1_B2_D0": 6468,
+    "L1_B2_D0.1": 6468,
+    "L1_B2_D0.2": 6468,
+    "L1_B4_D0.1": 6468,
+    "L2_B2_D0.1": 6186
+  },
+  "continuation": "fixed empirical-risk DP; request and wait replan separately",
+  "actual_targets_use_future_only_offline": true
+}

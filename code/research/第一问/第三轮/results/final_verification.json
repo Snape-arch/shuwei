@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "frozen_inputs_unchanged": {
+    "第一问\\第三轮\\scripts\\run_v3.py": true,
+    "第一问\\第三轮\\scripts\\v3_common.py": true,
+    "第一问\\第三轮\\scripts\\v3_diagnostics.py": true,
+    "第一问\\第三轮\\scripts\\v3_heads.py": true,
+    "第一问\\第三轮\\scripts\\verify_v3_heads.py": true,
+    "第一问\\第三轮\\实验协议_v3.json": true,
+    "第一问\\第三轮\\results\\final_heads.json": true,
+    "第一问\\第三轮\\results\\final_calibrators.json": true,
+    "第一问\\第三轮\\results\\final_mean.json": true,
+    "第一问\\第三轮\\results\\final_decision.json": true,
+    "第一问\\升级研究\\results\\v2_frozen_manifest.json": true,
+    "第一问\\升级研究\\results\\environment_roles.json": true
+  },
+  "same_cohort_method_comparisons": 30,
+  "fixed_P_family_means_equal": true,
+  "final_interface_causal_replay_checks": 12,
+  "interface_replay": [
+    {
+      "source": "EgoDemo",
+      "origin_row": 33,
+      "checks": 4
+    },
+    {
+      "source": "EgoPro",
+      "origin_row": 34,
+      "checks": 4
+    },
+    {
+      "source": "EgoStandard",
+      "origin_row": 33,
+      "checks": 4
+    }
+  ],
+  "path_checkpoint_count": 10,
+  "path_expansion_monotone": true,
+  "old_test_explicitly_reused": true,
+  "independent_test_confirmation": false
+}

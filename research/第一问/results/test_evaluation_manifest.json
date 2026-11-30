@@ -1,0 +1,7 @@
+{
+  "evaluated_at": "2026-11-20T11:11:58.352972+00:00",
+  "frozen_manifest_sha256": "c3ac7c837a9b2c363106f2f8a3221dcbb313339d9985676d0403d40b8b31dce2",
+  "test_data_sha256": "015a367baefc1b3b8810ce84c63f83cbdaf9bffc0a6975ef076483286c2478c8",
+  "model_changes_after_freeze": false,
+  "validation_covariance_calibration": false
+}

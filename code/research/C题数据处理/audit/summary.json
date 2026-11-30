@@ -1,0 +1,91 @@
+{
+  "records": 69,
+  "environments": 24,
+  "unique_timestamps": 66070,
+  "hand_observations": 132140,
+  "joint_observations": 2774940,
+  "segments": 349,
+  "eligible_segments": 343,
+  "split_counts": {
+    "test": {
+      "records": 7,
+      "environments": 4,
+      "timestamps": 12241
+    },
+    "train": {
+      "records": 55,
+      "environments": 16,
+      "timestamps": 47046
+    },
+    "validation": {
+      "records": 7,
+      "environments": 4,
+      "timestamps": 6783
+    }
+  },
+  "dataset_counts": {
+    "EgoDemo": {
+      "records": 31,
+      "timestamps": 16414
+    },
+    "EgoPro": {
+      "records": 14,
+      "timestamps": 17642
+    },
+    "EgoStandard": {
+      "records": 24,
+      "timestamps": 32014
+    }
+  },
+  "bad_hand_observations": 1000,
+  "unknown_quality": 0,
+  "nonfinite_hand_observations": 0,
+  "reference_candidate_observations": 131140,
+  "gap_hand_observations": 0,
+  "speed_diagnostic": {
+    "training_median": 0.17913474768357734,
+    "training_mad": 0.12213663079992232,
+    "threshold": 1.627772898275296,
+    "formula": "median + 8*1.4826*MAD; flag only; native_length_unit/s"
+  },
+  "quaternion_norm_flags": 0,
+  "semantic_time_matches": 349,
+  "overlaps": {
+    "environment_id": {
+      "train__validation": [],
+      "train__test": [],
+      "validation__test": []
+    },
+    "scene_id": {
+      "train__validation": [],
+      "train__test": [],
+      "validation__test": []
+    },
+    "operator_id": {
+      "train__validation": [],
+      "train__test": [
+        "2a5fd91d-3c73-4c69-a5de-0fff846d4b75",
+        "5d11fd0b-8448-4d3f-a101-69427fcc0ca1",
+        "bb853a77-b435-4c65-8c19-e96ca13bfff9"
+      ],
+      "validation__test": []
+    }
+  },
+  "errors": 0,
+  "warnings": 0,
+  "units_verified": false,
+  "anatomical_joint_mapping_verified_for_csv_sources": false,
+  "interpolation": false,
+  "smoothing": false,
+  "statistical_outlier_deletion": false,
+  "test_model_evaluation": false,
+  "python": "3.14.2",
+  "pandas": "3.0.0",
+  "numpy": "2.4.1",
+  "package_limitations": [
+    "Data_Documentation/, file_manifest.csv, tasks_and_evaluation.md are absent from the supplied archives; original Problem_3_Requirements.pdf is available.",
+    "EgoPro/EgoStandard numerical data are supplied as decoded CSV tables; no MCAP containers are present.",
+    "Coordinate units and anatomical names for CSV joint indices need external confirmation; raw values and indices are preserved.",
+    "Three operator IDs occur in both training and test; environment and scene splits do not overlap."
+  ]
+}

@@ -1,0 +1,3048 @@
+{
+  "EgoDemo_parquet": {
+    "columns": [
+      "timestamp",
+      "frame_index",
+      "episode_index",
+      "index",
+      "task_index",
+      "observation.state.hand_left_world",
+      "observation.state.hand_left_world_rotation",
+      "observation.state.hand_right_world",
+      "observation.state.hand_right_world_rotation",
+      "observation.state.head_world",
+      "observation.state.head_world_rotation",
+      "observation.state.head_left_camera_position",
+      "observation.state.head_left_camera_rotation",
+      "observation.state.head_right_camera_position",
+      "observation.state.head_right_camera_rotation"
+    ],
+    "features": {
+      "observation.state.hand_left_world": {
+        "dtype": "float32",
+        "shape": [
+          21,
+          3
+        ],
+        "names": [
+          [
+            "leftWrist",
+            "leftThumbMCP",
+            "leftThumbPIP",
+            "leftThumbDIP",
+            "leftThumbTip",
+            "leftIndexMCP",
+            "leftIndexPIP",
+            "leftIndexDIP",
+            "leftIndexTip",
+            "leftMiddleMCP",
+            "leftMiddlePIP",
+            "leftMiddleDIP",
+            "leftMiddleTip",
+            "leftRingMCP",
+            "leftRingPIP",
+            "leftRingDIP",
+            "leftRingTip",
+            "leftLittleMCP",
+            "leftLittlePIP",
+            "leftLittleDIP",
+            "leftLittleTip"
+          ],
+          [
+            "x",
+            "y",
+            "z"
+          ]
+        ]
+      },
+      "observation.state.hand_left_world_rotation": {
+        "dtype": "float32",
+        "shape": [
+          21,
+          4
+        ],
+        "names": [
+          [
+            "leftWrist",
+            "leftThumbMCP",
+            "leftThumbPIP",
+            "leftThumbDIP",
+            "leftThumbTip",
+            "leftIndexMCP",
+            "leftIndexPIP",
+            "leftIndexDIP",
+            "leftIndexTip",
+            "leftMiddleMCP",
+            "leftMiddlePIP",
+            "leftMiddleDIP",
+            "leftMiddleTip",
+            "leftRingMCP",
+            "leftRingPIP",
+            "leftRingDIP",
+            "leftRingTip",
+            "leftLittleMCP",
+            "leftLittlePIP",
+            "leftLittleDIP",
+            "leftLittleTip"
+          ],
+          [
+            "qw",
+            "qx",
+            "qy",
+            "qz"
+          ]
+        ]
+      },
+      "observation.state.hand_right_world": {
+        "dtype": "float32",
+        "shape": [
+          21,
+          3
+        ],
+        "names": [
+          [
+            "rightWrist",
+            "rightThumbMCP",
+            "rightThumbPIP",
+            "rightThumbDIP",
+            "rightThumbTip",
+            "rightIndexMCP",
+            "rightIndexPIP",
+            "rightIndexDIP",
+            "rightIndexTip",
+            "rightMiddleMCP",
+            "rightMiddlePIP",
+            "rightMiddleDIP",
+            "rightMiddleTip",
+            "rightRingMCP",
+            "rightRingPIP",
+            "rightRingDIP",
+            "rightRingTip",
+            "rightLittleMCP",
+            "rightLittlePIP",
+            "rightLittleDIP",
+            "rightLittleTip"
+          ],
+          [
+            "x",
+            "y",
+            "z"
+          ]
+        ]
+      },
+      "observation.state.hand_right_world_rotation": {
+        "dtype": "float32",
+        "shape": [
+          21,
+          4
+        ],
+        "names": [
+          [
+            "rightWrist",
+            "rightThumbMCP",
+            "rightThumbPIP",
+            "rightThumbDIP",
+            "rightThumbTip",
+            "rightIndexMCP",
+            "rightIndexPIP",
+            "rightIndexDIP",
+            "rightIndexTip",
+            "rightMiddleMCP",
+            "rightMiddlePIP",
+            "rightMiddleDIP",
+            "rightMiddleTip",
+            "rightRingMCP",
+            "rightRingPIP",
+            "rightRingDIP",
+            "rightRingTip",
+            "rightLittleMCP",
+            "rightLittlePIP",
+            "rightLittleDIP",
+            "rightLittleTip"
+          ],
+          [
+            "qw",
+            "qx",
+            "qy",
+            "qz"
+          ]
+        ]
+      },
+      "observation.state.head_world": {
+        "dtype": "float32",
+        "shape": [
+          1,
+          3
+        ],
+        "names": [
+          [
+            "Head"
+          ],
+          [
+            "x",
+            "y",
+            "z"
+          ]
+        ]
+      },
+      "observation.state.head_world_rotation": {
+        "dtype": "float32",
+        "shape": [
+          1,
+          4
+        ],
+        "names": [
+          [
+            "Head"
+          ],
+          [
+            "qw",
+            "qx",
+            "qy",
+            "qz"
+          ]
+        ]
+      },
+      "observation.state.head_left_camera_position": {
+        "dtype": "float32",
+        "shape": [
+          3
+        ],
+        "names": [
+          "x",
+          "y",
+          "z"
+        ]
+      },
+      "observation.state.head_left_camera_rotation": {
+        "dtype": "float32",
+        "shape": [
+          4
+        ],
+        "names": [
+          "qw",
+          "qx",
+          "qy",
+          "qz"
+        ]
+      },
+      "observation.state.head_right_camera_position": {
+        "dtype": "float32",
+        "shape": [
+          3
+        ],
+        "names": [
+          "x",
+          "y",
+          "z"
+        ]
+      },
+      "observation.state.head_right_camera_rotation": {
+        "dtype": "float32",
+        "shape": [
+          4
+        ],
+        "names": [
+          "qw",
+          "qx",
+          "qy",
+          "qz"
+        ]
+      },
+      "observation.images.head_left": {
+        "dtype": "video",
+        "shape": [
+          1456,
+          1920,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "rgb"
+        ],
+        "info": {
+          "video.fps": 30.0,
+          "video.height": 1456,
+          "video.width": 1920,
+          "video.codec": "h264",
+          "video.pix_fmt": "yuv420p",
+          "video.is_depth_map": false,
+          "has_audio": false
+        }
+      },
+      "observation.images.head_right": {
+        "dtype": "video",
+        "shape": [
+          1456,
+          1920,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "rgb"
+        ],
+        "info": {
+          "video.fps": 30.0,
+          "video.height": 1456,
+          "video.width": 1920,
+          "video.codec": "h264",
+          "video.pix_fmt": "yuv420p",
+          "video.is_depth_map": false,
+          "has_audio": false
+        }
+      },
+      "observation.images.left_wrist": {
+        "dtype": "video",
+        "shape": [
+          1536,
+          1920,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "rgb"
+        ],
+        "info": {
+          "video.fps": 30.0,
+          "video.height": 1536,
+          "video.width": 1920,
+          "video.codec": "h264",
+          "video.pix_fmt": "yuv420p",
+          "video.is_depth_map": false,
+          "has_audio": false
+        }
+      },
+      "observation.images.right_wrist": {
+        "dtype": "video",
+        "shape": [
+          1536,
+          1920,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "rgb"
+        ],
+        "info": {
+          "video.fps": 30.0,
+          "video.height": 1536,
+          "video.width": 1920,
+          "video.codec": "h264",
+          "video.pix_fmt": "yuv420p",
+          "video.is_depth_map": false,
+          "has_audio": false
+        }
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  },
+  "session_metadata.csv": {
+    "columns": [
+      "field",
+      "value",
+      "value_type"
+    ],
+    "dtype_variants": {
+      "field": [
+        "str"
+      ],
+      "value": [
+        "str"
+      ],
+      "value_type": [
+        "str"
+      ]
+    },
+    "files_observed": 38
+  },
+  "annotation_bad_frame_pose_hand.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "is_bad",
+      "problem_type.length",
+      "problem_type[0]",
+      "problem_type[1]"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "is_bad": [
+        "bool"
+      ],
+      "problem_type.length": [
+        "int64"
+      ],
+      "problem_type[0]": [
+        "str"
+      ],
+      "problem_type[1]": [
+        "str"
+      ]
+    },
+    "files_observed": 38
+  },
+  "annotation_semantic_segments.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "task_description",
+      "segment.subtask_description",
+      "segment.end_time",
+      "segment.skill.length",
+      "segment.start_time"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64",
+        "int64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "task_description": [
+        "str"
+      ],
+      "segment.subtask_description": [
+        "str"
+      ],
+      "segment.end_time": [
+        "float64"
+      ],
+      "segment.skill.length": [
+        "int64"
+      ],
+      "segment.start_time": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "pose_head.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "transforms.length",
+      "transforms[0].pos.x",
+      "transforms[0].pos.y",
+      "transforms[0].pos.z",
+      "transforms[0].quat.w",
+      "transforms[0].quat.x",
+      "transforms[0].quat.y",
+      "transforms[0].quat.z"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].pos.x": [
+        "float64"
+      ],
+      "transforms[0].pos.y": [
+        "float64"
+      ],
+      "transforms[0].pos.z": [
+        "float64"
+      ],
+      "transforms[0].quat.w": [
+        "float64"
+      ],
+      "transforms[0].quat.x": [
+        "float64"
+      ],
+      "transforms[0].quat.y": [
+        "float64"
+      ],
+      "transforms[0].quat.z": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "pose_headcam.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "transforms.length",
+      "transforms[0].pos.x",
+      "transforms[0].pos.y",
+      "transforms[0].pos.z",
+      "transforms[0].quat.w",
+      "transforms[0].quat.x",
+      "transforms[0].quat.y",
+      "transforms[0].quat.z"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].pos.x": [
+        "float64"
+      ],
+      "transforms[0].pos.y": [
+        "float64"
+      ],
+      "transforms[0].pos.z": [
+        "float64"
+      ],
+      "transforms[0].quat.w": [
+        "float64"
+      ],
+      "transforms[0].quat.x": [
+        "float64"
+      ],
+      "transforms[0].quat.y": [
+        "float64"
+      ],
+      "transforms[0].quat.z": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "pose_left_hand.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "transforms.length",
+      "transforms[0].pos.x",
+      "transforms[0].pos.y",
+      "transforms[0].pos.z",
+      "transforms[0].quat.w",
+      "transforms[0].quat.x",
+      "transforms[0].quat.y",
+      "transforms[0].quat.z",
+      "transforms[1].pos.x",
+      "transforms[1].pos.y",
+      "transforms[1].pos.z",
+      "transforms[1].quat.w",
+      "transforms[1].quat.x",
+      "transforms[1].quat.y",
+      "transforms[1].quat.z",
+      "transforms[2].pos.x",
+      "transforms[2].pos.y",
+      "transforms[2].pos.z",
+      "transforms[2].quat.w",
+      "transforms[2].quat.x",
+      "transforms[2].quat.y",
+      "transforms[2].quat.z",
+      "transforms[3].pos.x",
+      "transforms[3].pos.y",
+      "transforms[3].pos.z",
+      "transforms[3].quat.w",
+      "transforms[3].quat.x",
+      "transforms[3].quat.y",
+      "transforms[3].quat.z",
+      "transforms[4].pos.x",
+      "transforms[4].pos.y",
+      "transforms[4].pos.z",
+      "transforms[4].quat.w",
+      "transforms[4].quat.x",
+      "transforms[4].quat.y",
+      "transforms[4].quat.z",
+      "transforms[5].pos.x",
+      "transforms[5].pos.y",
+      "transforms[5].pos.z",
+      "transforms[5].quat.w",
+      "transforms[5].quat.x",
+      "transforms[5].quat.y",
+      "transforms[5].quat.z",
+      "transforms[6].pos.x",
+      "transforms[6].pos.y",
+      "transforms[6].pos.z",
+      "transforms[6].quat.w",
+      "transforms[6].quat.x",
+      "transforms[6].quat.y",
+      "transforms[6].quat.z",
+      "transforms[7].pos.x",
+      "transforms[7].pos.y",
+      "transforms[7].pos.z",
+      "transforms[7].quat.w",
+      "transforms[7].quat.x",
+      "transforms[7].quat.y",
+      "transforms[7].quat.z",
+      "transforms[8].pos.x",
+      "transforms[8].pos.y",
+      "transforms[8].pos.z",
+      "transforms[8].quat.w",
+      "transforms[8].quat.x",
+      "transforms[8].quat.y",
+      "transforms[8].quat.z",
+      "transforms[9].pos.x",
+      "transforms[9].pos.y",
+      "transforms[9].pos.z",
+      "transforms[9].quat.w",
+      "transforms[9].quat.x",
+      "transforms[9].quat.y",
+      "transforms[9].quat.z",
+      "transforms[10].pos.x",
+      "transforms[10].pos.y",
+      "transforms[10].pos.z",
+      "transforms[10].quat.w",
+      "transforms[10].quat.x",
+      "transforms[10].quat.y",
+      "transforms[10].quat.z",
+      "transforms[11].pos.x",
+      "transforms[11].pos.y",
+      "transforms[11].pos.z",
+      "transforms[11].quat.w",
+      "transforms[11].quat.x",
+      "transforms[11].quat.y",
+      "transforms[11].quat.z",
+      "transforms[12].pos.x",
+      "transforms[12].pos.y",
+      "transforms[12].pos.z",
+      "transforms[12].quat.w",
+      "transforms[12].quat.x",
+      "transforms[12].quat.y",
+      "transforms[12].quat.z",
+      "transforms[13].pos.x",
+      "transforms[13].pos.y",
+      "transforms[13].pos.z",
+      "transforms[13].quat.w",
+      "transforms[13].quat.x",
+      "transforms[13].quat.y",
+      "transforms[13].quat.z",
+      "transforms[14].pos.x",
+      "transforms[14].pos.y",
+      "transforms[14].pos.z",
+      "transforms[14].quat.w",
+      "transforms[14].quat.x",
+      "transforms[14].quat.y",
+      "transforms[14].quat.z",
+      "transforms[15].pos.x",
+      "transforms[15].pos.y",
+      "transforms[15].pos.z",
+      "transforms[15].quat.w",
+      "transforms[15].quat.x",
+      "transforms[15].quat.y",
+      "transforms[15].quat.z",
+      "transforms[16].pos.x",
+      "transforms[16].pos.y",
+      "transforms[16].pos.z",
+      "transforms[16].quat.w",
+      "transforms[16].quat.x",
+      "transforms[16].quat.y",
+      "transforms[16].quat.z",
+      "transforms[17].pos.x",
+      "transforms[17].pos.y",
+      "transforms[17].pos.z",
+      "transforms[17].quat.w",
+      "transforms[17].quat.x",
+      "transforms[17].quat.y",
+      "transforms[17].quat.z",
+      "transforms[18].pos.x",
+      "transforms[18].pos.y",
+      "transforms[18].pos.z",
+      "transforms[18].quat.w",
+      "transforms[18].quat.x",
+      "transforms[18].quat.y",
+      "transforms[18].quat.z",
+      "transforms[19].pos.x",
+      "transforms[19].pos.y",
+      "transforms[19].pos.z",
+      "transforms[19].quat.w",
+      "transforms[19].quat.x",
+      "transforms[19].quat.y",
+      "transforms[19].quat.z",
+      "transforms[20].pos.x",
+      "transforms[20].pos.y",
+      "transforms[20].pos.z",
+      "transforms[20].quat.w",
+      "transforms[20].quat.x",
+      "transforms[20].quat.y",
+      "transforms[20].quat.z"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].pos.x": [
+        "float64"
+      ],
+      "transforms[0].pos.y": [
+        "float64"
+      ],
+      "transforms[0].pos.z": [
+        "float64"
+      ],
+      "transforms[0].quat.w": [
+        "float64"
+      ],
+      "transforms[0].quat.x": [
+        "float64"
+      ],
+      "transforms[0].quat.y": [
+        "float64"
+      ],
+      "transforms[0].quat.z": [
+        "float64"
+      ],
+      "transforms[1].pos.x": [
+        "float64"
+      ],
+      "transforms[1].pos.y": [
+        "float64"
+      ],
+      "transforms[1].pos.z": [
+        "float64"
+      ],
+      "transforms[1].quat.w": [
+        "float64"
+      ],
+      "transforms[1].quat.x": [
+        "float64"
+      ],
+      "transforms[1].quat.y": [
+        "float64"
+      ],
+      "transforms[1].quat.z": [
+        "float64"
+      ],
+      "transforms[2].pos.x": [
+        "float64"
+      ],
+      "transforms[2].pos.y": [
+        "float64"
+      ],
+      "transforms[2].pos.z": [
+        "float64"
+      ],
+      "transforms[2].quat.w": [
+        "float64"
+      ],
+      "transforms[2].quat.x": [
+        "float64"
+      ],
+      "transforms[2].quat.y": [
+        "float64"
+      ],
+      "transforms[2].quat.z": [
+        "float64"
+      ],
+      "transforms[3].pos.x": [
+        "float64"
+      ],
+      "transforms[3].pos.y": [
+        "float64"
+      ],
+      "transforms[3].pos.z": [
+        "float64"
+      ],
+      "transforms[3].quat.w": [
+        "float64"
+      ],
+      "transforms[3].quat.x": [
+        "float64"
+      ],
+      "transforms[3].quat.y": [
+        "float64"
+      ],
+      "transforms[3].quat.z": [
+        "float64"
+      ],
+      "transforms[4].pos.x": [
+        "float64"
+      ],
+      "transforms[4].pos.y": [
+        "float64"
+      ],
+      "transforms[4].pos.z": [
+        "float64"
+      ],
+      "transforms[4].quat.w": [
+        "float64"
+      ],
+      "transforms[4].quat.x": [
+        "float64"
+      ],
+      "transforms[4].quat.y": [
+        "float64"
+      ],
+      "transforms[4].quat.z": [
+        "float64"
+      ],
+      "transforms[5].pos.x": [
+        "float64"
+      ],
+      "transforms[5].pos.y": [
+        "float64"
+      ],
+      "transforms[5].pos.z": [
+        "float64"
+      ],
+      "transforms[5].quat.w": [
+        "float64"
+      ],
+      "transforms[5].quat.x": [
+        "float64"
+      ],
+      "transforms[5].quat.y": [
+        "float64"
+      ],
+      "transforms[5].quat.z": [
+        "float64"
+      ],
+      "transforms[6].pos.x": [
+        "float64"
+      ],
+      "transforms[6].pos.y": [
+        "float64"
+      ],
+      "transforms[6].pos.z": [
+        "float64"
+      ],
+      "transforms[6].quat.w": [
+        "float64"
+      ],
+      "transforms[6].quat.x": [
+        "float64"
+      ],
+      "transforms[6].quat.y": [
+        "float64"
+      ],
+      "transforms[6].quat.z": [
+        "float64"
+      ],
+      "transforms[7].pos.x": [
+        "float64"
+      ],
+      "transforms[7].pos.y": [
+        "float64"
+      ],
+      "transforms[7].pos.z": [
+        "float64"
+      ],
+      "transforms[7].quat.w": [
+        "float64"
+      ],
+      "transforms[7].quat.x": [
+        "float64"
+      ],
+      "transforms[7].quat.y": [
+        "float64"
+      ],
+      "transforms[7].quat.z": [
+        "float64"
+      ],
+      "transforms[8].pos.x": [
+        "float64"
+      ],
+      "transforms[8].pos.y": [
+        "float64"
+      ],
+      "transforms[8].pos.z": [
+        "float64"
+      ],
+      "transforms[8].quat.w": [
+        "float64"
+      ],
+      "transforms[8].quat.x": [
+        "float64"
+      ],
+      "transforms[8].quat.y": [
+        "float64"
+      ],
+      "transforms[8].quat.z": [
+        "float64"
+      ],
+      "transforms[9].pos.x": [
+        "float64"
+      ],
+      "transforms[9].pos.y": [
+        "float64"
+      ],
+      "transforms[9].pos.z": [
+        "float64"
+      ],
+      "transforms[9].quat.w": [
+        "float64"
+      ],
+      "transforms[9].quat.x": [
+        "float64"
+      ],
+      "transforms[9].quat.y": [
+        "float64"
+      ],
+      "transforms[9].quat.z": [
+        "float64"
+      ],
+      "transforms[10].pos.x": [
+        "float64"
+      ],
+      "transforms[10].pos.y": [
+        "float64"
+      ],
+      "transforms[10].pos.z": [
+        "float64"
+      ],
+      "transforms[10].quat.w": [
+        "float64"
+      ],
+      "transforms[10].quat.x": [
+        "float64"
+      ],
+      "transforms[10].quat.y": [
+        "float64"
+      ],
+      "transforms[10].quat.z": [
+        "float64"
+      ],
+      "transforms[11].pos.x": [
+        "float64"
+      ],
+      "transforms[11].pos.y": [
+        "float64"
+      ],
+      "transforms[11].pos.z": [
+        "float64"
+      ],
+      "transforms[11].quat.w": [
+        "float64"
+      ],
+      "transforms[11].quat.x": [
+        "float64"
+      ],
+      "transforms[11].quat.y": [
+        "float64"
+      ],
+      "transforms[11].quat.z": [
+        "float64"
+      ],
+      "transforms[12].pos.x": [
+        "float64"
+      ],
+      "transforms[12].pos.y": [
+        "float64"
+      ],
+      "transforms[12].pos.z": [
+        "float64"
+      ],
+      "transforms[12].quat.w": [
+        "float64"
+      ],
+      "transforms[12].quat.x": [
+        "float64"
+      ],
+      "transforms[12].quat.y": [
+        "float64"
+      ],
+      "transforms[12].quat.z": [
+        "float64"
+      ],
+      "transforms[13].pos.x": [
+        "float64"
+      ],
+      "transforms[13].pos.y": [
+        "float64"
+      ],
+      "transforms[13].pos.z": [
+        "float64"
+      ],
+      "transforms[13].quat.w": [
+        "float64"
+      ],
+      "transforms[13].quat.x": [
+        "float64"
+      ],
+      "transforms[13].quat.y": [
+        "float64"
+      ],
+      "transforms[13].quat.z": [
+        "float64"
+      ],
+      "transforms[14].pos.x": [
+        "float64"
+      ],
+      "transforms[14].pos.y": [
+        "float64"
+      ],
+      "transforms[14].pos.z": [
+        "float64"
+      ],
+      "transforms[14].quat.w": [
+        "float64"
+      ],
+      "transforms[14].quat.x": [
+        "float64"
+      ],
+      "transforms[14].quat.y": [
+        "float64"
+      ],
+      "transforms[14].quat.z": [
+        "float64"
+      ],
+      "transforms[15].pos.x": [
+        "float64"
+      ],
+      "transforms[15].pos.y": [
+        "float64"
+      ],
+      "transforms[15].pos.z": [
+        "float64"
+      ],
+      "transforms[15].quat.w": [
+        "float64"
+      ],
+      "transforms[15].quat.x": [
+        "float64"
+      ],
+      "transforms[15].quat.y": [
+        "float64"
+      ],
+      "transforms[15].quat.z": [
+        "float64"
+      ],
+      "transforms[16].pos.x": [
+        "float64"
+      ],
+      "transforms[16].pos.y": [
+        "float64"
+      ],
+      "transforms[16].pos.z": [
+        "float64"
+      ],
+      "transforms[16].quat.w": [
+        "float64"
+      ],
+      "transforms[16].quat.x": [
+        "float64"
+      ],
+      "transforms[16].quat.y": [
+        "float64"
+      ],
+      "transforms[16].quat.z": [
+        "float64"
+      ],
+      "transforms[17].pos.x": [
+        "float64"
+      ],
+      "transforms[17].pos.y": [
+        "float64"
+      ],
+      "transforms[17].pos.z": [
+        "float64"
+      ],
+      "transforms[17].quat.w": [
+        "float64"
+      ],
+      "transforms[17].quat.x": [
+        "float64"
+      ],
+      "transforms[17].quat.y": [
+        "float64"
+      ],
+      "transforms[17].quat.z": [
+        "float64"
+      ],
+      "transforms[18].pos.x": [
+        "float64"
+      ],
+      "transforms[18].pos.y": [
+        "float64"
+      ],
+      "transforms[18].pos.z": [
+        "float64"
+      ],
+      "transforms[18].quat.w": [
+        "float64"
+      ],
+      "transforms[18].quat.x": [
+        "float64"
+      ],
+      "transforms[18].quat.y": [
+        "float64"
+      ],
+      "transforms[18].quat.z": [
+        "float64"
+      ],
+      "transforms[19].pos.x": [
+        "float64"
+      ],
+      "transforms[19].pos.y": [
+        "float64"
+      ],
+      "transforms[19].pos.z": [
+        "float64"
+      ],
+      "transforms[19].quat.w": [
+        "float64"
+      ],
+      "transforms[19].quat.x": [
+        "float64"
+      ],
+      "transforms[19].quat.y": [
+        "float64"
+      ],
+      "transforms[19].quat.z": [
+        "float64"
+      ],
+      "transforms[20].pos.x": [
+        "float64"
+      ],
+      "transforms[20].pos.y": [
+        "float64"
+      ],
+      "transforms[20].pos.z": [
+        "float64"
+      ],
+      "transforms[20].quat.w": [
+        "float64"
+      ],
+      "transforms[20].quat.x": [
+        "float64"
+      ],
+      "transforms[20].quat.y": [
+        "float64"
+      ],
+      "transforms[20].quat.z": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "pose_right_eye_cam.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "transforms.length",
+      "transforms[0].pos.x",
+      "transforms[0].pos.y",
+      "transforms[0].pos.z",
+      "transforms[0].quat.w",
+      "transforms[0].quat.x",
+      "transforms[0].quat.y",
+      "transforms[0].quat.z"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].pos.x": [
+        "float64"
+      ],
+      "transforms[0].pos.y": [
+        "float64"
+      ],
+      "transforms[0].pos.z": [
+        "float64"
+      ],
+      "transforms[0].quat.w": [
+        "float64"
+      ],
+      "transforms[0].quat.x": [
+        "float64"
+      ],
+      "transforms[0].quat.y": [
+        "float64"
+      ],
+      "transforms[0].quat.z": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "pose_right_hand.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "header.ts",
+      "header.sender",
+      "header.count",
+      "transforms.length",
+      "transforms[0].pos.x",
+      "transforms[0].pos.y",
+      "transforms[0].pos.z",
+      "transforms[0].quat.w",
+      "transforms[0].quat.x",
+      "transforms[0].quat.y",
+      "transforms[0].quat.z",
+      "transforms[1].pos.x",
+      "transforms[1].pos.y",
+      "transforms[1].pos.z",
+      "transforms[1].quat.w",
+      "transforms[1].quat.x",
+      "transforms[1].quat.y",
+      "transforms[1].quat.z",
+      "transforms[2].pos.x",
+      "transforms[2].pos.y",
+      "transforms[2].pos.z",
+      "transforms[2].quat.w",
+      "transforms[2].quat.x",
+      "transforms[2].quat.y",
+      "transforms[2].quat.z",
+      "transforms[3].pos.x",
+      "transforms[3].pos.y",
+      "transforms[3].pos.z",
+      "transforms[3].quat.w",
+      "transforms[3].quat.x",
+      "transforms[3].quat.y",
+      "transforms[3].quat.z",
+      "transforms[4].pos.x",
+      "transforms[4].pos.y",
+      "transforms[4].pos.z",
+      "transforms[4].quat.w",
+      "transforms[4].quat.x",
+      "transforms[4].quat.y",
+      "transforms[4].quat.z",
+      "transforms[5].pos.x",
+      "transforms[5].pos.y",
+      "transforms[5].pos.z",
+      "transforms[5].quat.w",
+      "transforms[5].quat.x",
+      "transforms[5].quat.y",
+      "transforms[5].quat.z",
+      "transforms[6].pos.x",
+      "transforms[6].pos.y",
+      "transforms[6].pos.z",
+      "transforms[6].quat.w",
+      "transforms[6].quat.x",
+      "transforms[6].quat.y",
+      "transforms[6].quat.z",
+      "transforms[7].pos.x",
+      "transforms[7].pos.y",
+      "transforms[7].pos.z",
+      "transforms[7].quat.w",
+      "transforms[7].quat.x",
+      "transforms[7].quat.y",
+      "transforms[7].quat.z",
+      "transforms[8].pos.x",
+      "transforms[8].pos.y",
+      "transforms[8].pos.z",
+      "transforms[8].quat.w",
+      "transforms[8].quat.x",
+      "transforms[8].quat.y",
+      "transforms[8].quat.z",
+      "transforms[9].pos.x",
+      "transforms[9].pos.y",
+      "transforms[9].pos.z",
+      "transforms[9].quat.w",
+      "transforms[9].quat.x",
+      "transforms[9].quat.y",
+      "transforms[9].quat.z",
+      "transforms[10].pos.x",
+      "transforms[10].pos.y",
+      "transforms[10].pos.z",
+      "transforms[10].quat.w",
+      "transforms[10].quat.x",
+      "transforms[10].quat.y",
+      "transforms[10].quat.z",
+      "transforms[11].pos.x",
+      "transforms[11].pos.y",
+      "transforms[11].pos.z",
+      "transforms[11].quat.w",
+      "transforms[11].quat.x",
+      "transforms[11].quat.y",
+      "transforms[11].quat.z",
+      "transforms[12].pos.x",
+      "transforms[12].pos.y",
+      "transforms[12].pos.z",
+      "transforms[12].quat.w",
+      "transforms[12].quat.x",
+      "transforms[12].quat.y",
+      "transforms[12].quat.z",
+      "transforms[13].pos.x",
+      "transforms[13].pos.y",
+      "transforms[13].pos.z",
+      "transforms[13].quat.w",
+      "transforms[13].quat.x",
+      "transforms[13].quat.y",
+      "transforms[13].quat.z",
+      "transforms[14].pos.x",
+      "transforms[14].pos.y",
+      "transforms[14].pos.z",
+      "transforms[14].quat.w",
+      "transforms[14].quat.x",
+      "transforms[14].quat.y",
+      "transforms[14].quat.z",
+      "transforms[15].pos.x",
+      "transforms[15].pos.y",
+      "transforms[15].pos.z",
+      "transforms[15].quat.w",
+      "transforms[15].quat.x",
+      "transforms[15].quat.y",
+      "transforms[15].quat.z",
+      "transforms[16].pos.x",
+      "transforms[16].pos.y",
+      "transforms[16].pos.z",
+      "transforms[16].quat.w",
+      "transforms[16].quat.x",
+      "transforms[16].quat.y",
+      "transforms[16].quat.z",
+      "transforms[17].pos.x",
+      "transforms[17].pos.y",
+      "transforms[17].pos.z",
+      "transforms[17].quat.w",
+      "transforms[17].quat.x",
+      "transforms[17].quat.y",
+      "transforms[17].quat.z",
+      "transforms[18].pos.x",
+      "transforms[18].pos.y",
+      "transforms[18].pos.z",
+      "transforms[18].quat.w",
+      "transforms[18].quat.x",
+      "transforms[18].quat.y",
+      "transforms[18].quat.z",
+      "transforms[19].pos.x",
+      "transforms[19].pos.y",
+      "transforms[19].pos.z",
+      "transforms[19].quat.w",
+      "transforms[19].quat.x",
+      "transforms[19].quat.y",
+      "transforms[19].quat.z",
+      "transforms[20].pos.x",
+      "transforms[20].pos.y",
+      "transforms[20].pos.z",
+      "transforms[20].quat.w",
+      "transforms[20].quat.x",
+      "transforms[20].quat.y",
+      "transforms[20].quat.z"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "header.ts": [
+        "int64"
+      ],
+      "header.sender": [
+        "str"
+      ],
+      "header.count": [
+        "int64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].pos.x": [
+        "float64"
+      ],
+      "transforms[0].pos.y": [
+        "float64"
+      ],
+      "transforms[0].pos.z": [
+        "float64"
+      ],
+      "transforms[0].quat.w": [
+        "float64"
+      ],
+      "transforms[0].quat.x": [
+        "float64"
+      ],
+      "transforms[0].quat.y": [
+        "float64"
+      ],
+      "transforms[0].quat.z": [
+        "float64"
+      ],
+      "transforms[1].pos.x": [
+        "float64"
+      ],
+      "transforms[1].pos.y": [
+        "float64"
+      ],
+      "transforms[1].pos.z": [
+        "float64"
+      ],
+      "transforms[1].quat.w": [
+        "float64"
+      ],
+      "transforms[1].quat.x": [
+        "float64"
+      ],
+      "transforms[1].quat.y": [
+        "float64"
+      ],
+      "transforms[1].quat.z": [
+        "float64"
+      ],
+      "transforms[2].pos.x": [
+        "float64"
+      ],
+      "transforms[2].pos.y": [
+        "float64"
+      ],
+      "transforms[2].pos.z": [
+        "float64"
+      ],
+      "transforms[2].quat.w": [
+        "float64"
+      ],
+      "transforms[2].quat.x": [
+        "float64"
+      ],
+      "transforms[2].quat.y": [
+        "float64"
+      ],
+      "transforms[2].quat.z": [
+        "float64"
+      ],
+      "transforms[3].pos.x": [
+        "float64"
+      ],
+      "transforms[3].pos.y": [
+        "float64"
+      ],
+      "transforms[3].pos.z": [
+        "float64"
+      ],
+      "transforms[3].quat.w": [
+        "float64"
+      ],
+      "transforms[3].quat.x": [
+        "float64"
+      ],
+      "transforms[3].quat.y": [
+        "float64"
+      ],
+      "transforms[3].quat.z": [
+        "float64"
+      ],
+      "transforms[4].pos.x": [
+        "float64"
+      ],
+      "transforms[4].pos.y": [
+        "float64"
+      ],
+      "transforms[4].pos.z": [
+        "float64"
+      ],
+      "transforms[4].quat.w": [
+        "float64"
+      ],
+      "transforms[4].quat.x": [
+        "float64"
+      ],
+      "transforms[4].quat.y": [
+        "float64"
+      ],
+      "transforms[4].quat.z": [
+        "float64"
+      ],
+      "transforms[5].pos.x": [
+        "float64"
+      ],
+      "transforms[5].pos.y": [
+        "float64"
+      ],
+      "transforms[5].pos.z": [
+        "float64"
+      ],
+      "transforms[5].quat.w": [
+        "float64"
+      ],
+      "transforms[5].quat.x": [
+        "float64"
+      ],
+      "transforms[5].quat.y": [
+        "float64"
+      ],
+      "transforms[5].quat.z": [
+        "float64"
+      ],
+      "transforms[6].pos.x": [
+        "float64"
+      ],
+      "transforms[6].pos.y": [
+        "float64"
+      ],
+      "transforms[6].pos.z": [
+        "float64"
+      ],
+      "transforms[6].quat.w": [
+        "float64"
+      ],
+      "transforms[6].quat.x": [
+        "float64"
+      ],
+      "transforms[6].quat.y": [
+        "float64"
+      ],
+      "transforms[6].quat.z": [
+        "float64"
+      ],
+      "transforms[7].pos.x": [
+        "float64"
+      ],
+      "transforms[7].pos.y": [
+        "float64"
+      ],
+      "transforms[7].pos.z": [
+        "float64"
+      ],
+      "transforms[7].quat.w": [
+        "float64"
+      ],
+      "transforms[7].quat.x": [
+        "float64"
+      ],
+      "transforms[7].quat.y": [
+        "float64"
+      ],
+      "transforms[7].quat.z": [
+        "float64"
+      ],
+      "transforms[8].pos.x": [
+        "float64"
+      ],
+      "transforms[8].pos.y": [
+        "float64"
+      ],
+      "transforms[8].pos.z": [
+        "float64"
+      ],
+      "transforms[8].quat.w": [
+        "float64"
+      ],
+      "transforms[8].quat.x": [
+        "float64"
+      ],
+      "transforms[8].quat.y": [
+        "float64"
+      ],
+      "transforms[8].quat.z": [
+        "float64"
+      ],
+      "transforms[9].pos.x": [
+        "float64"
+      ],
+      "transforms[9].pos.y": [
+        "float64"
+      ],
+      "transforms[9].pos.z": [
+        "float64"
+      ],
+      "transforms[9].quat.w": [
+        "float64"
+      ],
+      "transforms[9].quat.x": [
+        "float64"
+      ],
+      "transforms[9].quat.y": [
+        "float64"
+      ],
+      "transforms[9].quat.z": [
+        "float64"
+      ],
+      "transforms[10].pos.x": [
+        "float64"
+      ],
+      "transforms[10].pos.y": [
+        "float64"
+      ],
+      "transforms[10].pos.z": [
+        "float64"
+      ],
+      "transforms[10].quat.w": [
+        "float64"
+      ],
+      "transforms[10].quat.x": [
+        "float64"
+      ],
+      "transforms[10].quat.y": [
+        "float64"
+      ],
+      "transforms[10].quat.z": [
+        "float64"
+      ],
+      "transforms[11].pos.x": [
+        "float64"
+      ],
+      "transforms[11].pos.y": [
+        "float64"
+      ],
+      "transforms[11].pos.z": [
+        "float64"
+      ],
+      "transforms[11].quat.w": [
+        "float64"
+      ],
+      "transforms[11].quat.x": [
+        "float64"
+      ],
+      "transforms[11].quat.y": [
+        "float64"
+      ],
+      "transforms[11].quat.z": [
+        "float64"
+      ],
+      "transforms[12].pos.x": [
+        "float64"
+      ],
+      "transforms[12].pos.y": [
+        "float64"
+      ],
+      "transforms[12].pos.z": [
+        "float64"
+      ],
+      "transforms[12].quat.w": [
+        "float64"
+      ],
+      "transforms[12].quat.x": [
+        "float64"
+      ],
+      "transforms[12].quat.y": [
+        "float64"
+      ],
+      "transforms[12].quat.z": [
+        "float64"
+      ],
+      "transforms[13].pos.x": [
+        "float64"
+      ],
+      "transforms[13].pos.y": [
+        "float64"
+      ],
+      "transforms[13].pos.z": [
+        "float64"
+      ],
+      "transforms[13].quat.w": [
+        "float64"
+      ],
+      "transforms[13].quat.x": [
+        "float64"
+      ],
+      "transforms[13].quat.y": [
+        "float64"
+      ],
+      "transforms[13].quat.z": [
+        "float64"
+      ],
+      "transforms[14].pos.x": [
+        "float64"
+      ],
+      "transforms[14].pos.y": [
+        "float64"
+      ],
+      "transforms[14].pos.z": [
+        "float64"
+      ],
+      "transforms[14].quat.w": [
+        "float64"
+      ],
+      "transforms[14].quat.x": [
+        "float64"
+      ],
+      "transforms[14].quat.y": [
+        "float64"
+      ],
+      "transforms[14].quat.z": [
+        "float64"
+      ],
+      "transforms[15].pos.x": [
+        "float64"
+      ],
+      "transforms[15].pos.y": [
+        "float64"
+      ],
+      "transforms[15].pos.z": [
+        "float64"
+      ],
+      "transforms[15].quat.w": [
+        "float64"
+      ],
+      "transforms[15].quat.x": [
+        "float64"
+      ],
+      "transforms[15].quat.y": [
+        "float64"
+      ],
+      "transforms[15].quat.z": [
+        "float64"
+      ],
+      "transforms[16].pos.x": [
+        "float64"
+      ],
+      "transforms[16].pos.y": [
+        "float64"
+      ],
+      "transforms[16].pos.z": [
+        "float64"
+      ],
+      "transforms[16].quat.w": [
+        "float64"
+      ],
+      "transforms[16].quat.x": [
+        "float64"
+      ],
+      "transforms[16].quat.y": [
+        "float64"
+      ],
+      "transforms[16].quat.z": [
+        "float64"
+      ],
+      "transforms[17].pos.x": [
+        "float64"
+      ],
+      "transforms[17].pos.y": [
+        "float64"
+      ],
+      "transforms[17].pos.z": [
+        "float64"
+      ],
+      "transforms[17].quat.w": [
+        "float64"
+      ],
+      "transforms[17].quat.x": [
+        "float64"
+      ],
+      "transforms[17].quat.y": [
+        "float64"
+      ],
+      "transforms[17].quat.z": [
+        "float64"
+      ],
+      "transforms[18].pos.x": [
+        "float64"
+      ],
+      "transforms[18].pos.y": [
+        "float64"
+      ],
+      "transforms[18].pos.z": [
+        "float64"
+      ],
+      "transforms[18].quat.w": [
+        "float64"
+      ],
+      "transforms[18].quat.x": [
+        "float64"
+      ],
+      "transforms[18].quat.y": [
+        "float64"
+      ],
+      "transforms[18].quat.z": [
+        "float64"
+      ],
+      "transforms[19].pos.x": [
+        "float64"
+      ],
+      "transforms[19].pos.y": [
+        "float64"
+      ],
+      "transforms[19].pos.z": [
+        "float64"
+      ],
+      "transforms[19].quat.w": [
+        "float64"
+      ],
+      "transforms[19].quat.x": [
+        "float64"
+      ],
+      "transforms[19].quat.y": [
+        "float64"
+      ],
+      "transforms[19].quat.z": [
+        "float64"
+      ],
+      "transforms[20].pos.x": [
+        "float64"
+      ],
+      "transforms[20].pos.y": [
+        "float64"
+      ],
+      "transforms[20].pos.z": [
+        "float64"
+      ],
+      "transforms[20].quat.w": [
+        "float64"
+      ],
+      "transforms[20].quat.x": [
+        "float64"
+      ],
+      "transforms[20].quat.y": [
+        "float64"
+      ],
+      "transforms[20].quat.z": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "sensor_camera_head_left_extrinsic.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "transforms.length",
+      "transforms[0].timestamp",
+      "transforms[0].parent_frame_id",
+      "transforms[0].child_frame_id",
+      "transforms[0].translation.x",
+      "transforms[0].translation.y",
+      "transforms[0].translation.z",
+      "transforms[0].rotation.x",
+      "transforms[0].rotation.y",
+      "transforms[0].rotation.z",
+      "transforms[0].rotation.w"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].timestamp": [
+        "str"
+      ],
+      "transforms[0].parent_frame_id": [
+        "str"
+      ],
+      "transforms[0].child_frame_id": [
+        "str"
+      ],
+      "transforms[0].translation.x": [
+        "float64"
+      ],
+      "transforms[0].translation.y": [
+        "float64"
+      ],
+      "transforms[0].translation.z": [
+        "float64"
+      ],
+      "transforms[0].rotation.x": [
+        "float64"
+      ],
+      "transforms[0].rotation.y": [
+        "float64"
+      ],
+      "transforms[0].rotation.z": [
+        "float64"
+      ],
+      "transforms[0].rotation.w": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "sensor_camera_head_left_intrinsic.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "timestamp",
+      "width",
+      "height",
+      "K.length",
+      "K[0]",
+      "K[1]",
+      "K[2]",
+      "K[3]",
+      "K[4]",
+      "K[5]",
+      "K[6]",
+      "K[7]",
+      "K[8]",
+      "R.length",
+      "R[0]",
+      "R[1]",
+      "R[2]",
+      "R[3]",
+      "R[4]",
+      "R[5]",
+      "R[6]",
+      "R[7]",
+      "R[8]",
+      "P.length",
+      "P[0]",
+      "P[1]",
+      "P[2]",
+      "P[3]",
+      "P[4]",
+      "P[5]",
+      "P[6]",
+      "P[7]",
+      "P[8]",
+      "P[9]",
+      "P[10]",
+      "P[11]",
+      "frame_id",
+      "distortion_model",
+      "D.length"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "timestamp": [
+        "str"
+      ],
+      "width": [
+        "int64"
+      ],
+      "height": [
+        "int64"
+      ],
+      "K.length": [
+        "int64"
+      ],
+      "K[0]": [
+        "float64"
+      ],
+      "K[1]": [
+        "float64"
+      ],
+      "K[2]": [
+        "float64"
+      ],
+      "K[3]": [
+        "float64"
+      ],
+      "K[4]": [
+        "float64"
+      ],
+      "K[5]": [
+        "float64"
+      ],
+      "K[6]": [
+        "float64"
+      ],
+      "K[7]": [
+        "float64"
+      ],
+      "K[8]": [
+        "float64"
+      ],
+      "R.length": [
+        "int64"
+      ],
+      "R[0]": [
+        "float64"
+      ],
+      "R[1]": [
+        "float64"
+      ],
+      "R[2]": [
+        "float64"
+      ],
+      "R[3]": [
+        "float64"
+      ],
+      "R[4]": [
+        "float64"
+      ],
+      "R[5]": [
+        "float64"
+      ],
+      "R[6]": [
+        "float64"
+      ],
+      "R[7]": [
+        "float64"
+      ],
+      "R[8]": [
+        "float64"
+      ],
+      "P.length": [
+        "int64"
+      ],
+      "P[0]": [
+        "float64"
+      ],
+      "P[1]": [
+        "float64"
+      ],
+      "P[2]": [
+        "float64"
+      ],
+      "P[3]": [
+        "float64"
+      ],
+      "P[4]": [
+        "float64"
+      ],
+      "P[5]": [
+        "float64"
+      ],
+      "P[6]": [
+        "float64"
+      ],
+      "P[7]": [
+        "float64"
+      ],
+      "P[8]": [
+        "float64"
+      ],
+      "P[9]": [
+        "float64"
+      ],
+      "P[10]": [
+        "float64"
+      ],
+      "P[11]": [
+        "float64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "distortion_model": [
+        "float64"
+      ],
+      "D.length": [
+        "int64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "sensor_camera_head_right_extrinsic.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "transforms.length",
+      "transforms[0].timestamp",
+      "transforms[0].parent_frame_id",
+      "transforms[0].child_frame_id",
+      "transforms[0].translation.x",
+      "transforms[0].translation.y",
+      "transforms[0].translation.z",
+      "transforms[0].rotation.x",
+      "transforms[0].rotation.y",
+      "transforms[0].rotation.z",
+      "transforms[0].rotation.w"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "transforms.length": [
+        "int64"
+      ],
+      "transforms[0].timestamp": [
+        "str"
+      ],
+      "transforms[0].parent_frame_id": [
+        "str"
+      ],
+      "transforms[0].child_frame_id": [
+        "str"
+      ],
+      "transforms[0].translation.x": [
+        "float64"
+      ],
+      "transforms[0].translation.y": [
+        "float64"
+      ],
+      "transforms[0].translation.z": [
+        "float64"
+      ],
+      "transforms[0].rotation.x": [
+        "float64"
+      ],
+      "transforms[0].rotation.y": [
+        "float64"
+      ],
+      "transforms[0].rotation.z": [
+        "float64"
+      ],
+      "transforms[0].rotation.w": [
+        "float64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "sensor_camera_head_right_intrinsic.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "timestamp",
+      "width",
+      "height",
+      "K.length",
+      "K[0]",
+      "K[1]",
+      "K[2]",
+      "K[3]",
+      "K[4]",
+      "K[5]",
+      "K[6]",
+      "K[7]",
+      "K[8]",
+      "R.length",
+      "R[0]",
+      "R[1]",
+      "R[2]",
+      "R[3]",
+      "R[4]",
+      "R[5]",
+      "R[6]",
+      "R[7]",
+      "R[8]",
+      "P.length",
+      "P[0]",
+      "P[1]",
+      "P[2]",
+      "P[3]",
+      "P[4]",
+      "P[5]",
+      "P[6]",
+      "P[7]",
+      "P[8]",
+      "P[9]",
+      "P[10]",
+      "P[11]",
+      "frame_id",
+      "distortion_model",
+      "D.length"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "timestamp": [
+        "str"
+      ],
+      "width": [
+        "int64"
+      ],
+      "height": [
+        "int64"
+      ],
+      "K.length": [
+        "int64"
+      ],
+      "K[0]": [
+        "float64"
+      ],
+      "K[1]": [
+        "float64"
+      ],
+      "K[2]": [
+        "float64"
+      ],
+      "K[3]": [
+        "float64"
+      ],
+      "K[4]": [
+        "float64"
+      ],
+      "K[5]": [
+        "float64"
+      ],
+      "K[6]": [
+        "float64"
+      ],
+      "K[7]": [
+        "float64"
+      ],
+      "K[8]": [
+        "float64"
+      ],
+      "R.length": [
+        "int64"
+      ],
+      "R[0]": [
+        "float64"
+      ],
+      "R[1]": [
+        "float64"
+      ],
+      "R[2]": [
+        "float64"
+      ],
+      "R[3]": [
+        "float64"
+      ],
+      "R[4]": [
+        "float64"
+      ],
+      "R[5]": [
+        "float64"
+      ],
+      "R[6]": [
+        "float64"
+      ],
+      "R[7]": [
+        "float64"
+      ],
+      "R[8]": [
+        "float64"
+      ],
+      "P.length": [
+        "int64"
+      ],
+      "P[0]": [
+        "float64"
+      ],
+      "P[1]": [
+        "float64"
+      ],
+      "P[2]": [
+        "float64"
+      ],
+      "P[3]": [
+        "float64"
+      ],
+      "P[4]": [
+        "float64"
+      ],
+      "P[5]": [
+        "float64"
+      ],
+      "P[6]": [
+        "float64"
+      ],
+      "P[7]": [
+        "float64"
+      ],
+      "P[8]": [
+        "float64"
+      ],
+      "P[9]": [
+        "float64"
+      ],
+      "P[10]": [
+        "float64"
+      ],
+      "P[11]": [
+        "float64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "distortion_model": [
+        "float64"
+      ],
+      "D.length": [
+        "int64"
+      ]
+    },
+    "files_observed": 38
+  },
+  "sensor_camera_left_wrist_intrinsic.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "timestamp",
+      "width",
+      "height",
+      "K.length",
+      "K[0]",
+      "K[1]",
+      "K[2]",
+      "K[3]",
+      "K[4]",
+      "K[5]",
+      "K[6]",
+      "K[7]",
+      "K[8]",
+      "R.length",
+      "R[0]",
+      "R[1]",
+      "R[2]",
+      "R[3]",
+      "R[4]",
+      "R[5]",
+      "R[6]",
+      "R[7]",
+      "R[8]",
+      "P.length",
+      "P[0]",
+      "P[1]",
+      "P[2]",
+      "P[3]",
+      "P[4]",
+      "P[5]",
+      "P[6]",
+      "P[7]",
+      "P[8]",
+      "P[9]",
+      "P[10]",
+      "P[11]",
+      "frame_id",
+      "distortion_model",
+      "D.length"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "timestamp": [
+        "str"
+      ],
+      "width": [
+        "int64"
+      ],
+      "height": [
+        "int64"
+      ],
+      "K.length": [
+        "int64"
+      ],
+      "K[0]": [
+        "float64"
+      ],
+      "K[1]": [
+        "float64"
+      ],
+      "K[2]": [
+        "float64"
+      ],
+      "K[3]": [
+        "float64"
+      ],
+      "K[4]": [
+        "float64"
+      ],
+      "K[5]": [
+        "float64"
+      ],
+      "K[6]": [
+        "float64"
+      ],
+      "K[7]": [
+        "float64"
+      ],
+      "K[8]": [
+        "float64"
+      ],
+      "R.length": [
+        "int64"
+      ],
+      "R[0]": [
+        "float64"
+      ],
+      "R[1]": [
+        "float64"
+      ],
+      "R[2]": [
+        "float64"
+      ],
+      "R[3]": [
+        "float64"
+      ],
+      "R[4]": [
+        "float64"
+      ],
+      "R[5]": [
+        "float64"
+      ],
+      "R[6]": [
+        "float64"
+      ],
+      "R[7]": [
+        "float64"
+      ],
+      "R[8]": [
+        "float64"
+      ],
+      "P.length": [
+        "int64"
+      ],
+      "P[0]": [
+        "float64"
+      ],
+      "P[1]": [
+        "float64"
+      ],
+      "P[2]": [
+        "float64"
+      ],
+      "P[3]": [
+        "float64"
+      ],
+      "P[4]": [
+        "float64"
+      ],
+      "P[5]": [
+        "float64"
+      ],
+      "P[6]": [
+        "float64"
+      ],
+      "P[7]": [
+        "float64"
+      ],
+      "P[8]": [
+        "float64"
+      ],
+      "P[9]": [
+        "float64"
+      ],
+      "P[10]": [
+        "float64"
+      ],
+      "P[11]": [
+        "float64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "distortion_model": [
+        "float64"
+      ],
+      "D.length": [
+        "int64"
+      ]
+    },
+    "files_observed": 14
+  },
+  "sensor_camera_right_wrist_intrinsic.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "timestamp",
+      "width",
+      "height",
+      "K.length",
+      "K[0]",
+      "K[1]",
+      "K[2]",
+      "K[3]",
+      "K[4]",
+      "K[5]",
+      "K[6]",
+      "K[7]",
+      "K[8]",
+      "R.length",
+      "R[0]",
+      "R[1]",
+      "R[2]",
+      "R[3]",
+      "R[4]",
+      "R[5]",
+      "R[6]",
+      "R[7]",
+      "R[8]",
+      "P.length",
+      "P[0]",
+      "P[1]",
+      "P[2]",
+      "P[3]",
+      "P[4]",
+      "P[5]",
+      "P[6]",
+      "P[7]",
+      "P[8]",
+      "P[9]",
+      "P[10]",
+      "P[11]",
+      "frame_id",
+      "distortion_model",
+      "D.length"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "timestamp": [
+        "str"
+      ],
+      "width": [
+        "int64"
+      ],
+      "height": [
+        "int64"
+      ],
+      "K.length": [
+        "int64"
+      ],
+      "K[0]": [
+        "float64"
+      ],
+      "K[1]": [
+        "float64"
+      ],
+      "K[2]": [
+        "float64"
+      ],
+      "K[3]": [
+        "float64"
+      ],
+      "K[4]": [
+        "float64"
+      ],
+      "K[5]": [
+        "float64"
+      ],
+      "K[6]": [
+        "float64"
+      ],
+      "K[7]": [
+        "float64"
+      ],
+      "K[8]": [
+        "float64"
+      ],
+      "R.length": [
+        "int64"
+      ],
+      "R[0]": [
+        "float64"
+      ],
+      "R[1]": [
+        "float64"
+      ],
+      "R[2]": [
+        "float64"
+      ],
+      "R[3]": [
+        "float64"
+      ],
+      "R[4]": [
+        "float64"
+      ],
+      "R[5]": [
+        "float64"
+      ],
+      "R[6]": [
+        "float64"
+      ],
+      "R[7]": [
+        "float64"
+      ],
+      "R[8]": [
+        "float64"
+      ],
+      "P.length": [
+        "int64"
+      ],
+      "P[0]": [
+        "float64"
+      ],
+      "P[1]": [
+        "float64"
+      ],
+      "P[2]": [
+        "float64"
+      ],
+      "P[3]": [
+        "float64"
+      ],
+      "P[4]": [
+        "float64"
+      ],
+      "P[5]": [
+        "float64"
+      ],
+      "P[6]": [
+        "float64"
+      ],
+      "P[7]": [
+        "float64"
+      ],
+      "P[8]": [
+        "float64"
+      ],
+      "P[9]": [
+        "float64"
+      ],
+      "P[10]": [
+        "float64"
+      ],
+      "P[11]": [
+        "float64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "distortion_model": [
+        "float64"
+      ],
+      "D.length": [
+        "int64"
+      ]
+    },
+    "files_observed": 14
+  },
+  "head_left_frames.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "video_timestamp_ns",
+      "frame_id",
+      "format",
+      "encoded_bytes",
+      "encoded_sha256"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "video_timestamp_ns": [
+        "int64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "format": [
+        "str"
+      ],
+      "encoded_bytes": [
+        "int64"
+      ],
+      "encoded_sha256": [
+        "str"
+      ]
+    },
+    "files_observed": 38
+  },
+  "head_right_frames.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "video_timestamp_ns",
+      "frame_id",
+      "format",
+      "encoded_bytes",
+      "encoded_sha256"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "video_timestamp_ns": [
+        "int64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "format": [
+        "str"
+      ],
+      "encoded_bytes": [
+        "int64"
+      ],
+      "encoded_sha256": [
+        "str"
+      ]
+    },
+    "files_observed": 38
+  },
+  "left_wrist_frames.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "video_timestamp_ns",
+      "frame_id",
+      "format",
+      "encoded_bytes",
+      "encoded_sha256"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "video_timestamp_ns": [
+        "int64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "format": [
+        "str"
+      ],
+      "encoded_bytes": [
+        "int64"
+      ],
+      "encoded_sha256": [
+        "str"
+      ]
+    },
+    "files_observed": 14
+  },
+  "right_wrist_frames.csv": {
+    "columns": [
+      "_message_index",
+      "_log_time_ns",
+      "_publish_time_ns",
+      "_sequence",
+      "_offset_from_first_log_s",
+      "video_timestamp_ns",
+      "frame_id",
+      "format",
+      "encoded_bytes",
+      "encoded_sha256"
+    ],
+    "dtype_variants": {
+      "_message_index": [
+        "int64"
+      ],
+      "_log_time_ns": [
+        "int64"
+      ],
+      "_publish_time_ns": [
+        "int64"
+      ],
+      "_sequence": [
+        "int64"
+      ],
+      "_offset_from_first_log_s": [
+        "float64"
+      ],
+      "video_timestamp_ns": [
+        "int64"
+      ],
+      "frame_id": [
+        "str"
+      ],
+      "format": [
+        "str"
+      ],
+      "encoded_bytes": [
+        "int64"
+      ],
+      "encoded_sha256": [
+        "str"
+      ]
+    },
+    "files_observed": 14
+  }
+}

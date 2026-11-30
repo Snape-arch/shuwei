@@ -1,0 +1,52 @@
+{
+  "scales": {
+    "EgoDemo": 0.029713606325106154,
+    "EgoPro": 0.023460392481660382,
+    "EgoStandard": 0.09508941870065377
+  },
+  "parameters": {
+    "EgoDemo": {
+      "q": 84.93426965046962,
+      "r": 0.00010687427194162768,
+      "vvar": 8.360415402579081,
+      "avar": 663.788402436861,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -4.793600774448721,
+      "optimizer_success": true
+    },
+    "EgoPro": {
+      "q": 72.28631491080802,
+      "r": 8.815816241770338e-05,
+      "vvar": 8.415131308818259,
+      "avar": 304.3025883037769,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -5.046783353271864,
+      "optimizer_success": true
+    },
+    "EgoStandard": {
+      "q": 21.44517036684516,
+      "r": 1.4049471987889648e-05,
+      "vvar": 8.434927032591158,
+      "avar": 116.1968811356802,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -7.056628573988267,
+      "optimizer_success": true
+    }
+  },
+  "fallback_sources": [
+    "EgoPro"
+  ],
+  "trained_environments": [
+    "home_x_apartment_0342",
+    "retail_x_convenience_0014",
+    "retail_x_supermarket_0066",
+    "retail_x_supermarket_0087",
+    "retail_x_supermarket_0121"
+  ]
+}

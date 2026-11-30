@@ -1,0 +1,100 @@
+\section{Problem 2: Prediction and Re-Observation during Missing Observations}\label{sec:q2}
+\subsection{Analysis and Overall Solution}
+The first problem supplies a motion posterior, but growing uncertainty alone does not determine when to refresh it. An early request may exhaust opportunities needed later; a late request may return too late to help. We fix the forecaster and optimize observation timing over the whole window under common resources:
+\begin{equation}\label{eq:q2objective}
+\min_{\pi}\;\mathbb E_\pi\!\left[\frac1N\sum_{k=1}^N\|\hat p_k^\pi-z_k^{\rm ref}\|_2^2\right],
+\qquad \sum_{k=1}^N u_k\le B_{\rm obs},\quad u_k\in\{0,1\}.
+\end{equation}
+References score offline predictions and never enter online decisions. The main comparison fixes the request budget without an extra request penalty; costs and tolerances are studied separately. A motion-informed risk proxy estimates missing-period losses, a finite-horizon planner values requesting versus waiting, and paired replay corrects the planner's action-value bias.
+\subsection{Replay and Capture-Time Updates}
+We retain each hand's 6D state, $\gamma=4$, source-specific fixed noise, environment split and locked evaluation scales. Qualified coordinates are noisy references. The main replay uses a one-second masking window, two requests and 0.1-second return delay. Origins have at least 0.5 seconds of history. A checkpoint is the first recorded frame following each nominal 0.1-second increment. At a checkpoint, process arrived observations and score predictions before choosing a request. Requests are charged immediately and at most one is in transit.
+
+Calibration, validation and reused test contain 841, 413 and 772 eligible single-hand windows, respectively, with hierarchical equal weighting over environment, record, hand and window. Natural-degradation cohorts contain 30, 20 and 26 windows. Window, budget and delay are our prespecified common experimental conditions, not additional official constants.
+
+A measurement $z_c$ captured at $c$ becomes available at $a=c+\delta_{\rm obs}$. From the most recent available posterior at $\ell$, update at its capture time and then propagate to the current $t\ge a$:
+\begin{equation}\label{eq:q2delay}
+(\hat x_\ell^+,P_\ell^+)\xrightarrow{F_{c-\ell},Q_{c-\ell}}
+(\hat x_c^-,P_c^-)\xrightarrow{z_c}(\hat x_c^+,P_c^+)
+\xrightarrow{F_{t-c},Q_{t-c}}(\hat x_t,P_t),\quad t\ge a.
+\end{equation}
+This prevents a delayed coordinate from being treated as a current measurement. Under the single-in-transit rule, it matches filtering all returned observations in capture order (Appendix~\ref{app:q2math}). Figure~\ref{fig:q2mechanism} combines the delay mechanism with the two distinct safeguards used by the decision system.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/04_observation_mechanism.pdf}
+\caption{Observation timing and model correction. A captured payload remains hidden until arrival. Resource-level selection determines whether correction is enabled; an enabled policy then applies a separate support/disagreement gate to each proposed action flip.}\label{fig:q2mechanism}\end{figure}
+\subsection{Predictive-Loss Proxies and Motion Information}
+With fixed linear KF parameters, covariance depends on initial uncertainty and observation times, not measurement values. Two different motions can therefore share a covariance plan. Conditional MSE contains both covariance trace and squared conditional bias, so covariance alone can miss systematic motion errors. For per-axis future-reference variance $v^{\rm ref}$, use
+\begin{equation}\label{eq:q2loss}
+\widehat L_0=3v^{\rm ref},\qquad
+\widehat L_1=b_0^{\rm loss}+b_1^{\rm loss}3v^{\rm ref}
++b_2^{\rm loss}a_\omega^2\|\hat v_\ell\|^2,\quad
+a_\omega=\frac{1-e^{-\gamma\omega}}{\gamma}.
+\end{equation}
+Here $\omega=t-\ell$ is information age. $\widehat L_0$ is exact only for unbiased predictions with matched variance. $\widehat L_1$ combines an intercept, covariance and a velocity-based displacement scale; the last feature adds motion information, rather than identifying an exact bias term. Nonnegative coefficients are fitted with regularization in training-environment CV replay.
+
+No-request errors grow with information age in continuously qualified two-second windows. At illustrative tolerances 1.7163, 3.4326 and 6.8653, the largest initial sequence of checkpoints with at least 95\% empirical marginal coverage lasts 0.1/0.2/0.4 seconds on validation and 0.1/0.3/0.5 seconds on reused test. These are empirical lead-wise acceptable prefixes, not joint-path guarantees. Motion features use returned history only; undisclosed semantic-stage labels are excluded. Appendix~\ref{app:common} describes task and operation-interval heterogeneity.
+\subsection{Finite-Horizon Planning under Budget and Delay}
+The working decision state collects the posterior, information age, remaining budget, in-transit status and remaining time:
+\begin{equation}
+s_k=(\hat x_\ell,P_\ell,\omega_k,b_k^{\rm obs},\eta_k,T-t_k,B_\ell).
+\end{equation}
+$\eta_k$ records a pending request and its arrival time; $B_\ell$ is the most recently returned quality flag. This summarizes available observations and resources\cite{pomdp}. Future unreturned measurements are replaced in planning by zero-mean innovations and their second moments, giving deterministic summary transition $\widetilde{\mathcal T}_k$. With no budget, an in-transit request, or the final checkpoint, only waiting is allowed. The recursion is
+\begin{equation}\label{eq:q2bellman}
+U_k(s)=\frac{\widehat L(s)}N+\min_{u\in\mathcal A_k(s)}Q_k^0(s,u),\qquad
+Q_k^0(s,u)=\lambda_{\rm int}u+U_{k+1}(\widetilde{\mathcal T}_k(s,u)).
+\end{equation}
+Set $U_{N+1}=0$. Both actions share the current scoring loss, which cancels from their value difference. The main setting has $\lambda_{\rm int}=0$, with ties resolved by waiting. Actual arrivals update the filter using their innovations and trigger replanning. Backward induction is optimal for this deterministic surrogate tree, not the original stochastic observation problem. Eighteen independent enumeration cases reproduce its minimum cost.
+\subsection{Paired Replay for Action-Value Correction}
+High forecast risk need not justify an immediate request: arrival can miss the useful correction period or consume a later opportunity. We therefore compare
+$G_k^0=Q_k^0(s,\mathrm{Wait})-Q_k^0(s,\mathrm{Request})$.
+Any request fee appears exactly once in its action branch; no separate information reward is added. With $\lambda_{\rm int}=0$, force each first action from the same legal state and follow a fixed empirical-risk DP rule $\pi_0$ thereafter, replanning separately from each branch's returned information. Define
+\begin{equation}\label{eq:q2paired}
+G_k^{\rm replay}=C_W^{\pi_0}-C_R^{\pi_0},\qquad
+r_k^G=G_k^{\rm replay}-G_k^0,\qquad
+\widehat G_k=G_k^0+\rho g_\phi(s_k).
+\end{equation}
+Remaining replay costs are normalized by the full window's number of scored checkpoints. Requests change information arrival, not the underlying recorded motion, enabling paired comparison on one trajectory. Nested environment CV on 12 training environments generates 45,090 labels. Future references calculate offline targets only.
+
+Ridge, additive splines and small trees use online covariance, velocity, age and resource features. Fitting the action gap aligns learning with the ranking of request and wait\cite{mandi}. A proposed flip is accepted only in the training support domain and when
+$|\widehat G_k|>\kappa\rho\hat\sigma_g$, where $\hat\sigma_g$ is the prediction disagreement of leave-one-environment-out correction models. Otherwise retain the original empirical-risk DP action. Support restrictions limit extrapolation; disagreement discourages flips that depend strongly on the training environment. Full-window replay evaluates the resulting policy, because locally improved action labels do not guarantee better trajectories.
+\subsection{Parameter Selection and Resource-Condition Fallback}
+\subsubsection{Equal-Budget Parameter Search}
+Outer training-environment CV minimizes full-window MSE over correction strength, gating and lookahead. Grid search, random search\cite{randomsearch} and fixed-kernel GP-EI Bayesian optimization\cite{bo} each use three seeds and 12 candidate evaluations, sharing the first four points for each seed. Median terminal MSE is 2.13653, 2.14738 and 2.13446, respectively. BO improves on the grid by only 0.097\%, below the 1\% adoption threshold; online planning retains fixed parameters.
+\subsubsection{Gating and Equivalent Lookahead}
+Within 1\% of the minimum training MSE, prefer smaller correction strength, yielding additive splines with $\rho=0.6704$, $\kappa=0.5124$. At most nine decision steps remain. The selected lookahead ratio $r=0.9083682$ satisfies $\lceil rm\rceil=m$, so the deployed planner uses the equivalent full horizon. A separate 55-point full-horizon grid attains MSE 2.13174; the frozen setting is only 0.73\% higher. Search trajectories and the discrete parameter grid appear in Appendix~\ref{app:q2extras}.
+\subsubsection{Separate Resource Selection from Action Gating}
+Enable correction for a resource condition only if training-CV MSE improves by at least 1\% over the base and improves in at least two of three folds. Only the main condition passes among seven evaluated settings. Other settings, and new combinations within the implementation range, use covariance DP. This resource-level switch differs from the per-action support gate: the former handles resource transfer; the latter controls local extrapolation after correction is enabled.
+\subsection{Policy Performance, Mechanism and Reliability}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Main-setting normalized reference errors. The test column is a frozen-policy re-evaluation.}\label{tab:q2main}
+\begin{tabular}{lrrrrr}\toprule
+&\multicolumn{2}{c}{Validation}&\multicolumn{2}{c}{Reused test}&\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Policy & MSE & MDE & MSE & MDE & Requests\\\midrule
+Periodic & 5.3457 & 1.5859 & 2.6079 & 1.1470 & 2.0\\
+Covariance DP & 5.6150 & 1.5498 & 2.3563 & 1.0868 & 2.0\\
+Empirical-risk DP & 5.1179 & 1.4863 & 2.5383 & 1.1197 & 2.0\\
+Distance-loss DP & 4.5149 & 1.4791 & 2.5394 & 1.1199 & 2.0\\
+\rowcolor{selectedrow}\textbf{Action-gap correction} & 4.3552 & 1.4514 & 2.3670 & 1.0939 & 2.0\\
+One policy iteration & 4.3536 & 1.4509 & 2.3415 & 1.0900 & 2.0\\
+\bottomrule\end{tabular}\end{table}
+All active main-setting policies request twice per window, so differences arise from timing. Against empirical-risk DP, correction reduces MSE by 14.90\% on validation and 6.75\% on reused test. Against covariance DP it improves validation by 22.44\%, but is 0.45\% worse on reused test. Distance-loss DP improves validation yet reaches test MSE 2.5394. One additional policy iteration improves training MSE by only 0.10\%; the single correction is retained. Paired intervals based on four environments are wide, including zero on validation. MSE and MDE expose sensitivity to environment and error measure.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/05_observation_results.pdf}
+\caption{Controlled policy evidence: matched-budget errors, environment-specific gains, resource transfer and coverage--size tradeoff. Training selection and held-out performance are shown separately.}\label{fig:q2results}\end{figure}
+High-impact labels have $|G^{\rm replay}|$ exceeding 1\% of training no-request MSE; near-zero labels are analyzed separately. Reused-test sign accuracy increases from 81.03\% to 82.96\%, yet validation single-step paired loss rises slightly while full-window MSE falls. Local action labels and executed state distributions differ. Always enabling correction degrades training MSE versus covariance DP by about 5.1\%, 9.2\%, 11.4\% and 5.9\% under short windows, long windows, one request and zero delay. Resource switching avoids these observed training failures, while within-main-setting environment variation remains. Figure~\ref{fig:q2policy} shows the observed budget/delay conditions and a representative timing trace.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/06_resource_policy.pdf}
+\caption{Resource-dependent policy and timing. Only evaluated combinations are colored; cell percentages are training-CV gains. The trace is the first validation window in identifier order with a legal supported action flip, selected without using error gains. At 0.2 seconds, correction changes the request benefit from 0.2621 to $-0.1200$, replacing request with wait.}\label{fig:q2policy}\end{figure}
+For error--cost tradeoffs, take tolerances 0.25/0.5/1 times the training no-request RMS. Among five request-fee candidates, minimize mean requests subject to at most 5\% training exceedance. No candidate satisfies the strict tolerance. Validation exceedance is 9.50\% at the middle tolerance; the loose tolerance reduces requests to 1.020 with 3.88\% exceedance.
+
+After freezing the policy, recalibrate window-maximum standardized errors on four calibration environments (Appendix~\ref{app:q2math}).
+\begin{table}[htbp]\centering\small
+\caption{Ten-checkpoint path coverage (\%) and mean radius for the final policy.}\label{tab:q2region}
+\begin{tabular}{lrrrr}\toprule
+Split & Original coverage & Recalibrated & Original radius & Recalibrated\\\midrule
+Validation & 76.73 & 93.65 & 4.027 & 5.975\\
+Reused test & 78.64 & 96.27 & 2.539 & 3.767\\
+\bottomrule\end{tabular}\end{table}
+Path regions cover discrete checkpoints\cite{trajectory}. Recalibration raises validation coverage from 76.73\% to 93.65\% and reused-test coverage from 78.64\% to 96.27\%, with approximately 48.4\% larger radii.
+\begin{samepage}
+Natural-degradation errors use eligible recovery points only; full resource, fee, waiting and runtime results are retained in the supporting tables.\par
+\end{samepage}
+\subsection{Summary}
+Budget/delay planning allocates request opportunities; paired replay corrects their value; resource switching and action gating limit different forms of mismatch. Tolerance experiments address request expenditure, while path recalibration expresses residual uncertainty at a size cost. Problem 3 carries forward the principle of valuing actions under available information, but uses its own duration and review model.

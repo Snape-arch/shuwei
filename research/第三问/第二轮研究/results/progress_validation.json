@@ -1,0 +1,15 @@
+{
+  "batch": 285,
+  "total": 285,
+  "elapsed": 3045.6839190999744,
+  "last": {
+    "method": "adaptive2",
+    "case": "S3",
+    "alpha": 1.0,
+    "beta": 1.0,
+    "trials": 30,
+    "rate": 0.8114583333333333,
+    "seconds": 101.12131329986732,
+    "invalid": 0
+  }
+}

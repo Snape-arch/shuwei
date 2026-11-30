@@ -1,0 +1,22 @@
+\section{Model Evaluation and Overall Conclusions}
+\subsection{Contributions and Their Evidence}
+The three problems link state estimation, information acquisition and scheduling. Motion diagnostics support finite velocity memory. Matched-budget replay assesses request timing, while paired scheduling ablations separate feedback gains from computational savings. Density scores and empirical coverage are calibrated separately.
+
+Theory and experiments support different claims. Exact discretization, structural observability, positive-semidefinite covariance, finite-horizon Bellman recursion and posterior measurability establish mathematical properties under stated conditions. Parameter searches compare configurations but do not replace independent evaluation.
+\subsection{Limitations and Transferable Scope}
+Earlier validation and test sets informed multiple research rounds (Table~\ref{tab:evaluationhistory}). Later freezes establish within-round order and reproducibility, not independent test status. Additional scheduling seeds change assignments within existing source pools, not environments. Appendix~\ref{app:history} reconstructs the retained records and extension protocol.
+
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Model development after the earliest retained test evaluation.}\label{tab:evaluationhistory}
+\begin{tabularx}{\linewidth}{@{}p{.065\linewidth}p{.245\linewidth}X@{}}\toprule
+ & Initially frozen & Later changes and supported scope\\\midrule
+P1 & Six-dimensional KF and baselines & Later damping and probability models; development and reused-test evidence.\\
+P2 & Loss proxies and planning baselines & Later action correction and gates; timing gains in the reported replay settings.\\
+P3 & Joint duration model and review screening & Later adaptive allocation and feedback; new assignments from existing source pools.\\
+\bottomrule\end{tabularx}\end{table}
+
+Eligible records remain noisy, so normalized distance is a relative score, not measured product-location accuracy.
+
+Prediction regions can under-cover; action correction does not dominate across resources or environments; average scheduling gains do not imply lower-tail gains; and fewer simulations do not necessarily reduce runtime. The modeling principles may transfer, but the current parameters and scores do not establish performance elsewhere. Physical deployment requires independent calibration of coordinates, product states and durations, and tests of how control actions alter subsequent motion.
+
+\noindent\textbf{AI disclosure.} OpenAI Codex (GPT-6.1 Sol) assisted the marked material; its scope and verification are documented in the report after the references~\cite{codexai}.

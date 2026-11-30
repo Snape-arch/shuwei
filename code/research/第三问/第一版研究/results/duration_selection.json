@@ -1,0 +1,23 @@
+{
+  "selected": "joint6_no_state",
+  "criterion": "validation environment-macro CRPS averaged over three levels; within 1% prefer simpler joint law",
+  "scores": {
+    "joint6_s65": 2.381968625154354,
+    "joint6_no_state": 2.3848154169971267,
+    "joint8_s65": 2.417673341042584,
+    "joint6_s25": 2.4844407549890852,
+    "joint3_s65": 2.4880043793629847,
+    "joint2_no_state": 2.496486785140691,
+    "joint2_s65": 2.4968377476986494,
+    "joint2_tempered": 2.505381284226825,
+    "joint8_s25": 2.5348237877626922,
+    "family": 2.5410705671135885,
+    "joint2_s25": 2.550846428662609
+  },
+  "training_environments": 16,
+  "validation_environments": 4,
+  "training_units": 246,
+  "validation_units": 35,
+  "joint_resampling_has_no_prefix_lookup": true,
+  "seconds": 13.598310900037177
+}

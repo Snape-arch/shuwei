@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "interface": "q1",
+      "passed": true,
+      "output": "Q1 causal interface OK\n",
+      "error": ""
+    },
+    {
+      "interface": "q2",
+      "passed": true,
+      "output": "Q2 state-only interface OK\n",
+      "error": ""
+    },
+    {
+      "interface": "q3",
+      "passed": true,
+      "output": "PROTOCOL PASSED\nQ3 legal trial OK\n",
+      "error": ""
+    }
+  ]
+}

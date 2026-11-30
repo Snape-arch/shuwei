@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "protected_manuscript_files": 50,
+  "frozen_research_files": 127,
+  "all_protected_hashes_unchanged": true,
+  "all_displayed_formulas_byte_identical": true,
+  "formula_blocks_by_changed_file": {
+    "main.tex": 0,
+    "sections/01_introduction.tex": 0,
+    "sections/02_assumptions.tex": 0,
+    "sections/05_problem_two.tex": 6,
+    "sections/06_problem_three.tex": 7,
+    "sections/07_discussion.tex": 0,
+    "sections/13_common_evidence.tex": 0
+  },
+  "tables_and_figures_byte_identical": true,
+  "assumption_numbers_removed": true,
+  "pages": {
+    "中文版": {
+      "main_pages_including_summary_toc_references": 25,
+      "total_pages": 36,
+      "summary_one_page": true,
+      "toc_page": 2,
+      "sha256": "b139fd409aeae35778c1e868271b09fac76df6cbfee253a4d1db9a01e19127cc"
+    },
+    "Overleaf版": {
+      "main_pages_including_summary_toc_references": 25,
+      "total_pages": 36,
+      "summary_one_page": true,
+      "toc_page": 2,
+      "sha256": "e25ba774ecb520935574c23cb92a320c345b7d76deeec42cb2a6c6cf94d0c1bb"
+    }
+  },
+  "english_abstract_layout_passed": true,
+  "zip": {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\数维杯C题_Overleaf中文版总稿_文字终校v3.zip",
+    "files": 34,
+    "sha256": "22a2ca208c2d3a0297306a2fe4f8d105dffee72709c1b47cf07bb4207b1342dd",
+    "crc_passed": true
+  },
+  "local_xelatex_compile_passed": true,
+  "online_overleaf_compile_tested": false,
+  "visual_review_pending": false,
+  "all_page_contact_sheets_reviewed": true,
+  "final_review_date": "2026-11-23",
+  "visual_review_result": "通过；两版全页缩略图已检查，假设、行动差、截断后验、描述性补充及英文摘要另行放大核查"
+}

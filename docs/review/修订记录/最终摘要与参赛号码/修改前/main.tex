@@ -1,0 +1,62 @@
+% !TeX program = xelatex
+% Chinese integrated manuscript; numerical model snapshots remain unchanged.
+\RequirePackage{xeCJK}
+\documentclass{swmcmthesis}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Times New Roman}
+\usepackage[UTF8,fontset=windows,zihao=-4]{ctex}
+\AtBeginDocument{\setmainfont{Times New Roman}}
+\usepackage{tabularx,placeins,float,etoolbox,tikz,needspace}
+\usetikzlibrary{arrows.meta,calc}
+\graphicspath{{figures/}}
+\setlength{\headheight}{20pt}
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.95}
+\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.8}
+\linespread{1.2}
+\AtBeginEnvironment{thebibliography}{\linespread{1.05}\selectfont}
+\raggedbottom\emergencystretch=2em
+\makeatletter\setlength{\@fptop}{0pt}
+\patchcmd{\@maketitle}{\fontsize{20pt}{\baselineskip}\selectfont\color{red}\swmcm@tokens@baominghao}{\fontsize{14pt}{16pt}\selectfont\color{black}\swmcm@tokens@baominghao}{}{\PackageError{draft}{Team slot patch failed}{Check official class}}
+\renewcommand\tableofcontents{\thispagestyle{empty}\centerline{\Large\bfseries\contentsname}\par\medskip{\small\linespread{1.05}\selectfont\@starttoc{toc}\par}}
+\makeatother
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\numberwithin{equation}{section}\counterwithin{table}{section}\counterwithin{figure}{section}
+\setcounter{tocdepth}{1}
+\newcommand{\R}{\mathbb R}
+\hypersetup{pdftitle={不完全信息下的补货作业状态估计、主动观测与反馈调度},pdfauthor={}}
+\title{不完全信息下的补货作业状态估计、主动观测与反馈调度}
+\baominghao{SWBMCM26XXXXX}\zubie{C}\date{2026}
+\abstract{
+\begingroup\linespread{1.0}\selectfont
+无人超市补货作业中，手部运动变化、观测缺失与任务时长不确定性共同影响状态判断和资源决策。本文基于 EgoDemo、EgoPro 和 EgoStandard 三套操作记录，按照状态估计、主动观测与反馈调度的逻辑展开研究。
+
+\textbf{针对问题一：}考虑到位置观测难以反映运动趋势，而匀速外推又忽略运动持续性的变化，本文选取每手第0号关键点的位置与速度构建六维状态。通过差分噪声分析与未来位移投影，引入有限速度记忆，建立固定速度衰减卡尔曼滤波模型。相较随机游走基线，验证集归一化环境宏平均距离误差由3.9223降至3.3040。进一步以自由度为4的 Student-t 分布刻画重尾误差，在保持预测均值与经验区域不变时，负对数似然平均降低0.7694 nats/目标。
+
+\textbf{针对问题二：}由于观测预算与返回延迟共同限制请求收益，本文以状态后验、信息年龄及剩余资源构造近似信念状态，建立有限时域动态规划。针对近似规划的行动价值偏差，利用同一记录的配对回放校正请求与等待的价值差，并通过支持域门控限制不可靠修正。主场景下，相较经验风险动态规划，验证集与既有测试集均方误差分别降低14.90\%和6.75\%。
+
+\textbf{针对问题三：}本文基于合法示范前缀建立条件时长分布，利用任务完成后自然返回的服务时长，通过截断似然后验更新任务族偏移，并在时间、费用及设备约束下进行共同情景滚动调度。120个新增分配种子上的加权准时率为83.984\%，比无反馈消融提高0.385个百分点；自适应情景分配在准时率基本相当时，较同反馈固定64情景方案减少51.5\%的动作—情景评价量。
+
+最后，通过基线对比、消融和参数敏感性分析，分别检验预测、观测与调度收益，并明确区域欠覆盖、尾部回报及跨环境泛化的适用边界。
+\par\endgroup
+}
+\keywords{有限运动记忆；状态估计；卡尔曼滤波；主动观测；反馈调度}
+\begin{document}
+\maketitle\tableofcontents\clearpage
+\input{sections/01_introduction}
+\input{sections/02_assumptions}
+\input{sections/03_notation}
+\input{sections/04_problem_one}\FloatBarrier
+\input{sections/05_problem_two}\FloatBarrier
+\input{sections/06_problem_three}\FloatBarrier
+\input{sections/07_discussion}
+\FloatBarrier\bibliographystyle{unsrt}\bibliography{references_core}
+\label{end:main}\clearpage\appendix
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}}
+\input{sections/09_q1_proofs}
+\input{sections/10_q2_proofs}
+\input{sections/12_search_and_details}
+\input{sections/13_common_evidence}
+\input{sections/11_additional_proofs}
+\end{document}

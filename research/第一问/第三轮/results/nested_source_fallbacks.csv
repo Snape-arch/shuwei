@@ -1,0 +1,10 @@
+﻿outer_fold,inner_fold,fit_environments,held_environments,fallback_sources,source_parameter_fit_never_uses_outer_held
+0,0,5,3,,True
+0,1,5,3,,True
+0,2,6,2,EgoPro,True
+1,0,5,3,,True
+1,1,5,3,,True
+1,2,6,2,,True
+2,0,5,3,EgoPro,True
+2,1,5,3,EgoStandard,True
+2,2,6,2,,True

@@ -1,0 +1,7 @@
+{
+  "changed_fraction": 0.18074805219571616,
+  "proxy_difference_v2_minus_v1": -0.001360664434694283,
+  "v2_MSE": 2.314345520886566,
+  "v1_MSE": 2.262913765332742,
+  "note": "v2 matches checkpoint metric; small timing/weight tie differences can change nearly equivalent covariance schedules"
+}

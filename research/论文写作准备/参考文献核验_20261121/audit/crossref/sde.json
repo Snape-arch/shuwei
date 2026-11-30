@@ -1,0 +1,1177 @@
+{
+  "key": "sde",
+  "requested_doi": "10.1017/9781108186735",
+  "url": "https://api.crossref.org/works/10.1017%2F9781108186735",
+  "checked_at_utc": "2026-11-21T11:28:27.576922+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            21
+          ]
+        ],
+        "date-time": "2026-11-21T03:38:41Z",
+        "timestamp": 1795232321747,
+        "version": "4.10.3"
+      },
+      "edition-number": "1",
+      "reference-count": 161,
+      "publisher": "Cambridge University Press",
+      "isbn-type": [
+        {
+          "value": "9781108186735",
+          "type": "electronic"
+        },
+        {
+          "value": "9781316510087",
+          "type": "print"
+        },
+        {
+          "value": "9781316649466",
+          "type": "print"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2019-04-16T00:00:00Z",
+            "timestamp": 1555372800000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [],
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            30
+          ]
+        ]
+      },
+      "DOI": "10.1017/9781108186735",
+      "type": "monograph",
+      "created": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            26
+          ]
+        ],
+        "date-time": "2019-04-26T05:28:57Z",
+        "timestamp": 1556256537000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 331,
+      "title": [
+        "Applied Stochastic Differential Equations"
+      ],
+      "prefix": "10.1017",
+      "author": [
+        {
+          "given": "Simo",
+          "family": "Särkkä",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Arno",
+          "family": "Solin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "56",
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            16
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "9781108186735#ref1_r159",
+          "first-page": "230",
+          "article-title": "On the optimal filtering of diffusion processes",
+          "volume": "11",
+          "author": "Zakai",
+          "year": "1969",
+          "journal-title": "Probability Theory and Related Fields"
+        },
+        {
+          "key": "9781108186735#ref1_r158",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TSP.2006.875389"
+        },
+        {
+          "key": "9781108186735#ref1_r157",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aoms/1177699916"
+        },
+        {
+          "key": "9781108186735#ref1_r155",
+          "doi-asserted-by": "crossref",
+          "first-page": "470",
+          "DOI": "10.1214/aoap/1015345301",
+          "article-title": "Joint characteristic function and simultaneous simulation of iterated Itô integrals for multiple independent Brownian motions",
+          "volume": "11",
+          "author": "Wiktorsson",
+          "year": "2001",
+          "journal-title": "Annals of Applied Probability"
+        },
+        {
+          "key": "9781108186735#ref1_r154",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/sapm192321131"
+        },
+        {
+          "key": "9781108186735#ref1_r153",
+          "volume-title": "Kalman Filtering and Neural Networks",
+          "author": "Wan",
+          "year": "2001"
+        },
+        {
+          "key": "9781108186735#ref1_r152",
+          "volume-title": "Detection, Estimation, and Modulation Theory, Part I: Detection, Estimation, and Linear Modulation Theory",
+          "author": "Van Trees",
+          "year": "1968"
+        },
+        {
+          "key": "9781108186735#ref1_r150",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/LSP.2018.2794767"
+        },
+        {
+          "key": "9781108186735#ref1_r148",
+          "first-page": "213",
+          "volume-title": "Proceedings of the 19th International Conference on Artificial Intelligence and Statistics",
+          "author": "Svensson",
+          "year": "2016"
+        },
+        {
+          "key": "9781108186735#ref1_r145",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1751-5823.2004.tb00241.x"
+        },
+        {
+          "key": "9781108186735#ref1_r143",
+          "first-page": "904",
+          "volume-title": "Proceedings of the Seventeenth International Conference on Artificial Intelligence and Statistics",
+          "author": "Solin",
+          "year": "2014"
+        },
+        {
+          "key": "9781108186735#ref1_r140",
+          "volume-title": "The Variational Bayes Method in Signal Processing",
+          "author": "Šmídl",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r138",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-658-10993-6"
+        },
+        {
+          "key": "9781108186735#ref1_r137",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1467-9892.1982.tb00349.x"
+        },
+        {
+          "key": "9781108186735#ref1_r136",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-642-96854-9"
+        },
+        {
+          "key": "9781108186735#ref1_r133",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s11222-013-9441-1"
+        },
+        {
+          "key": "9781108186735#ref1_r135",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/07362999808809559"
+        },
+        {
+          "key": "9781108186735#ref1_r132",
+          "first-page": "1",
+          "volume-title": "Proceedings of Indoor Positioning and Indoor Navigation (IPIN)",
+          "author": "Särkkä",
+          "year": "2015"
+        },
+        {
+          "key": "9781108186735#ref1_r130",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.neuroimage.2012.01.067"
+        },
+        {
+          "key": "9781108186735#ref1_r134",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TIT.1965.1053737"
+        },
+        {
+          "key": "9781108186735#ref1_r128",
+          "first-page": "1221",
+          "volume-title": "16th IFAC Symposium on System Identification (SYSID)",
+          "author": "Särkkä",
+          "year": "2012"
+        },
+        {
+          "key": "9781108186735#ref1_r127",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sigpro.2012.09.002"
+        },
+        {
+          "key": "9781108186735#ref1_r126",
+          "first-page": "1",
+          "volume-title": "Proceedings of the IEEE International Workshop on Machine Learning for Signal Processing (MLSP)",
+          "author": "Särkkä",
+          "year": "2014"
+        },
+        {
+          "key": "9781108186735#ref1_r124",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/CBO9781139344203"
+        },
+        {
+          "key": "9781108186735#ref1_r123",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-642-21738-8_20"
+        },
+        {
+          "key": "9781108186735#ref1_r122",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.2007.904453"
+        },
+        {
+          "key": "9781108186735#ref1_r121",
+          "volume-title": "Recursive Bayesian Inference on Stochastic Differential Equations",
+          "author": "Särkkä",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r118",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/060673308"
+        },
+        {
+          "key": "9781108186735#ref1_r117",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10543-005-0039-7"
+        },
+        {
+          "key": "9781108186735#ref1_r116",
+          "volume-title": "Diffusions, Markov Processes and Martingales, Volume 2: Itô Calculus",
+          "author": "Rogers",
+          "year": "2000"
+        },
+        {
+          "key": "9781108186735#ref1_r114",
+          "volume-title": "Gaussian Processes for Machine Learning",
+          "author": "Rasmussen",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r113",
+          "volume-title": "Statistical Inference for Diffusion Type Processes",
+          "author": "Rao",
+          "year": "1999"
+        },
+        {
+          "key": "9781108186735#ref1_r111",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-642-13694-8"
+        },
+        {
+          "key": "9781108186735#ref1_r110",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/15-AAP1168"
+        },
+        {
+          "key": "9781108186735#ref1_r108",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-319-05714-9"
+        },
+        {
+          "key": "9781108186735#ref1_r102",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2517-6161.1978.tb01643.x"
+        },
+        {
+          "key": "9781108186735#ref1_r101",
+          "volume-title": "The Malliavin Calculus and Related Topics",
+          "author": "Nualart",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r100",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S1367-5788(00)90017-8"
+        },
+        {
+          "key": "9781108186735#ref1_r151",
+          "first-page": "868",
+          "volume-title": "Proceedings of the Thirteenth International Conference on Artificial Intelligence and Statistics",
+          "author": "Turner",
+          "year": "2010"
+        },
+        {
+          "key": "9781108186735#ref1_r99",
+          "first-page": "3789",
+          "volume-title": "Proceedings of the 35th International Conference on Machine Learning (ICML)",
+          "author": "Nickisch",
+          "year": "2018"
+        },
+        {
+          "key": "9781108186735#ref1_r131",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/MSP.2013.2246292"
+        },
+        {
+          "key": "9781108186735#ref1_r98",
+          "volume-title": "From State Dependent Diffusion to Constant Diffusion in Stochastic Differential Equations by the Lamperti Transform",
+          "author": "Møller",
+          "year": "2010"
+        },
+        {
+          "key": "9781108186735#ref1_r45",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.automatica.2014.03.003"
+        },
+        {
+          "key": "9781108186735#ref1_r23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1467-9868.2006.00552.x"
+        },
+        {
+          "key": "9781108186735#ref1_r83",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TSSC.1970.300330"
+        },
+        {
+          "key": "9781108186735#ref1_r14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/CBO9780511984679.007"
+        },
+        {
+          "key": "9781108186735#ref1_r46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/andp.19053220806"
+        },
+        {
+          "key": "9781108186735#ref1_r38",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1186/s13408-015-0018-5"
+        },
+        {
+          "key": "9781108186735#ref1_r34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/1969178"
+        },
+        {
+          "key": "9781108186735#ref1_r90",
+          "first-page": "133",
+          "volume-title": "Neural Networks and Machine Learning",
+          "author": "MacKay",
+          "year": "1998"
+        },
+        {
+          "key": "9781108186735#ref1_r28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-1-4757-3658-8"
+        },
+        {
+          "key": "9781108186735#ref1_r160",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aop/1176991255"
+        },
+        {
+          "key": "9781108186735#ref1_r36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1887/0750307137"
+        },
+        {
+          "key": "9781108186735#ref1_r78",
+          "first-page": "15",
+          "article-title": "Sigma-point filtering and smoothing based parameter estimation in nonlinear dynamic systems",
+          "volume": "11",
+          "author": "Kokkala",
+          "year": "2016",
+          "journal-title": "Journal of Advances in Information Fusion"
+        },
+        {
+          "key": "9781108186735#ref1_r26",
+          "volume-title": "Pattern Recognition and Machine Learning",
+          "author": "Bishop",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r147",
+          "volume-title": "Conditional Markov Processes and Their Application to the Theory of Optimal Control",
+          "author": "Stratonovich",
+          "year": "1968"
+        },
+        {
+          "key": "9781108186735#ref1_r129",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/08-BA322"
+        },
+        {
+          "key": "9781108186735#ref1_r41",
+          "volume-title": "The Oxford Handbook of Nonlinear Filtering",
+          "author": "Crisan",
+          "year": "2011"
+        },
+        {
+          "key": "9781108186735#ref1_r42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/CBO9781107295513"
+        },
+        {
+          "key": "9781108186735#ref1_r63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/1.9780898717778"
+        },
+        {
+          "key": "9781108186735#ref1_r25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s11009-007-9060-4"
+        },
+        {
+          "key": "9781108186735#ref1_r35",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1007/0-387-28982-8",
+          "volume-title": "Inference in Hidden Markov Models",
+          "author": "Cappé",
+          "year": "2005"
+        },
+        {
+          "key": "9781108186735#ref1_r39",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1201/9781420010305",
+          "volume-title": "Stochastic Partial Differential Equations",
+          "author": "Chow",
+          "year": "2007"
+        },
+        {
+          "key": "9781108186735#ref1_r24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3150/bj/1165269151"
+        },
+        {
+          "key": "9781108186735#ref1_r139",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1198/106186002808"
+        },
+        {
+          "key": "9781108186735#ref1_r40",
+          "volume-title": "Elements of Information Theory",
+          "author": "Cover",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r48",
+          "first-page": "3156",
+          "volume-title": "Advances in Neural Information Processing Systems 26",
+          "author": "Frigola",
+          "year": "2013"
+        },
+        {
+          "key": "9781108186735#ref1_r141",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1007/978-3-540-72997-6",
+          "volume-title": "Linearization Methods for Stochastic Dynamic Systems",
+          "author": "Socha",
+          "year": "2008"
+        },
+        {
+          "key": "9781108186735#ref1_r13",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TSP.2010.2056923"
+        },
+        {
+          "key": "9781108186735#ref1_r29",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/3318714"
+        },
+        {
+          "key": "9781108186735#ref1_r15",
+          "first-page": "1",
+          "volume-title": "Gaussian Processes in Practice",
+          "author": "Archambeau",
+          "year": "2007"
+        },
+        {
+          "key": "9781108186735#ref1_r72",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1115/1.3662552"
+        },
+        {
+          "key": "9781108186735#ref1_r80",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/0302009"
+        },
+        {
+          "key": "9781108186735#ref1_r33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/050646032"
+        },
+        {
+          "key": "9781108186735#ref1_r53",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1201/b16018",
+          "volume-title": "Bayesian Data Analysis",
+          "author": "Gelman",
+          "year": "2013"
+        },
+        {
+          "key": "9781108186735#ref1_r112",
+          "volume-title": "Stochastic Integration and Differential Equations",
+          "author": "Protter",
+          "year": "2013"
+        },
+        {
+          "key": "9781108186735#ref1_r30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1201/b10905"
+        },
+        {
+          "key": "9781108186735#ref1_r91",
+          "volume-title": "Stochastic Models, Estimation and Control",
+          "author": "Maybeck",
+          "year": "1979"
+        },
+        {
+          "key": "9781108186735#ref1_r79",
+          "volume-title": "Advanced Engineering Mathematics",
+          "author": "Kreyszig",
+          "year": "1993"
+        },
+        {
+          "key": "9781108186735#ref1_r10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0019-9958(72)90451-2"
+        },
+        {
+          "key": "9781108186735#ref1_r144",
+          "first-page": "1",
+          "volume-title": "Proceedings of the IEEE International Workshop on Machine Learning for Signal Processing (MLSP)",
+          "author": "Solin",
+          "year": "2014"
+        },
+        {
+          "key": "9781108186735#ref1_r107",
+          "volume-title": "Probability, Random Variables, and Stochastic Processes",
+          "author": "Papoulis",
+          "year": "1984"
+        },
+        {
+          "key": "9781108186735#ref1_r37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1887/0750307137"
+        },
+        {
+          "key": "9781108186735#ref1_r4",
+          "volume-title": "Theory of Linear Operators in Hilbert Space",
+          "author": "Akhiezer",
+          "year": "1993"
+        },
+        {
+          "key": "9781108186735#ref1_r55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1467-9868.2010.00765.x"
+        },
+        {
+          "key": "9781108186735#ref1_r44",
+          "volume-title": "A Note on Efficient Conditional Simulation of Gaussian Distributions",
+          "author": "Doucet",
+          "year": "2010"
+        },
+        {
+          "key": "9781108186735#ref1_r31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.1965.1098109"
+        },
+        {
+          "key": "9781108186735#ref1_r12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.2009.2019800"
+        },
+        {
+          "key": "9781108186735#ref1_r97",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1098/rsta.1909.0016"
+        },
+        {
+          "key": "9781108186735#ref1_r3",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/009053607000000622"
+        },
+        {
+          "key": "9781108186735#ref1_r94",
+          "volume-title": "Adaptive Markov Chain Monte Carlo and Bayesian Filtering for State Space Models",
+          "author": "Mbalawata",
+          "year": "2014"
+        },
+        {
+          "key": "9781108186735#ref1_r156",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevE.70.017701"
+        },
+        {
+          "key": "9781108186735#ref1_r2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/1468-0262.00274"
+        },
+        {
+          "key": "9781108186735#ref1_r149",
+          "volume-title": "Ordinary Differential Equations",
+          "author": "Tenenbaum",
+          "year": "1985"
+        },
+        {
+          "key": "9781108186735#ref1_r1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/9.793785"
+        },
+        {
+          "key": "9781108186735#ref1_r82",
+          "first-page": "530",
+          "article-title": "Sur la théorie du mouvement brownien (Engl. On the Theory of Brownian Motion)",
+          "volume": "146",
+          "author": "Langevin",
+          "year": "1908",
+          "journal-title": "Comptes-rendus de l’Académie des sciences (Paris)"
+        },
+        {
+          "key": "9781108186735#ref1_r17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.2014.2353112"
+        },
+        {
+          "key": "9781108186735#ref1_r142",
+          "volume-title": "Stochastic Differential Equation Methods for Spatio-Temporal Gaussian Process Regression",
+          "author": "Solin",
+          "year": "2016"
+        },
+        {
+          "key": "9781108186735#ref1_r104",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-540-69826-5"
+        },
+        {
+          "key": "9781108186735#ref1_r16",
+          "volume-title": "Computer-Controlled Systems: Theory and Design",
+          "author": "Åström",
+          "year": "1997"
+        },
+        {
+          "key": "9781108186735#ref1_r6",
+          "volume-title": "Computer Simulation of Liquids",
+          "author": "Allen",
+          "year": "1991"
+        },
+        {
+          "key": "9781108186735#ref1_r18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/0471221279"
+        },
+        {
+          "key": "9781108186735#ref1_r20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/9.250476"
+        },
+        {
+          "key": "9781108186735#ref1_r125",
+          "first-page": "993",
+          "volume-title": "Proceedings of the Fifteenth International Conference on Artificial Intelligence and Statistics",
+          "author": "Särkkä",
+          "year": "2012"
+        },
+        {
+          "key": "9781108186735#ref1_r32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1103/PhysRevE.74.068701"
+        },
+        {
+          "key": "9781108186735#ref1_r8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1561/2200000036"
+        },
+        {
+          "key": "9781108186735#ref1_r93",
+          "volume-title": "Stochastic Models, Estimation and Control",
+          "author": "Maybeck",
+          "year": "1982"
+        },
+        {
+          "key": "9781108186735#ref1_r21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/17442508108833174"
+        },
+        {
+          "key": "9781108186735#ref1_r47",
+          "volume-title": "Quantum Mechanics and Path Integrals",
+          "author": "Feynman",
+          "year": "2010"
+        },
+        {
+          "key": "9781108186735#ref1_r146",
+          "volume-title": "Optimal Control and Estimation",
+          "author": "Stengel",
+          "year": "1994"
+        },
+        {
+          "key": "9781108186735#ref1_r7",
+          "first-page": "9",
+          "volume-title": "Proceedings of the Twelth International Conference on Artificial Intelligence and Statistics",
+          "author": "Álvarez",
+          "year": "2009"
+        },
+        {
+          "key": "9781108186735#ref1_r19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/0804035"
+        },
+        {
+          "key": "9781108186735#ref1_r161",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/acprof:oso/9780198509233.001.0001"
+        },
+        {
+          "key": "9781108186735#ref1_r81",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.1967.1098671"
+        },
+        {
+          "key": "9781108186735#ref1_r22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/105051605000000485"
+        },
+        {
+          "key": "9781108186735#ref1_r73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1115/1.3658902"
+        },
+        {
+          "key": "9781108186735#ref1_r49",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TSP.2015.2454485"
+        },
+        {
+          "key": "9781108186735#ref1_r119",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/09076636X"
+        },
+        {
+          "key": "9781108186735#ref1_r51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-662-05389-8"
+        },
+        {
+          "key": "9781108186735#ref1_r11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/CBO9780511809781"
+        },
+        {
+          "key": "9781108186735#ref1_r54",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cam.2006.05.037"
+        },
+        {
+          "key": "9781108186735#ref1_r115",
+          "volume-title": "Diffusions, Markov Processes and Martingales, Volume 1: Foundations",
+          "author": "Rogers",
+          "year": "2000"
+        },
+        {
+          "key": "9781108186735#ref1_r5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.sigpro.2014.12.013"
+        },
+        {
+          "key": "9781108186735#ref1_r58",
+          "volume-title": "Solving Ordinary Differential Equations I: Nonstiff Problems",
+          "author": "Hairer",
+          "year": "2008"
+        },
+        {
+          "key": "9781108186735#ref1_r103",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-642-14394-6"
+        },
+        {
+          "key": "9781108186735#ref1_r57",
+          "volume-title": "Kalman Filtering, Theory and Practice Using MATLAB",
+          "author": "Grewal",
+          "year": "2001"
+        },
+        {
+          "key": "9781108186735#ref1_r69",
+          "volume-title": "Estimation of the Parameters of Stochastic Differential Equations",
+          "author": "Jeisman",
+          "year": "2005"
+        },
+        {
+          "key": "9781108186735#ref1_r59",
+          "first-page": "379",
+          "volume-title": "Proceedings of the IEEE International Workshop on Machine Learning for Signal Processing (MLSP)",
+          "author": "Hartikainen",
+          "year": "2010"
+        },
+        {
+          "key": "9781108186735#ref1_r109",
+          "first-page": "55",
+          "article-title": "New approach to maximum likelihood estimation for stochastic differential equations based on discrete observations",
+          "volume": "22",
+          "author": "Pedersen",
+          "year": "1995",
+          "journal-title": "Scandinavian Journal of Statistics"
+        },
+        {
+          "key": "9781108186735#ref1_r43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/CDC.1984.272243"
+        },
+        {
+          "key": "9781108186735#ref1_r86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-0-387-74503-9"
+        },
+        {
+          "key": "9781108186735#ref1_r60",
+          "first-page": "311",
+          "volume-title": "Proceedings of the 27th Conference on Uncertainty in Artificial Intelligence (UAI)",
+          "author": "Hartikainen",
+          "year": "2011"
+        },
+        {
+          "key": "9781108186735#ref1_r66",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2969/jmsj/00310157"
+        },
+        {
+          "key": "9781108186735#ref1_r71",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/ACC.1995.529783"
+        },
+        {
+          "key": "9781108186735#ref1_r106",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/00207179308934379"
+        },
+        {
+          "key": "9781108186735#ref1_r61",
+          "first-page": "903",
+          "volume-title": "Proceedings of the 29th International Conference on Machine Learning (ICML)",
+          "author": "Hartikainen",
+          "year": "2012"
+        },
+        {
+          "key": "9781108186735#ref1_r62",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1142/5806"
+        },
+        {
+          "key": "9781108186735#ref1_r64",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-0-387-75839-8"
+        },
+        {
+          "key": "9781108186735#ref1_r120",
+          "first-page": "2040",
+          "volume-title": "Advances in Neural Information Processing Systems 26",
+          "author": "Ruttor",
+          "year": "2013"
+        },
+        {
+          "key": "9781108186735#ref1_r65",
+          "volume-title": "Stochastic Differential Equations and Diffusion Processes",
+          "author": "Ikeda",
+          "year": "1981"
+        },
+        {
+          "key": "9781108186735#ref1_r52",
+          "volume-title": "Applied Optimal Estimation",
+          "author": "Gelb",
+          "year": "1974"
+        },
+        {
+          "key": "9781108186735#ref1_r67",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/9.855552"
+        },
+        {
+          "key": "9781108186735#ref1_r75",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/1467-9469.00059"
+        },
+        {
+          "key": "9781108186735#ref1_r68",
+          "volume-title": "Stochastic Processes and Filtering Theory",
+          "author": "Jazwinski",
+          "year": "1970"
+        },
+        {
+          "key": "9781108186735#ref1_r70",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/JPROC.2003.823141"
+        },
+        {
+          "key": "9781108186735#ref1_r74",
+          "volume-title": "Brownian Motion and Stochastic Calculus",
+          "author": "Karatzas",
+          "year": "1991"
+        },
+        {
+          "key": "9781108186735#ref1_r105",
+          "first-page": "113",
+          "article-title": "A bridge between nonlinear time series models and nonlinear stochastic dynamical systems: a local linearization approach",
+          "volume": "2",
+          "author": "Ozaki",
+          "year": "1992",
+          "journal-title": "Statistica Sinica"
+        },
+        {
+          "key": "9781108186735#ref1_r77",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-642-57913-4"
+        },
+        {
+          "key": "9781108186735#ref1_r56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1137/1105027"
+        },
+        {
+          "key": "9781108186735#ref1_r76",
+          "volume-title": "Numerical Solution to Stochastic Differential Equations",
+          "author": "Kloeden",
+          "year": "1999"
+        },
+        {
+          "key": "9781108186735#ref1_r27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0304-405X(01)00093-9"
+        },
+        {
+          "key": "9781108186735#ref1_r9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TPAMI.2013.86"
+        },
+        {
+          "key": "9781108186735#ref1_r84",
+          "volume-title": "Monte Carlo Strategies in Scientific Computing",
+          "author": "Liu",
+          "year": "2001"
+        },
+        {
+          "key": "9781108186735#ref1_r85",
+          "volume-title": "Probability Theory II",
+          "author": "Loève",
+          "year": "1963"
+        },
+        {
+          "key": "9781108186735#ref1_r87",
+          "volume-title": "Wiener Chaos Expansion and Numerical Solutions of Stochastic Partial Differential Equations",
+          "author": "Luo",
+          "year": "2006"
+        },
+        {
+          "key": "9781108186735#ref1_r92",
+          "volume-title": "Stochastic Models, Estimation and Control",
+          "author": "Maybeck",
+          "year": "1982"
+        },
+        {
+          "key": "9781108186735#ref1_r88",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TSP.2014.2303430"
+        },
+        {
+          "key": "9781108186735#ref1_r50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.2016.2592681"
+        },
+        {
+          "key": "9781108186735#ref1_r89",
+          "first-page": "1952",
+          "volume-title": "Advances in Neural Information Processing Systems 25",
+          "author": "Lyons",
+          "year": "2012"
+        },
+        {
+          "key": "9781108186735#ref1_r95",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s00180-012-0352-y"
+        },
+        {
+          "key": "9781108186735#ref1_r96",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02162032"
+        }
+      ],
+      "container-title": [],
+      "original-title": [],
+      "deposited": {
+        "date-parts": [
+          [
+            2020,
+            12,
+            7
+          ]
+        ],
+        "date-time": "2020-12-07T22:35:03Z",
+        "timestamp": 1607380503000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.cambridge.org/core/product/identifier/9781108186735/type/book"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            16
+          ]
+        ]
+      },
+      "ISBN": [
+        "9781108186735",
+        "9781316510087",
+        "9781316649466"
+      ],
+      "references-count": 161,
+      "URL": "https://doi.org/10.1017/9781108186735",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.007",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.012",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.010",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.014",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.008",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.009",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.011",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.015",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.013",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108186735.006",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            16
+          ]
+        ]
+      }
+    }
+  }
+}

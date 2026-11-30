@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.672pt" height="256.780575pt" viewBox="0 0 516.672 256.780575" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-23T01:21:48.156857</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 256.780575 
+L 516.672 256.780575 
+L 516.672 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.957913 111.907575 
+Q 121.166651 111.907575 194.145551 111.907575 
+" clip-path="url(#pc22f18f0f3)" style="fill: none; stroke: #087f8c; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 190.145551 109.907575 
+L 194.145551 111.907575 
+L 190.145551 113.907575 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #087f8c; stroke: #087f8c; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 199.373017 111.907575 
+Q 331.999918 111.907575 463.396982 111.907575 
+" clip-path="url(#pc22f18f0f3)" style="fill: none; stroke: #087f8c; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 459.396982 109.907575 
+L 463.396982 111.907575 
+L 459.396982 113.907575 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #087f8c; stroke: #087f8c; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 34.80192 228.749895 
+L 156.7296 228.749895 
+Q 165.874176 228.749895 165.874176 224.349975 
+L 165.874176 163.973295 
+Q 165.874176 159.573375 156.7296 159.573375 
+L 34.80192 159.573375 
+Q 25.657344 159.573375 25.657344 163.973295 
+L 25.657344 224.349975 
+Q 25.657344 228.749895 34.80192 228.749895 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #ffffff; stroke: #c8d3de; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 33.785856 174.239775 
+L 157.745664 174.239775 
+L 157.745664 163.239975 
+L 33.785856 163.239975 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #24486b; opacity: 0.12"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 197.37216 228.749895 
+L 319.29984 228.749895 
+Q 328.444416 228.749895 328.444416 224.349975 
+L 328.444416 163.973295 
+Q 328.444416 159.573375 319.29984 159.573375 
+L 197.37216 159.573375 
+Q 188.227584 159.573375 188.227584 163.973295 
+L 188.227584 224.349975 
+Q 188.227584 228.749895 197.37216 228.749895 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #ffffff; stroke: #c8d3de; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 196.356096 174.239775 
+L 320.315904 174.239775 
+L 320.315904 163.239975 
+L 196.356096 163.239975 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #087f8c; opacity: 0.12"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 359.9424 228.749895 
+L 481.87008 228.749895 
+Q 491.014656 228.749895 491.014656 224.349975 
+L 491.014656 163.973295 
+Q 491.014656 159.573375 481.87008 159.573375 
+L 359.9424 159.573375 
+Q 350.797824 159.573375 350.797824 163.973295 
+L 350.797824 224.349975 
+Q 350.797824 228.749895 359.9424 228.749895 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #ffffff; stroke: #c8d3de; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 358.926336 174.239775 
+L 482.886144 174.239775 
+L 482.886144 163.239975 
+L 358.926336 163.239975 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #c99845; opacity: 0.12"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 166.350084 195.017175 
+Q 177.04963 195.017175 186.519338 195.017175 
+" clip-path="url(#pc22f18f0f3)" style="fill: none; stroke: #24486b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 182.519338 193.017175 
+L 186.519338 195.017175 
+L 182.519338 197.017175 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #24486b; stroke: #24486b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 328.920324 195.017175 
+Q 339.61987 195.017175 349.089578 195.017175 
+" clip-path="url(#pc22f18f0f3)" style="fill: none; stroke: #24486b; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 345.089578 193.017175 
+L 349.089578 195.017175 
+L 345.089578 197.017175 
+z
+" clip-path="url(#pc22f18f0f3)" style="fill: #24486b; stroke: #24486b; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 34.80192 59.352975 
+L 481.87008 59.352975 
+" clip-path="url(#pc22f18f0f3)" style="fill: none; stroke: #24486b; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 197.37216 59.352975 
+L 339.62112 59.352975 
+" clip-path="url(#pc22f18f0f3)" style="fill: none; stroke: #c99845; stroke-width: 4"/>
+   </g>
+   <g id="line2d_3">
+    <defs>
+     <path id="m24a0b7cdf7" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #24486b"/>
+    </defs>
+    <g clip-path="url(#pc22f18f0f3)">
+     <use xlink:href="#m24a0b7cdf7" x="44.96256" y="59.352975" style="fill: #24486b; stroke: #24486b"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <g clip-path="url(#pc22f18f0f3)">
+     <use xlink:href="#m24a0b7cdf7" x="197.37216" y="59.352975" style="fill: #24486b; stroke: #24486b"/>
+    </g>
+   </g>
+   <g id="line2d_5">
+    <g clip-path="url(#pc22f18f0f3)">
+     <use xlink:href="#m24a0b7cdf7" x="339.62112" y="59.352975" style="fill: #24486b; stroke: #24486b"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <g clip-path="url(#pc22f18f0f3)">
+     <use xlink:href="#m24a0b7cdf7" x="466.62912" y="59.352975" style="fill: #24486b; stroke: #24486b"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="9.40032" y="12.909375" transform="rotate(-0 9.40032 12.909375)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.3px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="32.26176" y="12.909375" transform="rotate(-0 32.26176 12.909375)">Capture time is different from information availability</text>
+   </g>
+   <g id="text_3">
+    <!-- $\ell$ -->
+    <g style="fill: #192c41" transform="translate(42.86256 45.908775)">
+     <text>
+      <tspan x="0" y="-0.578125" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">ℓ</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="44.96256" y="74.019375" transform="rotate(-0 44.96256 74.019375)">Last returned posterior</text>
+   </g>
+   <g id="text_5">
+    <!-- $c$ -->
+    <g style="fill: #192c41" transform="translate(194.62216 45.908775)">
+     <text>
+      <tspan x="0" y="-0.40625" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">c</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="197.37216" y="74.019375" transform="rotate(-0 197.37216 74.019375)">Request + capture</text>
+   </g>
+   <g id="text_7">
+    <!-- $a=c+\delta$ -->
+    <g style="fill: #192c41" transform="translate(318.47112 45.908775)">
+     <text>
+      <tspan x="0" y="-0.578125" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">a</tspan>
+      <tspan x="18.40332" y="-0.578125" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">c</tspan>
+      <tspan x="36.176758" y="-0.578125" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">δ</tspan>
+      <tspan x="8.076172" y="-0.578125" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">=</tspan>
+      <tspan x="25.849609" y="-0.578125" style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">+</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="339.62112" y="74.019375" transform="rotate(-0 339.62112 74.019375)">Payload arrives</text>
+   </g>
+   <g id="text_9">
+    <!-- $t$ -->
+    <g style="fill: #192c41" transform="translate(464.62912 45.908775)">
+     <text>
+      <tspan x="0" y="-0.984375" style="font-style: oblique; font-size: 10px; font-family: 'DejaVu Sans'; fill: #192c41">t</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="466.62912" y="74.019375" transform="rotate(-0 466.62912 74.019375)">Current checkpoint</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="268.49664" y="88.685775" transform="rotate(-0 268.49664 88.685775)">Hidden payload</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="121.16736" y="103.352175" transform="rotate(-0 121.16736 103.352175)">Propagate, then update at c</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.2px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="329.46048" y="103.352175" transform="rotate(-0 329.46048 103.352175)">Propagate updated state to t</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="9.40032" y="141.240375" transform="rotate(-0 9.40032 141.240375)">b</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10.3px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="32.26176" y="141.240375" transform="rotate(-0 32.26176 141.240375)">Two safeguards operate at different levels</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="42.4224" y="172.224668" transform="rotate(-0 42.4224 172.224668)">1  Resource condition</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(42.4224 186.075679)">CV gain &gt;= 1%</text>
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(42.4224 196.899102)">At least 2 / 3 fold wins</text>
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(42.4224 207.626432)">Otherwise: covariance DP</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="204.99264" y="172.177949" transform="rotate(-0 204.99264 172.177949)">2  Action-level gate</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(204.99264 185.975741)">Inside training support</text>
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(204.99264 196.954068)">Gap exceeds disagreement</text>
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(204.99264 207.777491)">Otherwise: risk-DP action</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'Arial'; text-anchor: start; fill: #192c41" x="367.56288" y="172.224668" transform="rotate(-0 367.56288 172.224668)">Request or wait</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(367.56288 185.975741)">Fixed request budget</text>
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(367.56288 196.799165)">At most one pending packet</text>
+    <text style="font-size: 8.2px; font-family: 'Arial'; fill: #192c41" transform="translate(367.56288 207.622588)">Replan when data return</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.6px; font-family: 'Arial'; text-anchor: middle; fill: #192c41" x="258.336" y="246.349575" transform="rotate(-0 258.336 246.349575)">Offline paired replay estimates the action-gap residual; future targets never enter online features.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc22f18f0f3">
+   <rect x="4.32" y="8.020575" width="508.032" height="244.44"/>
+  </clipPath>
+ </defs>
+</svg>

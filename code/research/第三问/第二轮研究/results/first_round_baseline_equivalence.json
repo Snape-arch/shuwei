@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "old": "SAA_rolling_M64",
+      "new": "rolling64",
+      "trials": 450,
+      "maximum_absolute_differences": {
+        "weighted_on_time_rate": 0.0,
+        "cost": 7.105427357601002e-15,
+        "observations": 0.0
+      }
+    },
+    {
+      "old": "VOI_screen_M64",
+      "new": "old_screen64",
+      "trials": 450,
+      "maximum_absolute_differences": {
+        "weighted_on_time_rate": 0.0,
+        "cost": 7.105427357601002e-15,
+        "observations": 0.0
+      }
+    },
+    {
+      "old": "VOI_all_M64",
+      "new": "all_voi64",
+      "trials": 450,
+      "maximum_absolute_differences": {
+        "weighted_on_time_rate": 0.0,
+        "cost": 7.105427357601002e-15,
+        "observations": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "full_matrix_cases": 5,
+  "max_mean_difference": 1.9984014443252818e-15,
+  "causal_suffix_checks": 5,
+  "conditional_feature_causality": true,
+  "stopping_moment_checks": 12,
+  "true_mixture_density_verified": true,
+  "mixture_total_covariance_verified": true,
+  "AR_causal_slope_verified": true
+}

@@ -1,0 +1,16 @@
+{
+  "split": "train",
+  "units": 246,
+  "environments": 16,
+  "families": {
+    "P": 124,
+    "A": 112,
+    "L": 10
+  },
+  "empty_prefixes": [],
+  "feature_count": 28,
+  "no_cross_prefix_derivatives": true,
+  "no_source_identifiers_in_features": true,
+  "raw_prefixes_not_prefilled": true,
+  "seconds": 4.266585900040809
+}

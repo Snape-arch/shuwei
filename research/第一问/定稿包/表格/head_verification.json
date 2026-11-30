@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "analytic_gradient_max_difference": 8.585171462627272e-11,
+  "smooth_A_covariance_congruence_verified": true,
+  "zero_speed_isotropic": true,
+  "positive_definite": true,
+  "Student_scatter_is_half_actual_covariance": true,
+  "nominal_t_region_simulated_coverage": 0.94923,
+  "future_target_payload_not_in_covariance_prediction": true
+}

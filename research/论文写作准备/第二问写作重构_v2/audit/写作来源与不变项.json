@@ -1,0 +1,14 @@
+{
+  "kind": "writing_only_no_new_model_experiments",
+  "old_paper": "论文写作准备\\第一二问_中文完成稿_v1",
+  "new_paper": "论文写作准备\\第一二问_中文重构稿_v2",
+  "Q1_body_unchanged": true,
+  "source_results": {
+    "第二问\\完成研究\\results\\final_policy.json": "e7fd1980504bc39195b45c94886c4f8ecd67ce80f369b4e6ee019d9c008be509",
+    "第二问\\完成研究\\results\\final_freeze.json": "7233f1052e80821d2ca24c7273867620236b2b2ab19a2fd5ff888df65a89fff2",
+    "第二问\\完成研究\\results\\evaluation_summary.csv": "a99cbeb61540bb024c0d91dcdf8a574f0fc482b6cc6e5d7f0e9c904173a3bad5",
+    "第二问\\完成研究\\results\\heldout_action_diagnostics.csv": "c50ac95acdcd89b1aab5debe5a35ff261fc255c251b4f88306356c53e7c8f04c",
+    "第二问\\完成研究\\results\\path_recalibration_summary.csv": "d9f5b4e4f1d05afb581cd9c1e3625cb9baa3ba29f7cb29dd7ae6d485664fdbbc"
+  },
+  "new_official_files_identical": true
+}

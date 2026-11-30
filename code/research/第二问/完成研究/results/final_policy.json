@@ -1,0 +1,153 @@
+{
+  "final_variant": "corrected",
+  "deployed_policy": "resource_guard",
+  "family": "gam",
+  "loss": "risk",
+  "kind": 6,
+  "parameters": {
+    "rho": 0.6703606,
+    "kappa": 0.5123823,
+    "horizon": 0.9083682
+  },
+  "guard_parameters": {
+    "rho": 0.6703606,
+    "kappa": 0.5123823,
+    "horizon": 0.9083682
+  },
+  "guard_family": "gam",
+  "resource_guard": {
+    "L1_B2_D0.1": {
+      "use_correction": true,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": 7.214561373368444,
+      "fold_wins": 3
+    },
+    "L0.5_B2_D0.1": {
+      "use_correction": false,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": -5.12065414176639,
+      "fold_wins": 0
+    },
+    "L2_B2_D0.1": {
+      "use_correction": false,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": -9.23879353777437,
+      "fold_wins": 0
+    },
+    "L1_B1_D0.1": {
+      "use_correction": false,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": -11.423959006936201,
+      "fold_wins": 0
+    },
+    "L1_B4_D0.1": {
+      "use_correction": false,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": -0.6449233749669103,
+      "fold_wins": 2
+    },
+    "L1_B2_D0": {
+      "use_correction": false,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": -5.899851750073171,
+      "fold_wins": 0
+    },
+    "L1_B2_D0.2": {
+      "use_correction": false,
+      "base": "cov_dp",
+      "correction": "corrected",
+      "training_gain_percent": 1.4292975362108273,
+      "fold_wins": 1
+    }
+  },
+  "guard_active": true,
+  "guard_score_relative_cov": 0.9896934837523308,
+  "global_score_relative_cov": 1.0338347470027682,
+  "base_selected": "cov_dp",
+  "acceptance": [
+    {
+      "variant": "corrected",
+      "accepted": true,
+      "wins": 3,
+      "score": 2.147375642890401
+    },
+    {
+      "variant": "iteration",
+      "accepted": false,
+      "wins": 3,
+      "score": 2.1452091139180354
+    }
+  ],
+  "candidates": {
+    "cov_dp": {
+      "score": 2.314345520886566,
+      "folds": {
+        "0": 2.394854373767105,
+        "1": 2.643378294529846,
+        "2": 1.9048038943627477
+      }
+    },
+    "risk_dp": {
+      "score": 2.298921931676655,
+      "folds": {
+        "0": 2.4382832740289953,
+        "1": 2.5298404194236204,
+        "2": 1.928642101577349
+      }
+    },
+    "corrected": {
+      "score": 2.147375642890401,
+      "folds": {
+        "0": 2.3345926367606,
+        "1": 2.265278671859946,
+        "2": 1.8422556200506575
+      }
+    },
+    "iteration": {
+      "score": 2.1452091139180354,
+      "folds": {
+        "0": 2.32975733242032,
+        "1": 2.2605649746937453,
+        "2": 1.8453050346400408
+      }
+    },
+    "mde_dp": {
+      "score": 2.2587283387826833,
+      "folds": {
+        "0": 2.3960529083527327,
+        "1": 2.4999204106244526,
+        "2": 1.8802116973708647
+      }
+    }
+  },
+  "tolerance_policies": {
+    "0.25": {
+      "lambda_factor": 0.0,
+      "training_constraint_feasible": false,
+      "training_exceedance": 0.17983563332293737,
+      "delta_final_normalized": 1.7163173359707586
+    },
+    "0.5": {
+      "lambda_factor": 0.01,
+      "training_constraint_feasible": true,
+      "training_exceedance": 0.04176566062115014,
+      "delta_final_normalized": 3.4326346719415173
+    },
+    "1": {
+      "lambda_factor": 0.1,
+      "training_constraint_feasible": true,
+      "training_exceedance": 0.018743186170694065,
+      "delta_final_normalized": 6.865269343883035
+    }
+  },
+  "BO_retained_as_core": false,
+  "BO_median_improvement_vs_best_alternative": 0.0009686776466487634,
+  "BO_status": "tested optional search; core retention requires >=1% median benefit",
+  "old_test_exploratory": true
+}

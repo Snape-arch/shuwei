@@ -1,0 +1,29 @@
+{
+  "EgoDemo": {
+    "frequency": 0.005362505362505363,
+    "transition": {
+      "0": 0.0034497628288055198,
+      "1": 0.38461538461538464
+    },
+    "training_pairs": 4660,
+    "positive_targets": 24
+  },
+  "EgoPro": {
+    "frequency": 0.00946372239747634,
+    "transition": {
+      "0": 0.0066857688634192934,
+      "1": 0.3225806451612903
+    },
+    "training_pairs": 3168,
+    "positive_targets": 29
+  },
+  "EgoStandard": {
+    "frequency": 0.0052812252442566675,
+    "transition": {
+      "0": 0.0031851360318513604,
+      "1": 0.4146341463414634
+    },
+    "training_pairs": 7572,
+    "positive_targets": 39
+  }
+}

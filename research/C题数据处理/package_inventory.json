@@ -1,0 +1,80 @@
+[
+  {
+    "path": "Restocking_Problem_and_Data_EN/",
+    "bytes": 0,
+    "crc32": "00000000",
+    "encrypted": false
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Raw_Data/",
+    "bytes": 0,
+    "crc32": "00000000",
+    "encrypted": false
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Raw_Data/EgoDemo.zip",
+    "bytes": 1910546565,
+    "crc32": "3f214a65",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Raw_Data/EgoPro.zip",
+    "bytes": 1929855511,
+    "crc32": "5b1b22b2",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Raw_Data/EgoStandard.zip",
+    "bytes": 1997628414,
+    "crc32": "f1580630",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/",
+    "bytes": 0,
+    "crc32": "00000000",
+    "encrypted": false
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/common_conditions.json",
+    "bytes": 2522,
+    "crc32": "ff805bb4",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/job_families.csv",
+    "bytes": 366,
+    "crc32": "1107e057",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/Problem_3_Requirements.pdf",
+    "bytes": 109336,
+    "crc32": "03c1d8e5",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/record_split.csv",
+    "bytes": 9409,
+    "crc32": "ce2a31b0",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/service_zones.csv",
+    "bytes": 56,
+    "crc32": "a60b296a",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/source_segment_index.csv",
+    "bytes": 84411,
+    "crc32": "90192740",
+    "encrypted": true
+  },
+  {
+    "path": "Restocking_Problem_and_Data_EN/Restocking_Tasks_and_Constraints/tasks.csv",
+    "bytes": 1117,
+    "crc32": "fed1747d",
+    "encrypted": true
+  }
+]

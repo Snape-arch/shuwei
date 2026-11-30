@@ -1,0 +1,17 @@
+{
+  "groups": 7,
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "scientific_plotting": "Matplotlib vector PDF/SVG; raster PNG preview",
+  "fixed_trace": {
+    "case": "S3",
+    "alpha": 1.0,
+    "beta": 0.5,
+    "seed": 2026112200,
+    "selection": "fixed case, nominal mapping and first new seed; illustration, not a preregistered outcome"
+  },
+  "uncertainty": "Paired seed-block bootstrap; fixed pools"
+}

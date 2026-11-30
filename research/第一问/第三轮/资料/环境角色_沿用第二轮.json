@@ -1,0 +1,58 @@
+{
+  "seed": 20261121,
+  "fit_environments": [
+    "home_x_apartment_0342",
+    "logistics_x_courier_station_0021",
+    "office_x_corporate_office_0086",
+    "retail_x_convenience_0014",
+    "retail_x_supermarket_0049",
+    "retail_x_supermarket_0054",
+    "retail_x_supermarket_0058",
+    "retail_x_supermarket_0066",
+    "retail_x_supermarket_0071",
+    "retail_x_supermarket_0087",
+    "retail_x_supermarket_0121",
+    "retail_x_supermarket_0125"
+  ],
+  "calibration_environments": [
+    "home_x_apartment_0701",
+    "retail_x_supermarket_0037",
+    "retail_x_supermarket_0059",
+    "retail_x_supermarket_0124"
+  ],
+  "inner_folds": [
+    [
+      "home_x_apartment_0342",
+      "office_x_corporate_office_0086",
+      "retail_x_convenience_0014",
+      "retail_x_supermarket_0049"
+    ],
+    [
+      "retail_x_supermarket_0066",
+      "retail_x_supermarket_0087",
+      "retail_x_supermarket_0121",
+      "retail_x_supermarket_0125"
+    ],
+    [
+      "logistics_x_courier_station_0021",
+      "retail_x_supermarket_0054",
+      "retail_x_supermarket_0058",
+      "retail_x_supermarket_0071"
+    ]
+  ],
+  "selection_uses": "metadata_only_no_prediction_errors",
+  "source_environment_counts": {
+    "EgoDemo": {
+      "fit": 9,
+      "calibration": 1
+    },
+    "EgoPro": {
+      "fit": 2,
+      "calibration": 1
+    },
+    "EgoStandard": {
+      "fit": 4,
+      "calibration": 3
+    }
+  }
+}

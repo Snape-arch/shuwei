@@ -1,0 +1,11 @@
+{
+  "tau": {
+    "P": 0.8169379678246161,
+    "A": 0.7091218499051437,
+    "L": 0.7995638299669034
+  },
+  "fit": "training LOEO truncated-normal log-duration residual environment means, within-group noise subtracted, family variance shrunk to pooled variance",
+  "source_environments": 16,
+  "per_trial_reset": true,
+  "no_source_id_in_update": true
+}

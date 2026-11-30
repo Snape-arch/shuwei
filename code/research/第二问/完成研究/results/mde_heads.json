@@ -1,0 +1,38 @@
+{
+  "0": {
+    "beta": [
+      4.0080390270808355e-10,
+      0.7985693439874014,
+      1.0942083684259634,
+      0.0
+    ],
+    "fit": "nonnegative distance regression, fixed ridge"
+  },
+  "1": {
+    "beta": [
+      2.595596607434745e-12,
+      0.5482230000170626,
+      1.1639696351459095,
+      0.0
+    ],
+    "fit": "nonnegative distance regression, fixed ridge"
+  },
+  "2": {
+    "beta": [
+      2.396300849501936e-10,
+      0.9538861976040217,
+      0.8854596208639876,
+      0.0
+    ],
+    "fit": "nonnegative distance regression, fixed ridge"
+  },
+  "final": {
+    "beta": [
+      5.42478362679569e-11,
+      0.7115552046352515,
+      1.0969975340326499,
+      0.0
+    ],
+    "fit": "nonnegative distance regression, fixed ridge"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "environment_fold": {
+    "office_x_corporate_office_0086": 0,
+    "retail_x_supermarket_0054": 1,
+    "retail_x_supermarket_0058": 0,
+    "retail_x_supermarket_0071": 0,
+    "logistics_x_courier_station_0021": 1,
+    "home_x_apartment_0342": 0,
+    "retail_x_supermarket_0087": 1,
+    "retail_x_supermarket_0037": 0,
+    "home_x_apartment_0701": 0,
+    "retail_x_supermarket_0124": 1,
+    "retail_x_supermarket_0059": 1,
+    "retail_x_supermarket_0125": 1,
+    "retail_x_supermarket_0121": 0,
+    "retail_x_supermarket_0066": 1,
+    "retail_x_convenience_0014": 0,
+    "retail_x_supermarket_0049": 1
+  },
+  "model_name": "joint6_no_state",
+  "group_count": 2,
+  "rare_L_family_environments": [
+    "office_x_corporate_office_0086",
+    "retail_x_supermarket_0054"
+  ],
+  "labels": "Full legal first-action paired replay with SAA32 continuation; root features use only currently visible state"
+}

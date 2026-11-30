@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "OU_matrix_exponential_and_integral_cases": 35,
+  "max_process_covariance_error": 2.4424906541753444e-15,
+  "min_process_eigenvalue": 0.0,
+  "position_velocity_observability_cases": 35,
+  "Joseph_and_linear_optimality_cases": 120,
+  "action_regret_inequality_cases": 1000,
+  "full_horizon_equivalence_m_1_to_9": true,
+  "truncated_likelihood_normalization_cases": 5,
+  "qualifier": "Numerical checks supplement the written derivations; not a proof of global empirical optimality"
+}

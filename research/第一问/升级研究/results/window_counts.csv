@@ -1,0 +1,13 @@
+﻿role,horizon_s,windows,records,environments
+calibration,0.2,4380,8,4
+calibration,0.5,4345,8,4
+calibration,1.0,4316,8,4
+calibration,2.0,4236,8,4
+validation,0.2,2196,7,4
+validation,0.5,2174,7,4
+validation,1.0,2143,7,4
+validation,2.0,2071,7,4
+reused_test,0.2,3997,7,4
+reused_test,0.5,3973,7,4
+reused_test,1.0,3941,7,4
+reused_test,2.0,3871,7,4

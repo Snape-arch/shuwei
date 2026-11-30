@@ -1,0 +1,14 @@
+{
+  "batch": 240,
+  "total": 240,
+  "seconds": 53.48096379998606,
+  "last": {
+    "method": "portfolio_high_budget",
+    "case": "S3",
+    "a": 1.0,
+    "b": 1.0,
+    "trials": 6,
+    "rate": 0.7864583333333334,
+    "seconds": 3.8760584002011456
+  }
+}

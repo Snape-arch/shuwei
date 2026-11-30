@@ -1,0 +1,375 @@
+{
+  "passed": true,
+  "trials": 7200,
+  "events": 84458,
+  "feedback_posteriors_reconstructed": 42219,
+  "legacy_fallback_events": 0,
+  "all_source_rng_and_metrics_reconstructed": true,
+  "all_visible_prefixes_checked": true,
+  "zero_invalid_actions": true,
+  "previous_rounds_unchanged": true,
+  "freeze_unchanged": true,
+  "environment_fits_isolated": true,
+  "details": [
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S1_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S1_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S1_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S2_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S2_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S2_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S3_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S3_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\adaptive_clean\\S3_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S1_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S1_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S1_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S2_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S2_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S2_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S3_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S3_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\feedback_point_s1\\S3_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S1_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S1_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S1_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S1_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S1_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S2_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S2_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S2_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S2_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S2_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S3_a0.75_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S3_a1.5_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S3_a1_b0.5_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S3_a1_b0_trials.parquet",
+      "trials": 120,
+      "passed": true
+    },
+    {
+      "role": "precision",
+      "path": "results\\runs_precision\\v2_adaptive\\S3_a1_b1_trials.parquet",
+      "trials": 120,
+      "passed": true
+    }
+  ]
+}

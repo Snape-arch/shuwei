@@ -1,0 +1,259 @@
+{
+  "specifications": [
+    {
+      "label": "EDD",
+      "method": "EDD",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "SPT",
+      "method": "SPT",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "weighted_rule",
+      "method": "weighted_rule",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "CP_mean_rolling",
+      "method": "CP_mean_rolling",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "SAA_static",
+      "method": "SAA_static",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "SAA_rolling",
+      "method": "SAA_rolling",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "random_review",
+      "method": "random_review",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "fixed_review",
+      "method": "fixed_review",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "variance_review",
+      "method": "variance_review",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "criticality_review",
+      "method": "criticality_review",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_all",
+      "method": "VOI_all",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_screen",
+      "method": "VOI_screen",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_no_boundary",
+      "method": "VOI_no_boundary",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_no_critical",
+      "method": "VOI_no_critical",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_one_level",
+      "method": "VOI_one_level",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_no_gate",
+      "method": "VOI_no_gate",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "prior_rolling",
+      "method": "prior_rolling",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "reserve_mean",
+      "method": "reserve_mean",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "reserve_q90",
+      "method": "reserve_q90",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_screen_m0",
+      "method": "VOI_screen",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.0
+    },
+    {
+      "label": "VOI_screen_m1",
+      "method": "VOI_screen",
+      "M": 32,
+      "topk": 3,
+      "margin": 1.0
+    },
+    {
+      "label": "VOI_screen_M16",
+      "method": "VOI_screen",
+      "M": 16,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_screen_M64",
+      "method": "VOI_screen",
+      "M": 64,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_screen_k1",
+      "method": "VOI_screen",
+      "M": 32,
+      "topk": 1,
+      "margin": 0.5
+    },
+    {
+      "label": "VOI_screen_k5",
+      "method": "VOI_screen",
+      "M": 32,
+      "topk": 5,
+      "margin": 0.5
+    },
+    {
+      "label": "no_state_rolling",
+      "method": "SAA_rolling",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    },
+    {
+      "label": "with_state_rolling",
+      "method": "SAA_rolling",
+      "M": 32,
+      "topk": 3,
+      "margin": 0.5
+    }
+  ],
+  "role": "test",
+  "trials_per_method": 450,
+  "validation_seeds": [
+    2026111700,
+    2026111701,
+    2026111702,
+    2026111703,
+    2026111704,
+    2026111705,
+    2026111706,
+    2026111707,
+    2026111708,
+    2026111709,
+    2026111710,
+    2026111711,
+    2026111712,
+    2026111713,
+    2026111714,
+    2026111715,
+    2026111716,
+    2026111717,
+    2026111718,
+    2026111719,
+    2026111720,
+    2026111721,
+    2026111722,
+    2026111723,
+    2026111724,
+    2026111725,
+    2026111726,
+    2026111727,
+    2026111728,
+    2026111729
+  ],
+  "self_defined_test_seeds": [
+    2026111800,
+    2026111801,
+    2026111802,
+    2026111803,
+    2026111804,
+    2026111805,
+    2026111806,
+    2026111807,
+    2026111808,
+    2026111809,
+    2026111810,
+    2026111811,
+    2026111812,
+    2026111813,
+    2026111814,
+    2026111815,
+    2026111816,
+    2026111817,
+    2026111818,
+    2026111819,
+    2026111820,
+    2026111821,
+    2026111822,
+    2026111823,
+    2026111824,
+    2026111825,
+    2026111826,
+    2026111827,
+    2026111828,
+    2026111829
+  ]
+}

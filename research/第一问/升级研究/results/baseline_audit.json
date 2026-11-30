@@ -1,0 +1,33 @@
+{
+  "v1_files_unchanged": true,
+  "files_checked": 12,
+  "engine_reference_passed": true,
+  "original_test_known": true,
+  "test_claims_restricted": true,
+  "original_results": {
+    "test_R_improvement_vs_M0_percent": 0.08504340546667442,
+    "test_damped_improvement_vs_B0_percent": 22.11104450623659,
+    "models": [
+      "B0",
+      "B1_CV",
+      "B2_quadratic",
+      "M0_KF",
+      "Mdrop",
+      "M1_R",
+      "M2_Q",
+      "M3_robust",
+      "M4_RQ",
+      "M5_RQrobust",
+      "D0_damped_KF"
+    ],
+    "state_verdict": "retain_working_6D_state_not_proven_optimal",
+    "quality_R_verdict": "tiny_overall_gain_not_universal",
+    "adaptive_Q_selected_gain": 0,
+    "robust_selected": "off",
+    "damped_gamma_per_s": 4.0,
+    "probability_verdict": "damped_prediction_regions_undercover_no_test_calibration",
+    "frozen_inputs_unchanged": true
+  },
+  "review_sha256": "49c09f05c91df5d082762d8edcb162e10a5b014a8e5b919519d497fe2d18a065",
+  "protocol_sha256": "534061544e5450d54022a1c01be4af14c8baed59922b17af0d10fe6b494b81b2"
+}

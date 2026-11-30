@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "unchanged": [
+    {
+      "manifest": "第一问/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true
+    },
+    {
+      "manifest": "第一问/升级研究/results/v2_frozen_manifest.json",
+      "files": 14,
+      "unchanged": true
+    },
+    {
+      "manifest": "第一问/第三轮/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true
+    },
+    {
+      "manifest": "论文写作准备/结构重写_v2_交付清单.json",
+      "files": 38,
+      "unchanged": true
+    },
+    {
+      "manifest": "第二问/完成研究/results/final_freeze.json",
+      "files": 7,
+      "unchanged": true
+    }
+  ],
+  "results_unchanged": true,
+  "Q1_chapter_unchanged": true,
+  "PDF_rendered_and_visually_reviewed": true,
+  "official_CSV_identical": true,
+  "chapter5_pages": 5,
+  "nonappendix_pages": 25,
+  "new_performance_experiments": false
+}

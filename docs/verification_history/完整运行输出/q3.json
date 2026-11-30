@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "roles": [
+    {
+      "role": "validation",
+      "trials": 450,
+      "weighted_on_time_rate": 0.882476851851852,
+      "errors": {
+        "weighted_on_time_rate": 0.0,
+        "weighted_completion_rate": 0.0,
+        "weighted_tardiness_s": 0.0,
+        "cost": 0.0,
+        "action_scenarios": 0.0,
+        "invalid_actions": 0.0
+      },
+      "all_constraints_valid": true
+    },
+    {
+      "role": "precision",
+      "trials": 1800,
+      "weighted_on_time_rate": 0.8398379629629631,
+      "errors": {
+        "weighted_on_time_rate": 0.0,
+        "weighted_completion_rate": 0.0,
+        "weighted_tardiness_s": 0.0,
+        "cost": 0.0,
+        "action_scenarios": 0.0,
+        "invalid_actions": 0.0
+      },
+      "all_constraints_valid": true
+    }
+  ]
+}

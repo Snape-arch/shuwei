@@ -1,0 +1,6 @@
+{
+  "Damped_tuned": "Gamma2.0",
+  "Conditional": "Conditional_r0.01",
+  "Mix_history": "Mix_history_r0.1",
+  "Return": "Return_s0.0_f2.0"
+}

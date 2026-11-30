@@ -1,0 +1,32 @@
+Q3 validation 1 / 15
+Q3 validation 2 / 15
+Q3 validation 3 / 15
+Q3 validation 4 / 15
+Q3 validation 5 / 15
+Q3 validation 6 / 15
+Q3 validation 7 / 15
+Q3 validation 8 / 15
+Q3 validation 9 / 15
+Q3 validation 10 / 15
+Q3 validation 11 / 15
+Q3 validation 12 / 15
+Q3 validation 13 / 15
+Q3 validation 14 / 15
+Q3 validation 15 / 15
+Q3 matched frozen results {'role': 'validation', 'trials': 450, 'weighted_on_time_rate': 0.882476851851852, 'errors': {'weighted_on_time_rate': 0.0, 'weighted_completion_rate': 0.0, 'weighted_tardiness_s': 0.0, 'cost': 0.0, 'action_scenarios': 0.0, 'invalid_actions': 0.0}, 'all_constraints_valid': True}
+Q3 precision 1 / 15
+Q3 precision 2 / 15
+Q3 precision 3 / 15
+Q3 precision 4 / 15
+Q3 precision 5 / 15
+Q3 precision 6 / 15
+Q3 precision 7 / 15
+Q3 precision 8 / 15
+Q3 precision 9 / 15
+Q3 precision 10 / 15
+Q3 precision 11 / 15
+Q3 precision 12 / 15
+Q3 precision 13 / 15
+Q3 precision 14 / 15
+Q3 precision 15 / 15
+Q3 matched frozen results {'role': 'precision', 'trials': 1800, 'weighted_on_time_rate': 0.8398379629629631, 'errors': {'weighted_on_time_rate': 0.0, 'weighted_completion_rate': 0.0, 'weighted_tardiness_s': 0.0, 'cost': 0.0, 'action_scenarios': 0.0, 'invalid_actions': 0.0}, 'all_constraints_valid': True}

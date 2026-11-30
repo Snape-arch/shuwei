@@ -1,0 +1,73 @@
+\needspace{18\baselineskip}\section{Problem 3: Feedback-Adaptive Scheduling}
+\subsection{Analysis and Solution Strategy}
+A short disclosed prefix cannot determine realized duration. Job order also changes travel cost, equipment location and later punctuality. We model task duration conditional on the permitted prefixes. At each event time, we compare feasible first actions by simulating complete heuristic continuations~\cite{saa,dynamic}. The objective is
+\begin{equation}\max_\pi\ \mathbb E\left[\frac{\sum_i w_i\mathbf1\{C_i\le d_i,\ i\text{ completed}\}}{\sum_iw_i}\right].\end{equation}
+Weights, due times and completion times are $w_i,d_i,C_i$. We refer to this weighted on-time completion rate as punctuality. Policy $\pi$ uses only disclosed information; the scheduling horizon, cost budget, release times, precedence constraints and single-equipment occupancy are enforced as hard constraints. More scenarios reduce Monte Carlo error under a given duration model, but cannot remove distribution-shift bias. Cross-environment diagnostics show that duration shifts can change action rankings. We therefore update task-family duration shifts from completed-service feedback within each trial and use them in subsequent rolling decisions.
+\subsection{Information Access and Conditional Durations}
+Let $\mathcal F_t$ contain current time, cost, equipment zone, completed/attempted jobs, public task attributes, disclosed numerical prefixes and returned service durations. It also contains the posterior derived from this information. Hidden record identities, undisclosed prefix data and unexecuted true durations are excluded.
+
+Eligible source durations satisfy $D_i\ge1.2$, and service duration is $L_i=\alpha D_i+\beta$. We extract six principal components for each allowed prefix level and combine them with $Y_i=\log D_i$ in one shrinkage Gaussian joint model. Conditional on $X_O=x_O$,
+\begin{align}
+m_i&=\mu_Y+\Sigma_{YO}\Sigma_{OO}^{-1}(x_O-\mu_O),\\
+\sigma_i^2&=\Sigma_{YY}-\Sigma_{YO}\Sigma_{OO}^{-1}\Sigma_{OY}.
+\end{align}
+Truncate at $Y_i\ge\ell=\log1.2$. The same joint model simulates all three prefix levels, maintaining information consistency. The final policy buys no extra reviews: initial predictions use the disclosed 0.2-second prefix and later updates use returned service feedback.
+\subsection{A Structural Simplification of Reservations}
+Service starts at $s_i$, completes at $s_i+L_i$, and releases the equipment at $s_i+\max(L_i,b_i)$. Execution cost includes $0.1b_i$ with $b_i\ge0.2$. For a punctuality objective, reducing the reservation leaves completion unchanged and relaxes the admission and cost constraints. It also makes the equipment available no later than under the original reservation. If the action budget permits the extra waits needed to mimic a larger-reservation policy, those waits reproduce its later actions. Thus $b_i=0.2$ weakly dominates larger reservations within that policy class. Appendix~\ref{app:extra} supplies sufficient conditions under the 200-action limit.
+
+S1--S3 contain 8/12/16 jobs, with horizons 100/100/125 seconds, budgets 32/34/40 and review limits 4/6/8. For zone distance $d_i^{\rm zone}$, service starts at $s_i=t+d_i^{\rm zone}+0.5$ and costs $2+0.1b_i+0.2d_i^{\rm zone}$. Admission checks the reservation interval and cumulative cost before execution. This simplification does not minimize overrun; a different penalty or reservation rule needs a new analysis. The resulting final action set is execute a feasible job, wait until the next release, or stop.
+\subsection{Learning Family Distributions from Natural Feedback}
+\subsubsection{Family Shifts as Parameter Uncertainty}
+The official mechanism samples records independently with replacement. We preserve it and introduce $\theta_f$ to express uncertainty about the current family's duration law relative to the base model:
+\begin{equation}Y_i\mid X_i,\theta_f\sim\mathcal N(m_i+\theta_f,\sigma_i^2),\qquad Y_i\ge\ell.\end{equation}
+Completed tasks inform later members of the same family without assuming an extra common physical shock in the official simulator. We estimate prior scales from group-mean residuals obtained by leaving out one training environment at a time. We subtract the within-group noise contribution to the variance of the group means and shrink the resulting variance estimates toward the pooled variance:
+\begin{equation}(\tau_P,\tau_A,\tau_L)=(0.816938,0.709122,0.799564).\end{equation}
+An 81-point grid $\Theta=\{-2,-1.95,\ldots,2\}$ has initial weights
+$\pi_{f,0}(\theta)\propto\exp[-\theta^2/(2\tau_f^2)]$, forming a finite-support discrete normal approximation. We reset these prior weights at the start of every trial.
+\subsubsection{Updating with the Minimum-Duration Constraint}
+When task $j$ completes and its service duration $L_j$ is returned, we reconstruct $y_j=\log[(L_j-\beta)/\alpha]$. Let $\mathcal C_f(t)$ denote the set of same-family tasks whose complete service-duration feedback has arrived. For each task in this set, the truncated-normal likelihood is
+\begin{equation}\mathcal L_j(\theta)=\frac{\phi((y_j-m_j-\theta)/\sigma_j)}{\sigma_j\Phi((m_j+\theta-\ell)/\sigma_j)}\mathbf1_{y_j\ge\ell}.
+\end{equation}
+The truncation normalizer depends on $\theta$ and cannot be dropped. Bayes' rule gives
+\begin{equation}\pi_{f,t}(\theta)=\frac{\pi_{f,0}(\theta)\prod_{j\in\mathcal C_f(t)}\mathcal L_j(\theta)}{\sum_{u\in\Theta}\pi_{f,0}(u)\prod_{j\in\mathcal C_f(t)}\mathcal L_j(u)}.\end{equation}
+We use $\widehat\theta_{f,t}=\sum_{u\in\Theta}u\pi_{f,t}(u)$ to shift the joint model's $Y$ mean while keeping covariance unchanged. We then draw future duration scenarios. The prior tempers extreme updates based on limited feedback; accumulated data increasingly influence the posterior. Recomputing visible-history log-likelihoods avoids double-counting a task.
+
+The update is measurable with respect to $\mathcal F_t$. Subsequent simulation and action selection remain nonanticipative when they use these quantities only. Optimal policies allowed free feedback include policies that ignore it, so optimal information value is nonnegative. Posterior-mean substitution, finite scenarios and heuristic continuation are approximations whose actual gains require experiments. If a task is censored at the horizon, the trial ends and no further scheduling decision is made. Its unobserved full duration is not used to update the posterior.
+\subsection{Adaptive Action Comparison with Common Scenarios}
+For each candidate action $a$, common scenarios simulate the first action and its full nonanticipative continuation, with normalized on-time return $r(a,\omega_m)\in[0,1]$. We start with 16 scenarios and identify the leading surviving action $a^*$. If
+\begin{equation}\overline{r(a)-r(a^*)}+1.5\frac{s_{a,a^*}}{\sqrt n}<0,\end{equation}
+we stop evaluating action $a$ and eliminate it; the remaining candidates advance to 32 and then 64 scenarios. At the scenario cap, we select among the remaining actions, breaking primary ties by completion, then tardiness and finally cost. We generate 64 common scenarios per decision; computational savings come from evaluating fewer action--scenario pairs.
+
+The 1.5-standard-error rule is empirical, not a confidence guarantee. A separate Hoeffding--empirical-Bernstein rule~\cite{maurer2009} uses three scheduled looks and constructs simultaneous bounds for all action pairs. This rule differs from time-uniform confidence sequences~\cite{howard2021}. The rule often cannot certify a decision within the 64-scenario budget. We include it as a statistical control, not as a guarantee for the final allocation rule. Figure~\ref{fig:q3trace} combines a returned-feedback mechanism trace with the resulting schedule changes.
+\subsection{Environment Isolation and Frozen Experiments}
+The training split contains 16 environments and 246 source intervals. Duration diagnostics use leave-one-environment-out evaluation; affine calibration uses nested folds grouped by environment. We obtain 632 terminal-value labels from isolated teacher trajectories. We estimate feedback priors using only out-of-fold residuals from the training split. For transfer evaluation, we divide the training environments into two groups of eight. Each model is fitted on one group and evaluated on the other; each held-out group contains P/A/L source pools.
+
+We run $55\times3\times5\times30=24{,}750$ validation trials across fifty-five methods and 3,240 transfer trials across 18 methods. We retain only candidates whose mean transfer performance is no worse than that of the previous method. Among candidates within 0.2 percentage points of the best validation score, we select the one with the fewest action--scenario evaluations. The selected method is feedback-adaptive scheduling, which is then frozen.
+
+We then run ten prespecified comparisons over 4,500 trials using 30 new seeds. The paired difference interval for the first confirmation batch includes zero. We therefore keep the models and parameters fixed. Before running the fixed 7,200-trial precision extension, we specify 120 further seeds and four required comparisons in the experiment protocol. Both batches use new assignments drawn from the same four test environments; neither constitutes a blind test on unseen environments. We calculate difference intervals from 10,000 paired seed-block bootstrap resamples. Each resample retains all cases and mappings within each seed~\cite{bootstrap}.
+\subsection{Results, Ablations and Model Selection}
+Table~\ref{tab:q3main} reports weighted on-time completion (\%). Columns use different source pools and assignments, so their absolute levels are not directly comparable.
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Principal scheduling comparisons. Dashes denote evaluations not run.}\label{tab:q3main}
+\begin{tabular}{lrrrr}\toprule
+Method & Validation & Transfer & New 30 seeds & New 120 seeds\\\midrule
+Previous adaptive & 87.759 & 73.819 & 83.935 & 83.565\\
+Clean no-feedback ablation & 87.766 & 73.819 & 83.917 & 83.598\\
+Fixed 64 scenarios & 87.690 & 73.796 & 83.829 & ---\\
+Fixed 128 scenarios & 88.072 & --- & 83.525 & ---\\
+Feedback + fixed 64 & 88.083 & 74.537 & 84.387 & 84.001\\
+\rowcolor{selectedrow}\textbf{Feedback + adaptive} & 88.248 & 74.769 & 84.442 & 83.984\\
+Affine duration calibration & 88.412 & 71.753 & 85.081 & ---\\
+\bottomrule\end{tabular}\end{table}
+Across 120 additional seeds, the final policy achieves 83.984\% versus 83.565\% previously: a gain of 0.419 percentage points, with a 95\% interval of [0.040, 0.742]. Against the clean no-feedback ablation, the gain is 0.385 percentage points [0.008, 0.709]. These comparisons indicate that natural feedback improves average on-time completion (Figure~\ref{fig:q3results}).
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{figures/07_feedback_results.pdf}
+\caption{Feedback gains and computational tradeoffs in the fixed 120-seed extension. Intervals resample assignment-seed blocks, not new environments. Scenario-work savings and measured runtime are separate quantities.}\label{fig:q3results}\end{figure}
+With identical feedback, the fixed-64-scenario method attains 84.001\%, close to adaptive scheduling's 83.984\%, while the latter uses 51.5\% fewer action--scenario evaluations. With matched evaluation order, mean runtime is 59.54, 72.13 and 99.48 ms per trial for the previous adaptive policy, the final adaptive policy and the feedback-fixed-64 policy, respectively. Distribution updates add overhead: evaluation savings do not make the final policy faster than the previous one.
+
+A terminal residual model reduces out-of-fold MSE from 0.017416 to 0.014299 without improving scheduling. Second-action optimization, CVaR mixtures and other heuristic combinations likewise did not meet the joint selection criteria. Affine duration calibration performs well on the first batch of new assignments. However, its mean score on the environment-transfer evaluation is 2.066 percentage points below that of the previous adaptive policy, and the nested Brier score worsens from 0.178178 to 0.195611. We therefore do not adopt it based on its score on a single source pool.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/08_feedback_schedule.pdf}
+\caption{A fixed illustrative S3 trial: nominal mapping, first additional seed 2026112200. Returned feedback changes family beliefs and job order. The feedback and clean no-feedback policies both attain 90.625\% weighted punctuality here; this example explains mechanism, not average gain. Bands show posterior mean $\pm1$ SD, not confidence intervals.}\label{fig:q3trace}\end{figure}
+\subsection{Sensitivity, Failure Modes and Scope}
+The five $(\alpha,\beta)$ duration mappings across the three cases yield 15 sensitivity conditions. Further comparisons vary prior scale by 0.5/1/2, remove shrinkage, add posterior-variance noise, and change scenario budgets. Broad priors or posterior updates based on only a few residuals can amplify anomalous observations. Converting all parameter uncertainty into independent duration noise can also change job rankings excessively.
+
+In the 120-seed sample, the final policy's mean return over the worst-performing 20\% of trials is 51.351\%, versus 51.875\% previously: the lower tail does not improve. The mean score does not decrease in either transfer group, but the wide intervals do not establish performance in arbitrary environments. Location shifts, a finite grid and posterior-mean substitution can miss multimodality, scale changes and within-family heterogeneity. The simulated continuations do not update the feedback model using counterfactual outcomes. The resulting method is therefore an approximate feedback-adaptive rolling scheduler, not a full Bayes-adaptive dynamic program. On the studied source pools, natural feedback improves average on-time performance, while adaptive scenario allocation reduces the number of action--scenario evaluations.

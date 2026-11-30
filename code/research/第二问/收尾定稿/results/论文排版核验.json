@@ -1,0 +1,39 @@
+{
+  "total_pages": 34,
+  "chapter5_pages": [
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "chapter5_count": 5,
+  "nonappendix_pages": 25,
+  "extra_pages": [
+    29,
+    30
+  ],
+  "proof_pages": [
+    31,
+    32,
+    33,
+    34
+  ],
+  "warnings": [],
+  "pdf_sha256": "750299d18dd9a3337f2ad287375987e930cbb9a0df48c5988121a92c3fde38a1",
+  "rendered_pages": [
+    1,
+    2,
+    19,
+    20,
+    21,
+    22,
+    23,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ]
+}

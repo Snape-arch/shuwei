@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "future_payload_nan_mutation_invariant": true,
+  "delayed_observation_not_used_before_arrival": true,
+  "wrong_target_shape_rejected": true,
+  "coverage_guarantee_claimed": false,
+  "example": {
+    "method": "Damped6_Student4_cal",
+    "source": "EgoStandard",
+    "now_s": 0.999999872,
+    "target_time_s": 1.499999872,
+    "last_capture_time_s": 0.999999872,
+    "effective_prediction_lead_s": 0.5000000000000001,
+    "visible_observations": 31,
+    "mean_source": [
+      0.0783204982235722,
+      0.5270093643726879,
+      -0.06883942692730477
+    ],
+    "covariance_source": [
+      [
+        0.0030681595002909753,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0030681595002909753,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0030681595002909753
+      ]
+    ],
+    "weights": [
+      1.0
+    ],
+    "component_means_source": [
+      [
+        0.0783204982235722,
+        0.5270093643726879,
+        -0.06883942692730477
+      ]
+    ],
+    "component_matrices_source": [
+      [
+        [
+          0.0015340797501454877,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0015340797501454877,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0015340797501454877
+        ]
+      ]
+    ],
+    "component_matrix_kind": "Student_scatter",
+    "Student_df": 4,
+    "region_shape_source": [
+      [
+        0.0030681595002909753,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0030681595002909753,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0030681595002909753
+      ]
+    ],
+    "region90_threshold": 9.416708965010745,
+    "region95_threshold": 14.457431605509896,
+    "posterior_state_mean_at_last_capture_source": [
+      0.0626813340211686,
+      0.5312651018698391,
+      -0.08055718177279056,
+      0.07234787727175514,
+      -0.019687341993467215,
+      0.05420716084887878
+    ],
+    "posterior_state_covariance_at_last_capture_source": [
+      [
+        3.4987321614970393e-07,
+        0.0,
+        0.0,
+        1.0736403995074854e-05,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.4987321614970393e-07,
+        0.0,
+        0.0,
+        1.0736403995074854e-05,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.4987321614970393e-07,
+        0.0,
+        0.0,
+        1.0736403995074854e-05
+      ],
+      [
+        1.0736403995074854e-05,
+        0.0,
+        0.0,
+        0.0027247562154037075,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0736403995074854e-05,
+        0.0,
+        0.0,
+        0.0027247562154037075,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0736403995074854e-05,
+        0.0,
+        0.0,
+        0.0027247562154037075
+      ]
+    ],
+    "posterior_state_role": "base filtering state; mixtures are represented separately by forecast components",
+    "calibration_horizon_within_studied_range": true,
+    "distribution_target": "future recorded keypoint reference, not independent physical truth",
+    "coverage_guarantee": false,
+    "caveat": "arbitrary-h calibration interpolation and missing-observation replay require Q2 validation; source metadata must be permitted"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "Chinese manuscript structure rewrite v2",
+  "date": "2026-11-20",
+  "pages": 22,
+  "page_size": "A4",
+  "xelatex_passes": 3,
+  "all_pages_visually_reviewed": true,
+  "review_dpi": 85,
+  "latest_changed_pages_rechecked": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "no_overfull_undefined_missing_glyph_or_warning": true,
+  "embedded_Times_New_Roman_and_SimSun": true,
+  "full_paper_chapters_1_to_8": true,
+  "Q1_subsections_4_1_through_4_9": true,
+  "derivation_before_experimental_results": true,
+  "proof_appendices": true,
+  "official_class_and_cfg_unchanged": true,
+  "original_template_unchanged": true,
+  "pdf_sha256": "48be725cc0dca3e92f4b0a7e6dc13b97fa2bb91d22ef103316c5f4267578e91d",
+  "pdf_bytes": 390663,
+  "old_manuscript_archive": "归档/结构重写前_中文稿_v1",
+  "current_scope": "Expanded Chinese argument draft with Q2/Q3 placeholders; compress and translate after all questions are completed"
+}

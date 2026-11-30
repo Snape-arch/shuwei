@@ -1,0 +1,58 @@
+[
+  {
+    "stem": "01_prefix_information",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "stem": "02_paired_policy_effects",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "stem": "03_cost_performance",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "stem": "04_review_ablation",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "stem": "05_value_calibration",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "stem": "06_computation",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "stem": "07_predesignated_timeline",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  }
+]

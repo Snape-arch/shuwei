@@ -1,0 +1,13 @@
+﻿dataset,horizon_s,candidate_origins,time_matched,qualified_targets,bad_targets,quality_label_pairs,quality_positive_targets,qualified_targets_after_bad_history,all_good_path_targets,no_target_or_break
+EgoDemo,0.2,4716,4660,4636,24,4660,24,50,4617,56
+EgoDemo,0.5,4716,4578,4557,21,4578,21,52,4517,138
+EgoDemo,1.0,4716,4446,4421,25,4446,25,59,4361,270
+EgoDemo,2.0,4716,4176,4151,25,4176,25,50,4050,540
+EgoPro,0.2,3184,3168,3139,29,3168,29,78,3103,16
+EgoPro,0.5,3184,3142,3115,27,3142,27,85,3042,42
+EgoPro,1.0,3184,3104,3075,29,3104,29,91,2952,80
+EgoPro,2.0,3184,3024,2996,28,3024,28,94,2773,160
+EgoStandard,0.2,7612,7572,7533,39,7572,39,97,7501,40
+EgoStandard,0.5,7612,7512,7465,47,7512,47,108,7400,100
+EgoStandard,1.0,7612,7412,7375,37,7412,37,116,7248,200
+EgoStandard,2.0,7612,7212,7176,36,7212,36,119,6938,400

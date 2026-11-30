@@ -1,0 +1,30 @@
+{
+  "frozen_at": "2026-11-21T09:56:07.024384+00:00",
+  "before_test": true,
+  "files": {
+    "第三问\\第一版研究\\实验协议_v1.json": "dbfa4774590fc4f56fc56aeda4cecbea6fa0255682c29f0331f54b3ce22c3ca8",
+    "第三问\\第一版研究\\results\\final_policy.json": "5b34ae9ab691841d73d779f8e71ba6d5fbec6468618957d5fa47da80c26bc586",
+    "第三问\\第一版研究\\results\\duration_selection.json": "5592dbd887d85aed519306c2e28a9faee22bd268ecafedefa4733033e5daaed9",
+    "第三问\\第一版研究\\scripts\\q3_data.py": "55292bdd56c6d51aa9b35589e106c4e5896b25a3b08e1dc3608d9a26b28774e0",
+    "第三问\\第一版研究\\scripts\\q3_models.py": "2063a477e388c8bb52a09d0e4f51c477c7a2aa697e7f8338a129e97f3a5b61ae",
+    "第三问\\第一版研究\\scripts\\q3_world.py": "272cf86a81d57a6cfcde952441d69a24903e946b3996e7e711c40664ed8cf5da",
+    "第三问\\第一版研究\\scripts\\q3_planner.py": "607fd472d5e70b836bcdcc92b9f2f699a3f6a649d05071092409b554b4577e20",
+    "第三问\\第一版研究\\scripts\\q3_policy.py": "6aacd7d635628cbb9c81d524825c3c4e855f87a830026d582f14d74856c54069",
+    "第三问\\第一版研究\\scripts\\q3_native.c": "84b12f42526064b9d9f33c2ac4e3c25a1ff457bdd755b61878ec004ecb26f0ba",
+    "第三问\\第一版研究\\scripts\\run_q3.py": "5bc1db58540529b95e0934d8f9a261b53cb9b67487092e1923f07fb8f755d94e",
+    "第三问\\第一版研究\\results\\duration_family.pkl": "02c62a445d241e1a7bb7ccc0304a4cd262037f39eb720fa65b250fb758eea0aa",
+    "第三问\\第一版研究\\results\\duration_joint2_no_state.pkl": "51745c08954c6c5bb335be5ff933674751e84d1b64783e35565cc62778659af0",
+    "第三问\\第一版研究\\results\\duration_joint2_s25.pkl": "c51a52270b49620ed5febd75f1923905072e046880f462ea375e84e58b513cb2",
+    "第三问\\第一版研究\\results\\duration_joint2_s65.pkl": "2f808673d44a945c5fb145f9d78ee85bfdfd7738631f372301fcb34776bb2690",
+    "第三问\\第一版研究\\results\\duration_joint2_tempered.pkl": "6924ca372969fe5b07b971dc2da0c5468cb7de40ed92861e011d637a4165bec5",
+    "第三问\\第一版研究\\results\\duration_joint3_s65.pkl": "45dd511770a7c486c67b821bc3ce209757f7dd373ac5264568c4b2d80c202272",
+    "第三问\\第一版研究\\results\\duration_joint6_no_state.pkl": "a2f1a96ddf74bcf4de85d3874ff3aedb62d7b07a4b7272f052096673c92ebbea",
+    "第三问\\第一版研究\\results\\duration_joint6_s25.pkl": "3eed3538663117dc098efd41d26e39a9d53e4a60a71ba7ead0642fcf803a0318",
+    "第三问\\第一版研究\\results\\duration_joint6_s65.pkl": "bcd4d531894713a88bbd178daf92a826d9641ef46566852b460e2a4e4a4ded03",
+    "第三问\\第一版研究\\results\\duration_joint8_s25.pkl": "65b046dc7300c1b2156f3e4494e8e3ccfaef98d5f3dabc3f8a257345b1a81be6",
+    "第三问\\第一版研究\\results\\duration_joint8_s65.pkl": "f6bfaee6fd1db7c66cc5795d5bbf8cfddc197b1b015236763be44b72fa39d94c",
+    "第三问\\第一版研究\\results\\duration_ridge_log.pkl": "f8b66534582490f6775105f32f694f553d80d3e03cb12e37453a897993d29d61",
+    "第三问\\第一版研究\\results\\duration_selected.pkl": "717e39c44252fa1f0fd8bd919fe4eaea0203d670d9af73bce77f8e1e46e6239c"
+  },
+  "source": "validation selection only; no test prefixes or scheduling outcomes used"
+}

@@ -1,0 +1,1784 @@
+[
+  {
+    "path": "EgoDemo/E001/annotation.json",
+    "bytes": 877,
+    "crc32": "38b59413",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/bad_frame_ratio.json",
+    "bytes": 2118,
+    "crc32": "47757223",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/data/chunk-000/file-000.parquet",
+    "bytes": 3089018,
+    "crc32": "2e5cc140",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64231,
+    "crc32": "a8757100",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/meta/info.json",
+    "bytes": 10028,
+    "crc32": "6d3d6f73",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/meta/stats.json",
+    "bytes": 58929,
+    "crc32": "387e8fe9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/meta/tasks.parquet",
+    "bytes": 2168,
+    "crc32": "9113c311",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 50126915,
+    "crc32": "6dc90d06",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 49816484,
+    "crc32": "37a151fd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 63185390,
+    "crc32": "3a2f83a7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E001/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 64593561,
+    "crc32": "79eb9fc0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/annotation.json",
+    "bytes": 1893,
+    "crc32": "dfd359ec",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/bad_frame_ratio.json",
+    "bytes": 3435,
+    "crc32": "235a32c3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/data/chunk-000/file-000.parquet",
+    "bytes": 3249064,
+    "crc32": "be50b452",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64202,
+    "crc32": "3c7c1044",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/meta/info.json",
+    "bytes": 10028,
+    "crc32": "8ecf903f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/meta/stats.json",
+    "bytes": 58906,
+    "crc32": "76d93803",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/meta/tasks.parquet",
+    "bytes": 2168,
+    "crc32": "9113c311",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 55268298,
+    "crc32": "fffc1f60",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 55207200,
+    "crc32": "a878cc92",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 66904462,
+    "crc32": "f16e31ba",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E002/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 66074251,
+    "crc32": "e1c9dca0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/annotation.json",
+    "bytes": 674,
+    "crc32": "92919bd3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "d13d1918",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/data/chunk-000/file-000.parquet",
+    "bytes": 534639,
+    "crc32": "612c8265",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64200,
+    "crc32": "eaed61fe",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/meta/info.json",
+    "bytes": 10027,
+    "crc32": "f0eabfa3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/meta/stats.json",
+    "bytes": 58823,
+    "crc32": "7c6f5998",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 9987909,
+    "crc32": "99bdf807",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 10171368,
+    "crc32": "e549fe2c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 12019938,
+    "crc32": "f7c3b27e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E003/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 12646045,
+    "crc32": "1786919f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/annotation.json",
+    "bytes": 552,
+    "crc32": "126441be",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "7d11a702",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/data/chunk-000/file-000.parquet",
+    "bytes": 584078,
+    "crc32": "c3c50968",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64191,
+    "crc32": "edef13fd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/meta/info.json",
+    "bytes": 10037,
+    "crc32": "5bd5f091",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/meta/stats.json",
+    "bytes": 58809,
+    "crc32": "2517b3d4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 10784416,
+    "crc32": "de61a0be",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 10850553,
+    "crc32": "69d442b2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 12939900,
+    "crc32": "3083f587",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E004/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 13691198,
+    "crc32": "ea6bb1d9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/annotation.json",
+    "bytes": 690,
+    "crc32": "4310634f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/bad_frame_ratio.json",
+    "bytes": 263,
+    "crc32": "5a76b78a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/data/chunk-000/file-000.parquet",
+    "bytes": 611349,
+    "crc32": "271483f7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64236,
+    "crc32": "f7879902",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/meta/info.json",
+    "bytes": 10037,
+    "crc32": "d6fae307",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/meta/stats.json",
+    "bytes": 58761,
+    "crc32": "5cfda5e4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 12783484,
+    "crc32": "ffd9a88a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 12893893,
+    "crc32": "5d0c4e27",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 14285560,
+    "crc32": "0f20a662",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E005/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 14096650,
+    "crc32": "9781b2ef",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/annotation.json",
+    "bytes": 936,
+    "crc32": "a4b90bab",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "d6a3f076",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/data/chunk-000/file-000.parquet",
+    "bytes": 643291,
+    "crc32": "cfc07ee8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59649,
+    "crc32": "48091e85",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/meta/info.json",
+    "bytes": 8818,
+    "crc32": "60dfb113",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/meta/stats.json",
+    "bytes": 59058,
+    "crc32": "3312f6a9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/meta/tasks.parquet",
+    "bytes": 2093,
+    "crc32": "7db2cf3f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 25408399,
+    "crc32": "373d31c1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E006/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 26927220,
+    "crc32": "65a975ae",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/annotation.json",
+    "bytes": 853,
+    "crc32": "cd4c8a12",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/bad_frame_ratio.json",
+    "bytes": 4921,
+    "crc32": "5a22c05c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/data/chunk-000/file-000.parquet",
+    "bytes": 3407138,
+    "crc32": "21ca592e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59701,
+    "crc32": "4c7b4625",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/meta/info.json",
+    "bytes": 8819,
+    "crc32": "01138b4a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/meta/stats.json",
+    "bytes": 59168,
+    "crc32": "19f4bfae",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/meta/tasks.parquet",
+    "bytes": 2093,
+    "crc32": "962c56fd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 68458807,
+    "crc32": "97f1b82e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E007/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 69320183,
+    "crc32": "7e4995d0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/annotation.json",
+    "bytes": 900,
+    "crc32": "8bad21e7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "d12ed37a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/data/chunk-000/file-000.parquet",
+    "bytes": 1058125,
+    "crc32": "e3db7509",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59821,
+    "crc32": "33e8d895",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/meta/info.json",
+    "bytes": 8818,
+    "crc32": "e1fa84cb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/meta/stats.json",
+    "bytes": 59423,
+    "crc32": "9d8fadc1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/meta/tasks.parquet",
+    "bytes": 2078,
+    "crc32": "9ddb33ff",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 22557917,
+    "crc32": "f49a4957",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E008/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 24132220,
+    "crc32": "114a56fb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/annotation.json",
+    "bytes": 771,
+    "crc32": "60c4ebd3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "9222e2e5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/data/chunk-000/file-000.parquet",
+    "bytes": 600388,
+    "crc32": "b3b773b6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59676,
+    "crc32": "7e06ecd5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/meta/info.json",
+    "bytes": 8818,
+    "crc32": "2e8d7397",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/meta/stats.json",
+    "bytes": 59015,
+    "crc32": "5091124d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/meta/tasks.parquet",
+    "bytes": 2103,
+    "crc32": "5bf1efb8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 21753690,
+    "crc32": "aca3d34e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E009/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 25314463,
+    "crc32": "90eaccde",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/annotation.json",
+    "bytes": 785,
+    "crc32": "9ff2e1c5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/bad_frame_ratio.json",
+    "bytes": 1002,
+    "crc32": "bcfe3747",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/data/chunk-000/file-000.parquet",
+    "bytes": 705798,
+    "crc32": "a941fcc2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59737,
+    "crc32": "8cdbdb0c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/meta/info.json",
+    "bytes": 8818,
+    "crc32": "d3c6015e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/meta/stats.json",
+    "bytes": 59119,
+    "crc32": "a7fd8b5f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/meta/tasks.parquet",
+    "bytes": 2118,
+    "crc32": "9e14b133",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 24417283,
+    "crc32": "d1269331",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E010/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 23693744,
+    "crc32": "b460cf2f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/annotation.json",
+    "bytes": 834,
+    "crc32": "1fb37d2c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "458dc4d7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/data/chunk-000/file-000.parquet",
+    "bytes": 626302,
+    "crc32": "40c65688",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59755,
+    "crc32": "7a22c0fc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/meta/info.json",
+    "bytes": 8818,
+    "crc32": "6078f231",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/meta/stats.json",
+    "bytes": 58743,
+    "crc32": "9089422a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/meta/tasks.parquet",
+    "bytes": 2178,
+    "crc32": "209eea56",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 19653104,
+    "crc32": "573b828e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E011/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 22631796,
+    "crc32": "11593451",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/annotation.json",
+    "bytes": 1000,
+    "crc32": "3f5f7a13",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "55d6b190",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/data/chunk-000/file-000.parquet",
+    "bytes": 405380,
+    "crc32": "dba158c4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59934,
+    "crc32": "46900422",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/meta/info.json",
+    "bytes": 8818,
+    "crc32": "5f2c3ce4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/meta/stats.json",
+    "bytes": 59253,
+    "crc32": "59296c48",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/meta/tasks.parquet",
+    "bytes": 2218,
+    "crc32": "f3a48cf0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 11785644,
+    "crc32": "fa6a5344",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E012/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 13109408,
+    "crc32": "2a31ca80",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/annotation.json",
+    "bytes": 1303,
+    "crc32": "ae41ea16",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "fdb1bd00",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/data/chunk-000/file-000.parquet",
+    "bytes": 1285330,
+    "crc32": "c6364621",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59795,
+    "crc32": "7e60e6ff",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/meta/info.json",
+    "bytes": 8818,
+    "crc32": "ad4e09e0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/meta/stats.json",
+    "bytes": 58924,
+    "crc32": "e5b4ad6c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/meta/tasks.parquet",
+    "bytes": 2218,
+    "crc32": "f3a48cf0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 26174112,
+    "crc32": "12c0e012",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E013/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 27046474,
+    "crc32": "55a17d7e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/annotation.json",
+    "bytes": 674,
+    "crc32": "772661a7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "87a2216f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/data/chunk-000/file-000.parquet",
+    "bytes": 431258,
+    "crc32": "ac05ec3a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59956,
+    "crc32": "51f967d6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/meta/info.json",
+    "bytes": 8818,
+    "crc32": "5b273bb2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/meta/stats.json",
+    "bytes": 59450,
+    "crc32": "0aed3d7d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/meta/tasks.parquet",
+    "bytes": 2291,
+    "crc32": "aed48ea6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 13926221,
+    "crc32": "d95e4287",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E014/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 14353012,
+    "crc32": "a4f5fc49",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/annotation.json",
+    "bytes": 1240,
+    "crc32": "e7d05b34",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "06c23237",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/data/chunk-000/file-000.parquet",
+    "bytes": 1137645,
+    "crc32": "b9b488b5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59894,
+    "crc32": "ff592c26",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/meta/info.json",
+    "bytes": 8818,
+    "crc32": "740288dd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/meta/stats.json",
+    "bytes": 59015,
+    "crc32": "c833664e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/meta/tasks.parquet",
+    "bytes": 2291,
+    "crc32": "aed48ea6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 36342232,
+    "crc32": "263f9c0a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E015/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 38773853,
+    "crc32": "30e23503",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/annotation.json",
+    "bytes": 710,
+    "crc32": "134e760f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "b9ac99cc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/data/chunk-000/file-000.parquet",
+    "bytes": 394533,
+    "crc32": "21f43ae3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59752,
+    "crc32": "6952c358",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/meta/info.json",
+    "bytes": 8818,
+    "crc32": "72dc7a71",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/meta/stats.json",
+    "bytes": 58758,
+    "crc32": "0d2a9264",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/meta/tasks.parquet",
+    "bytes": 2203,
+    "crc32": "84a54547",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 12044528,
+    "crc32": "936e4dd2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E016/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 13436568,
+    "crc32": "7bc2dc43",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/annotation.json",
+    "bytes": 739,
+    "crc32": "4deba939",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "c57dd3c8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/data/chunk-000/file-000.parquet",
+    "bytes": 439809,
+    "crc32": "1bc5e694",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59910,
+    "crc32": "7c64efb4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/meta/info.json",
+    "bytes": 8818,
+    "crc32": "4d22edeb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/meta/stats.json",
+    "bytes": 59271,
+    "crc32": "2613ccb6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/meta/tasks.parquet",
+    "bytes": 2203,
+    "crc32": "84a54547",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 15057860,
+    "crc32": "41e319bc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E017/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 15866203,
+    "crc32": "46b33f85",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/annotation.json",
+    "bytes": 815,
+    "crc32": "6076d9e0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "0a2fff42",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/data/chunk-000/file-000.parquet",
+    "bytes": 471784,
+    "crc32": "91e084e7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59686,
+    "crc32": "54f2e29c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/meta/info.json",
+    "bytes": 8818,
+    "crc32": "b93117ca",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/meta/stats.json",
+    "bytes": 58977,
+    "crc32": "35d1f236",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/meta/tasks.parquet",
+    "bytes": 2148,
+    "crc32": "4f383fb4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 12389742,
+    "crc32": "2ab8d4de",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E018/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 13664682,
+    "crc32": "838acfa5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/annotation.json",
+    "bytes": 852,
+    "crc32": "4e2e6df9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "0ef87b97",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/data/chunk-000/file-000.parquet",
+    "bytes": 717512,
+    "crc32": "0e2e3315",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59776,
+    "crc32": "0b1cc7be",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/meta/info.json",
+    "bytes": 8818,
+    "crc32": "60708c9a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/meta/stats.json",
+    "bytes": 59328,
+    "crc32": "84341903",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/meta/tasks.parquet",
+    "bytes": 2148,
+    "crc32": "4f383fb4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 20151124,
+    "crc32": "ab496206",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E019/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 21801472,
+    "crc32": "b45d6314",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/annotation.json",
+    "bytes": 463,
+    "crc32": "235101dc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "5cf3004a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/data/chunk-000/file-000.parquet",
+    "bytes": 356041,
+    "crc32": "b329ef61",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59868,
+    "crc32": "d8c7c27c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/meta/info.json",
+    "bytes": 8818,
+    "crc32": "37380119",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/meta/stats.json",
+    "bytes": 59320,
+    "crc32": "7597f47f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/meta/tasks.parquet",
+    "bytes": 2163,
+    "crc32": "0991bb72",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 9773391,
+    "crc32": "a4070e0a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E020/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 10886776,
+    "crc32": "4473a0c6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/annotation.json",
+    "bytes": 474,
+    "crc32": "8a078e95",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "99cdf0a1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/data/chunk-000/file-000.parquet",
+    "bytes": 457736,
+    "crc32": "2dacfd26",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59804,
+    "crc32": "deb1f26b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/meta/info.json",
+    "bytes": 8818,
+    "crc32": "1c824c57",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/meta/stats.json",
+    "bytes": 59113,
+    "crc32": "6160eba4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/meta/tasks.parquet",
+    "bytes": 2163,
+    "crc32": "0991bb72",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 12216683,
+    "crc32": "080f7f54",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E021/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 12713279,
+    "crc32": "f47e863a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/annotation.json",
+    "bytes": 899,
+    "crc32": "894c9891",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "c57dd3c8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/data/chunk-000/file-000.parquet",
+    "bytes": 438351,
+    "crc32": "3732dd7b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59788,
+    "crc32": "45147191",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/meta/info.json",
+    "bytes": 8818,
+    "crc32": "4d22edeb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/meta/stats.json",
+    "bytes": 58974,
+    "crc32": "f37459b9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/meta/tasks.parquet",
+    "bytes": 2198,
+    "crc32": "0cc890bd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 10754871,
+    "crc32": "ca65d337",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E022/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 11805577,
+    "crc32": "6067f4be",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/annotation.json",
+    "bytes": 624,
+    "crc32": "72db1b88",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "937edde0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/data/chunk-000/file-000.parquet",
+    "bytes": 1272964,
+    "crc32": "abb10528",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59797,
+    "crc32": "c7df529c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/meta/info.json",
+    "bytes": 8818,
+    "crc32": "40facb3e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/meta/stats.json",
+    "bytes": 59029,
+    "crc32": "12d185f1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/meta/tasks.parquet",
+    "bytes": 2168,
+    "crc32": "76a416fc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 32661654,
+    "crc32": "3c0af1a4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E023/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 34007515,
+    "crc32": "985a9c0b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/annotation.json",
+    "bytes": 1192,
+    "crc32": "085b9ae1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "63b24d8e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/data/chunk-000/file-000.parquet",
+    "bytes": 564323,
+    "crc32": "0bde0659",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59869,
+    "crc32": "3bb4b2e0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/meta/info.json",
+    "bytes": 8818,
+    "crc32": "9f6ddc69",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/meta/stats.json",
+    "bytes": 59189,
+    "crc32": "8562ff1a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/meta/tasks.parquet",
+    "bytes": 2138,
+    "crc32": "f0ec5928",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 14701490,
+    "crc32": "bdb0161e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E024/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 17308202,
+    "crc32": "7086fb37",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/annotation.json",
+    "bytes": 727,
+    "crc32": "106c9668",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "a74cb43f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/data/chunk-000/file-000.parquet",
+    "bytes": 327370,
+    "crc32": "a245516c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59759,
+    "crc32": "f01f45bf",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/meta/info.json",
+    "bytes": 8818,
+    "crc32": "827c9438",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/meta/stats.json",
+    "bytes": 59204,
+    "crc32": "e2b45395",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/meta/tasks.parquet",
+    "bytes": 2103,
+    "crc32": "52e91538",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 6886430,
+    "crc32": "d3e6775f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E025/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 6930457,
+    "crc32": "e68412b9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/annotation.json",
+    "bytes": 1254,
+    "crc32": "8fbd3743",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "60ab2d28",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/data/chunk-000/file-000.parquet",
+    "bytes": 1484169,
+    "crc32": "8f578118",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59902,
+    "crc32": "c076be70",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/meta/info.json",
+    "bytes": 8818,
+    "crc32": "d518f3f2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/meta/stats.json",
+    "bytes": 59388,
+    "crc32": "09223c9b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/meta/tasks.parquet",
+    "bytes": 2198,
+    "crc32": "9d721bd9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 28311430,
+    "crc32": "6226a3df",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E026/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 26660152,
+    "crc32": "f619370b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/annotation.json",
+    "bytes": 796,
+    "crc32": "7b477e25",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/bad_frame_ratio.json",
+    "bytes": 58,
+    "crc32": "2ee30517",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/data/chunk-000/file-000.parquet",
+    "bytes": 3202734,
+    "crc32": "180d5553",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 59938,
+    "crc32": "bc953f7d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/meta/info.json",
+    "bytes": 8819,
+    "crc32": "52e812a1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/meta/stats.json",
+    "bytes": 59164,
+    "crc32": "dd0f48a8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/meta/tasks.parquet",
+    "bytes": 2178,
+    "crc32": "58b3cb2c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 52935589,
+    "crc32": "f8e9f6ec",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E027/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 53471288,
+    "crc32": "1b701300",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/annotation.json",
+    "bytes": 700,
+    "crc32": "56e3838a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "8a13d31f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/data/chunk-000/file-000.parquet",
+    "bytes": 624096,
+    "crc32": "27515085",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64178,
+    "crc32": "97d6336b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/meta/info.json",
+    "bytes": 10027,
+    "crc32": "ca7424a1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/meta/stats.json",
+    "bytes": 58766,
+    "crc32": "ef87577d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 13158311,
+    "crc32": "4b256c04",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 13527108,
+    "crc32": "a840d622",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 14637211,
+    "crc32": "dc703d89",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E028/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 15553973,
+    "crc32": "f09356b2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/annotation.json",
+    "bytes": 665,
+    "crc32": "91926521",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "1831d5a6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/data/chunk-000/file-000.parquet",
+    "bytes": 529258,
+    "crc32": "57d49388",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64181,
+    "crc32": "c66a9dac",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/meta/info.json",
+    "bytes": 10037,
+    "crc32": "0cd5e4ec",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/meta/stats.json",
+    "bytes": 58756,
+    "crc32": "4fbe2721",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 14188054,
+    "crc32": "4ac143b6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 14500034,
+    "crc32": "711b0deb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 15548999,
+    "crc32": "d886936c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E029/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 16386608,
+    "crc32": "70828652",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/annotation.json",
+    "bytes": 686,
+    "crc32": "21b17c70",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "8bd3da45",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/data/chunk-000/file-000.parquet",
+    "bytes": 551169,
+    "crc32": "1e79ad02",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64128,
+    "crc32": "441065af",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/meta/info.json",
+    "bytes": 10037,
+    "crc32": "530b2b93",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/meta/stats.json",
+    "bytes": 58689,
+    "crc32": "c7f5249f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 13902731,
+    "crc32": "5822398e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 14297933,
+    "crc32": "740c8d5e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 15817064,
+    "crc32": "142f6e7e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E030/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 16820289,
+    "crc32": "7e5c5cd3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/annotation.json",
+    "bytes": 812,
+    "crc32": "3202035b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/bad_frame_ratio.json",
+    "bytes": 57,
+    "crc32": "9b88af02",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/data/chunk-000/file-000.parquet",
+    "bytes": 702788,
+    "crc32": "e6d178f5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/meta/episodes/chunk-000/file-000.parquet",
+    "bytes": 64168,
+    "crc32": "7919d6e1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/meta/info.json",
+    "bytes": 10037,
+    "crc32": "0ff58bfa",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/meta/stats.json",
+    "bytes": 58806,
+    "crc32": "6186e24a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/meta/tasks.parquet",
+    "bytes": 2158,
+    "crc32": "548f104e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/videos/observation.images.head_left/chunk-000/file-000.mp4",
+    "bytes": 14654141,
+    "crc32": "88d68bc2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/videos/observation.images.head_right/chunk-000/file-000.mp4",
+    "bytes": 14851986,
+    "crc32": "d593a5c0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/videos/observation.images.left_wrist/chunk-000/file-000.mp4",
+    "bytes": 16331499,
+    "crc32": "4dfe7fa8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoDemo/E031/videos/observation.images.right_wrist/chunk-000/file-000.mp4",
+    "bytes": 16989976,
+    "crc32": "02a76220",
+    "encrypted": false
+  }
+]

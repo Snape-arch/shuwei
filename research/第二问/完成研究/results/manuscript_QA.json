@@ -1,0 +1,41 @@
+{
+  "pages": 33,
+  "chapter5_physical_pages": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "chapter5_pages": 8,
+  "extracted_pdf": "第二问\\完成研究\\报告\\第二问第五章_阅读版.pdf",
+  "rendered_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    32,
+    33
+  ],
+  "contact_sheets": [
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文完成稿_v1\\build\\QA_final\\contact_1.png",
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文完成稿_v1\\build\\QA_final\\contact_2.png",
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文完成稿_v1\\build\\QA_final\\contact_3.png",
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文完成稿_v1\\build\\QA_final\\contact_4.png"
+  ],
+  "overfull": false,
+  "undefined": false,
+  "rendered_for_visual_review": true
+}

@@ -1,0 +1,49 @@
+{
+  "B0": {
+    "kind": "hold"
+  },
+  "B1_CV": {
+    "kind": "poly",
+    "degree": 1,
+    "window": 0.1
+  },
+  "B2_quadratic": {
+    "kind": "poly",
+    "degree": 2,
+    "window": 0.5
+  },
+  "M0_KF": {
+    "kind": "kf"
+  },
+  "Mdrop": {
+    "kind": "kf",
+    "drop": true
+  },
+  "M1_R": {
+    "kind": "kf",
+    "quality": true
+  },
+  "M2_Q": {
+    "kind": "kf",
+    "gain": 0.0
+  },
+  "M3_robust": {
+    "kind": "kf",
+    "tau": 1e+30
+  },
+  "M4_RQ": {
+    "kind": "kf",
+    "quality": true,
+    "gain": 0.0
+  },
+  "M5_RQrobust": {
+    "kind": "kf",
+    "quality": true,
+    "gain": 0.0,
+    "tau": 1e+30
+  },
+  "D0_damped_KF": {
+    "kind": "kf",
+    "gamma": 4.0
+  }
+}

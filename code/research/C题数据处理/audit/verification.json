@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "records_verified": 69,
+  "coordinate_values_compared": 8324820,
+  "quaternion_values_compared": 11099760,
+  "hand_observations_verified": 132140,
+  "joint_observations_verified": 2774940,
+  "official_environment_split": true,
+  "source_value_roundtrip_exact": true,
+  "backward_differences_causal": true,
+  "semantic_intervals_verified": 349,
+  "task_graph_references_valid": true,
+  "no_interpolation": true,
+  "no_smoothing": true,
+  "no_model_test_evaluation": true
+}

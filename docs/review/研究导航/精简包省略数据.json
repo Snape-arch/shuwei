@@ -1,0 +1,7 @@
+{
+  "reason": "Official-data-derived large split trajectories remain in complete research archive; reproduce preprocessing for full training/replay",
+  "files": [
+    "最终整合/代码与模型/C题数据处理/processed/splits/train_hand_observations.parquet",
+    "最终整合/代码与模型/C题数据处理/processed/splits/validation_hand_observations.parquet"
+  ]
+}

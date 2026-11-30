@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.4.1",
+    "pandas": "3.0.0",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "25.0.0",
+    "matplotlib": "3.10.8",
+    "pillow": "12.1.0",
+    "ortools": "9.15.6755"
+  },
+  "manifest_files": 455,
+  "external_vendor_used": false
+}

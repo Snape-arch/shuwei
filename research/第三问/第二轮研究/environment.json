@@ -1,0 +1,17 @@
+{
+  "python": "3.14.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.4.1",
+    "pandas": "3.0.0",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "25.0.0",
+    "matplotlib": "3.10.8"
+  },
+  "ortools": "9.15.6755",
+  "base_source": "第一版研究/scripts",
+  "native_backend": "第一版研究/build/q3_native.dll",
+  "policy_workers": 4,
+  "cp_benchmark_workers": 2
+}

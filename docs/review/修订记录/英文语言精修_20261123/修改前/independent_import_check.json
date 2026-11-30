@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "standalone_zip_compiled": true,
+  "compiler": "XeLaTeX",
+  "fresh_extract": true,
+  "only_bundled_fonts_and_inputs": true,
+  "main_pages": 24,
+  "text_identical_to_delivered_pdf": true,
+  "online_overleaf_account_used": false
+}

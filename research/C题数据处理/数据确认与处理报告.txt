@@ -1,0 +1,90 @@
+C题数据确认与预处理报告
+日期：2026-11-20
+
+一、结论
+已完成三套原始包的完整性检查、全部69条记录的读取与对齐、官方划分核验、数值标准化存储、质量标记解析和初步观察。
+已保存可复现脚本。原始下载包保留，未覆盖观测值；没有执行模型训练、测试集模型评价、插值或平滑。
+三套原始压缩包总大小与题面一致，但提供包的说明附件目录与英文题面不完全一致，详见第四部分。
+
+二、数量与完整性
+记录：69；环境：24；源时间戳：66,070。
+按双手展开：132,140条观测；按21关键点展开：2,774,940条观测。
+来源 | 记录数 | 时间戳 | 双手观测 | 来源低质量标记
+EgoDemo | 31 | 16,414 | 32,828 | 159
+EgoPro | 14 | 17,642 | 35,284 | 440
+EgoStandard | 24 | 32,014 | 64,028 | 401
+
+三套原始包共5,834,008,305字节。外层与已解出的内部ZIP通过CRC对应检查，三个原始包全部成员CRC读取通过。
+这些检查证明内部传输与解包一致性，不是组委会公开SHA256认证；当前未提供官方散列清单。
+自生成SHA256清单：archive_manifest_generated.csv；校验明细：integrity.json。
+
+划分 | 记录数 | 环境数 | 源时间戳
+train | 55 | 16 | 47,046
+validation | 7 | 4 | 6,783
+test | 7 | 4 | 12,241
+
+环境和scene没有跨集合重叠。训练与测试有3个operator_id重叠，符合题面已提示的限制，不能称为完全未见人员验证。
+共有349个原始语义区间，343个符合共同抽样的时长条件；全部区间起止时间及文字与官方源索引相符。
+共同任务表共36个任务，S1/S2/S3分别8/12/16个，前置任务引用核对通过。
+
+三、初步观察与处理
+1. 手部位置字段均可解析且数值有限；但仍有1,000个时间戳×单手观测有原始低质量标记，占0.7568%。
+   低质量原因包括occlusion和near edge。它们全部保留，未通过补值把它们伪装为合格观测。
+   当前参考候选共131,140条，是质量标记下的含噪记录参考，不是手或商品物理真值。
+2. 不需要因为数据包体积较大就先训练视觉模型。实际包中EgoPro/EgoStandard已导出CSV数值表，EgoDemo为Parquet。
+   原始包内没有MCAP容器；MP4视频仍保留在原ZIP中，本次CRC全检但没有完整解码所有视频。
+3. 使用原始时间；CSV来源先做整数纳秒减法，再换算相对秒。没有统一成固定30Hz网格，部分记录约25Hz。
+   超过3个标称周期的时间间断为0个双手展开观测；首帧差分保留NaN。
+   核对过EgoPro/EgoStandard轨迹、质量、相机与视频帧索引时间轴；语义事件为稀疏时间，不能要求每帧一条。
+4. 训练参考差分产生的速度诊断阈值为1.627772898原始长度单位/秒，标记142条观测。
+   只作为检查线索，不作为错误标签，没有据此删数据或重新选择测试集。
+5. 保留全部21关键点和旋转，同时提供索引0的紧凑观察表。该选择可替换，尚不作为队伍最终状态定义。
+   仅EgoDemo元数据提供完整解剖点名；CSV来源仅有索引，暂用keypoint_00等名称，未伪造对应关系。
+6. 质量事件稀少，仅报告高准确率容易产生误导。训练集图示用于观察，不用测试表现反复调模型。
+
+四、已确认的附件和解释边界
+当前提供包未包含以下题面所列文件：
+- file_manifest.csv
+- Data_Documentation/record_index.csv
+- Data_Documentation/record_split.csv
+- Data_Documentation/attachment_guide.md
+- Data_Documentation/missing_observation_experiments.md
+- Restocking_Tasks_and_Constraints/tasks_and_evaluation.md
+已提供Restocking_Tasks_and_Constraints/record_split.csv，可按官方划分继续处理；不要另造划分。
+已提供Problem_3_Requirements.pdf，包含详细协议，可用于核对第三问规则；没有将其擅自改名为官方缺失文件。
+实际数据包没有独立字段字典，坐标长度单位、CSV关键点的完整解剖映射仍需官方说明确认。
+因此位置字段保留_source后缀，未强行标成米，也未把不同记录世界原点拼成统一场地。
+本地数据包里的元数据、视频与CSV保留来源信息；未访问其他账户，也未向外部平台上传。
+
+五、已完成的验证
+独立重新读取全部69条源记录，逐值比较8,324,820个坐标值及11,099,760个四元数分量，转换前后一致。
+核对双手与关键点行数、唯一键、时间顺序、参考候选条件、因果后向差分、官方环境划分、语义区间和任务前置关系。
+验证结果：audit/verification.json；逐记录明细：audit/roundtrip_verification.csv。
+该验证证明读取与转换一致，不证明原始观测无误或模型已经准确。
+
+六、主要输出及使用
+processed/splits/train_hand_observations.parquet：训练观测。
+processed/splits/validation_hand_observations.parquet：验证观测。
+processed/splits/test_hand_observations.parquet：测试观测；保留冻结后评价用途。
+processed/joints/：全部21点位置、旋转；69个分区文件。
+processed/poses/、processed/camera/：头部和相机位姿、原始标定数值序列。
+processed/hand_observations.csv.gz：紧凑双手观察表的压缩CSV。
+processed/record_index_generated.csv：自生成记录索引，含原始文件与官方划分映射。
+processed/offline_labels/：完整语义区间，单独保存以避免在线信息泄漏。
+processed/quality_intervals.csv：连续质量状态区间。
+audit/：结构、对齐、交叉核查、验证及摘要。
+figures/data_overview.png、figures/training_trajectory_quality.png：数据概览及训练片段轨迹图。
+字段说明.json：每列含义、单位状态及使用边界。
+处理数据约220.0MB，原始视频仍可从保留的ZIP按需读取。
+
+下一步可直接读取训练观测与全21点表，队伍自行确定最终代表点和状态定义，再实施第一问基线。
+第二问人工遮蔽时，必须同步隐藏相应派生特征并重新计算；不能直接使用全观测表中的速度。
+第三问策略输入必须排除完整源标识、语义描述、片段终点、总时长与未来数据，具体遵守原始协议。
+付费复核并不是打开本地完整文件读取未来；当前预处理结果并未授予策略额外信息。
+
+七、复现
+在项目根目录运行：python C题数据处理/scripts/run_pipeline.py
+重新执行全包CRC检查时加：--full-integrity
+Python 3.14.2；numpy 2.4.1；pandas 3.0.0；pyarrow 25.0.0；matplotlib 3.10.8。
+依赖列于requirements.txt。脚本和报告含AI辅助实现，应在参赛实际使用时按规则核验、记录及披露。
+尚未确认的单位、点名和缺失说明文件，不通过猜测补齐。

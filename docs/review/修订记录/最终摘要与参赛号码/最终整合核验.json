@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "team": "SWBMCM2635565",
+  "pages": {
+    "Windows": {
+      "main_pages": 25,
+      "total_pages": 36,
+      "team_checked_on_pages": 35,
+      "summary_one_page": true
+    },
+    "Overleaf": {
+      "main_pages": 25,
+      "total_pages": 36,
+      "team_checked_on_pages": 35,
+      "summary_one_page": true
+    }
+  },
+  "protected_manuscript_files": 55,
+  "frozen_research_files": 127,
+  "all_hashes_unchanged": true,
+  "formulas_preserved": true,
+  "zip": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\SWBMCM2635565_Overleaf中文版_v4.zip",
+  "zip_sha256": "0c744f3e364883a9dd721f789f523eede7ecc322112013d4facec0c20e1f80b6",
+  "zip_crc_passed": true,
+  "online_overleaf_compile_tested": false,
+  "visual_review_pending": false,
+  "visual_review_passed": true,
+  "final_review_date": "2026-11-23"
+}

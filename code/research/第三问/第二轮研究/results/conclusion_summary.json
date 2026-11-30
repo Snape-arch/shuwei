@@ -1,0 +1,37 @@
+{
+  "selected": "adaptive_base",
+  "results": {
+    "validation": {
+      "selected_rate": 0.8775925925925926,
+      "selected_cost": 24.70605079034151,
+      "selected_reviews": 0.0,
+      "selected_ms": 78.60212355477012,
+      "baseline64_rate": 0.8768981481481481,
+      "rate_difference": 0.0006944444444444447,
+      "rate_lo": -0.0009490740740740742,
+      "rate_hi": 0.0024305555555555556,
+      "work_reduction_fraction": 0.48067773646732626,
+      "runtime_reduction_fraction": 0.019019576115751224,
+      "near_optimal_tolerance_absolute": 0.005,
+      "paired_interval_lower_above_minus_tolerance": true
+    },
+    "new_seed_audit": {
+      "selected_rate": 0.8739351851851851,
+      "selected_cost": 24.68258169392078,
+      "selected_reviews": 0.0,
+      "selected_ms": 54.34545644817667,
+      "baseline64_rate": 0.873125,
+      "rate_difference": 0.0008101851851851847,
+      "rate_lo": -0.0010190972222222225,
+      "rate_hi": 0.002708333333333333,
+      "work_reduction_fraction": 0.4739492683555727,
+      "runtime_reduction_fraction": 0.3476675519491583,
+      "near_optimal_tolerance_absolute": 0.005,
+      "paired_interval_lower_above_minus_tolerance": true
+    }
+  },
+  "new_seed_status": "New randomized assignments on the SAME four already inspected test environments; not new unseen environments and not organizer final seeds",
+  "trials": 14400,
+  "policies": 20,
+  "all_nominal_thresholds_passed": true
+}

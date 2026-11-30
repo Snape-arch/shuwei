@@ -1,0 +1,40 @@
+\section{符号说明}
+主要符号集中列于本章，临时计算量在首次出现处定义。
+预测区域水平使用$\tau$，与第三问的时长映射参数$\alpha$区分；
+观测矩阵写作$H_{\mathrm{obs}}$，与场景时间上限$H_{\mathrm{sc}}$区分。
+第二、三问表中符号按题面条件预留，后续求解时在本章统一补充。
+
+\begin{longtable}{p{.27\linewidth}p{.66\linewidth}}
+\caption{三问主要符号及使用范围。长度单位未确认时不标为米。}\label{tab:notation}\\
+\toprule 符号 & 含义\\ \midrule
+\endfirsthead
+\toprule 符号 & 含义（续）\\ \midrule
+\endhead
+\bottomrule
+\endfoot
+$t_k,\Delta_k,h$ & 采集时刻、相邻时间差、从预测起点计的实际时距，单位秒\\
+$\mathcal I_t$ & 截至$t$已经采集且实际返回的信息集合\\
+$d,o_j$ & 数据来源索引、单条记录的坐标平移原点\\
+$\ell_d^{\mathrm{fit}},\ell_d^{\mathrm{ev}}$ & 拟合用来源长度尺度、已锁定的评价用来源长度尺度\\
+$p_t,v_t,x_t$ & 代表点位置、潜在速度及六维状态$x_t=(p_t^\top,v_t^\top)^\top$\\
+$z_t,\varepsilon_t$ & 记录位置及模型中的观测噪声\\
+$H_{\mathrm{obs}}$ & 位置观测矩阵$[I_3\ 0]$\\
+$F(h),Q_d(h),R_d$ & 状态转移矩阵、过程噪声协方差、观测噪声协方差\\
+$\gamma,q_d,r_d$ & 速度衰减率、连续随机驱动强度、观测噪声方差\\
+$\hat x_{t|t},P_{t|t}$ & 状态滤波均值与后验协方差\\
+$e_k,S_k,K_k$ & 创新、创新协方差、卡尔曼增益\\
+$B_t,\theta_{d,b}$ & 二元低质量标记、给定当前质量$b$的未来低质量概率\\
+$\mu_{t,h},V_{t,h}$ & 未来记录预测均值、高斯参考协方差\\
+$T_{d,h},\Sigma_{t,h}$ & Student密度温度、散布矩阵$\Sigma_{t,h}=T_{d,h}V_{t,h}$\\
+$\tau,u_{t,h},c_{\tau,d,h}$ & 经验区域目标水平、标准化误差分数、校准分位阈值\\
+$\mathcal R_{\tau,t,h}$ & 经验预测区域，与密度的理论概率区域分开定义\\
+$J,r_{\mathrm{eq}}$ & 多时距环境宏平均MDE、预测区域等体积球半径\\
+$M_t,k_{\mathrm{path}}$ & 十检查点最大标准化分数、路径阈值放大因子\\
+$c_{\mathrm{obs}},\delta_{\mathrm{obs}}$ & 第二问每次请求成本、观测返回延迟\\
+$\pi_{\mathrm{obs}}$ & 第二问基于可用信息的请求与等待策略\\
+$i,s_i,b_i$ & 第三问任务索引、开始时刻、预留服务时长\\
+$D_i,L_i$ & 源区间标注时长、场景实际服务时长\\
+$\alpha,\beta$ & 题面时长映射$L_i=\alpha D_i+\beta$的参数\\
+$H_{\mathrm{sc}},C_{\max}$ & 场景时间上限、成本预算\\
+$\pi_{\mathrm{sched}}$ & 第三问任务顺序及复核、等待决策\\
+\end{longtable}

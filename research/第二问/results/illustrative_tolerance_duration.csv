@@ -1,0 +1,10 @@
+﻿role,delta,training_rms_multiple,empirical_prefix_s,first_checkpoint_coverage,scope
+calibration,1.7163173359707586,0.25,0.1,0.9880636724386729,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+calibration,3.4326346719415173,0.5,0.2,1.0000000000000004,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+calibration,6.865269343883035,1.0,0.5,1.0000000000000004,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+validation,1.7163173359707586,0.25,0.1,0.9943156362007163,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+validation,3.4326346719415173,0.5,0.2,0.9986559139784941,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+validation,6.865269343883035,1.0,0.4,0.9999999999999994,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+test,1.7163173359707586,0.25,0.1,0.9876093043142457,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+test,3.4326346719415173,0.5,0.3,1.0000000000000009,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"
+test,6.865269343883035,1.0,0.5,1.0000000000000009,"qualified-2s-cohort, marginal checkpoint coverage >=95% until first failure; not a safety guarantee"

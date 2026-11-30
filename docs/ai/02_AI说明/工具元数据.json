@@ -1,0 +1,19 @@
+{
+  "tool": "OpenAI Codex",
+  "model": "GPT-6.1 Sol",
+  "model_id": "gpt-6.1-sol",
+  "developer": "OpenAI",
+  "model_release_date": "2026-09-29",
+  "model_confirmed_by_user": true,
+  "release_sources": [
+    "https://deploymentsafety.openai.com/gpt-6-1-sol",
+    "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-99a06ddef837dc53"
+  ],
+  "verified_date": "2026-11-23",
+  "documented_usage_dates": [
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23"
+  ]
+}

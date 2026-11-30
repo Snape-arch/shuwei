@@ -1,0 +1,166 @@
+{
+  "version": "q3-first-20261121",
+  "objective": "lexicographic expected weighted on-time completion; completion, tardiness, cost as tie-breakers",
+  "official_validation_seeds": [
+    2026111700,
+    2026111701,
+    2026111702,
+    2026111703,
+    2026111704,
+    2026111705,
+    2026111706,
+    2026111707,
+    2026111708,
+    2026111709,
+    2026111710,
+    2026111711,
+    2026111712,
+    2026111713,
+    2026111714,
+    2026111715,
+    2026111716,
+    2026111717,
+    2026111718,
+    2026111719,
+    2026111720,
+    2026111721,
+    2026111722,
+    2026111723,
+    2026111724,
+    2026111725,
+    2026111726,
+    2026111727,
+    2026111728,
+    2026111729
+  ],
+  "self_defined_test_seeds": [
+    2026111800,
+    2026111801,
+    2026111802,
+    2026111803,
+    2026111804,
+    2026111805,
+    2026111806,
+    2026111807,
+    2026111808,
+    2026111809,
+    2026111810,
+    2026111811,
+    2026111812,
+    2026111813,
+    2026111814,
+    2026111815,
+    2026111816,
+    2026111817,
+    2026111818,
+    2026111819,
+    2026111820,
+    2026111821,
+    2026111822,
+    2026111823,
+    2026111824,
+    2026111825,
+    2026111826,
+    2026111827,
+    2026111828,
+    2026111829
+  ],
+  "test_seed_status": "user-authorized self-defined held-out seeds; not organizer final seeds",
+  "mappings": [
+    {
+      "alpha": 1.0,
+      "beta": 0.5
+    },
+    {
+      "alpha": 0.75,
+      "beta": 0.5
+    },
+    {
+      "alpha": 1.5,
+      "beta": 0.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "beta": 1.0
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "S1",
+      "jobs": 8,
+      "horizon_s": 100,
+      "cost_budget": 32,
+      "observation_limit": 4
+    },
+    {
+      "case_id": "S2",
+      "jobs": 12,
+      "horizon_s": 100,
+      "cost_budget": 34,
+      "observation_limit": 6
+    },
+    {
+      "case_id": "S3",
+      "jobs": 16,
+      "horizon_s": 125,
+      "cost_budget": 40,
+      "observation_limit": 8
+    }
+  ],
+  "fit": "16 official training environments; grouped CV; validation for selection; freeze before test",
+  "policy_seed": 82137,
+  "policy_does_not_receive_trial_seed": true,
+  "prefix_levels": [
+    0.2,
+    0.6,
+    1.0
+  ],
+  "source_sampling": "random.Random(seed).choice; CSV pool order; sorted jobs; reinitialized per case",
+  "joint_information_model": "shrunk Gaussian model of training prefix-summary latent variables and log duration; conditional joint simulation; no nearest-prefix lookup",
+  "core_particle_count": 32,
+  "screen_top_k": 3,
+  "paired_margin_candidates": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "reserve_main": 0.2,
+  "methods": [
+    "EDD",
+    "SPT",
+    "weighted_rule",
+    "CP_mean_rolling",
+    "SAA_static",
+    "SAA_rolling",
+    "random_review",
+    "fixed_review",
+    "variance_review",
+    "criticality_review",
+    "VOI_all",
+    "VOI_screen",
+    "VOI_no_boundary",
+    "VOI_no_critical",
+    "VOI_one_level",
+    "VOI_no_gate",
+    "prior_rolling",
+    "reserve_mean",
+    "reserve_q90"
+  ],
+  "extra_diagnostics": [
+    "training-group duration CV",
+    "prefix-level distribution calibration",
+    "joint-model/no-state-feature ablation",
+    "candidate screening misses and action changes",
+    "particle count 16/32/64",
+    "top-k 1/3/5",
+    "reservation Pareto",
+    "CP-SAT status/gap and fixed time budget",
+    "independent protocol tests and hidden-future replacement",
+    "all common metrics and paired seed-block differences"
+  ],
+  "conditions_sha256": "d81d08a08407bc07078ca6e025a80cdcc58643a2e95a94e32076a3e14e6ccd2c"
+}

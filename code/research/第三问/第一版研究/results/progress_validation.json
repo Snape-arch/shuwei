@@ -1,0 +1,15 @@
+{
+  "completed_batches": 405,
+  "total_new_batches": 405,
+  "seconds": 451.0195675000432,
+  "last": {
+    "method": "with_state_rolling",
+    "case": "S3",
+    "alpha": 1.0,
+    "beta": 1.0,
+    "trials": 30,
+    "on_time": 0.790625,
+    "invalid": 0,
+    "seconds": 4.111821600177791
+  }
+}

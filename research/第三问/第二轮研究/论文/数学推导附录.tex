@@ -1,0 +1,113 @@
+
+\subsection{条件时长与服务时长}
+
+记三段累计可见前缀的低维摘要为$X_0,X_1,X_2$，源区间对数时长为$Y=\log D$。在每个任务族内，以收缩协方差拟合
+
+
+\begin{equation*} (X_0,X_1,X_2,Y)\sim\mathcal N(\mu,\Sigma),\qquad Y\ge \log1.2. \end{equation*}
+
+
+高斯部分是参数化近似；观测特征由有界裁剪与PCA得到，不能声称真实摘要服从高斯。将当前已观测坐标记为$O$，未观测坐标记为$U$，则截断前的条件参数为
+
+
+\begin{equation*}m_U=\mu_U+\Sigma_{UO}\Sigma_{OO}^{-1}(x_O-\mu_O),\qquad C_U=\Sigma_{UU}-\Sigma_{UO}\Sigma_{OO}^{-1}\Sigma_{OU}.\end{equation*}
+
+
+取其中$Y$的均值参数$m$、标准差$s$，并在$Y\ge L=\log1.2$上截断。令$z=(m-L)/s$，有
+
+
+\begin{equation*}\mathbb E[D^k\mid\mathcal I]=\exp(km+k^2s^2/2)\frac{\Phi(z+ks)}{\Phi(z)},\quad k=1,2.\end{equation*}
+
+
+证明：在截断高斯积分中，将$ky-(y-m)^2/(2s^2)$配方为$-(y-m-ks^2)^2/(2s^2)+km+k^2s^2/2$，再除以截断概率$\Phi(z)$即可。由前两阶矩得到方差。
+
+对官方映射$p=\alpha D+\beta$，$\alpha>0$，
+
+
+\begin{equation*}\mathbb E[p\mid\mathcal I]=\alpha\mathbb E[D\mid\mathcal I]+\beta,\quad\operatorname{Var}(p\mid\mathcal I)=\alpha^2\operatorname{Var}(D\mid\mathcal I),\quad q_p(u)=\alpha q_D(u)+\beta.\end{equation*}
+
+
+为保持模拟信息与时长的关联，先采样截断$Y$，再按联合模型采样未来摘要$X_U\mid Y,X_O$。不能把各等级摘要与时长独立抽样。此处的一致性是所拟合参数模型内部的一致性，不代表已证明对真实环境的分布正确性。
+
+\subsection{新增信息与预测误差}
+
+若真实$D$二阶可积，$\mathcal I\subseteq\mathcal J$，记$m_I=\mathbb E[D\mid\mathcal I]$、$m_J=\mathbb E[D\mid\mathcal J]$。由条件期望的正交性，
+
+
+\begin{equation*}\mathbb E[(D-m_I)^2]-\mathbb E[(D-m_J)^2]=\mathbb E[(m_J-m_I)^2]\ge0.\end{equation*}
+
+
+展开$D-m_I=(D-m_J)+(m_J-m_I)$，交叉项对$\mathcal J$取条件期望为零即得。这个结论针对真实分布下的最优条件均值，不保证有限样本拟合器在留出环境上的误差随前缀增长下降，也不能直接当作MAE或CRPS单调性的证明。
+
+\subsection{最小预留的条件弱支配}
+
+考虑$b'\ge b\ge0.2$。对相同的执行起点、源时长和移动距离，
+
+
+\begin{equation*}s+\max(p,b)\le s+\max(p,b'),\qquad 2+0.1b+0.2D_{\rm move}\le2+0.1b'+0.2D_{\rm move}.\end{equation*}
+
+
+同时，$s+b'\le H$蕴含$s+b\le H$。实际完成时刻$s+p$不因预留缩短而改变。
+
+构造性证明：对原策略的一条合法轨迹，保持各执行、复核的原始启动时点。预留缩短使设备提前可用时，通过免费合法等待补齐至原后续启动时点；原信息可继续忽略，原动作仍满足前置和释放条件，费用不会增加，完成时刻保持不变。若补入等待后动作总数仍不超过200，且目标没有另外惩罚超预留，则按时权重、完成权重和拖期至少不劣。因此存在选择$b=0.2$的不劣策略，不必再为主目标搜索连续预留量。
+
+这里严格保留两个条件：插入等待不触发动作上限；没有额外超预留硬约束或主目标惩罚。它不说明超预留指标变小。第一轮1800条耦合轨迹验证作为实现证据保留。
+
+\subsection{免费信息与净信息价值}
+
+若信息$Z$免费、可忽略且不缩小行动集合，令$V(\mathcal I)=\sup_\pi\mathbb E[U(\pi,\omega)\mid\mathcal I]$。获得$Z$后仍可采用原政策，故
+
+
+\begin{equation*}\mathbb E[V(\mathcal I,Z)\mid\mathcal I]\ge V(\mathcal I).\end{equation*}
+
+
+本题复核将$t$、费用、复核次数分别增加1，并提高披露等级。真实比较为
+
+
+\begin{equation*}\Delta_i(s)=\mathbb E[V(T_R(s,Z_i))\mid s]-\max_{a\ne R_i}Q(s,a),\end{equation*}
+
+
+其中$T_R$已经计入时间和费用，不能在右端再扣一次。这一状态改变可使净值为负。信息方差降低与净按时收益之间没有一般单调关系。
+
+固定行动集合的单步问题中，若同一个行动$a^*$对所有可能$Z$均最优，则免费EVSI为零：由塔式法则，新增信息后的最优条件值的期望仍等于$a^*$的原期望值。对多阶段调度，“首行动不改变”不保证后续策略不改变，因此只能用作筛查线索。
+
+\subsection{两级复核的选择权}
+
+设$V_0(s)$只允许非复核行动；复核一级以后允许停止购买。对同一任务的可选第二次购买，写成
+
+
+\begin{equation*}V_1(s)=\max\{V_0(s),\mathbb E[V_0(T_R(s,Z))]\},\end{equation*}
+
+
+\begin{equation*}V_2(s)=\max\{V_0(s),\mathbb E[V_1(T_R(s,Z))]\}.\end{equation*}
+
+
+状态转移包括每次的成本与时延。若均使用相同正确分布、相同约束并精确求解，$V_1\ge V_0$，由条件期望单调性有$V_2\ge V_1$；原因是第二次购买可以拒绝，而不是它必然值得购买。
+
+本项目的四外分支、十六内情景与固定续行是数值近似。第二级是否购买依据内层条件模拟选择，收益由不参与该选择的外层时长评价，所以有限样本下的观测收益和两个估计量不必保序。不能将上述理想包含关系当成已实现策略必然更好的证明。
+
+\subsection{非预见性与分支独立评价}
+
+在时间$t$，行动是公共任务表、合法可见摘要、完成反馈与当前资源的函数。未来样本的真实时长只能在承诺执行后推进模拟时钟。
+
+两级树中，外层样本只通过已付费返回的摘要形成分支信息集。内层规划重新从这个条件信息集抽样并选择行动；外层时长用于评价这个已经选定的行动。固定返回摘要并改变外层评价时长，内层首行动应保持不变，此性质已作为程序检查落实。
+
+生成情景本身可以包含完整潜变量；关键是选择行动的函数不得读取尚未披露的坐标。情景内按真实时长排序、按源ID查表和按种子逆推出任务分配均不符合这一要求。
+
+\subsection{共同情景与自适应分配}
+
+对相同情景，首行动$a$和$b$的差为$D_m=U(a,\omega_m)-U(b,\omega_m)$。使用$\bar D_M$及$s_D/\sqrt M$可以利用两分支的相关性评价差值，其方差为
+
+
+\begin{equation*}\operatorname{Var}(\bar D_M)=\{\operatorname{Var}(U_a)+\operatorname{Var}(U_b)-2\operatorname{Cov}(U_a,U_b)\}/M.\end{equation*}
+
+
+相关性为正时通常降低方差；不能声称任意问题下共享随机数都更有效。算法从16个情景开始，将尚难区分的候选追加至32、64。此处普通标准误只服务于经验分配，反复查看并筛除后不具有已证明的名义覆盖率，也不称为安全淘汰。
+
+计算量以实际调用的动作-情景对数累加，不能只报告最终最大粒子数。采样、后验计算和筛查同样耗时，因此评价次数减半不等于总运行时间减半。
+
+\subsection{配对统计的解释}
+
+对每个种子，先平均该种子下三场景、五映射的策略差，再对30个种子整组重抽样。这样保留同源分配和映射间相关性。所得区间反映固定源池中的任务分配变动；它没有增加训练环境、测试环境或独立真实动作样本的数量。
+
+近优容差0.005表示按时率绝对差0.5个百分点。若配对区间跨零，只能说没有稳定区分，不能写成严格相等或普遍最优。

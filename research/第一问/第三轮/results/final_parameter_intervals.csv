@@ -1,0 +1,7 @@
+﻿dataset,parameter,estimate,median,lower95,upper95,successful_refits,replicates,source_fit_environments,normalization_scale_held_fixed,interval_role
+EgoDemo,q,140.40685430467485,132.63509737974846,98.90780140547095,185.27569178962807,100,100,9,True,"descriptive percentile; conditional on gamma, scale and selected model; few environments"
+EgoDemo,r,0.0003299843396933024,0.000304286299551832,9.349900906159674e-05,0.0006420791696527993,100,100,9,True,"descriptive percentile; conditional on gamma, scale and selected model; few environments"
+EgoPro,q,570.5246888485071,570.5246888485071,134.8484357420791,993.3498160926897,100,100,2,True,"descriptive percentile; conditional on gamma, scale and selected model; few environments"
+EgoPro,r,0.0015168413870212047,0.0015168413870212047,1.0434097089107818e-05,0.003068210569941555,100,100,2,True,"descriptive percentile; conditional on gamma, scale and selected model; few environments"
+EgoStandard,q,75.45254141812903,72.93922332799099,55.87572149062574,87.66399953453845,100,100,4,True,"descriptive percentile; conditional on gamma, scale and selected model; few environments"
+EgoStandard,r,0.0001394590327868779,0.0001394590327868779,3.418839973080037e-05,0.0002460896478937338,100,100,4,True,"descriptive percentile; conditional on gamma, scale and selected model; few environments"

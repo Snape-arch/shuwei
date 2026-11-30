@@ -1,0 +1,17 @@
+{
+  "tau": {
+    "P": 0.874155531175667,
+    "A": 0.6414946277682346,
+    "L": 0.7740719151070762
+  },
+  "training_environments": [
+    "home_x_apartment_0342",
+    "home_x_apartment_0701",
+    "office_x_corporate_office_0086",
+    "retail_x_supermarket_0037",
+    "retail_x_supermarket_0058",
+    "retail_x_supermarket_0066",
+    "retail_x_supermarket_0071",
+    "retail_x_supermarket_0121"
+  ]
+}

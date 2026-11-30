@@ -1,0 +1,406 @@
+{
+  "passed": true,
+  "trials": 27000,
+  "events": 332976,
+  "methods": 30,
+  "trials_per_method_per_role": 450,
+  "roles": [
+    "validation",
+    "self-defined held-out test"
+  ],
+  "mappings": 5,
+  "cases": 3,
+  "invalid_actions": 0,
+  "independent_event_accounting": true,
+  "source_assignments_shared": true,
+  "all_official_metrics_checked": true,
+  "environment_split_disjoint": true,
+  "all_eligible_units_used": true,
+  "raw_prefix_endpoints_respected": true,
+  "frozen_policy_unchanged": true,
+  "prior_questions": [
+    {
+      "manifest": "第一问/results/frozen_manifest.json",
+      "unchanged": true,
+      "files": 12
+    },
+    {
+      "manifest": "第一问/升级研究/results/v2_frozen_manifest.json",
+      "unchanged": true,
+      "files": 14
+    },
+    {
+      "manifest": "第一问/第三轮/results/frozen_manifest.json",
+      "unchanged": true,
+      "files": 12
+    },
+    {
+      "manifest": "第二问/完成研究/results/final_freeze.json",
+      "unchanged": true,
+      "files": 7
+    }
+  ],
+  "details": [
+    {
+      "role": "validation",
+      "method": "CP_mean_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "criticality_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "EDD",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "fixed_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "no_state_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "prior_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "random_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "reserve_mean",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "reserve_q90",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "SAA_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "SAA_static",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "SPT",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "variance_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_all",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_no_boundary",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_no_critical",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_no_gate",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_one_level",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen_k1",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen_k5",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen_m0",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen_m1",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen_M16",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_screen_M64",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "weighted_rule",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "with_state_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "SAA_rolling_M16",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "SAA_rolling_M64",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "VOI_all_M64",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "CP_mean_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "criticality_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "EDD",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "fixed_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "no_state_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "prior_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "random_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "reserve_mean",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "reserve_q90",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "SAA_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "SAA_static",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "SPT",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "variance_review",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_all",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_no_boundary",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_no_critical",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_no_gate",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_one_level",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen_k1",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen_k5",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen_m0",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen_m1",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen_M16",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_screen_M64",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "weighted_rule",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "with_state_rolling",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "SAA_rolling_M16",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "SAA_rolling_M64",
+      "batches": 15,
+      "passed": true
+    },
+    {
+      "role": "test",
+      "method": "VOI_all_M64",
+      "batches": 15,
+      "passed": true
+    }
+  ],
+  "seconds": 184.96695009997347
+}

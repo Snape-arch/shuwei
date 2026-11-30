@@ -1,0 +1,43 @@
+[
+  {
+    "file": "C_Problem_Data\\C_Problem_Data\\Restocking_Problem_and_Data_EN.zip",
+    "bytes": 5838901304,
+    "crc32": "e16cec25",
+    "sha256": "abbc4d2d4f7a30447691296bc3ea00f9394b810bfeffbf69c2ca0bf2767f4294",
+    "expected_crc32": "e16cec25",
+    "passed": true
+  },
+  {
+    "file": "C题数据处理\\source\\Restocking_Problem_and_Data_EN\\Raw_Data\\EgoDemo.zip",
+    "bytes": 1910546565,
+    "crc32": "3f214a65",
+    "sha256": "a9c84291225cd375408fa96389fe59905b77fafa1ff647d991e6e9d240013546",
+    "expected_crc32": "3f214a65",
+    "all_member_crc_pass": true,
+    "first_bad_member": null,
+    "members": 297,
+    "passed": true
+  },
+  {
+    "file": "C题数据处理\\source\\Restocking_Problem_and_Data_EN\\Raw_Data\\EgoPro.zip",
+    "bytes": 1929855511,
+    "crc32": "5b1b22b2",
+    "sha256": "165517a69dd083700f058d83bcfe8d4105cbdafa90eb015dde78c0824831d5b4",
+    "expected_crc32": "5b1b22b2",
+    "all_member_crc_pass": true,
+    "first_bad_member": null,
+    "members": 308,
+    "passed": true
+  },
+  {
+    "file": "C题数据处理\\source\\Restocking_Problem_and_Data_EN\\Raw_Data\\EgoStandard.zip",
+    "bytes": 1997628414,
+    "crc32": "f1580630",
+    "sha256": "50ef34b5cb138bdb71d3420078115e3608e554fad70f192512329c73db2cce3c",
+    "expected_crc32": "f1580630",
+    "all_member_crc_pass": true,
+    "first_bad_member": null,
+    "members": 384,
+    "passed": true
+  }
+]

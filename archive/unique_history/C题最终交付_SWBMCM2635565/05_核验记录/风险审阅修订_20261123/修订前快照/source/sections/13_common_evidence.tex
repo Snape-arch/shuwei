@@ -1,0 +1,31 @@
+\FloatBarrier\section{Duration Error, Natural Degradation and Common Metrics}\label{app:common}
+\textsuperscript{AI} Duration error is independently evaluated on 62 intervals from four reused test environments. Table~\ref{tab:duration} uses source seconds, not mapped scenario service times; coverage refers to nominal 90\% duration intervals. Scheduling completion is not substituted for duration-model error.
+\begin{table}[htbp]\centering\small
+\caption{Independent held-out source-duration errors.}\label{tab:duration}
+\begin{tabular}{lrrrrrr}\toprule Model & Prefix (s) & MAE & RMSE & CRPS & Coverage (\%) & Width (s)\\\midrule
+Family prior & 0.2 & 6.841 & 10.711 & 3.740 & 95.83 & 27.259\\
+Family prior & 0.6 & 6.841 & 10.711 & 3.740 & 95.83 & 27.259\\
+Family prior & 1.0 & 6.841 & 10.711 & 3.740 & 95.83 & 27.259\\
+Joint prefix model & 0.2 & 7.065 & 10.847 & 3.834 & 95.83 & 27.528\\
+Joint prefix model & 0.6 & 7.123 & 10.918 & 3.885 & 94.64 & 27.346\\
+Joint prefix model & 1.0 & 7.252 & 11.085 & 3.960 & 94.64 & 27.581\\
+\bottomrule\end{tabular}\end{table}
+These are existing evaluations of the frozen base model; the joint prefix model does not outperform the family prior here. Feedback's scheduling benefit is tested on new assignments separately, rather than interpreted as an unseen-environment duration gain.
+
+Task names and original semantic intervals are used only to define descriptive groups for offline analysis; they are never used as online inputs. At 0.5-second validation lead, normalized MDE is 4.3074 for Bottled Water Placement and 2.5582 for Adjust Shelf Labels. Both groups contain only one environment, confounding task and environment. Semantic groups ``place mineral water on the shelf and organize it'' and ``continue taking mineral-water bottles out of a plastic bag and placing them on the table'' have MDE 1.6348 and 5.5266. These results show heterogeneity. They neither define a common stage taxonomy nor justify model reselection using held-out results.
+
+There are 1,000 low-quality hand observations. We group these observations into contiguous flagged runs for each hand. A run's recorded span is the last flagged timestamp minus the first; it is zero for a singleton and is not the true occlusion duration. EgoDemo/EgoPro/EgoStandard have 26/85/75 runs and 159/440/401 flagged observations, with median spans 0.1333/0.0667/0.0667 seconds. Full split-specific counts and quantiles are retained. Natural-degradation coordinate errors use eligible recovery points only, not unreferenced hidden positions.
+
+For common scheduling, 343 of the 349 indexed source intervals satisfy the minimum 1.2-second eligibility condition; the remaining six stay indexed but are not sampled. A work unit is an annotation interval, not a product count. We sort jobs by ID and draw a source-family row independently with replacement for each job. The rows follow official index order, and sampling uses Python \texttt{random.Random(seed).choice}. Seeds and hidden source identities are not policy inputs. Public validation seeds are 2026111700--2026111729. Additional locally fixed seeds are not organizer-issued final-test seeds.
+
+The five duration mappings comprise the nominal setting $(1,0.5)$, two changes to $\alpha$ (0.75 and 1.5) with $\beta=0.5$, and two changes to $\beta$ (0 and 1) with $\alpha=1$. They are not a factorial design. Each paid review occupies one scenario second and costs one unit. Reviews expose cumulative source prefixes of 0.6 and then 1.0 seconds. Waiting alone does not reveal additional samples.
+
+Table~\ref{tab:common} reports nominal official-validation means. The trial records for all 55 methods and five duration mappings retain every common metric. Unfinished tasks remain in the denominators; for tardiness calculations, we set $C_i=H_{\rm sc}$. Overrun is observed only until termination. The accounting includes reviews, idle time, censored tasks, invalid commands and equipment occupancy.
+\begin{table}[htbp]\centering\small
+\caption{Final-policy means on the 30 official validation seeds, nominal mapping.}\label{tab:common}
+\begin{tabular}{lrrrrrr}\toprule Case & Completed (\%) & On-time (\%) & Tardiness & Cost & End (s) & Overrun (s)\\\midrule
+S1 & 100.00 & 98.33 & 4.27 & 18.18 & 70.89 & 54.97\\
+S2 & 94.58 & 88.61 & 118.20 & 25.43 & 97.50 & 78.12\\
+S3 & 91.56 & 83.85 & 195.54 & 32.36 & 122.68 & 98.12\\
+\bottomrule\end{tabular}\end{table}
+In these nominal validation results, no paid reviews or reserved idle time occur in any of the three cases. Trial records retain censoring, cost components and occupancy. The nominal mean on-time rate exceeds 0.50 in all three cases, although this does not guarantee performance in new environments.

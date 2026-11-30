@@ -1,0 +1,236 @@
+{
+  "passed": true,
+  "enumeration_cases": [
+    {
+      "budget": 1,
+      "delay": 0.0,
+      "cost": 0.0,
+      "dp": 1.6139812197277636,
+      "enumeration": 1.6139812197277636
+    },
+    {
+      "budget": 1,
+      "delay": 0.0,
+      "cost": 0.1,
+      "dp": 1.7139812197277637,
+      "enumeration": 1.7139812197277637
+    },
+    {
+      "budget": 1,
+      "delay": 0.1,
+      "cost": 0.0,
+      "dp": 1.6139812197277636,
+      "enumeration": 1.6139812197277636
+    },
+    {
+      "budget": 1,
+      "delay": 0.1,
+      "cost": 0.1,
+      "dp": 1.7139812197277637,
+      "enumeration": 1.7139812197277637
+    },
+    {
+      "budget": 1,
+      "delay": 0.2,
+      "cost": 0.0,
+      "dp": 2.039158158972319,
+      "enumeration": 2.039158158972319
+    },
+    {
+      "budget": 1,
+      "delay": 0.2,
+      "cost": 0.1,
+      "dp": 2.139158158972319,
+      "enumeration": 2.139158158972319
+    },
+    {
+      "budget": 2,
+      "delay": 0.0,
+      "cost": 0.0,
+      "dp": 0.8536588936981766,
+      "enumeration": 0.8536588936981766
+    },
+    {
+      "budget": 2,
+      "delay": 0.0,
+      "cost": 0.1,
+      "dp": 1.0536588936981766,
+      "enumeration": 1.0536588936981766
+    },
+    {
+      "budget": 2,
+      "delay": 0.1,
+      "cost": 0.0,
+      "dp": 0.8536588936981766,
+      "enumeration": 0.8536588936981766
+    },
+    {
+      "budget": 2,
+      "delay": 0.1,
+      "cost": 0.1,
+      "dp": 1.0536588936981766,
+      "enumeration": 1.0536588936981766
+    },
+    {
+      "budget": 2,
+      "delay": 0.2,
+      "cost": 0.0,
+      "dp": 1.3058183890247819,
+      "enumeration": 1.3058183890247819
+    },
+    {
+      "budget": 2,
+      "delay": 0.2,
+      "cost": 0.1,
+      "dp": 1.5058183890247818,
+      "enumeration": 1.5058183890247818
+    },
+    {
+      "budget": 1,
+      "delay": 0.0,
+      "cost": 0.0,
+      "dp": 1.6139812197277636,
+      "enumeration": 1.6139812197277636
+    },
+    {
+      "budget": 1,
+      "delay": 0.0,
+      "cost": 0.1,
+      "dp": 1.7139812197277637,
+      "enumeration": 1.7139812197277637
+    },
+    {
+      "budget": 1,
+      "delay": 0.1,
+      "cost": 0.0,
+      "dp": 1.6139812197277636,
+      "enumeration": 1.6139812197277636
+    },
+    {
+      "budget": 1,
+      "delay": 0.1,
+      "cost": 0.1,
+      "dp": 1.7139812197277637,
+      "enumeration": 1.7139812197277637
+    },
+    {
+      "budget": 1,
+      "delay": 0.2,
+      "cost": 0.0,
+      "dp": 2.0391581589723167,
+      "enumeration": 2.0391581589723167
+    },
+    {
+      "budget": 1,
+      "delay": 0.2,
+      "cost": 0.1,
+      "dp": 2.1391581589723168,
+      "enumeration": 2.1391581589723168
+    },
+    {
+      "budget": 2,
+      "delay": 0.0,
+      "cost": 0.0,
+      "dp": 0.8536588936981759,
+      "enumeration": 0.8536588936981759
+    },
+    {
+      "budget": 2,
+      "delay": 0.0,
+      "cost": 0.1,
+      "dp": 1.053658893698176,
+      "enumeration": 1.053658893698176
+    },
+    {
+      "budget": 2,
+      "delay": 0.1,
+      "cost": 0.0,
+      "dp": 0.8536588936981759,
+      "enumeration": 0.8536588936981759
+    },
+    {
+      "budget": 2,
+      "delay": 0.1,
+      "cost": 0.1,
+      "dp": 1.053658893698176,
+      "enumeration": 1.053658893698176
+    },
+    {
+      "budget": 2,
+      "delay": 0.2,
+      "cost": 0.0,
+      "dp": 1.3058183890247799,
+      "enumeration": 1.3058183890247799
+    },
+    {
+      "budget": 2,
+      "delay": 0.2,
+      "cost": 0.1,
+      "dp": 1.5058183890247798,
+      "enumeration": 1.5058183890247798
+    }
+  ],
+  "adaptive_future_isolation": [
+    {
+      "kind": 2,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 3,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 4,
+      "checked_before_step": 5,
+      "difference": 0.0
+    },
+    {
+      "kind": 5,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 6,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 7,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 2,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 3,
+      "checked_before_step": 4,
+      "difference": 0.0
+    },
+    {
+      "kind": 4,
+      "checked_before_step": 7,
+      "difference": 0.0
+    },
+    {
+      "kind": 5,
+      "checked_before_step": 6,
+      "difference": 0.0
+    },
+    {
+      "kind": 6,
+      "checked_before_step": 6,
+      "difference": 0.0
+    },
+    {
+      "kind": 7,
+      "checked_before_step": 6,
+      "difference": 0.0
+    }
+  ],
+  "scope": "exact for registered deterministic covariance surrogate on discrete clock; not proof of optimal real policy"
+}

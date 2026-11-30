@@ -1,0 +1,91 @@
+\section{状态选择与有限运动记忆模型}
+\subsection{六维工作状态的定义与依据}
+对每只手独立定义
+\begin{equation}
+x_t=\begin{bmatrix}p_t^\top&v_t^\top\end{bmatrix}^{\top}\in\R^6,
+\qquad p_t,v_t\in\R^3.
+\label{eq:state}
+\end{equation}
+位置目标采用各来源可复现的编号0关键点。
+该定义首先保证计算对象一致，不跨来源断言它具有同一解剖名称。
+位置可直接与记录比较，速度则为潜在短时运动变量。左右手分别估计，未引入未经验证的双手耦合。
+
+只有位置的随机游走是必要基线，但会丢失短时运动方向。
+另一方面，增加加速度状态可能把短时噪声延拓为持续加速。
+因此，我们在同一位置目标上比较三维随机游走、六维位置--速度和九维常加速度；
+选择依据是可复现的预测表现与模型简约性，而非状态维度本身。
+六维是本题的工作表示，没有证明其全局最优或充分。
+
+\begin{table}[htbp]
+\centering
+\caption{核心记号。长度均在相应归一化坐标下解释。}
+\begin{tabularx}{\linewidth}{lX}
+\toprule
+符号 & 含义\\
+\midrule
+$p_t,v_t$ & 编号0关键点位置与潜在速度\\
+$z_t,H$ & 记录位置；$H=[I_3\ 0]$\\
+$q_d,r_d$ & 来源$d$的连续速度驱动强度、观测噪声方差\\
+$\gamma,h$ & 速度衰减率、预测时距\\
+$P_{t|t},V_{t,h}$ & 状态后验协方差、未来记录高斯参考协方差\\
+$T_{d,h},q_{\alpha,d,h}$ & 密度温度、经验区域分位阈值\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{为何对速度引入有限记忆}
+匀速预测把当前速度持续外推到整个窗口。
+为检查这一延拓，我们在同一批合格起点上计算未来位移对因果速度的投影。
+环境中位数在0.1、0.2、0.5、1、2秒分别约为0.0940、0.1563、0.2648、0.2642、0.1536。
+12个拟合环境中有8个在2秒低于0.5秒，说明长期位移并不保持线性增长。
+这些系数含速度估计误差，不能直接视为无偏物理相关函数，但为限制速度记忆提供了动机。
+
+采用线性随机动力学
+\begin{equation}
+\mathrm{d}p_t=v_t\mathrm{d}t,\qquad
+\mathrm{d}v_t=-\gamma v_t\mathrm{d}t+\sqrt{q_d}\,\mathrm{d}W_t,
+\qquad z_t=Hx_t+\varepsilon_t,\quad
+\varepsilon_t\sim N(0,r_dI_3).
+\label{eq:sde}
+\end{equation}
+主版本固定$\gamma=4\,\mathrm{s}^{-1}$，按来源拟合$q_d,r_d$。
+时间尺度$1/\gamma=0.25$秒描述模型中的速度衰减，不表示所有动作都会在0.25秒停止。
+长时投影回落还可能包含转向和回返，单一衰减机制不能解释全部动作。
+
+\subsection{不规则时间下的精确离散化与递推}
+令$E_h=e^{-\gamma h}$、$a_h=(1-E_h)/\gamma$、$b_h=(1-E_h^2)/(2\gamma)$，则
+\begin{equation}
+F(h)=\begin{bmatrix}I_3&a_hI_3\\0&E_hI_3\end{bmatrix},\qquad
+Q(h)=q_d\begin{bmatrix}
+(h-2a_h+b_h)/\gamma^2 &(a_h-b_h)/\gamma\\
+(a_h-b_h)/\gamma&b_h
+\end{bmatrix}\otimes I_3.
+\label{eq:discrete}
+\end{equation}
+实际相邻时间差直接代入式\eqref{eq:discrete}。
+按标准线性卡尔曼递推\cite{kalman,sarkka}，先传播均值和协方差，
+再由创新$z_t-H\hat x_{t|t^-}$及其协方差更新。
+来源$q_d,r_d$以训练创新似然估计；它们是选定模型中的有效参数，并不等价于已标定的传感器真实噪声。
+
+没有新观测时，冻结当前后验并得到
+\begin{equation}
+\mu_{t,h}=\hat p_t+a_h\hat v_t,\qquad
+V_{t,h}=HF(h)P_{t|t}F(h)^\top H^\top+HQ(h)H^\top+r_dI_3.
+\label{eq:forecast}
+\end{equation}
+$V_{t,h}$包含未来记录测量噪声，所描述的是记录参考的不确定性。
+主滤波器的来源Q、R固定；后续重尾密度并未把滤波更新改成Student-t滤波。
+
+\subsection{观测可靠性作为独立旁支}
+设$B_t=1$表示来源标记的低质量状态。
+在约0.2秒的固定评价间隔上，比较来源频率基线与
+$\Pr(B_{t+h}=1\mid B_t,d)$转移模型，二元计数加一平滑。
+Brier评分反映质量事件概率误差，正例数和AP用于说明稀有事件识别能力。
+该概率不等同于三维坐标误差概率。
+
+验证中，EgoPro转移模型Brier为0.01267，低于频率基线0.01348；
+EgoStandard为0.04487，略低于0.04605。
+原测试再评价中Pro改善，而Standard变差，说明持续性信息依来源变化。
+EgoDemo验证无正例；频率和转移模型Brier仍约$3.15\times10^{-5}$和$1.30\times10^{-5}$，
+不能因四舍五入写成精确零或完美识别。
+质量自适应R的总体误差收益很小，因此保留可靠性旁支，而不将其作为主要精度突破。

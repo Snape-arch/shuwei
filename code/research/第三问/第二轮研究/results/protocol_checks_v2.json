@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": {
+    "first_round_base_equivalence": true,
+    "hidden_future_replacement": true,
+    "review_cost_time_deducted_once": true,
+    "inner_action_independent_of_outer_assessment_duration": true,
+    "calibration_environment_crossfit_and_family_support": true,
+    "first_round_files_unchanged": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "scored_windows": 7110,
+  "main_methods": [
+    "cov_dp",
+    "final",
+    "iteration",
+    "mde_dp",
+    "risk_dp",
+    "uniform"
+  ],
+  "max_error_vs_frozen": 2.220446049250313e-16,
+  "path_regions": [
+    {
+      "role": "test",
+      "coverage": 0.9627367684617729,
+      "radius": 3.7674778872772685
+    },
+    {
+      "role": "validation",
+      "coverage": 0.9365062502908463,
+      "radius": 5.975093007951264
+    }
+  ]
+}

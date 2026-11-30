@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "paper": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\CSWBMCM2635565.pdf",
+  "paper_bytes": 749317,
+  "paper_sha256": "88e0da6943efa752c7dd69601fa309c0dcfe07c92c7d42911789b2ed05112381",
+  "main_pages": 24,
+  "appendix_pages": 11,
+  "bundles": [
+    {
+      "file": "CSWBMCM2635565_Overleaf.zip",
+      "bytes": 4771489,
+      "files": 90,
+      "sha256": "c4ecb704ff739dc99b4ca8adc4cdc50e241f06d3733d0e7f1b7a48092561bfc6",
+      "crc_and_all_content_hashes_verified": true
+    },
+    {
+      "file": "CSWBMCM2635565_EditableFigures.zip",
+      "bytes": 2257717,
+      "files": 52,
+      "sha256": "fe6a5e2d22cc14489cb962bbc906f6f4e567f442131de1fd8359ebbd391209a0",
+      "crc_and_all_content_hashes_verified": true
+    },
+    {
+      "file": "CSWBMCM2635565fj.zip",
+      "bytes": 17896758,
+      "files": 854,
+      "sha256": "26d42d676bad389a8c57010da0585bdbdba820ee42ec0aa102bb8c16a69e4622",
+      "crc_and_all_content_hashes_verified": true
+    }
+  ],
+  "support_interfaces_passed": true,
+  "revision": "author-reviewed language refinement 2026-11-23",
+  "figure_and_research_archives_unchanged": true,
+  "language_checks_passed": true
+}

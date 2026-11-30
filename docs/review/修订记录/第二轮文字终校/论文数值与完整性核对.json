@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "records": 69,
+  "environments": 24,
+  "source_intervals": 349,
+  "eligible_intervals": 343,
+  "q1_nll_improvement": 0.7694026387511963,
+  "q2_mse_gains": {
+    "validation": 0.14902904046304455,
+    "test": 0.06749173681048815
+  },
+  "q3_on_time_percent": 83.9837962962963,
+  "q3_clean_gain_pp": 0.3854166666666714,
+  "q3_work_reduction_percent": 51.45627911135677,
+  "all_common_metrics_present": true,
+  "final_validation_trials": 450,
+  "task_cases": 3,
+  "duration_mappings": 5,
+  "math_and_causal_checks": [
+    "数学独立数值核对.json",
+    "第二问本次递推与因果复核.json",
+    "旧模型与结果保持核验.json"
+  ],
+  "frozen_research_files": 127,
+  "all_frozen_hashes_unchanged": true
+}

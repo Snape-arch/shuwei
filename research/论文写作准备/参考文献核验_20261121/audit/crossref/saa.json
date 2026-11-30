@@ -1,0 +1,306 @@
+{
+  "key": "saa",
+  "requested_doi": "10.1137/S1052623499363220",
+  "url": "https://api.crossref.org/works/10.1137%2FS1052623499363220",
+  "checked_at_utc": "2026-11-21T11:26:18.291388+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T17:32:55Z",
+        "timestamp": 1795195975499,
+        "version": "4.10.3"
+      },
+      "reference-count": 22,
+      "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+      "issue": "2",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "SIAM J. Optim."
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2002,
+            1
+          ]
+        ]
+      },
+      "abstract": "<jats:p>In thispaper we study a Monte Carlo simulation--based approach to stochastic discrete optimization problems. The basic idea of such methods is that a random sample is generated and the expected value function is approximated by the corresponding sample average function. The obtained sample average optimization problem is solved, and the procedure is repeated several times until a stopping criterion is satisfied. We discuss convergence rates, stopping rules, and computational complexity of this procedure and present a numerical example for the stochastic knapsack problem.</jats:p>",
+      "DOI": "10.1137/s1052623499363220",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2003,
+            6,
+            11
+          ]
+        ],
+        "date-time": "2003-06-11T11:12:06Z",
+        "timestamp": 1055329926000
+      },
+      "page": "479-502",
+      "source": "Crossref",
+      "is-referenced-by-count": 1666,
+      "title": [
+        "The Sample Average Approximation Method for Stochastic Discrete Optimization"
+      ],
+      "prefix": "10.1137",
+      "volume": "12",
+      "author": [
+        {
+          "given": "Anton J.",
+          "family": "Kleywegt",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alexander",
+          "family": "Shapiro",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tito",
+          "family": "Homem-de-Mello",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "351",
+      "published-online": {
+        "date-parts": [
+          [
+            2006,
+            7,
+            28
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "R1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/mnsc.45.5.748"
+        },
+        {
+          "key": "R2",
+          "volume-title": "Design and analysis of experiments for statistical selection, screening, and multiple comparisons",
+          "author": "Bechhofer Robert",
+          "year": "1995"
+        },
+        {
+          "key": "R3",
+          "volume-title": "Introduction to stochastic programming",
+          "author": "Birge John",
+          "year": "1997"
+        },
+        {
+          "key": "R4",
+          "unstructured": "A. Cohn and C. Barnhart,\n                      The stochastic knapsack problem with random weights: A heuristic approach to robust transportation planning\n                      , in Proceedings of the Triennial Symposium on Transportation Analysis (TRISTAN III), San Juan, PR, 1998."
+        },
+        {
+          "key": "R5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-1-4612-5320-4"
+        },
+        {
+          "key": "R6",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aoap/1177004607"
+        },
+        {
+          "key": "R7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02031702"
+        },
+        {
+          "key": "R8",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0377-2217(96)00396-7"
+        },
+        {
+          "key": "R9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF00939629"
+        },
+        {
+          "key": "R10",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF00229298"
+        },
+        {
+          "key": "R11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2346800"
+        },
+        {
+          "key": "R12",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/9780470316672"
+        },
+        {
+          "key": "R13",
+          "unstructured": "T. Homem‐de‐Mello,\n                      Variable‐Sample Methods and Simulated Annealing for Discrete Stochastic Optimization\n                      , manuscript, Department of Industrial, Welding and Systems Engineering, The Ohio State University, Columbus, OH, 1999."
+        },
+        {
+          "key": "R14",
+          "doi-asserted-by": "crossref",
+          "unstructured": "TitoHomem‐de‐Mello, Monte Carlo methods for discrete stochastic optimization, Appl. Optim., Vol. 54, Kluwer Acad. Publ., Dordrecht, 2001, 97–1191835095",
+          "DOI": "10.1007/978-1-4757-6594-6_5"
+        },
+        {
+          "key": "R15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0167-6377(98)00054-6"
+        },
+        {
+          "key": "R16",
+          "doi-asserted-by": "crossref",
+          "unstructured": "DavidMorton, R.Wood, On a stochastic knapsack problem and generalizations, Oper. Res./Comput. Sci. Interfaces Ser., Vol. 9, Kluwer Acad. Publ., Boston, MA, 1998, 149–1681602333",
+          "DOI": "10.1007/978-1-4757-2807-1_5"
+        },
+        {
+          "key": "R17",
+          "unstructured": "B. L. Nelson, J. Swann, D. M. Goldsman, and W. Song,\n                      Simple procedures for selecting the best simulated system when the number of alternatives is large\n                      , Oper. Res., to appear."
+        },
+        {
+          "key": "R18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/opre.46.3.381"
+        },
+        {
+          "key": "R19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0025-5610(98)00009-4"
+        },
+        {
+          "key": "R20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0025-5610(98)00012-4"
+        },
+        {
+          "key": "R21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02204815"
+        },
+        {
+          "key": "R22",
+          "unstructured": "A. Shapiro, T. Homem‐de‐Mello, and J. C. Kim,\n                      Conditioning of Convex Piecewise Linear Stochastic Programs\n                      , manuscript, School of Industrial and Systems Engineering, Georgia Institute of Technology, Atlanta, GA, 2000."
+        }
+      ],
+      "container-title": [
+        "SIAM Journal on Optimization"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://epubs.siam.org/doi/pdf/10.1137/S1052623499363220",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            21
+          ]
+        ],
+        "date-time": "2026-08-21T17:23:27Z",
+        "timestamp": 1787333007000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://epubs.siam.org/doi/10.1137/S1052623499363220"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            1
+          ]
+        ]
+      },
+      "references-count": 22,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2002,
+              1
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1137/S1052623499363220"
+      ],
+      "URL": "https://doi.org/10.1137/s1052623499363220",
+      "relation": {},
+      "ISSN": [
+        "1052-6234",
+        "1095-7189"
+      ],
+      "issn-type": [
+        {
+          "value": "1052-6234",
+          "type": "print"
+        },
+        {
+          "value": "1095-7189",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2002,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

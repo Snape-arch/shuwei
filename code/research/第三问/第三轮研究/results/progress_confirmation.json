@@ -1,0 +1,14 @@
+{
+  "batch": 150,
+  "total": 150,
+  "seconds": 140.13228499999968,
+  "last": {
+    "method": "adaptive_clean",
+    "case": "S3",
+    "a": 1.0,
+    "b": 1.0,
+    "trials": 30,
+    "rate": 0.8020833333333334,
+    "seconds": 4.3659365001367405
+  }
+}

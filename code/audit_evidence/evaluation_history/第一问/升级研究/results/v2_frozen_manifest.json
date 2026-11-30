@@ -1,0 +1,25 @@
+{
+  "version": "q1-upgrade-v2.1",
+  "frozen_at": "2026-11-20T12:09:24.585459+00:00",
+  "point_selected_by_inner_environment_CV": true,
+  "probability_selected_on_validation": "Damped6_Student4_cal",
+  "calibration_environments_never_fit_mean": true,
+  "test_already_seen_in_v1": true,
+  "new_test_claim": "exploratory_re_evaluation_only",
+  "files": {
+    "第一问\\升级研究\\scripts\\v2_ar.py": "56be118d28cdf8dbf1d899ecb6ca6a8528373117351d9b1e69663f14e5f6f68f",
+    "第一问\\升级研究\\scripts\\v2_data.py": "a0af291918ced1feb82115949c48a68a250e59fca6787a4616f4c418d3f002a2",
+    "第一问\\升级研究\\scripts\\v2_diagnostics.py": "16a00dae818a541b34210c3ac3dff95d62151a5365e50b1f1c2979001671c5b3",
+    "第一问\\升级研究\\scripts\\v2_experiments.py": "ef0078664114145013d4283eae29067cf02847a6b06f0e142ee8c2eb38d61499",
+    "第一问\\升级研究\\scripts\\v2_models.py": "5534af2109b4ce7b0ab67cf5895b742a2d8cd0a6e98026248421e8055fcd6af5",
+    "第一问\\升级研究\\scripts\\verify_v2_engine.py": "0a8d5089196e7e67934c030a460544f3b5039a59067048fd965b47826185e563",
+    "第一问\\升级研究\\scripts\\v2_native.c": "524293f1d1858d916c5216bd219171ed88984aa018ade7cc777d2a92de051581",
+    "第一问\\升级研究\\实验协议_v2.json": "534061544e5450d54022a1c01be4af14c8baed59922b17af0d10fe6b494b81b2",
+    "第一问\\升级研究\\results\\environment_roles.json": "d6bca63050d728a972ac4038824d770e8e2cdf4b9e33dcf01704f85c7b978f76",
+    "第一问\\升级研究\\results\\fit_bundle.json": "d3708f2f818673449d6ddcebdceb053ba29a8434b4cdf7efaf546b5c7b2063d8",
+    "第一问\\升级研究\\results\\final_model_specs.json": "1a17d3949edf1d5297b65649372da3a226083265fe48f13316e5c0dd35734724",
+    "第一问\\升级研究\\results\\calibration_parameters.json": "3c951c877736adefa4d2dc4298d7b5feed044231d2b61531865175fe3d9dedff",
+    "C题数据处理\\processed\\splits\\train_hand_observations.parquet": "3c55f5c6be975112bde6a985735c3fcc590358d46e63e13a73ef0354b50a4e44",
+    "C题数据处理\\processed\\splits\\validation_hand_observations.parquet": "51a6e7b32edea49512f3905ce59df6babf2fd6f19c135234449f2a738ad5fb41"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    "unreleased execution terminates without charge",
+    "unreleased review rejected",
+    "review allowed before predecessor completion; graded return at +1",
+    "execution requires completed predecessor",
+    "reservation b=10.0: exact completion, occupancy, charge, overrun and idle",
+    "reservation b=0.2: exact completion, occupancy, charge, overrun and idle",
+    "accept by reserve then censor unknown long service at H",
+    "planned travel plus reserve crossing H rejected",
+    "cost boundary preserves prior consumption",
+    "two review levels and per-job cap",
+    "waiting does not extend visible prefixes",
+    "action limit enforced",
+    "unfinished jobs remain in denominators and tardiness",
+    "official Python-random sampling and CSV pool order",
+    "hidden duration, later prefix and seed replacement leaves first action unchanged",
+    "native fixed-route value agrees with hand-calculated two-job trajectory"
+  ],
+  "hand_checked_cases": 16,
+  "hidden_future_cases": 12,
+  "policy_API_has_no_source_truth_or_trial_seed": true
+}

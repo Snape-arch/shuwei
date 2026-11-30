@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "source": "C:\\Users\\34712\\Desktop\\第二部分打磨.txt",
+  "changed": [
+    "main.tex",
+    "sections/01_introduction.tex",
+    "sections/02_assumptions.tex",
+    "sections/05_problem_two.tex",
+    "sections/06_problem_three.tex",
+    "sections/07_discussion.tex",
+    "sections/13_common_evidence.tex"
+  ],
+  "all_displayed_formulas_byte_identical": true,
+  "Q2_Q3_tables_and_figures_byte_identical": true,
+  "protected_files": 50,
+  "assumption_numbers_removed": true,
+  "abstract_chinese_characters": 573,
+  "formula_layout_settings_unchanged": true,
+  "changes": [
+    {
+      "section": "5.2",
+      "original": "校准集、验证集和既有测试集分别包含841、413和772个合格单手窗口，评价时按环境、记录、手及窗口逐层等权。",
+      "revised": "校准集、验证集和既有测试集分别包含841、413和772个合格单手窗口，评价时按环境、记录、手及窗口逐层等权；自然降质窗口分别为30、20和26个。这些窗口、预算及延迟均为本文预先设定的共同实验条件。",
+      "reason": "保留原稿自然降质样本数，明确本地回放设定的来源"
+    },
+    {
+      "section": "5.3",
+      "original": "第一项仅在预测无偏且方差估计准确时对应精确风险；第二项反映协方差所描述的不确定性；第三项则利用最近一次观测以来的速度信息，补充协方差中未能体现的运动变化。",
+      "revised": "\\(\\widehat L_0\\) 仅在预测无偏且方差估计准确时对应精确风险；\\(\\widehat L_1\\) 则以常数、协方差及速度项共同描述预测损失。速度项给出最近一次观测以来的位移平方尺度，补充协方差中未能体现的运动信息。",
+      "reason": "消除两种代理与三个系数之间的指代混淆，不把速度特征称为已辨识的精确偏差"
+    },
+    {
+      "section": "5.4",
+      "original": "\\(\\widetilde T_k\\)",
+      "revised": "$\\widetilde{\\mathcal T}_k$",
+      "reason": "沿用原式的转移记号，不修改Bellman公式中的U记号"
+    },
+    {
+      "section": "6.3",
+      "original": "当目标为准时率，且动作数上限不限制策略执行时",
+      "revised": "当目标为准时率，且动作数预算足以容纳模仿所需的额外等待时",
+      "reason": "预留弱支配的条件约束模仿策略的额外等待，而非只检查原策略的动作数"
+    },
+    {
+      "section": "6.4.2",
+      "original": "\\(C_f(t)\\)",
+      "revised": "$\\mathcal C_f(t)$",
+      "reason": "反馈集合记号与原有后验公式一致"
+    },
+    {
+      "section": "6.7",
+      "original": "最终方案较上一版提升0.419个百分点，",
+      "revised": "最终方案在120个新种子上的加权准时率为83.984%，上一版为83.565%，提升0.419个百分点，",
+      "reason": "修复引导段残留逗号并合并重复数值"
+    },
+    {
+      "section": "7.2",
+      "original": "第一问的校正并未在所有资源条件和保留环境中占优",
+      "revised": "第二问的校正并未在所有资源条件和保留环境中占优",
+      "reason": "资源条件下的行动价值校正属于第二问"
+    }
+  ]
+}

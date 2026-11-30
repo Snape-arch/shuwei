@@ -1,0 +1,40 @@
+\section*{AI Tool Usage Report}\label{start:ai}
+\addcontentsline{toc}{section}{AI Tool Usage Report}
+\noindent\textbf{Team: SWBMCM2635565.} This report documents assistance used in this project. It is placed after the references and is excluded from the main-paper page limit under the competition's 2026 AI-tool rules.
+
+\noindent\begin{tabularx}{\linewidth}{@{}p{.23\linewidth}X@{}}
+\toprule
+Tool & OpenAI Codex\\
+Model/version & GPT-6.1 Sol (\texttt{gpt-6.1-sol}), identified by the team\\
+Developer & OpenAI\\
+Model release & 29 September 2026; verified against OpenAI's release record and system-card addendum\\
+Recorded use & 20--23 November 2026 in the retained development and editing records; earlier preparatory exchanges are not fully timestamped\\
+Affected material & Implementations and analysis for Problems 1--3, mathematical exposition, figures, references, translation, editing and reproducibility packaging\\
+Markers & Superscript AI identifies assisted method/proof exposition or figure preparation. It does not denote AI-generated observations or physical ground truth.\\
+\bottomrule
+\end{tabularx}
+
+\paragraph{Scope of assistance.}
+The team supplied modeling notes and successive review documents covering state definitions, observation planning, feedback scheduling and language. Codex helped organize these proposals, suggest alternatives, check experiments and analyze results. It also assisted source checking, Chinese-to-English translation, LaTeX preparation and final code packaging. Its role was broader than translation alone.
+
+\paragraph{Representative prompts and output summaries.}
+The following are English summaries of actual user requests.
+\begin{enumerate}
+\item Check the first state definition and compare multiple baselines. Outputs included fixed/adaptive Kalman variants, diagnostics and comparison tables.
+\item Review the second-problem plan and make an improvement and evaluation. Outputs included delayed-update replay, finite-horizon observation planning, paired action-value corrections, resource gates and search comparisons.
+\item Extend the third-problem model and validate the improvement. Outputs included prefix-duration models, feedback updates, common-scenario scheduling, ablations and paired-seed evaluations.
+\item Verify that each necessary reference exists. Outputs included bibliographic checks and source records; model facts were checked against programs and frozen outputs.
+\item Translate the complete paper and rebuild useful scientific figures. Outputs included the English manuscript, editable vector figures and layout checks.
+\item Review the remaining language issues without changing models, numbers or limitations. The team supplied several detailed review lists; the wording was revised against those lists and the Chinese draft.
+\item Organize all supporting code and AI disclosures, and confirm that the delivered programs run. Outputs included dependency locks, portable library loading, reproduction commands and isolated-environment verification.
+\end{enumerate}
+
+\paragraph{Adopted content and changes.}
+The adopted implementations correspond to the final six-dimensional damped filter and calibrated predictive model, the guarded action-gap observation policy, and feedback-adaptive scheduling. Alternative covariance, search, calibration and scheduling candidates are retained as comparisons or rejected approaches where reported. The team directed revisions through the supplied modeling and language documents. The final editing pass retained precise results, clarified the statistical unit of tail summaries and corrected a missing method-count factor in a trial-count expression. No observations, physical reference states or experimental improvements were invented for the report.
+
+\paragraph{Verification recorded in the project.}
+Programs checked information access, delayed arrivals, trial resets, action constraints, matrix identities, formulas, data splits and frozen-file consistency. Some figures are generated from those records. Language revisions were compared with the Chinese manuscript and the team's review lists. Compilation, embedded fonts, page counts, citations and rendered pages were also checked. 
+
+\paragraph{Sources and retained records.}
+The supporting archive contains this disclosure, representative prompt records, code annotations and execution evidence. The model identification was supplied by the team. The release date was independently checked on 23 November 2026 against the \href{https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-99a06ddef837dc53}{OpenAI API release record} and the \href{https://deploymentsafety.openai.com/gpt-6-1-sol}{GPT-6.1 Sol system-card addendum}. The tool reference appears in the bibliography. This report documents the recorded contributions; it does not invent missing historical message timestamps or human verification events.
+\label{end:ai}

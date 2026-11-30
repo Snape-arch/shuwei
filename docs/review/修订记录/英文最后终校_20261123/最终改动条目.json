@@ -1,0 +1,855 @@
+[
+  {
+    "id": "A1",
+    "file": "main.tex",
+    "original": "Changing motion, missing observations and uncertain durations complicate decisions under observation budgets and equipment constraints.",
+    "final": "Changes in hand motion, missing observations and uncertain task durations complicate decisions under observation budgets and equipment constraints.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "A2",
+    "file": "main.tex",
+    "original": "Difference-noise analysis and future-displacement projections identify finite velocity memory, motivating a Kalman filter with velocity damping.",
+    "final": "Difference-noise analysis and future-displacement projections provide evidence of finite velocity memory, motivating a Kalman filter with velocity damping.",
+    "reason": "经验诊断支持建模选择，不将诊断写成物理机制的独立识别。"
+  },
+  {
+    "id": "A3",
+    "file": "main.tex",
+    "original": "A multivariate Student-t distribution with four degrees of freedom addresses heavy-tailed errors.",
+    "final": "A multivariate Student-t distribution with four degrees of freedom models the heavy tails in the prediction errors.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "A4",
+    "file": "main.tex",
+    "original": "With predictive means and empirical regions unchanged, mean validation negative log-likelihood decreases by 0.7694 nats per target relative to a calibrated Gaussian model.",
+    "final": "With predictive means and empirical regions fixed, the Student-t model lowers mean validation negative log-likelihood by 0.7694 nats per target relative to the calibrated Gaussian model.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "A5",
+    "file": "main.tex",
+    "original": "Paired replays of the same record correct action values, while support-domain gating limits unreliable corrections in unfamiliar states.",
+    "final": "Paired replay on the same recorded trajectories corrects the estimated action values, while support-domain gating limits unreliable corrections in unfamiliar states.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "A6",
+    "file": "main.tex",
+    "original": "Rolling scheduling considers release times, precedence, equipment occupancy, costs and deadlines; adaptive scenario allocation reduces evaluation work.",
+    "final": "The rolling scheduler accounts for release times, precedence constraints, equipment occupancy, costs and deadlines. Adaptive scenario allocation reduces the number of action--scenario evaluations.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "A7",
+    "file": "main.tex",
+    "original": "Finally, sensitivity analyses, baseline comparisons, ablations and constraint audits assess the models.",
+    "final": "We further assess the models through sensitivity analyses, baseline comparisons, ablations and constraint audits.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "A8",
+    "file": "main.tex",
+    "original": "Prediction errors and limited generalization across environments restrict these conclusions.",
+    "final": "Prediction errors and limited cross-environment generalization qualify these conclusions.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "B1",
+    "file": "sections/01_introduction.tex",
+    "original": "Problem 3 learns duration uncertainty from completed work and uses it in constrained scheduling.",
+    "final": "Problem 3 updates its duration model using feedback from completed tasks and applies it to constrained scheduling.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "B2",
+    "file": "sections/02_assumptions.tex",
+    "original": "Coordinate error is scored only when alignment, fields and reference eligibility are valid.",
+    "final": "We score coordinate errors only for observations with valid temporal alignment, complete required fields and eligible reference targets.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "B3",
+    "file": "sections/02_assumptions.tex",
+    "original": "Other observations support quality and recovery analysis; a finite coordinate returned on time may still update the main filter.",
+    "final": "Other observations are used to analyze quality and recovery; an observation with finite coordinates may still update the main filter if it arrives on time.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "B4",
+    "file": "sections/02_assumptions.tex",
+    "original": "Errors are not interpreted as physical product-location accuracy.",
+    "final": "These errors should not be interpreted as measures of physical product-location accuracy.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "B5",
+    "file": "sections/02_assumptions.tex",
+    "original": "Complete environments remain within one split.",
+    "final": "Each environment is kept entirely within a single split.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "B6",
+    "file": "sections/02_assumptions.tex",
+    "original": "This reduces complexity without asserting physical independence between hands or environments.",
+    "final": "This simplifies estimation; it does not imply that the two hands or different environments are physically independent.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C1",
+    "file": "sections/04_problem_one.tex",
+    "original": "Hand-position forecasts fail for two different reasons:",
+    "final": "Hand-position forecasts can fail for two main reasons:",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C2",
+    "file": "sections/04_problem_one.tex",
+    "original": "The resulting position mean is",
+    "final": "The resulting mean position is",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C3",
+    "file": "sections/04_problem_one.tex",
+    "original": "A source's overall degradation rate cannot express dependence on its current quality.",
+    "final": "A source-wide degradation rate does not capture how degradation risk depends on the current quality flag.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C4",
+    "file": "sections/04_problem_one.tex",
+    "original": "The threshold $c_{\\tau,d,h}$ targets coverage $\\tau$ using hierarchical environment, record, hand and origin weights.",
+    "final": "The threshold $c_{\\tau,d,h}$ targets coverage $\\tau$ using hierarchical weights over environments, records, hands and origins.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C5",
+    "file": "sections/04_problem_one.tex",
+    "original": "It is distinct from a theoretical Student quantile.",
+    "final": "This empirical threshold is not the theoretical Student-t quantile.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C6",
+    "file": "sections/04_problem_one.tex",
+    "original": "Complex candidates are preselected by environment cross-validation and accepted on validation only when score, coverage and size jointly meet the specified criteria.",
+    "final": "We preselect complex candidates using environment-level cross-validation and accept them on the validation set only if the score, coverage and region size jointly satisfy the specified criteria.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C7",
+    "file": "sections/04_problem_one.tex",
+    "original": "Quality conditioning improves validation Brier score from 0.01348 to 0.01267 in Pro and 0.04605 to 0.04487 in Standard,",
+    "final": "Quality conditioning improves the validation Brier score from 0.01348 to 0.01267 in EgoPro and from 0.04605 to 0.04487 in EgoStandard,",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C8",
+    "file": "sections/04_problem_one.tex",
+    "original": "Demo has no validation positives.",
+    "final": "EgoDemo has no positive validation pairs.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C9",
+    "file": "sections/04_problem_one.tex",
+    "original": "The final P0 combines fixed-damping KF, Student density and lead-specific empirical regions;",
+    "final": "The final P0 configuration combines a fixed-damping Kalman filter, a Student-t predictive density and lead-specific empirical regions;",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C10",
+    "file": "sections/04_problem_one.tex",
+    "original": "It fails joint acceptance.",
+    "final": "It does not meet the joint acceptance criteria.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C11",
+    "file": "sections/04_problem_one.tex",
+    "original": "This trades region size for coverage at specified discrete checkpoints; it is not a continuous-time, new-environment or physical-safety guarantee.",
+    "final": "This improves joint coverage at the cost of larger prediction regions at the specified discrete checkpoints; it does not provide a continuous-time, new-environment or physical-safety guarantee.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C12",
+    "file": "sections/04_problem_one.tex",
+    "original": "Fixed damping and source scaling can fail at reversals, changes of observation regime or shifted motion.",
+    "final": "Fixed damping and source scaling can fail when motion reverses, the observation regime changes or motion patterns shift.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "C13",
+    "file": "sections/05_problem_two.tex",
+    "original": "Prediction and Re-Observation during Missing Observations",
+    "final": "Prediction and Re-observation during Observation Gaps",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D1",
+    "file": "sections/05_problem_two.tex",
+    "original": "The first problem supplies a motion posterior,",
+    "final": "Problem 1 provides a motion posterior,",
+    "reason": "新增数字1仅为章节指代，不是新增实验数字。"
+  },
+  {
+    "id": "D2",
+    "file": "sections/05_problem_two.tex",
+    "original": "References score offline predictions and never enter online decisions.",
+    "final": "Reference observations are used to score offline predictions and never enter online decisions.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D3",
+    "file": "sections/05_problem_two.tex",
+    "original": "At a checkpoint, process arrived observations and score predictions before choosing a request.",
+    "final": "At each checkpoint, we process observations that have arrived and score predictions before deciding whether to issue a request.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D4",
+    "file": "sections/05_problem_two.tex",
+    "original": "Evaluation uses hierarchical equal weighting over environment, record, hand and window.",
+    "final": "We apply hierarchical equal weighting across environments, records, hands and windows.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D5",
+    "file": "sections/05_problem_two.tex",
+    "original": "Starting from the most recent available posterior at $\\ell$, we propagate to the capture time and update with the measurement.",
+    "final": "Starting from the latest posterior at capture time $\\ell$ based on returned observations, we propagate to the new capture time and update with the measurement.",
+    "reason": "明确ell是最近已返回观测的采集时刻，不误写为实际返回时刻。"
+  },
+  {
+    "id": "D6",
+    "file": "sections/05_problem_two.tex",
+    "original": "This summarizes available observations and resources\\cite{pomdp}.",
+    "final": "The working state summarizes the available observations and resources\\cite{pomdp}.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D7",
+    "file": "sections/05_problem_two.tex",
+    "original": "The planner represents future unreturned measurements by zero-mean innovations and their second moments.",
+    "final": "The planner approximates future observations that have not yet returned using zero-mean innovations and their second moments.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D8",
+    "file": "sections/05_problem_two.tex",
+    "original": "This approximation defines the deterministic summary transition $\\widetilde{\\mathcal T}_k$.",
+    "final": "This approximation yields a deterministic summary transition $\\widetilde{\\mathcal T}_k$.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D9",
+    "file": "sections/05_problem_two.tex",
+    "original": "These are empirical lead-wise acceptable prefixes, not joint-path guarantees.",
+    "final": "These results give empirical limits on acceptable prediction horizons based on marginal coverage at individual checkpoints; they are not joint-path guarantees.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D10",
+    "file": "sections/05_problem_two.tex",
+    "original": "fixed-kernel GP-EI Bayesian optimization\\cite{bo}",
+    "final": "fixed-kernel GP-EI Bayesian optimization (BO)\\cite{bo}",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D11",
+    "file": "sections/05_problem_two.tex",
+    "original": "Enable correction for a resource condition only if training-CV MSE improves by at least 1\\% over the base and improves in at least two of three folds.",
+    "final": "We enable correction under a resource condition only if its overall training-CV MSE is at least 1\\% lower than the baseline and its MSE is lower in at least two of the three folds.",
+    "reason": "保留总体至少1%与至少两折取得任意正改善两个不同判据，不扩大成每折都必须改善1%。"
+  },
+  {
+    "id": "D12",
+    "file": "sections/05_problem_two.tex",
+    "original": "Other settings, and new combinations within the implementation range, use covariance DP.",
+    "final": "We use covariance DP for all other evaluated settings and for new combinations within the implementation range.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D13",
+    "file": "sections/05_problem_two.tex",
+    "original": "Against empirical-risk DP, correction reduces MSE",
+    "final": "Compared with the empirical-risk DP, correction reduces MSE",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D14",
+    "file": "sections/05_problem_two.tex",
+    "original": "Paired intervals based on four environments are wide; the validation interval includes zero.",
+    "final": "Paired intervals estimated from only four environments are wide, and the validation interval includes zero.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D15",
+    "file": "sections/05_problem_two.tex",
+    "original": "Local action labels and executed state distributions differ.",
+    "final": "The state distribution encountered during policy execution differs from the distribution represented by the locally generated action labels.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D16",
+    "file": "sections/05_problem_two.tex",
+    "original": "When correction is always enabled, training MSE is about 5.1\\%, 9.2\\%, 11.4\\% and 5.9\\% higher than for covariance DP under short windows, long windows, one request and zero delay, respectively.",
+    "final": "When correction is always enabled, its training MSE exceeds that of covariance DP by about 5.1\\%, 9.2\\%, 11.4\\% and 5.9\\% under short windows, long windows, a one-request budget and zero delay, respectively.",
+    "reason": "保留about以对应原文近似量，四组数值和条件的对应顺序不变。"
+  },
+  {
+    "id": "D17",
+    "file": "sections/05_problem_two.tex",
+    "original": "No candidate satisfies the strict tolerance.",
+    "final": "No candidate meets the training exceedance constraint at the strictest error tolerance.",
+    "reason": "原条件是训练超限率不超过5%，不是所有误差都必须低于严格容忍度。"
+  },
+  {
+    "id": "D18",
+    "file": "sections/05_problem_two.tex",
+    "original": "After freezing the policy, recalibrate window-maximum standardized errors on four calibration environments (Appendix~\\ref{app:q2math}).",
+    "final": "After freezing the policy, we recalibrate the path regions using window-maximum standardized errors from four calibration environments (Appendix~\\ref{app:q2math}).",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D19",
+    "file": "sections/05_problem_two.tex",
+    "original": "Path regions cover discrete checkpoints\\cite{trajectory}.",
+    "final": "The resulting pathwise regions are evaluated at the specified discrete checkpoints\\cite{trajectory}.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D20",
+    "file": "sections/05_problem_two.tex",
+    "original": "Recalibration raises validation coverage from 76.73\\% to 93.65\\% and reused-test coverage from 78.64\\% to 96.27\\%, with approximately 48.4\\% larger radii.",
+    "final": "Recalibration raises validation coverage from 76.73\\% to 93.65\\% and coverage on the reused test set from 78.64\\% to 96.27\\%, while increasing mean region radii by approximately 48.4\\%.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D21",
+    "file": "sections/05_problem_two.tex",
+    "original": "Natural-degradation errors use eligible recovery points only; full resource, fee, waiting and runtime results are retained in the supporting tables.",
+    "final": "Natural-degradation errors use eligible recovery points only. The supporting tables report results for all resource settings, request fees, waiting policies and runtime measures.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "D22",
+    "file": "sections/05_problem_two.tex",
+    "original": "Tolerance experiments address request expenditure, while path recalibration expresses residual uncertainty at a size cost.",
+    "final": "Tolerance experiments quantify request expenditure, while path recalibration accounts for residual uncertainty at the cost of larger prediction regions.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E1",
+    "file": "sections/06_problem_three.tex",
+    "original": "We model conditional duration from permitted prefixes.",
+    "final": "We model task duration conditional on the permitted prefixes.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E2",
+    "file": "sections/06_problem_three.tex",
+    "original": "Policy $\\pi$ uses disclosed information only; horizon, cost, releases, precedence and single-equipment occupancy are hard constraints.",
+    "final": "Policy $\\pi$ uses only disclosed information; the scheduling horizon, cost budget, release times, precedence constraints and single-equipment occupancy are enforced as hard constraints.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E3",
+    "file": "sections/06_problem_three.tex",
+    "original": ", a finite-support discrete normal approximation. Reset it at every trial.",
+    "final": ", forming a finite-support discrete normal approximation. We reset these prior weights at the start of every trial.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E4",
+    "file": "sections/06_problem_three.tex",
+    "original": "When completed task $j$ returns $L_j$, reconstruct",
+    "final": "When task $j$ completes and its service duration $L_j$ is returned, we reconstruct",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E5",
+    "file": "sections/06_problem_three.tex",
+    "original": "Let $\\mathcal C_f(t)$ contain same-family tasks whose complete feedback has returned. Their truncated-normal likelihood is",
+    "final": "Let $\\mathcal C_f(t)$ denote the set of same-family tasks whose complete service-duration feedback has arrived. For each task in this set, the truncated-normal likelihood is",
+    "reason": "保留完整且已返回的反馈条件；不把截断执行的隐藏完整时长当作反馈。"
+  },
+  {
+    "id": "E6",
+    "file": "sections/06_problem_three.tex",
+    "original": "The prior tempers extreme updates from little feedback;",
+    "final": "The prior tempers extreme updates based on limited feedback;",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E7",
+    "file": "sections/06_problem_three.tex",
+    "original": "When service is censored at the horizon, no further decision follows. We do not use its hidden complete duration to update the posterior.",
+    "final": "If a task is censored at the horizon, the trial ends and no further scheduling decision is made. Its unobserved full duration is not used to update the posterior.",
+    "reason": "保留场景终点之后没有后续决策，不缩小为仅对该任务没有后续决策。"
+  },
+  {
+    "id": "E8",
+    "file": "sections/06_problem_three.tex",
+    "original": "For candidate $a$, common scenarios simulate its first action and complete causal continuation,",
+    "final": "For each candidate action $a$, common scenarios simulate the first action and its full nonanticipative continuation,",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E9a",
+    "file": "sections/06_problem_three.tex",
+    "original": "Start with 16 scenarios and identify the leading surviving action",
+    "final": "We start with 16 scenarios and identify the leading surviving action",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E9b",
+    "file": "sections/06_problem_three.tex",
+    "original": "stop allocating further evaluation to $a$ and remove it; other candidates advance to 32 and then 64 scenarios.",
+    "final": "we stop evaluating action $a$ and eliminate it; the remaining candidates advance to 32 and then 64 scenarios.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E10",
+    "file": "sections/06_problem_three.tex",
+    "original": "At the cap, select among survivors; break primary ties by completion, tardiness and cost. Generate 64 common paths per decision; savings arise from fewer action--scenario continuations.",
+    "final": "At the scenario cap, we select among the remaining actions, breaking primary ties by completion, then tardiness and finally cost. We generate 64 common scenarios per decision; computational savings come from evaluating fewer action--scenario pairs.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E11",
+    "file": "sections/06_problem_three.tex",
+    "original": "It often cannot certify a decision within 64 scenarios and remains a statistical control, not a guarantee for the final allocation rule.",
+    "final": "The rule often cannot certify a decision within the 64-scenario budget. We include it as a statistical control, not as a guarantee for the final allocation rule.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E12",
+    "file": "sections/06_problem_three.tex",
+    "original": "Training contains 16 environments and 246 source intervals.",
+    "final": "The training split contains 16 environments and 246 source intervals.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E13",
+    "file": "sections/06_problem_three.tex",
+    "original": "affine calibration uses nested environmental folds.",
+    "final": "affine calibration uses nested folds grouped by environment.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E14",
+    "file": "sections/06_problem_three.tex",
+    "original": "Isolated teacher trajectories generate 632 terminal-value labels.",
+    "final": "We obtain 632 terminal-value labels from isolated teacher trajectories.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E15",
+    "file": "sections/06_problem_three.tex",
+    "original": "Feedback priors use training out-of-fold residuals only.",
+    "final": "We estimate feedback priors using only out-of-fold residuals from the training split.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E16",
+    "file": "sections/06_problem_three.tex",
+    "original": "Transfer evaluation divides training environments into two groups of eight, each fitted using the other group; every held-out group contains P/A/L source pools.",
+    "final": "For transfer evaluation, we divide the training environments into two groups of eight. Each model is fitted on one group and evaluated on the other; each held-out group contains P/A/L source pools.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E17",
+    "file": "sections/06_problem_three.tex",
+    "original": "Fifty-five methods complete $3\\times5\\times30=24{,}750$ validation trials; 18 methods complete 3,240 transfer trials.",
+    "final": "We run $55\\times3\\times5\\times30=24{,}750$ validation trials across fifty-five methods and 3,240 transfer trials across 18 methods.",
+    "reason": "修正原行内计数式漏写55个方案的乘数。原总数24750及全部实验不变；唯一行内数学例外明确记录。"
+  },
+  {
+    "id": "E18",
+    "file": "sections/06_problem_three.tex",
+    "original": "Candidates must not reduce mean transfer performance relative to the previous method.",
+    "final": "We retain only candidates whose mean transfer performance is no worse than that of the previous method.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E19",
+    "file": "sections/06_problem_three.tex",
+    "original": "Ten prespecified comparisons then complete 4,500 trials on 30 new seeds.",
+    "final": "We then run ten prespecified comparisons over 4,500 trials using 30 new seeds.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E20",
+    "file": "sections/06_problem_three.tex",
+    "original": "The difference interval from the first confirmation batch includes zero.",
+    "final": "The paired difference interval for the first confirmation batch includes zero.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E21",
+    "file": "sections/06_problem_three.tex",
+    "original": "We therefore keep the models and parameters fixed and register 120 further seeds and four necessary comparisons before a fixed 7,200-trial precision extension.",
+    "final": "We therefore keep the models and parameters fixed. Before running the fixed 7,200-trial precision extension, we specify 120 further seeds and four required comparisons in the experiment protocol.",
+    "reason": "保留运行前锁定种子、对照及固定次数的事实，不误写为事后追加，也不暗示外部平台的公开预注册。"
+  },
+  {
+    "id": "E22",
+    "file": "sections/06_problem_three.tex",
+    "original": "Both samples use new assignments from the existing four test environments, not unseen-environment blind tests.",
+    "final": "Both batches use new assignments drawn from the same four test environments; neither constitutes a blind test on unseen environments.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E23",
+    "file": "sections/06_problem_three.tex",
+    "original": "On 120 new seeds,",
+    "final": "Across 120 additional seeds,",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E24",
+    "file": "sections/06_problem_three.tex",
+    "original": "a 0.419-percentage-point gain with 95\\% interval [0.040, 0.742].",
+    "final": "a gain of 0.419 percentage points, with a 95\\% interval of [0.040, 0.742].",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E25",
+    "file": "sections/06_problem_three.tex",
+    "original": "These comparisons support an average punctuality benefit from natural feedback (Figure~\\ref{fig:q3results}).",
+    "final": "These comparisons indicate that natural feedback improves average on-time completion (Figure~\\ref{fig:q3results}).",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E26",
+    "file": "sections/06_problem_three.tex",
+    "original": "Second-action optimization, CVaR mixtures and other heuristic combinations likewise fail joint selection.",
+    "final": "Second-action optimization, CVaR mixtures and other heuristic combinations likewise did not meet the joint selection criteria.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E27",
+    "file": "sections/06_problem_three.tex",
+    "original": "Five $(\\alpha,\\beta)$ mappings and three cases give 15 sensitivity conditions.",
+    "final": "The five $(\\alpha,\\beta)$ duration mappings across the three cases yield 15 sensitivity conditions.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E28",
+    "file": "sections/06_problem_three.tex",
+    "original": "Broad priors or direct responses to a few residuals can amplify anomalies.",
+    "final": "Broad priors or posterior updates based on only a few residuals can amplify anomalous observations.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E29",
+    "file": "sections/06_problem_three.tex",
+    "original": "In the 120-seed sample, the final policy's worst-20\\% mean return is 51.351\\%, versus 51.875\\% previously: the lower tail does not improve.",
+    "final": "In the 120-seed sample, the final policy's mean return over the worst-performing 20\\% of trials is 51.351\\%, versus 51.875\\% previously: the lower tail does not improve.",
+    "reason": "已核对analyze_v3.py：bottom20按逐次试验回报取最小20%，与种子块Bootstrap的单位不同。"
+  },
+  {
+    "id": "E30",
+    "file": "sections/06_problem_three.tex",
+    "original": "Both transfer groups have nondecreasing means, but wide intervals do not establish performance in arbitrary environments.",
+    "final": "The mean score does not decrease in either transfer group, but the wide intervals do not establish performance in arbitrary environments.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E31",
+    "file": "sections/06_problem_three.tex",
+    "original": "Simulated continuations do not themselves learn counterfactual feedback, so this is approximate feedback-adaptive rolling scheduling, not a full Bayes-adaptive dynamic program.",
+    "final": "The simulated continuations do not update the feedback model using counterfactual outcomes. The resulting method is therefore an approximate feedback-adaptive rolling scheduler, not a full Bayes-adaptive dynamic program.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E32",
+    "file": "sections/07_discussion.tex",
+    "original": "Fixed-continuation paired replay corrects action rankings; resource transfer tests and online gates limit mismatch.",
+    "final": "Paired replay with fixed continuations corrects action rankings, while resource-transfer tests and online gates limit model mismatch.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E33",
+    "file": "sections/07_discussion.tex",
+    "original": "Parameter searches assist comparison and do not replace independent evaluation.",
+    "final": "Parameter searches help compare candidate configurations but do not replace independent evaluation.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E34",
+    "file": "sections/07_discussion.tex",
+    "original": "Additional scheduling seeds reassign the same source pools, rather than introduce new environments.",
+    "final": "Additional scheduling seeds generate new assignments from the same source pools; they do not introduce new environments.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "E35",
+    "file": "sections/07_discussion.tex",
+    "original": "Physical robot deployment would require independent calibration of coordinates, product states and durations, plus tests of how control changes subsequent motion.",
+    "final": "Physical robot deployment would require independent calibration of coordinates, product states and durations, as well as tests of how control actions alter subsequent motion.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F1",
+    "file": "sections/09_q1_proofs.tex",
+    "original": "Derive one axis first, then extend by $I_3$ for independent equal-intensity axes.",
+    "final": "We first derive the one-dimensional case and then extend it to three dimensions using $I_3$, assuming independent axes with equal noise intensity.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F2",
+    "file": "sections/09_q1_proofs.tex",
+    "original": "It\\^o isometry and its cross-covariance identity yield",
+    "final": "It\\^o's isometry and the corresponding cross-covariance identity give",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F3",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "The latest returned observation was captured at $\\ell$.",
+    "final": "The most recent returned observation was captured at $\\ell$.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F4",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "The selected $r=0.9083682$ is therefore equivalent to a full horizon.",
+    "final": "The selected $r=0.9083682$ is therefore equivalent to the full horizon.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F5",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Task names and original semantic intervals are descriptive offline groups, never online inputs.",
+    "final": "Task names and original semantic intervals are used only to define descriptive groups for offline analysis; they are never used as online inputs.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F6",
+    "file": "sections/13_common_evidence.tex",
+    "original": "The five duration mappings are nominal $(1,0.5)$, changes of $\\alpha$ to 0.75/1.5 with $\\beta=0.5$, and changes of $\\beta$ to 0/1 with $\\alpha=1$.",
+    "final": "The five duration mappings comprise the nominal setting $(1,0.5)$, two changes to $\\alpha$ (0.75 and 1.5) with $\\beta=0.5$, and two changes to $\\beta$ (0 and 1) with $\\alpha=1$.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F7",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Full 55-method, five-mapping trial records retain all common metrics.",
+    "final": "The trial records for all 55 methods and five duration mappings retain every common metric.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F8",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Unfinished tasks remain in denominators and use $C_i=H_{\\rm sc}$ for tardiness; overrun is observed only until termination.",
+    "final": "Unfinished tasks remain in the denominators; for tardiness calculations, we set $C_i=H_{\\rm sc}$. Overrun is observed only until termination.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F9",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Reviews, idle time, censoring, invalid commands and equipment occupancy are not omitted.",
+    "final": "The accounting includes reviews, idle time, censored tasks, invalid commands and equipment occupancy.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F10",
+    "file": "sections/13_common_evidence.tex",
+    "original": "All three means have zero paid reviews and reserved idle time.",
+    "final": "In these nominal validation results, no paid reviews or reserved idle time occur in any of the three cases.",
+    "reason": "保留表格的官方验证、名义映射范围，不将零复核和零预留空闲推广到任意场景。"
+  },
+  {
+    "id": "F11",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Although punctuality is the primary objective, nominal mean on-time rate also exceeds 0.50 in each case; this is not a guarantee for new environments.",
+    "final": "The nominal mean on-time rate exceeds 0.50 in all three cases, although this does not guarantee performance in new environments.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F12",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "If $P\\succeq0,Q\\succeq0,R\\succ0$, prediction and Joseph update are sums of positive-semidefinite congruences and remain positive semidefinite.",
+    "final": "If $P\\succeq0,Q\\succeq0,R\\succ0$, both the prediction step and the Joseph-form update preserve positive semidefiniteness because they consist of sums of positive-semidefinite congruence terms.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F13",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "Our event-driven class explicitly waits until future releases at most $n$ times,",
+    "final": "Our event-driven class explicitly waits for future releases at most $n$ times,",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F14",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "The argument excludes arbitrary policies that split waiting and exhaust 200 commands.",
+    "final": "This argument does not cover arbitrary policies that divide waiting into many separate commands and thereby exhaust the 200-action budget.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F15",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "Candidate actions share independent simulation scenarios.",
+    "final": "Candidate actions are evaluated on the same set of independent simulation scenarios.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F16",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "If the scenario cap cannot certify near-optimality, report budget termination rather than certification.",
+    "final": "If the scenario cap is reached before near-optimality can be certified, we report budget termination rather than certification.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F17",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "Supporting material includes authored source,",
+    "final": "Supporting material includes authored source code,",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "F18",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "Use records are retained; reproducible programs and frozen results determine model facts and numerical claims.",
+    "final": "Records of Codex use are retained; reproducible code and frozen results determine the reported model facts and numerical claims.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T1",
+    "file": "sections/06_problem_three.tex",
+    "original": "Weights, due times and completion times are $w_i,d_i,C_i$.",
+    "final": "Weights, due times and completion times are $w_i,d_i,C_i$. We refer to this weighted on-time completion rate as punctuality.",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T2",
+    "file": "sections/06_problem_three.tex",
+    "original": "With identical feedback, fixed-64 scheduling attains",
+    "final": "With identical feedback, the fixed-64-scenario method attains",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T3",
+    "file": "sections/09_q1_proofs.tex",
+    "original": "Student Scatter, Density Temperature and Empirical Regions",
+    "final": "Student-t Scatter, Density Temperature and Empirical Regions",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T4",
+    "file": "sections/09_q1_proofs.tex",
+    "original": "For Student4 scatter $TV_i$,",
+    "final": "For Student-t scatter $TV_i$ with 4 degrees of freedom,",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T5",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "Student4 scatter, density covariance and empirical-region shape are respectively",
+    "final": "For the Student-t distribution with 4 degrees of freedom, scatter, density covariance and empirical-region shape are respectively",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T6",
+    "file": "sections/04_problem_one.tex",
+    "original": "actual Student covariance is",
+    "final": "actual Student-t covariance is",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T7",
+    "file": "sections/04_problem_one.tex",
+    "original": "Student-$t_4$ reduces validation NLL",
+    "final": "The Student-$t_4$ predictive density reduces validation NLL",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T8",
+    "file": "sections/03_notation.tex",
+    "original": "Student scatter temperature",
+    "final": "Student-t scatter temperature",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "T9",
+    "file": "sections/13_common_evidence.tex",
+    "original": "EgoDemo/Pro/Standard have",
+    "final": "EgoDemo/EgoPro/EgoStandard have",
+    "reason": "按审阅修改局部语言，研究内容不变。"
+  },
+  {
+    "id": "TERM",
+    "file": "main.tex",
+    "original": "on reused test data",
+    "final": "on the reused test set",
+    "count": 1,
+    "reason": "统一reused test set在名词及表头中的表述。"
+  },
+  {
+    "id": "DASH",
+    "file": "main.tex",
+    "reason": "action--scenario统一用LaTeX双连字符输出短破折号。"
+  },
+  {
+    "id": "CITE_SPACE",
+    "file": "sections/01_introduction.tex",
+    "reason": "文中数字引用前统一保留不可断空格，不改变引用次序。"
+  },
+  {
+    "id": "CITE_SPACE",
+    "file": "sections/04_problem_one.tex",
+    "reason": "文中数字引用前统一保留不可断空格，不改变引用次序。"
+  },
+  {
+    "id": "TERM",
+    "file": "sections/05_problem_two.tex",
+    "original": "on reused test.",
+    "final": "on the reused test set.",
+    "count": 3,
+    "reason": "统一reused test set在名词及表头中的表述。"
+  },
+  {
+    "id": "CITE_SPACE",
+    "file": "sections/05_problem_two.tex",
+    "reason": "文中数字引用前统一保留不可断空格，不改变引用次序。"
+  },
+  {
+    "id": "CITE_SPACE",
+    "file": "sections/06_problem_three.tex",
+    "reason": "文中数字引用前统一保留不可断空格，不改变引用次序。"
+  },
+  {
+    "id": "CITE_SPACE",
+    "file": "sections/11_additional_proofs.tex",
+    "reason": "文中数字引用前统一保留不可断空格，不改变引用次序。"
+  },
+  {
+    "id": "TERM",
+    "file": "tables/mean_models.tex",
+    "original": "reused-test values",
+    "final": "values on the reused test set",
+    "count": 1,
+    "reason": "统一reused test set在名词及表头中的表述。"
+  },
+  {
+    "id": "TERM",
+    "file": "tables/mean_models.tex",
+    "original": "Reused-test J",
+    "final": "Reused test J",
+    "count": 1,
+    "reason": "统一reused test set在名词及表头中的表述。"
+  },
+  {
+    "id": "PAGINATION",
+    "file": "main.tex",
+    "original": "\\clubpenalty=\\@M\\widowpenalty=\\@M",
+    "final": "\\clubpenalty=\\@M\\widowpenalty=\\@M\\brokenpenalty=\\@M",
+    "reason": "防止将单词连字符的后半段单独分到下一页；字体、字号、行距和页边距不变。"
+  }
+]

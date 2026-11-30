@@ -1,0 +1,70 @@
+[
+  {
+    "file": "main.tex",
+    "sha256": "66843338dbe704063c2c89739b62df51544044ca426615b7bad7b71ceb252704"
+  },
+  {
+    "file": "sections/01_introduction.tex",
+    "sha256": "f214b91e4733bd283ea79c31b0c89723ab916ea3c183e83a48f93623aa3480e0"
+  },
+  {
+    "file": "sections/02_assumptions.tex",
+    "sha256": "e3ac8b149dbc45e938f526fec2c0f4ffe002e57d0188807efd479ae412c4068c"
+  },
+  {
+    "file": "sections/03_notation.tex",
+    "sha256": "1a25d42df1bff63319016c1d716bef8a2d1ff6033c51be347756ffe3e14eadbd"
+  },
+  {
+    "file": "sections/04_problem_one.tex",
+    "sha256": "802ecece7e8bd6ef30057df4f73aa96f1ac5fbda1697bef73dfe757a5b123f87"
+  },
+  {
+    "file": "sections/05_problem_two.tex",
+    "sha256": "4601601458b1e5aa6af36ece0c40843c5b459bc49ee558941774b14034527f34"
+  },
+  {
+    "file": "sections/06_problem_three.tex",
+    "sha256": "53b47707085a50d1bd400caf226e2b75590288575cd61478c96394dc62a24484"
+  },
+  {
+    "file": "sections/07_discussion.tex",
+    "sha256": "ef5d9122af7d9b170a6aabf0d4ba61c1c9daf9244e153deb4e58cebc5fb9665e"
+  },
+  {
+    "file": "sections/09_q1_proofs.tex",
+    "sha256": "6ae122a0f040c7498141f55b7f547697b470cbb05bff7dca42cbbace9b8f1f9b"
+  },
+  {
+    "file": "sections/10_q2_proofs.tex",
+    "sha256": "6b6620aa19c334ea40092e948a3d598a7768ac42a52d508463b5600e3e735edb"
+  },
+  {
+    "file": "sections/11_additional_proofs.tex",
+    "sha256": "850dfa8fb3aca1dca2e0a071a103a4b26ba72743811e28a677398ea3a171b2b6"
+  },
+  {
+    "file": "sections/12_search_and_details.tex",
+    "sha256": "d17ea4155ae54e96fc4eae78cc9f0daf0f7e230b56ece614b3a2ffff8d91ef70"
+  },
+  {
+    "file": "sections/13_common_evidence.tex",
+    "sha256": "bd95ae2c99d38e6afb247c45cae859112e6fe9b3094b1952f539b934618c6f8b"
+  },
+  {
+    "file": "tables/mean_models.tex",
+    "sha256": "50225ca2c7ab1fabd3d8a7725799ac59dd0a697356861cf71e395e8d421a1b8c"
+  },
+  {
+    "file": "tables/parameters.tex",
+    "sha256": "29b28d78574932edbc61d747bea77fff74e26f87086f8a3b9cf2ff4e4c7a3004"
+  },
+  {
+    "file": "tables/sensitivity.tex",
+    "sha256": "bd6f0de8f6b91b0d688e94b30fb664c97711c4aa5abc7f0820cb15ec53a06e3f"
+  },
+  {
+    "file": "references_core.bib",
+    "sha256": "738c29778a1a25fc91ff49451148100546563cfa34ff82fd7633a8b785aea893"
+  }
+]

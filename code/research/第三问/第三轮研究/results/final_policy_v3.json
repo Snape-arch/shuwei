@@ -1,0 +1,455 @@
+{
+  "selected": "feedback_adaptive",
+  "specification": {
+    "label": "feedback_adaptive",
+    "M": 64,
+    "policies": [
+      0
+    ],
+    "feedback": "point",
+    "empirical": true
+  },
+  "validation": [
+    {
+      "method": "V_L1_s0.25",
+      "rate": 0.8767592592592593,
+      "work": 4504.604444444444,
+      "ms": 153.30596333266132,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L1_s0.5",
+      "rate": 0.8766435185185185,
+      "work": 4504.746666666667,
+      "ms": 161.59291223079586,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L1_s1",
+      "rate": 0.8744675925925927,
+      "work": 4525.368888888889,
+      "ms": 171.11643689231843,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L2_s0.25",
+      "rate": 0.8765277777777778,
+      "work": 4515.413333333333,
+      "ms": 151.64317266601654,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L2_s0.5",
+      "rate": 0.876712962962963,
+      "work": 4532.195555555556,
+      "ms": 117.62707443726767,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L2_s1",
+      "rate": 0.8757638888888889,
+      "work": 4571.733333333334,
+      "ms": 123.42982156124587,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L3_s0.25",
+      "rate": 0.876712962962963,
+      "work": 4522.524444444444,
+      "ms": 122.025766223281,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "V_L3_s0.5",
+      "rate": 0.8770601851851851,
+      "work": 4530.7733333333335,
+      "ms": 106.65216510830861,
+      "transfer_rate": 0.7275462962962963,
+      "transfer_gain": -0.010648148148148184
+    },
+    {
+      "method": "V_L3_s1",
+      "rate": 0.8748611111111111,
+      "work": 4545.991111111111,
+      "ms": 102.04903133536897,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "adaptiveL_V_s0.5",
+      "rate": 0.8768287037037037,
+      "work": 4523.235555555556,
+      "ms": 104.78001578749779,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "adaptiveL_V_s1",
+      "rate": 0.8749768518518518,
+      "work": 4529.635555555556,
+      "ms": 112.17795866308734,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "adaptive_clean",
+      "rate": 0.877662037037037,
+      "work": 2170.0622222222223,
+      "ms": 67.91857778081774,
+      "transfer_rate": 0.7381944444444445,
+      "transfer_gain": 0.0
+    },
+    {
+      "method": "affine_calibrated",
+      "rate": 0.8841203703703704,
+      "work": 4468.48,
+      "ms": 111.02021978159125,
+      "transfer_rate": 0.7175347222222223,
+      "transfer_gain": -0.020659722222222232
+    },
+    {
+      "method": "base128",
+      "rate": 0.8807175925925926,
+      "work": 8912.497777777779,
+      "ms": 207.39182177323124,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "base256",
+      "rate": 0.8738888888888889,
+      "work": 17769.244444444445,
+      "ms": 356.2805362314814,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "base64",
+      "rate": 0.8768981481481481,
+      "work": 4513.848888888889,
+      "ms": 118.09357265993539,
+      "transfer_rate": 0.737962962962963,
+      "transfer_gain": -0.00023148148148144365
+    },
+    {
+      "method": "certified64",
+      "rate": 0.8768981481481481,
+      "work": 4473.2444444444445,
+      "ms": 184.97325267474582,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "continuation1_64",
+      "rate": 0.8764120370370371,
+      "work": 4467.484444444444,
+      "ms": 164.75035867472695,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "continuation2_64",
+      "rate": 0.8737037037037038,
+      "work": 4423.111111111111,
+      "ms": 148.01504911699644,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "continuation3_64",
+      "rate": 0.8763888888888889,
+      "work": 4453.831111111111,
+      "ms": 156.42067221847051,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "continuation4_64",
+      "rate": 0.8771296296296296,
+      "work": 4520.96,
+      "ms": 177.70541799914403,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "continuation5_64",
+      "rate": 0.8780555555555556,
+      "work": 4454.542222222222,
+      "ms": 161.4310653342141,
+      "transfer_rate": 0.725289351851852,
+      "transfer_gain": -0.012905092592592537
+    },
+    {
+      "method": "cvar10",
+      "rate": 0.8666203703703704,
+      "work": 4500.053333333333,
+      "ms": 106.53732422467631,
+      "transfer_rate": 0.7225694444444445,
+      "transfer_gain": -0.015625
+    },
+    {
+      "method": "cvar25",
+      "rate": 0.8485416666666666,
+      "work": 4487.68,
+      "ms": 112.83343110983778,
+      "transfer_rate": 0.7053819444444445,
+      "transfer_gain": -0.03281250000000002
+    },
+    {
+      "method": "deep32",
+      "rate": 0.8595601851851852,
+      "work": 5661.097777777778,
+      "ms": 116.9410048888272,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "deep32_half",
+      "rate": 0.863449074074074,
+      "work": 5661.928888888889,
+      "ms": 115.5644824485191,
+      "transfer_rate": 0.7236689814814814,
+      "transfer_gain": -0.014525462962963087
+    },
+    {
+      "method": "deep64",
+      "rate": 0.8702083333333334,
+      "work": 7868.4,
+      "ms": 147.72330022313528,
+      "transfer_rate": 0.7322916666666667,
+      "transfer_gain": -0.005902777777777812
+    },
+    {
+      "method": "dual_certified",
+      "rate": 0.8768287037037037,
+      "work": 4495.7155555555555,
+      "ms": 183.9581982316708,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "dual_empirical_s0.5",
+      "rate": 0.8771064814814815,
+      "work": 2207.36,
+      "ms": 106.69321155046217,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "dual_empirical_s1",
+      "rate": 0.8761111111111111,
+      "work": 2196.302222222222,
+      "ms": 105.00894466880709,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "family_shrink64",
+      "rate": 0.8748379629629629,
+      "work": 4506.026666666667,
+      "ms": 176.47465799741136,
+      "transfer_rate": 0.7365162037037036,
+      "transfer_gain": -0.001678240740740855
+    },
+    {
+      "method": "family_shrink_adaptive",
+      "rate": 0.8763425925925926,
+      "work": 2202.951111111111,
+      "ms": 100.53196644087114,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "family_shrink_rule5",
+      "rate": 0.8777083333333333,
+      "work": 4436.764444444444,
+      "ms": 179.82161977884567,
+      "transfer_rate": 0.7317129629629631,
+      "transfer_gain": -0.0064814814814814214
+    },
+    {
+      "method": "feedback_adaptive",
+      "rate": 0.8824768518518518,
+      "work": 2123.0933333333332,
+      "ms": 117.4972531114084,
+      "transfer_rate": 0.7476851851851852,
+      "transfer_gain": 0.009490740740740744
+    },
+    {
+      "method": "feedback_moments",
+      "rate": 0.8664583333333333,
+      "work": 4454.542222222222,
+      "ms": 117.22862977922584,
+      "transfer_rate": 0.74375,
+      "transfer_gain": 0.005555555555555536
+    },
+    {
+      "method": "feedback_naive",
+      "rate": 0.8656712962962962,
+      "work": 4493.511111111111,
+      "ms": 140.37670222292138,
+      "transfer_rate": 0.7540509259259258,
+      "transfer_gain": 0.015856481481481333
+    },
+    {
+      "method": "feedback_point_s0.5",
+      "rate": 0.8810416666666666,
+      "work": 4491.235555555556,
+      "ms": 95.64770155663912,
+      "transfer_rate": 0.7427083333333333,
+      "transfer_gain": 0.004513888888888817
+    },
+    {
+      "method": "feedback_point_s1",
+      "rate": 0.8808333333333334,
+      "work": 4495.928888888889,
+      "ms": 121.24893244420592,
+      "transfer_rate": 0.7453703703703703,
+      "transfer_gain": 0.007175925925925863
+    },
+    {
+      "method": "feedback_point_s2",
+      "rate": 0.8783333333333333,
+      "work": 4510.151111111111,
+      "ms": 148.03180466134413,
+      "transfer_rate": 0.7548611111111111,
+      "transfer_gain": 0.016666666666666607
+    },
+    {
+      "method": "info0.25_rule0",
+      "rate": 0.8737962962962963,
+      "work": 4506.453333333333,
+      "ms": 153.9161511064352,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "info0.25_rule5",
+      "rate": 0.8764814814814815,
+      "work": 4436.195555555556,
+      "ms": 144.87772177697883,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "info0.5_rule0",
+      "rate": 0.875625,
+      "work": 4497.92,
+      "ms": 178.4716613276396,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "info0.5_rule5",
+      "rate": 0.8768055555555555,
+      "work": 4438.044444444445,
+      "ms": 195.9729255514685,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "info0.75_rule0",
+      "rate": 0.8772685185185185,
+      "work": 4501.475555555556,
+      "ms": 169.87818133849134,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "info0.75_rule5",
+      "rate": 0.8757638888888889,
+      "work": 4452.266666666666,
+      "ms": 185.39547977167078,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio01",
+      "rate": 0.8710185185185185,
+      "work": 4506.168888888889,
+      "ms": 146.95786133330935,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio0123",
+      "rate": 0.860625,
+      "work": 4442.453333333333,
+      "ms": 130.86827955997757,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio0135",
+      "rate": 0.855625,
+      "work": 4461.2266666666665,
+      "ms": 149.1578704482203,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio02",
+      "rate": 0.862037037037037,
+      "work": 4451.1288888888885,
+      "ms": 133.89246755007966,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio03",
+      "rate": 0.8637268518518518,
+      "work": 4502.044444444445,
+      "ms": 144.48272178208248,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio04",
+      "rate": 0.8668518518518518,
+      "work": 4533.0488888888885,
+      "ms": 127.21776622153509,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio05",
+      "rate": 0.860925925925926,
+      "work": 4449.422222222222,
+      "ms": 142.55779177545466,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "portfolio_high_budget",
+      "rate": 0.8786574074074074,
+      "work": 17888.71111111111,
+      "ms": 542.6245853325559,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "rule5_adaptive",
+      "rate": 0.877962962962963,
+      "work": 2219.271111111111,
+      "ms": 135.65478244874006,
+      "transfer_rate": NaN,
+      "transfer_gain": NaN
+    },
+    {
+      "method": "v2_adaptive",
+      "rate": 0.8775925925925926,
+      "work": 2344.1422222222222,
+      "ms": 65.3551277743342,
+      "transfer_rate": 0.7381944444444445,
+      "transfer_gain": 0.0
+    }
+  ],
+  "tolerance_absolute": 0.002
+}

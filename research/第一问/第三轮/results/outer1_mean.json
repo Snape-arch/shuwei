@@ -1,0 +1,44 @@
+{
+  "scales": {
+    "EgoDemo": 0.023502157495910034,
+    "EgoPro": 0.01845693165975755,
+    "EgoStandard": 0.04871230897810375
+  },
+  "parameters": {
+    "EgoDemo": {
+      "q": 183.59323372679194,
+      "r": 0.0005680106639350204,
+      "vvar": 8.538572148814694,
+      "avar": 1018.6687765026124,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4.0,
+      "NLL": -3.205896196494647,
+      "optimizer_success": true
+    },
+    "EgoPro": {
+      "q": 570.5246888485071,
+      "r": 0.0015168413870212047,
+      "vvar": 7.699315319150927,
+      "avar": 1023.9953573208188,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4.0,
+      "NLL": -1.6073561171591964,
+      "optimizer_success": true
+    },
+    "EgoStandard": {
+      "q": 84.78207130612985,
+      "r": 0.0001947623575126739,
+      "vvar": 8.272977694077687,
+      "avar": 500.00015057760106,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4.0,
+      "NLL": -4.522055306496786,
+      "optimizer_success": true
+    }
+  },
+  "fallback_sources": [],
+  "trained_environments": null
+}

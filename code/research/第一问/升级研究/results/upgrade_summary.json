@@ -1,0 +1,19 @@
+{
+  "version": "q1-upgrade-v2.1",
+  "v1_preserved": true,
+  "state": "retain_6D_physical_state; history_features_are_extra_information_state",
+  "conditional_vs_fixed_decay_improvement_percent": {
+    "inner_CV_J": 4.470645068845737,
+    "validation_J": -0.6016838374548446,
+    "reused_test_J": 9.147728192913997
+  },
+  "selected_return": "Return_s0.0_f2.0",
+  "probability_selected_before_reused_test": "Damped6_Student4_cal",
+  "validation_Student_NLL_advantage_nats": 0.7694026365014706,
+  "reused_test_Student_NLL_advantage_nats": 0.408016990251423,
+  "nominal95_not_guaranteed": true,
+  "new_test_independent": false,
+  "Singer": "not_triggered",
+  "IMM": "not_implemented_minimal_predictive_mixture_tested",
+  "HSMM": "deferred_no_extra_value_established"
+}

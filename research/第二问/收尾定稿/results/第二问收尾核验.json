@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "search_records_replayed": 108,
+  "full_horizon_grid": 55,
+  "horizon_diagnostics": 11,
+  "search_replay_error": 4.440892098500626e-16,
+  "frozen_gap_to_grid_best_percent": 0.7333336531556878,
+  "frozen_policy_preserved": true,
+  "Q1_preserved": true,
+  "checks": [
+    {
+      "manifest": "第一问/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true
+    },
+    {
+      "manifest": "第一问/升级研究/results/v2_frozen_manifest.json",
+      "files": 14,
+      "unchanged": true
+    },
+    {
+      "manifest": "第一问/第三轮/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true
+    },
+    {
+      "manifest": "论文写作准备/结构重写_v2_交付清单.json",
+      "files": 38,
+      "unchanged": true
+    },
+    {
+      "manifest": "第二问/完成研究/results/final_freeze.json",
+      "files": 7,
+      "unchanged": true
+    }
+  ],
+  "chapter5_pages": 5,
+  "proof_pages": 4,
+  "PDF_visually_reviewed": true,
+  "report_style_patterns_found": [],
+  "extra_search_uses_training_only": true
+}

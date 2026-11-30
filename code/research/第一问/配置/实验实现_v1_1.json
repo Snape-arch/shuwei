@@ -1,0 +1,49 @@
+{
+  "experiment_version": "q1-experiments-v1.1",
+  "protocol_base": "q1-state-evaluation-v1.0",
+  "declaration": "All candidate forms and grids recorded before validation prediction results are inspected. No test-dependent model changes.",
+  "fit": {
+    "normalized_q_bounds": [1e-8, 1e8],
+    "normalized_r_bounds": [1e-12, 1000.0],
+    "multistart_q_r_multipliers": [[1.0, 1.0], [0.01, 0.1], [100.0, 0.01]],
+    "maxiter": 180,
+    "ftol": 1e-9,
+    "parameter_bootstrap_replicates": 100,
+    "parameter_bootstrap_seed": 20261120,
+    "velocity_variance_floor_normalized": 1e-8
+  },
+  "extensions": {
+    "Q_history": {
+      "gain_grid": [0.0, 0.5, 1.0, 2.0, 4.0],
+      "history_ema_time_s": 0.2,
+      "history_feature": "EMA of norm of successive posterior velocity changes divided by actual dt",
+      "scale": "source training M0 median EMA after warmup at qualified observations",
+      "feature_ratio_clip": 10.0,
+      "q_rule": "q*(1+gain*clip(past_acceleration_ema/training_scale,0,10))",
+      "forecast_rule": "freeze origin history-derived q over forecast interval"
+    },
+    "robust_update": {
+      "nis_threshold_grid": [7.814727903251179, 11.344866730144373, 16.26623619623813, 30.0, 1e30],
+      "rule": "w=min(1,sqrt(threshold/max(preupdate_NIS,1e-12))); R_effective=R/w; recompute gain",
+      "warning": "large innovation can be real motion; no claim of physical outlier ground truth"
+    },
+    "quadratic": {"window_grid_s": [0.2, 0.5], "degree": 2, "minimum_samples": 5},
+    "damped_KF": {
+      "gamma_grid_per_s": [0.5, 1.0, 2.0, 4.0, 8.0],
+      "model": "dp=v*dt; dv=-gamma*v*dt+sqrt(q)*dW, exact transition and Q",
+      "q_r": "refit training only for every predeclared gamma",
+      "purpose": "test dynamics within the same 6D state, not change representative point"
+    }
+  },
+  "selection": {
+    "global_grid_choice_within_family": true,
+    "metric": "environment_macro_normalized_MDE_equal_primary_horizons",
+    "relative_tie_tolerance": 0.01,
+    "tie_order": "fewer_active_parameters_then_simpler_predeclared_grid_value_then_runtime",
+    "validation_covariance_calibration": false
+  },
+  "quality": {"probability_bins": 5, "AP_single_class": "NA", "primary": "environment_macro_Brier"},
+  "inference": {"environment_bootstrap_replicates": 1000, "seed": 20261120},
+  "numerical_backend": "C++ scalar 2x2 covariance shared across independent xyz axes, algebraically equivalent to isotropic 6D KF; Python reference verification required",
+  "AI_assistance": "OpenAI Codex implementation and analysis assistance, 2026-11-20; record actual app model identifier in team AI-use log"
+}

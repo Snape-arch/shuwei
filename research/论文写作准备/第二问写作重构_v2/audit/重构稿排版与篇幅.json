@@ -1,0 +1,40 @@
+{
+  "total_pages": 33,
+  "chapter5_pages": [
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "chapter5_page_count": 5,
+  "nonappendix_pages": 25,
+  "appendix_start": 26,
+  "math_appendix_pages": [
+    31,
+    32,
+    33
+  ],
+  "body_under_25_now": true,
+  "third_question_still_placeholder": true,
+  "Chinese_working_version_not_English_submission": true,
+  "overfull_or_undefined": [],
+  "rendered_pages": [
+    1,
+    2,
+    3,
+    19,
+    20,
+    21,
+    22,
+    23,
+    31,
+    32,
+    33
+  ],
+  "contact_sheets": [
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文重构稿_v2\\build\\QA_v2\\contact_1.png",
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文重构稿_v2\\build\\QA_v2\\contact_2.png",
+    "C:\\Users\\34712\\Desktop\\数维杯\\论文写作准备\\第一二问_中文重构稿_v2\\build\\QA_v2\\contact_3.png"
+  ]
+}

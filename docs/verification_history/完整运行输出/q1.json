@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "split": "validation",
+      "single_hand_records": 14,
+      "J": 3.303955897912255,
+      "RW3_J": 3.9222622580894018,
+      "student_nll_gain": 0.7694026387511963
+    },
+    {
+      "split": "test",
+      "single_hand_records": 14,
+      "J": 2.8654505165799202,
+      "RW3_J": 3.677847026904755,
+      "student_nll_gain": 0.40801703119512567
+    }
+  ],
+  "fitted": false,
+  "reference_role": "noisy records"
+}

@@ -1,0 +1,15 @@
+﻿role,metric,method,baseline,environments,mean_difference,lower95,upper95,improved_environments,scope
+inner_cv,distance_normalized,Conditional,Damped6,12,-0.11083909879867264,-0.2392094027326601,-0.00014454008494996354,5,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+inner_cv,distance_normalized,RW3,Damped6,12,0.6022066094589156,0.35342948488091197,0.8483686081516442,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+inner_cv,distance_normalized,CA9,Damped6,12,8.459499668940573,6.585022689448703,10.639434117289126,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+inner_cv,distance_normalized,AR2,Damped6,12,0.024980927455716413,-0.1615420186781126,0.18084120052256836,4,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+validation,distance_normalized,Conditional,Damped6,4,0.019879368634373784,-0.025056943339799576,0.06481568060854714,2,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+validation,distance_normalized,RW3,Damped6,4,0.6183063601771469,0.4443362179818383,0.8227799527420785,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+validation,distance_normalized,CA9,Damped6,4,13.879746705991561,10.478883699619232,17.377389725825758,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+validation,distance_normalized,AR2,Damped6,4,0.11557641973981347,0.08732065740598216,0.1438321820736448,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+validation,nll,Damped6_Student4_cal,Damped6_cal,4,-0.7694026365014701,-1.1294648606667315,-0.528605061550872,4,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+reused_test,distance_normalized,Conditional,Damped6,4,-0.26212362475918105,-0.5709634907391663,-0.02074488787035944,3,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+reused_test,distance_normalized,RW3,Damped6,4,0.8123965103248354,0.4101439783456571,1.2146490423040137,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+reused_test,distance_normalized,CA9,Damped6,4,7.960432218387903,3.979789357549786,13.551202790094877,0,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+reused_test,distance_normalized,AR2,Damped6,4,-0.18718934417709732,-0.5536353436994065,0.039368471454624965,2,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted
+reused_test,nll,Damped6_Student4_cal,Damped6_cal,4,-0.4080169902514237,-0.5542495198970161,-0.267980533114373,4,descriptive_cluster_interval; overlapping_CV_fit_not_fully_accounted

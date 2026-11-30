@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "review_positions": 102,
+  "local_edits": 123,
+  "date": "2026-11-23",
+  "model_or_experiment_changed": false,
+  "bibliography_unchanged": true,
+  "displayed_equations": 56,
+  "per_file": [
+    {
+      "file": "main.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "references_core.bib",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/01_introduction.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/02_assumptions.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/03_notation.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/04_problem_one.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/05_problem_two.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/07_discussion.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/09_q1_proofs.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/10_q2_proofs.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/11_additional_proofs.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/12_search_and_details.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "sections/13_common_evidence.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "tables/mean_models.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "tables/parameters.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    },
+    {
+      "file": "tables/sensitivity.tex",
+      "numerical_values_preserved": true,
+      "inline_math_preserved_except_logged_count_typo": true,
+      "displayed_equations_identical": true,
+      "references_and_labels_identical": true
+    }
+  ],
+  "contextual_safeguards": {
+    "transfer_selection_not_worse": true,
+    "separate_resource_thresholds": true,
+    "protocol_fixed_before_extension": true,
+    "tail_unit_is_trial": true,
+    "tail_not_improved": true,
+    "zero_delay_next_checkpoint": true,
+    "no_censored_complete_feedback": true,
+    "not_full_bayes_adaptive": true,
+    "not_new_environment_blind": true,
+    "empirical_allocation_not_certified": true,
+    "codex_disclosure_retained": true,
+    "gain_conditions_retained": true
+  },
+  "explicit_exceptions": [
+    {
+      "type": "arithmetic transcription typo",
+      "before": "$3\\times5\\times30=24{,}750$",
+      "after": "$55\\times3\\times5\\times30=24{,}750$",
+      "note": "已有55个方案因子漏写；原报告总数24750正确，实验未改变。"
+    },
+    {
+      "type": "chapter reference",
+      "file": "sections/05_problem_two.tex",
+      "note": "新增Problem 1的数字1仅为明确章节指代。"
+    }
+  ],
+  "deliberate_retention": [
+    "摘要所有精确结果",
+    "已有Kalman增益条件及滤波条件均值表述",
+    "不删除或替换全部连接词",
+    "原研究信息访问边界与Codex披露"
+  ],
+  "non_prose_assets_unchanged": 0,
+  "main_pages": 25,
+  "appendix_pages": 11,
+  "total_pages": 36,
+  "summary_one_page": true,
+  "all_pages_visually_reviewed": true,
+  "final_version": true
+}

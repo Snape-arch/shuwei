@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "frozen_files_unchanged": true,
+  "OU_nested_in_return_head": true,
+  "return_noise_integral_checks": 12,
+  "stop_extra_covariance_PSD": true,
+  "affine_true_mixture_density_verified": true,
+  "Student_scatter_covariance_verified": true,
+  "future_target_values_do_not_enter_conditional_forecast": true
+}

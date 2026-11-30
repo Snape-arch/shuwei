@@ -1,0 +1,14 @@
+\needspace{11\baselineskip}\section{Model Assumptions and Experimental Conventions}
+\textbf{Observation quality.} Eligible records are noisy references, not independent physical truth. We score coordinate errors only for observations with valid temporal alignment, complete required fields and eligible reference targets. Other observations are used to analyze quality and recovery; an observation with finite coordinates may still update the main filter if it arrives on time.
+
+\textbf{Coordinate scale.} Local motion is modeled from within-record geometry. We normalize coordinates with fixed source scales because physical units and anatomical correspondence across sources remain uncertain. The reported errors describe those normalized records; measuring physical product-location accuracy would require verified units and correspondence.
+
+\textbf{Information availability.} Online decisions use disclosed or returned information only. Future training records may define offline targets and groups. Held-out future information is used for evaluation, and undisclosed information never enters a policy. Each environment is kept entirely within a single split.
+
+\textbf{Replay.} A request changes the time at which a recorded observation becomes available. The operator's subsequent motion stays fixed, allowing observation arrangements to be compared on the same trajectory. This replay setting leaves real robot closed-loop performance outside the comparison.
+
+\textbf{State simplification.} We estimate the hands separately and use source-specific noise parameters. This is an estimation simplification. Physical dependence between the hands, or between environments, remains possible.
+
+\textbf{Scheduling trials.} We follow the prescribed tasks, independent sampling with replacement, and time and cost rules. Family shifts represent uncertain duration parameters. Their posteriors use completed tasks' returned service times and reset at the start of every trial.
+
+The corresponding sections justify linear transitions, Gaussian working noise, finite motion memory and moment approximations. They are working assumptions. Real motion may depart from exponential damping, coverage may shift in new environments, and the rolling decisions are approximate rather than globally optimal.

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "mean_replay_checks": 18,
+  "max_mean_difference_source_units": 3.0531133177191805e-16,
+  "calibrated_region_matching_scope": "API arbitrary-lead interpolation differs from nominal-h benchmark lookup; mean equality checked",
+  "new_independent_test_confirmation": false
+}

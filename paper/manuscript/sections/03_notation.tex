@@ -1,0 +1,26 @@
+\section{Notation}
+Time index $t$ describes motion and index $i$ describes a job. $H_{\rm obs}$ is the observation matrix; $H_{\rm sc}$ is the scheduling horizon. Intermediate quantities are defined where introduced.
+\begin{longtable}{p{.23\linewidth}p{.70\linewidth}}
+\toprule Symbol & Meaning and scope\\\midrule\endfirsthead
+\toprule Symbol & Meaning and scope (continued)\\\midrule\endhead\bottomrule\endfoot
+$t,\Delta,h,\mathcal I_t$ & Capture time, sampling interval, forecast lead and returned history\\
+$p_t,v_t,x_t$ & Representative point, latent velocity and six-dimensional state\\
+$z_t,H_{\rm obs},B_t$ & Recorded position, observation matrix and low-quality flag\\
+$d,\ell_d^{\rm fit},\ell_d^{\rm ev}$ & Source, fitting scale and locked evaluation scale\\
+$\gamma,q_d,r_d$ & Damping rate, driving variance intensity and observation variance\\
+$F(h),Q_d(h),R_d$ & Transition, process covariance and observation covariance\\
+$\hat x_t,P_t,K_t,S_t$ & Posterior mean/covariance, Kalman gain and innovation covariance\\
+$\mu_{t,h},V_{t,h},T_{d,h}$ & Future-reference mean, working covariance and Student-t scatter temperature\\
+$\tau,c_{\tau,d,h},\mathcal R_{\tau,t,h}$ & Target coverage, empirical threshold and prediction region\\
+$J,k_{\rm path}$ & Multi-lead macro-averaged distance error and path-threshold multiplier\\
+$B_{\rm obs},\delta_{\rm obs},u_k$ & Request budget, return delay and request/wait action\\
+$s_k,\omega_k,\eta_k$ & Working decision state, information age and in-transit status\\
+$U_k,Q_k^0,G_k^0$ & Surrogate cost-to-go, action value and request benefit\\
+$g_\phi,\rho,\kappa$ & Action-gap correction, strength and disagreement gate\\
+$\lambda_{\rm int},\epsilon_{\rm tol}$ & Request penalty and illustrative error tolerance\\
+$D_i,L_i,\alpha,\beta$ & Source duration, service duration and mapping $L_i=\alpha D_i+\beta$\\
+$w_i,d_i,C_i,s_i,b_i$ & Job weight, due time, completion, service start and reservation\\
+$H_{\rm sc},B_{\rm sc},K_{\rm rev}$ & Scenario horizon, cost budget and review limit\\
+$m_i,\sigma_i,\theta_f,\tau_f$ & Conditional log-duration mean/SD, family shift and prior scale\\
+$\pi_{f,t},M,r(a,\omega)$ & Family posterior, scenario count and normalized on-time return\\
+\end{longtable}

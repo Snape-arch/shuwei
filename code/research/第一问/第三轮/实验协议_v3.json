@@ -1,0 +1,82 @@
+{
+  "version": "q1-final-round-v3.0",
+  "date": "2026-11-20",
+  "purpose": "final bounded covariance experiment followed by consolidated Q1 handoff; no further large model search",
+  "previous_validation_and_test_seen": true,
+  "test_claim": "exploratory repeated evaluation only",
+  "roles": "same 12 mean/head-fit environments and 4 separate calibration environments as v2",
+  "mean": "frozen v2 source-specific Damped6 gamma=4; every probability candidate has exactly the same mean",
+  "primary_horizons_s": [0.2, 0.5, 1.0],
+  "auxiliary_horizons_s": [0.1, 2.0],
+  "selection": {
+    "method": "3 outer environment folds; covariance heads train on 3 inner environment-fold out-of-fit residuals; calibrate each outer candidate using the reserved four calibration environments with that outer mean model",
+    "minimum_CV_NLL_gain_nats": 0.05,
+    "minimum_environment_improvement_fraction": 0.6666666666666666,
+    "maximum_CV_radius95_ratio": 1.1,
+    "maximum_coverage95_drop": 0.02,
+    "near_tie_nats": 0.02,
+    "tie_break": "fewer_parameters_then_fewer_history_features_then_stronger_regularization",
+    "validation_acceptance": "NLL gain >=0.05 and no primary-h coverage drop >0.02 and radius ratio<=1.1; otherwise retain P0 and report new heads as exploratory",
+    "test_not_for_selection": true
+  },
+  "nested_source_absence": {
+    "fallback": "pooled parameters fitted only to remaining inner-training sources after training-only source normalization; absent-source scale uses locked metric convention",
+    "record_fallbacks": true,
+    "caveat": "some nested folds have only one environment for a source; report this limitation"
+  },
+  "density": {
+    "family": "multivariate Student t with fixed nu=4",
+    "base_actual_covariance": "2 * v2 Damped Gaussian reference covariance, so scatter=base_covariance/2 exactly recovers raw v2 Student4",
+    "calibrated_density_and_empirical_regions_distinct": true,
+    "no_physical_ground_truth_claim": true
+  },
+  "covariance_heads": {
+    "P0": "no learned covariance head, scalar horizon calibration baseline",
+    "P_time": "OOF-learned horizon-only isotropic scaling, redundancy control",
+    "P1": "direction-only two scales, no history covariates",
+    "P2": "history-dependent isotropic scale",
+    "P3": "history-dependent direction scales",
+    "features": ["log1p speed", "log1p motion-change EMA"],
+    "standardization": "head-training only median/IQR, clipped [-4,4]",
+    "horizon_basis": "piecewise linear in log actual lead at 0.2/0.5/1.0; clamp outside for the head; calibrate auxiliary horizons separately",
+    "slopes_shared_across_horizons": true,
+    "v0": "20th percentile of head-training posterior speed in locked metric units",
+    "smooth_direction": "v v^T/(norm(v)^2+v0^2); not an orthogonal projector",
+    "transform": "A=aperp*I+(apar-aperp)*smooth_direction; Cnew=A*C0*A^T+epsilon*I",
+    "epsilon_metric_units_squared": 1e-10,
+    "log_scale_clip": [-3.0, 3.0],
+    "history_ridge_grid": [0.1, 1.0],
+    "time_intercept_penalty": 0.001,
+    "direction_difference_penalty": 0.02,
+    "max_optimizer_iterations": 220
+  },
+  "calibration": {
+    "knots_s": [0.1, 0.2, 0.5, 1.0, 2.0],
+    "density_temperature": "proper Student4 NLL, bounds 0.05..100",
+    "region": "environment-record-hand weighted Mahalanobis quantiles at 0.90 and 0.95",
+    "source_log_shrinkage": "n_source_calibration_environments/(n_source_calibration_environments+3)",
+    "all_candidates_same_resources": true,
+    "coverage_guarantee": false
+  },
+  "diagnostics": {
+    "all_diagnostics_use_fit_environment_OOF_residuals": true,
+    "direction_gate": "centered parallel/per-axis-perpendicular variance ratio differs from 1 by at least 0.1 in >=8 of 12 environments at >=2 primary horizons",
+    "history_gate": "report speed/EMA tertiles and out-of-environment scores; P2/P3 are predeclared hypothesis tests, not guaranteed upgrades",
+    "mean_head_gate": "a speed/EMA cell has >=8 environments, >=80% agree on nonzero standardized signed mean, median magnitude>=0.15 and environment-bootstrap interval excludes zero",
+    "mean_head_if_triggered": "one fixed-ridge parallel residual-bias control, not part of the fixed-mean probability-family ranking"
+  },
+  "path_risk": {
+    "window_s": 1.0,
+    "check_grid_s": [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0],
+    "require_complete_qualified_reference_window": true,
+    "snapshot_frozen_at_origin": true,
+    "metrics": ["max Euclidean reference discrepancy", "all-checkpoints coverage", "point-region radius", "path-enlarged radius"],
+    "path_calibration": "95th weighted quantile of max Mahalanobis/point-q95 on the same four calibration environments, lower bound 1; explicitly in-calibration and no finite-sample guarantee",
+    "continuous_time_claim": false,
+    "not_Q2_query_policy": true
+  },
+  "seed": 20261123,
+  "statistics": {"environment_bootstrap": 1000},
+  "stop_rule": "complete these controls, choose conservative final main model, retain negative results; no further algorithms in this request",
+  "AI_assistance": "OpenAI Codex implementation and analysis assistance; team to verify and record actual model/version"
+}

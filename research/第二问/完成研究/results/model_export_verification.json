@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "fold": "0",
+      "model": "ridge",
+      "rows": 80
+    },
+    {
+      "fold": "0",
+      "model": "gam",
+      "rows": 80
+    },
+    {
+      "fold": "0",
+      "model": "tree",
+      "rows": 80
+    },
+    {
+      "fold": "0",
+      "model": "history",
+      "rows": 80
+    },
+    {
+      "fold": "1",
+      "model": "ridge",
+      "rows": 80
+    },
+    {
+      "fold": "1",
+      "model": "gam",
+      "rows": 80
+    },
+    {
+      "fold": "1",
+      "model": "tree",
+      "rows": 80
+    },
+    {
+      "fold": "1",
+      "model": "history",
+      "rows": 80
+    },
+    {
+      "fold": "2",
+      "model": "ridge",
+      "rows": 80
+    },
+    {
+      "fold": "2",
+      "model": "gam",
+      "rows": 80
+    },
+    {
+      "fold": "2",
+      "model": "tree",
+      "rows": 80
+    },
+    {
+      "fold": "2",
+      "model": "history",
+      "rows": 80
+    },
+    {
+      "fold": "final",
+      "model": "ridge",
+      "rows": 80
+    },
+    {
+      "fold": "final",
+      "model": "gam",
+      "rows": 80
+    },
+    {
+      "fold": "final",
+      "model": "tree",
+      "rows": 80
+    },
+    {
+      "fold": "final",
+      "model": "history",
+      "rows": 80
+    }
+  ],
+  "max_discrepancy": 8.881784197001252e-16,
+  "cross_language_rows": 1280
+}

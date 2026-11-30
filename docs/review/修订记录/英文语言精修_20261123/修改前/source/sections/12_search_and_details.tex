@@ -1,0 +1,7 @@
+\FloatBarrier\section{Search and Parameter Diagnostics}\label{app:q2extras}
+Grid, random and GP-EI search each use three seeds and 12 logical candidate evaluations, sharing the first four candidates. Terminal MSE medians are 2.136534, 2.147376 and 2.134465. BO's 0.0969\% gain over grid falls below the 1\% adoption threshold. A separate full-horizon 55-point strength/gate grid reaches 2.131743, versus 2.147376 at the frozen parameters, a 0.7333\% gap. These evaluation budgets remain separate.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/09_search_diagnostics.pdf}
+\caption{Actual search records and the discrete parameter grid. Shading is the three-seed minimum--maximum range; the star marks the frozen setting. No interpolated surface is treated as an evaluated outcome.}\end{figure}
+\input{tables/parameters}
+\input{tables/sensitivity}
+\FloatBarrier

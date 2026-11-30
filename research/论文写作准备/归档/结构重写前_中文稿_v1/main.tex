@@ -1,0 +1,86 @@
+% !TeX encoding = UTF-8
+% !TeX program = xelatex
+% 中文工作稿：只完成第一问。第二、三问与全篇摘要须后续完成。
+% AI-assisted drafting and implementation: OpenAI Codex, 2026-11-20.
+% 官方类较早加载CJKnumb；中文工作稿需先加载xeCJK以避免包顺序冲突。
+\RequirePackage{xeCJK}
+\documentclass{swmcmthesis}
+% 官方类的newtxtext设全局Extension=.otf；须重置后再加载系统中文/Times字体。
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Times New Roman}
+\usepackage[UTF8,fontset=windows,zihao=-4]{ctex}
+% newtxtext在导言结束处重设正文字体；正文开始后恢复真实Times New Roman。
+\AtBeginDocument{\setmainfont{Times New Roman}}
+\usepackage{tabularx}
+\usepackage{placeins}
+\usepackage{etoolbox}
+\setlength{\headheight}{20pt}
+\setcounter{tocdepth}{1}
+% 工作队号在官方首页窄栏中避免重叠；类文件不改动。
+\makeatletter
+\patchcmd{\@maketitle}
+  {\fontsize{20pt}{\baselineskip}\selectfont\color{red}\swmcm@tokens@baominghao}
+  {\fontsize{14pt}{16pt}\selectfont\color{black}\swmcm@tokens@baominghao}
+  {}{\PackageError{draft}{Team number slot patch failed}{Check the official title layout.}}
+\renewcommand\tableofcontents{
+  \thispagestyle{empty}
+  \centerline{\Large\bfseries\contentsname}\par\medskip
+  \@starttoc{toc}
+}
+\makeatother
+\hypersetup{pdftitle={数维杯C题中文工作稿：作业状态与观测可靠性},pdfauthor={}}
+\newcommand{\worknote}[1]{\par\noindent\textbf{工作说明：}#1\par}
+\newcommand{\R}{\mathbb{R}}
+\title{有限运动记忆下的补货作业状态估计与观测可靠性\\
+  \large 中文工作稿：第一问已形成，第二、三问待补}
+\baominghao{SWBMCM26XXXXX}
+\zubie{C}
+\date{2026}
+\abstract{
+补货记录中的手部运动会随任务和环境改变，观测质量也受到遮挡与图像边缘的影响。
+本文首先对三套原始记录进行时间、坐标字段和质量核对，在含噪记录参考下研究状态估计与不确定性。
+我们选择每手编号0关键点的位置和速度作为六维工作状态。
+同起点速度记忆诊断和3/6/9维对照表明，短时速度具有预测价值，而无限匀速延拓及常加速度外推容易失配。
+据此采用固定速度衰减卡尔曼模型，并将观测质量转移作为独立可靠性旁支。
+
+在固定预测均值的条件下，我们分别检验密度形状和经验预测区域。
+相对校准高斯密度，四自由度Student密度使验证负对数似然平均降低0.7694 nats/目标，
+但1秒经验95\%区域仍欠覆盖。
+方向与历史条件协方差在嵌套环境交叉验证中改善评分，却未通过验证集的区域大小和覆盖验收，
+因而保留简约主模型。衰减率3--5及Q、R单因子尺度扰动支持局部点预测稳定性。
+整秒十检查点实验进一步揭示单点覆盖与整段可靠性的差别，为再观测研究提供接口。
+
+\textbf{本页仅概括已完成的第一问，不是最终全篇摘要。}
+第二问请求与等待、第三问调度结果完成后，应重写标题、摘要及总贡献，并统一译为英文。
+当前队号为占位符，本文不能直接提交。
+}
+\keywords{速度衰减；卡尔曼滤波；观测质量；重尾误差；环境验证}
+\begin{document}
+\maketitle
+\tableofcontents
+\clearpage
+% 不照搬demo的页码重置，物理页数包含摘要、目录。
+\input{sections/01_scope_data}
+\input{sections/02_state_model}
+\input{sections/03_evaluation}
+\input{sections/04_results}
+\input{sections/05_sensitivity}
+\input{sections/06_followup}
+\FloatBarrier
+\begin{thebibliography}{9}
+\bibitem{problem}
+2026 ShuWei Cup. Problem C. 赛题PDF与本地原始附件，2026.
+数据事实以原始记录及本文转换核验为准。
+\bibitem{kalman}
+Kalman, R. E. A New Approach to Linear Filtering and Prediction Problems.
+Journal of Basic Engineering, 1960, 82(1): 35--45.
+\url{https://doi.org/10.1115/1.3662552}.
+\bibitem{sarkka}
+Särkkä, S., Svensson, L. Bayesian Filtering and Smoothing. 2nd ed.
+Cambridge University Press, 2023.
+\url{https://www.cambridge.org/9781108926645}.
+\end{thebibliography}
+\clearpage
+\appendix
+\input{sections/07_appendix}
+\end{document}

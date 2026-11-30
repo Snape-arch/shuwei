@@ -1,0 +1,16 @@
+{
+  "split": "test",
+  "units": 62,
+  "environments": 4,
+  "families": {
+    "P": 33,
+    "A": 20,
+    "L": 9
+  },
+  "empty_prefixes": [],
+  "feature_count": 28,
+  "no_cross_prefix_derivatives": true,
+  "no_source_identifiers_in_features": true,
+  "raw_prefixes_not_prefilled": true,
+  "seconds": 0.4154359999811277
+}

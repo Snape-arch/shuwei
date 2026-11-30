@@ -1,0 +1,5 @@
+{
+  "window_id": "6cc274d0-beda-4be1-974b-e20c6d20cf4b|left|436|1",
+  "rule": "validation qualified window at median uniform MSE; no search for planner gains",
+  "coordinate": "largest reference coordinate span for display only, never policy input"
+}

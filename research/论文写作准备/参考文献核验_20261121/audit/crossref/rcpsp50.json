@@ -1,0 +1,3345 @@
+{
+  "key": "rcpsp50",
+  "requested_doi": "10.1016/j.ejor.2025.03.024",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2025.03.024",
+  "checked_at_utc": "2026-11-21T11:28:21.430961+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ],
+        "date-time": "2026-11-19T22:06:20Z",
+        "timestamp": 1795125980456,
+        "version": "4.10.3"
+      },
+      "reference-count": 305,
+      "publisher": "Elsevier BV",
+      "issue": "2",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2026-01-01T00:00:00Z",
+            "timestamp": 1767225600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2026-01-01T00:00:00Z",
+            "timestamp": 1767225600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                4,
+                26
+              ]
+            ],
+            "date-time": "2025-04-26T00:00:00Z",
+            "timestamp": 1745625600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100004718",
+          "name": "Université de Toulouse",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100004718",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "European Journal of Operational Research"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.ejor.2025.03.024",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            26
+          ]
+        ],
+        "date-time": "2025-04-26T14:39:39Z",
+        "timestamp": 1745678379000
+      },
+      "page": "367-389",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 25,
+      "title": [
+        "Fifty years of research on resource-constrained project scheduling explored from different perspectives"
+      ],
+      "prefix": "10.1016",
+      "volume": "328",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9766-9864",
+          "authenticated-orcid": false,
+          "given": "Christian",
+          "family": "Artigues",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6687-1480",
+          "authenticated-orcid": false,
+          "given": "Sönke",
+          "family": "Hartmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6702-3563",
+          "authenticated-orcid": false,
+          "given": "Mario",
+          "family": "Vanhoucke",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b1",
+          "doi-asserted-by": "crossref",
+          "first-page": "646",
+          "DOI": "10.1016/j.ijpe.2013.08.013",
+          "article-title": "A multi-agent system for decentralized multi-project scheduling with resource transfers",
+          "volume": "146",
+          "author": "Adhau",
+          "year": "2013",
+          "journal-title": "International Journal of Production Economics"
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.ejor.2025.03.024_b2",
+          "doi-asserted-by": "crossref",
+          "first-page": "57",
+          "DOI": "10.1016/0895-7177(93)90068-A",
+          "article-title": "Extending CHIP in order to solve complex scheduling and placement problems",
+          "volume": "17",
+          "author": "Aggoun",
+          "year": "1993",
+          "journal-title": "Mathematical and Computer Modelling"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b3",
+          "doi-asserted-by": "crossref",
+          "first-page": "104",
+          "DOI": "10.31462/jcemi.2023.02104123",
+          "article-title": "Resource allocation capabilities of commercial project management software packages for resource leveling and resource constrained project scheduling problems: a comparative study",
+          "volume": "6",
+          "author": "Albayati",
+          "year": "2023",
+          "journal-title": "Journal of Construction Engineering, Management & Innovation"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b4",
+          "doi-asserted-by": "crossref",
+          "first-page": "204",
+          "DOI": "10.1016/0377-2217(93)90062-R",
+          "article-title": "The project scheduling polyhedron: Dimension, facets and lifting theorems",
+          "volume": "67",
+          "author": "Alvarez-Valdes",
+          "year": "1993",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b5",
+          "unstructured": "Ansótegui, C., Bofill, M., Palahı, M., Suy, J., & Villaret, M. (2011). Satisfiability modulo theories: An efficient approach for the resource-constrained project scheduling problem. In Proceedings of the 9th symposium on abstraction, reformulation and approximation (SARA 2011) (pp. 2–9)."
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b6",
+          "doi-asserted-by": "crossref",
+          "first-page": "149",
+          "DOI": "10.1287/ijoc.3.2.149",
+          "article-title": "A computational study of the job-shop scheduling problem",
+          "volume": "3",
+          "author": "Applegate",
+          "year": "1991",
+          "journal-title": "ORSA Journal on Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b7",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cor.2019.104782",
+          "article-title": "Strong bounds for resource constrained project scheduling: Preprocessing and cutting planes",
+          "volume": "113",
+          "author": "Araujo",
+          "year": "2020",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b8",
+          "doi-asserted-by": "crossref",
+          "first-page": "35",
+          "DOI": "10.1016/j.ejor.2018.11.005",
+          "article-title": "An efficient pseudo-polynomial algorithm for finding a lower bound on the makespan for the resource constrained project scheduling problem",
+          "volume": "275",
+          "author": "Arkhipov",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b9",
+          "first-page": "21",
+          "article-title": "The resource-constrained project scheduling problem00",
+          "author": "Artigues",
+          "year": "2008",
+          "journal-title": "Resource-Constrained Project Scheduling: Models, Algorithms, Extensions and Applications"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b10",
+          "doi-asserted-by": "crossref",
+          "first-page": "154",
+          "DOI": "10.1016/j.orl.2017.02.001",
+          "article-title": "On the strength of time-indexed formulations for the resource-constrained project scheduling problem",
+          "volume": "45",
+          "author": "Artigues",
+          "year": "2017",
+          "journal-title": "Operations Research Letters"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b11",
+          "series-title": "Resource-constrained project scheduling: models, algorithms, extensions and applications",
+          "author": "Artigues",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b12",
+          "series-title": "Handbook on project management and scheduling vol. 1",
+          "first-page": "17",
+          "article-title": "Mixed-integer linear programming formulations",
+          "author": "Artigues",
+          "year": "2015"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b13",
+          "doi-asserted-by": "crossref",
+          "first-page": "249",
+          "DOI": "10.1016/S0377-2217(02)00758-0",
+          "article-title": "Insertion techniques for static and dynamic resource-constrained project scheduling",
+          "volume": "149",
+          "author": "Artigues",
+          "year": "2003",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b14",
+          "doi-asserted-by": "crossref",
+          "first-page": "297",
+          "DOI": "10.1016/S0377-2217(99)00496-8",
+          "article-title": "A polynomial activity insertion algorithm in a multi-resource schedule with cumulative constraints and multiple modes",
+          "volume": "127",
+          "author": "Artigues",
+          "year": "2000",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.03.024_b15",
+          "doi-asserted-by": "crossref",
+          "first-page": "941",
+          "DOI": "10.1287/opre.17.6.941",
+          "article-title": "Machine sequencing via disjunctive graphs: an implicit enumeration algorithm",
+          "volume": "17",
+          "author": "Balas",
+          "year": "1969",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b16",
+          "series-title": "Handbook on project management and scheduling vol. 1",
+          "first-page": "411",
+          "article-title": "Theoretical and practical fundamentals",
+          "author": "Ballestín",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b17",
+          "doi-asserted-by": "crossref",
+          "first-page": "168",
+          "DOI": "10.1016/j.dam.2017.05.001",
+          "article-title": "Redundant cumulative constraints to compute preemptive bounds",
+          "volume": "234",
+          "author": "Baptiste",
+          "year": "2018",
+          "journal-title": "Discrete Applied Mathematics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b18",
+          "doi-asserted-by": "crossref",
+          "first-page": "251",
+          "DOI": "10.1007/s00291-003-0155-1",
+          "article-title": "Tight LP bounds for resource constrained project scheduling",
+          "volume": "26",
+          "author": "Baptiste",
+          "year": "2004",
+          "journal-title": "Or Spectrum"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b19",
+          "doi-asserted-by": "crossref",
+          "first-page": "305",
+          "DOI": "10.1023/A:1018995000688",
+          "article-title": "Satisfiability tests and time-bound adjustmentsfor cumulative scheduling problems",
+          "volume": "92",
+          "author": "Baptiste",
+          "year": "1999",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b20",
+          "series-title": "Constraint-based scheduling: applying constraint programming to scheduling problems",
+          "author": "Baptiste",
+          "year": "2001"
+        },
+        {
+          "issue": "1–2",
+          "key": "10.1016/j.ejor.2025.03.024_b21",
+          "doi-asserted-by": "crossref",
+          "first-page": "119",
+          "DOI": "10.1023/A:1009822502231",
+          "article-title": "Constraint propagation and decomposition techniques for highly disjunctive and highly cumulative project scheduling problems",
+          "volume": "5",
+          "author": "Baptiste",
+          "year": "2000",
+          "journal-title": "Constraints"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b22",
+          "doi-asserted-by": "crossref",
+          "first-page": "201",
+          "DOI": "10.1007/BF02283745",
+          "article-title": "Scheduling project networks with resource constraints and time windows",
+          "volume": "16",
+          "author": "Bartusch",
+          "year": "1988",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b23",
+          "doi-asserted-by": "crossref",
+          "first-page": "697",
+          "DOI": "10.1016/j.ijproman.2014.09.004",
+          "article-title": "Construction and evaluation framework for a real-life project database",
+          "volume": "33",
+          "author": "Batselier",
+          "year": "2015",
+          "journal-title": "International Journal of Project Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b24",
+          "doi-asserted-by": "crossref",
+          "first-page": "1385",
+          "DOI": "10.1007/978-3-319-05915-0_32",
+          "article-title": "Resource-constrained project scheduling with project management information systems",
+          "author": "Baumann",
+          "year": "2015",
+          "journal-title": "Handbook on Project Management and Scheduling Vol. 2"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b25",
+          "doi-asserted-by": "crossref",
+          "first-page": "694",
+          "DOI": "10.1007/s10696-016-9236-8",
+          "article-title": "A note on the selection of priority rules in software packages for project management",
+          "volume": "28",
+          "author": "Baumann",
+          "year": "2016",
+          "journal-title": "Flexible Services and Manufacturing Journal"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b26",
+          "doi-asserted-by": "crossref",
+          "first-page": "92",
+          "DOI": "10.1016/j.ejor.2023.07.043",
+          "article-title": "Hybrid differential evolution algorithm for the resource constrained project scheduling problem with a flexible project structure and consumption and production of resources",
+          "volume": "313",
+          "author": "der Beek",
+          "year": "2024",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b27",
+          "unstructured": "Beldiceanu, N., Bourreau, E., Rivreau, D., & Simonis, H. (1996). Solving resource-constrained project scheduling problems with CHIP. In Fifth international workshop on project management and scheduling, poznan, Poland."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b28",
+          "doi-asserted-by": "crossref",
+          "first-page": "61",
+          "DOI": "10.1002/1520-6750(199002)37:1<61::AID-NAV3220370104>3.0.CO;2-S",
+          "article-title": "Solving resource-constrained project scheduling problems by a* search",
+          "volume": "37",
+          "author": "Bell",
+          "year": "1990",
+          "journal-title": "Naval Research Logistics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b29",
+          "series-title": "Integration of AI and OR techniques in constraint programming for combinatorial optimization problems: 7th international conference, cPAIOR 2010, bologna, Italy, June 14-18, 2010. proceedings 7",
+          "first-page": "313",
+          "article-title": "A constraint integer programming approach for resource-constrained project scheduling",
+          "author": "Berthold",
+          "year": "2010"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b30",
+          "doi-asserted-by": "crossref",
+          "first-page": "371",
+          "DOI": "10.1007/s10288-011-0168-6",
+          "article-title": "Minimizing the completion time of a project under resource constraints and feeding precedence relations: a Lagrangian relaxation based lower bound",
+          "volume": "9",
+          "author": "Bianco",
+          "year": "2011",
+          "journal-title": "4OR. A Quarterly Journal of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b31",
+          "series-title": "Parallel problem solving from nature–PPSN XVI: 16th international conference, PPSN 2020, leiden, the netherlands, September 5-9, 2020, proceedings, part i 16",
+          "first-page": "332",
+          "article-title": "Solution repair by inequality network propagation in LocalSolver",
+          "author": "Blaise",
+          "year": "2020"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b32",
+          "doi-asserted-by": "crossref",
+          "first-page": "80",
+          "DOI": "10.1016/0167-6377(83)90042-1",
+          "article-title": "A linear time algorithm for restricted bin packing and scheduling problems",
+          "volume": "2",
+          "author": "Blazewicz",
+          "year": "1983",
+          "journal-title": "Operations Research Letters"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b33",
+          "series-title": "Advances in project scheduling",
+          "first-page": "225",
+          "article-title": "Scheduling independent fixed-type tasks",
+          "author": "Blazewicz",
+          "year": "1989"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b34",
+          "doi-asserted-by": "crossref",
+          "first-page": "11",
+          "DOI": "10.1016/0166-218X(83)90012-4",
+          "article-title": "Scheduling subject to resource constraints: classification and complexity",
+          "volume": "5",
+          "author": "Blazewicz",
+          "year": "1983",
+          "journal-title": "Discrete Applied Mathematics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b35",
+          "doi-asserted-by": "crossref",
+          "first-page": "2335",
+          "DOI": "10.1080/00207549608905028",
+          "article-title": "An adaptation of the simulated annealing algorithm for solving resource-constrained project scheduling problems",
+          "volume": "34",
+          "author": "Boctor",
+          "year": "1996",
+          "journal-title": "International Journal of Production Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b36",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cie.2020.106777",
+          "article-title": "SMT encodings for resource-constrained project scheduling problems",
+          "volume": "149",
+          "author": "Bofill",
+          "year": "2020",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b37",
+          "series-title": "Geometric and dual approaches to cumulative scheduling",
+          "author": "Bonifas",
+          "year": "2017"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b38",
+          "series-title": "ECAI",
+          "first-page": "146",
+          "article-title": "Boosting systematic search by weighting constraints",
+          "volume": "16",
+          "author": "Boussemart",
+          "year": "2004"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b39",
+          "doi-asserted-by": "crossref",
+          "first-page": "54",
+          "DOI": "10.1016/j.ejor.2022.11.009",
+          "article-title": "Multi-project scheduling: A benchmark analysis of metaheuristic algorithms on various optimisation criteria and due dates",
+          "volume": "308",
+          "author": "Bredael",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b40",
+          "doi-asserted-by": "crossref",
+          "first-page": "212",
+          "DOI": "10.1016/j.ijpe.2010.03.009",
+          "article-title": "Resource-constrained multi-project scheduling: Priority rule performance revisited",
+          "volume": "126",
+          "author": "Browning",
+          "year": "2010",
+          "journal-title": "International Journal of Production Economics"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b41",
+          "doi-asserted-by": "crossref",
+          "first-page": "3",
+          "DOI": "10.1016/S0377-2217(98)00204-5",
+          "article-title": "Resource-constrained project scheduling: Notation, classification, models, and methods",
+          "volume": "112",
+          "author": "Brucker",
+          "year": "1999",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b42",
+          "doi-asserted-by": "crossref",
+          "first-page": "355",
+          "DOI": "10.1016/S0377-2217(99)00489-0",
+          "article-title": "A linear programming and constraint propagation-based lower bound for the RCPSP",
+          "volume": "127",
+          "author": "Brucker",
+          "year": "2000",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b43",
+          "series-title": "International conference on the practice and theory of automated timetabling",
+          "first-page": "277",
+          "article-title": "Resource-constrained project scheduling and timetabling",
+          "author": "Brucker",
+          "year": "2000"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b44",
+          "doi-asserted-by": "crossref",
+          "first-page": "302",
+          "DOI": "10.1016/S0377-2217(02)00762-2",
+          "article-title": "Lower bounds for resource-constrained project scheduling problems",
+          "volume": "149",
+          "author": "Brucker",
+          "year": "2003",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b45",
+          "series-title": "Complex scheduling",
+          "author": "Brucker",
+          "year": "2012"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b46",
+          "doi-asserted-by": "crossref",
+          "first-page": "272",
+          "DOI": "10.1016/S0377-2217(97)00335-4",
+          "article-title": "A branch and bound algorithm for the resource-constrained project scheduling problem",
+          "volume": "107",
+          "author": "Brucker",
+          "year": "1998",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b47",
+          "doi-asserted-by": "crossref",
+          "first-page": "272",
+          "DOI": "10.1016/S0377-2217(97)00335-4",
+          "article-title": "A branch and bound algorithm for the resource-constrained project scheduling problem",
+          "volume": "107",
+          "author": "Brucker",
+          "year": "1998",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b48",
+          "doi-asserted-by": "crossref",
+          "first-page": "214",
+          "DOI": "10.1016/0377-2217(95)00350-9",
+          "article-title": "Polynomial algorithms for resource-constrained and multiprocessor task scheduling problems",
+          "volume": "90",
+          "author": "Brucker",
+          "year": "1996",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b49",
+          "first-page": "1",
+          "article-title": "Algorithms to compute the energetic lower bounds of the cumulative scheduling problem",
+          "author": "Carlier",
+          "year": "2023",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b50",
+          "doi-asserted-by": "crossref",
+          "first-page": "311",
+          "DOI": "10.1051/ro/1991250303111",
+          "article-title": "Une méthode arborescente pour résoudre les problèmes cumulatifs",
+          "volume": "25",
+          "author": "Carlier",
+          "year": "1991",
+          "journal-title": "RAIRO-Operations Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b51",
+          "doi-asserted-by": "crossref",
+          "first-page": "363",
+          "DOI": "10.1016/S0377-2217(99)00494-4",
+          "article-title": "A new LP-based lower bound for the cumulative scheduling problem",
+          "volume": "127",
+          "author": "Carlier",
+          "year": "2000",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b52",
+          "doi-asserted-by": "crossref",
+          "first-page": "314",
+          "DOI": "10.1016/S0377-2217(02)00763-4",
+          "article-title": "On linear lower bounds for the resource constrained project scheduling problem",
+          "volume": "149",
+          "author": "Carlier",
+          "year": "2003",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b53",
+          "doi-asserted-by": "crossref",
+          "first-page": "1452",
+          "DOI": "10.1016/j.ejor.2005.09.034",
+          "article-title": "Computing redundant resources for the resource constrained project scheduling problem",
+          "volume": "176",
+          "author": "Carlier",
+          "year": "2007",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b54",
+          "doi-asserted-by": "crossref",
+          "first-page": "164",
+          "DOI": "10.1287/mnsc.35.2.164",
+          "article-title": "An algorithm for solving the job-shop problem",
+          "volume": "35",
+          "author": "Carlier",
+          "year": "1989",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b55",
+          "doi-asserted-by": "crossref",
+          "first-page": "80",
+          "DOI": "10.1016/j.dam.2003.09.009",
+          "article-title": "Jackson’s pseudo-preemptive schedule and cumulative scheduling problems",
+          "volume": "145",
+          "author": "Carlier",
+          "year": "2004",
+          "journal-title": "Discrete Applied Mathematics"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b56",
+          "doi-asserted-by": "crossref",
+          "first-page": "468",
+          "DOI": "10.1016/j.ejor.2020.03.079",
+          "article-title": "An O(n2) algorithm for time-bound adjustments for the cumulative scheduling problem",
+          "volume": "286",
+          "author": "Carlier",
+          "year": "2020",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.ejor.2025.03.024_b57",
+          "doi-asserted-by": "crossref",
+          "first-page": "3419",
+          "DOI": "10.1080/00207543.2021.1923853",
+          "article-title": "A faster checker of the energetic reasoning for the cumulative scheduling problem",
+          "volume": "60",
+          "author": "Carlier",
+          "year": "2022",
+          "journal-title": "International Journal of Production Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b58",
+          "series-title": "JICSLP",
+          "first-page": "369",
+          "article-title": "Cumulative scheduling with task intervals",
+          "volume": "96",
+          "author": "Caseau",
+          "year": "1996"
+        },
+        {
+          "issue": "1–3",
+          "key": "10.1016/j.ejor.2025.03.024_b59",
+          "doi-asserted-by": "crossref",
+          "first-page": "27",
+          "DOI": "10.1016/S0166-218X(00)00308-5",
+          "article-title": "Scheduling projects with labor constraints",
+          "volume": "112",
+          "author": "Cavalcante",
+          "year": "2001",
+          "journal-title": "Discrete Applied Mathematics"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b60",
+          "doi-asserted-by": "crossref",
+          "first-page": "262",
+          "DOI": "10.1016/0377-2217(87)90240-2",
+          "article-title": "Project scheduling with resource constraints: A branch and bound approach",
+          "volume": "29",
+          "author": "Christofides",
+          "year": "1987",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b61",
+          "doi-asserted-by": "crossref",
+          "first-page": "183",
+          "DOI": "10.1016/j.cie.2007.11.017",
+          "article-title": "A two-stage-priority-rule-based algorithm for robust resource-constrained project scheduling",
+          "volume": "55",
+          "author": "Chtourou",
+          "year": "2008",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b62",
+          "series-title": "Chuffed, a lazy clause generation solver",
+          "author": "Chu",
+          "year": "2018"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b63",
+          "doi-asserted-by": "crossref",
+          "first-page": "135",
+          "DOI": "10.1016/j.cor.2018.01.017",
+          "article-title": "An exact composite lower bound strategy for the resource-constrained project scheduling problem",
+          "volume": "93",
+          "author": "Coelho",
+          "year": "2018",
+          "journal-title": "Computers and Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b64",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cor.2020.104976",
+          "article-title": "Going to the core of hard resource-constrained project scheduling instances",
+          "volume": "121",
+          "author": "Coelho",
+          "year": "2020",
+          "journal-title": "Computers and Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b65",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cor.2023.106165",
+          "article-title": "New resource-constrained project scheduling instances for testing (meta-)heuristic scheduling algorithms",
+          "volume": "153",
+          "author": "Coelho",
+          "year": "2023",
+          "journal-title": "Computers and Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b66",
+          "series-title": "Handbook of combinatorial optimization",
+          "first-page": "455",
+          "article-title": "Bin packing approximation algorithms: Survey and classification",
+          "author": "Coffman",
+          "year": "2013"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b67",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1061/(ASCE)CO.1943-7862.0001022",
+          "article-title": "Empirical perspective on activity durations for project management simulation studies",
+          "volume": "142",
+          "author": "Colin",
+          "year": "2016",
+          "journal-title": "Journal of Construction Engineering and Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b68",
+          "unstructured": "Dauzère-Pérès, S., & Lasserre, J. (1995). A new mixed-integer formulation of the flow-shop sequencing problem. In 2nd workshop on models and algorithms for planning and scheduling problems, wernigerode, allemagne."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b69",
+          "first-page": "177",
+          "article-title": "Resource allocation in project network models-a survey",
+          "volume": "17",
+          "author": "Davis",
+          "year": "1966",
+          "journal-title": "Journal of Industrial Engineering"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b70",
+          "first-page": "1",
+          "article-title": "Assembly line balancing by resource-constrained proect scheduling techniques: a critical approach",
+          "author": "De Reyck",
+          "year": "1995",
+          "journal-title": "DTEW Research Report 09505"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b71",
+          "series-title": "Scheduling projects with labour constraints",
+          "author": "de Souza",
+          "year": "1997"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b72",
+          "doi-asserted-by": "crossref",
+          "first-page": "638",
+          "DOI": "10.1016/j.ejor.2004.08.020",
+          "article-title": "A hybrid scatter search / electromagnetism meta-heuristic for project scheduling",
+          "volume": "169",
+          "author": "Debels",
+          "year": "2006",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b73",
+          "doi-asserted-by": "crossref",
+          "first-page": "457",
+          "DOI": "10.1287/opre.1060.0358",
+          "article-title": "A decomposition-based genetic algorithm for the resource-constrained project scheduling problems",
+          "volume": "55",
+          "author": "Debels",
+          "year": "2007",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b74",
+          "series-title": "Resource-constrained project scheduling: models, algorithms, extensions and applications",
+          "first-page": "49",
+          "article-title": "Mathematical programming formulations and lower bounds",
+          "author": "Demassey",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b75",
+          "unstructured": "Demassey, S., Artigues, C., Baptiste, P., & Michelon, P. (2004). Lagrangean relaxation-based lower bounds for the RCPSP. In Proceedings of PMS 2004 (pp. 76–79)."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b76",
+          "doi-asserted-by": "crossref",
+          "first-page": "52",
+          "DOI": "10.1287/ijoc.1030.0043",
+          "article-title": "Constraint-propagation-based cutting planes: An application to the resource-constrained project scheduling problem",
+          "volume": "17",
+          "author": "Demassey",
+          "year": "2005",
+          "journal-title": "INFORMS Journal on Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b77",
+          "series-title": "Project scheduling: a research handbook",
+          "first-page": "535",
+          "article-title": "Stochastic project scheduling",
+          "author": "Demeulemeester",
+          "year": "2002"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b78",
+          "series-title": "Resource-constrained project scheduling: models, algorithms, extensions and applications",
+          "first-page": "203",
+          "article-title": "Proactive-reactive project scheduling",
+          "author": "Demeulemeester",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b79",
+          "doi-asserted-by": "crossref",
+          "first-page": "1803",
+          "DOI": "10.1287/mnsc.38.12.1803",
+          "article-title": "A branch-and-bound procedure for the multiple resource-constrained project scheduling problem",
+          "volume": "38",
+          "author": "Demeulemeester",
+          "year": "1992",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b80",
+          "doi-asserted-by": "crossref",
+          "first-page": "1485",
+          "DOI": "10.1287/mnsc.43.11.1485",
+          "article-title": "New benchmark results for the resource-constrained project scheduling problem",
+          "volume": "43",
+          "author": "Demeulemeester",
+          "year": "1997",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.ejor.2025.03.024_b81",
+          "doi-asserted-by": "crossref",
+          "first-page": "1485",
+          "DOI": "10.1287/mnsc.43.11.1485",
+          "article-title": "New benchmark results for the resource-constrained project scheduling problem",
+          "volume": "43",
+          "author": "Demeulemeester",
+          "year": "1997",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b82",
+          "series-title": "Project scheduling: a research handbook",
+          "author": "Demeulemeester",
+          "year": "2006"
+        },
+        {
+          "issue": "3–4",
+          "key": "10.1016/j.ejor.2025.03.024_b83",
+          "first-page": "201",
+          "article-title": "Robust project scheduling",
+          "volume": "3",
+          "author": "Demeulemeester",
+          "year": "2010",
+          "journal-title": "Foundations and Trends® in Technology, Information and Operations Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b84",
+          "doi-asserted-by": "crossref",
+          "first-page": "17",
+          "DOI": "10.1023/A:1022283403119",
+          "article-title": "RanGen: A random network generator for activity-on-the-node networks",
+          "volume": "6",
+          "author": "Demeulemeester",
+          "year": "2003",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b85",
+          "series-title": "Principles and practice of constraint programming: 20th international conference, CP 2014, lyon, France, September 8-12, 2014. proceedings 20",
+          "first-page": "289",
+          "article-title": "A new characterization of relevant intervals for energetic reasoning",
+          "author": "Derrien",
+          "year": "2014"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b86",
+          "doi-asserted-by": "crossref",
+          "first-page": "155",
+          "DOI": "10.1109/TEM.1964.6446423",
+          "article-title": "Project scheduling with resource constraints",
+          "volume": "EM-11",
+          "author": "Dike",
+          "year": "1964",
+          "journal-title": "IEEE Transactions on Engineering Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b87",
+          "series-title": "Project scheduling with time windows: from theory to applications",
+          "author": "Dorndorf",
+          "year": "2002"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b88",
+          "doi-asserted-by": "crossref",
+          "first-page": "326",
+          "DOI": "10.1016/j.omega.2005.07.001",
+          "article-title": "Flight gate scheduling: State-of-the-art and recent developments",
+          "volume": "35",
+          "author": "Dorndorf",
+          "year": "2007",
+          "journal-title": "Omega"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b89",
+          "doi-asserted-by": "crossref",
+          "first-page": "413",
+          "DOI": "10.1007/s001860000091",
+          "article-title": "A branch-and-bound algorithm for the resource-constrained project scheduling problem",
+          "volume": "52",
+          "author": "Dorndorf",
+          "year": "2000",
+          "journal-title": "Mathematical Methods of Operations Research"
+        },
+        {
+          "issue": "1–2",
+          "key": "10.1016/j.ejor.2025.03.024_b90",
+          "doi-asserted-by": "crossref",
+          "first-page": "189",
+          "DOI": "10.1016/S0004-3702(00)00040-0",
+          "article-title": "Constraint propagation techniques for the disjunctive scheduling problem",
+          "volume": "122",
+          "author": "Dorndorf",
+          "year": "2000",
+          "journal-title": "Artificial Intelligence"
+        },
+        {
+          "issue": "10",
+          "key": "10.1016/j.ejor.2025.03.024_b91",
+          "doi-asserted-by": "crossref",
+          "first-page": "1365",
+          "DOI": "10.1287/mnsc.46.10.1365.12272",
+          "article-title": "A time-oriented branch-and-bound algorithm for resource-constrained project scheduling with generalised precedence constraints",
+          "volume": "46",
+          "author": "Dorndorf",
+          "year": "2000",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b92",
+          "series-title": "Parameterized complexity",
+          "author": "Downey",
+          "year": "2012"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b93",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.asoc.2021.107606",
+          "article-title": "Ensembles of priority rules for resource constrained project scheduling problem",
+          "volume": "110",
+          "author": "Dumic",
+          "year": "2021",
+          "journal-title": "Applied Soft Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b94",
+          "series-title": "The scheduling zoo project",
+          "author": "Dürr",
+          "year": "2023"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b95",
+          "doi-asserted-by": "crossref",
+          "first-page": "449",
+          "DOI": "10.1016/j.ejor.2013.02.042",
+          "article-title": "Parallel machine scheduling with additional resources: Notation, classification, models and solution methods",
+          "volume": "230",
+          "author": "Edis",
+          "year": "2013",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b96",
+          "series-title": "Activity networks: Project planning and control by network models",
+          "author": "Elmaghraby",
+          "year": "1977"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b97",
+          "doi-asserted-by": "crossref",
+          "first-page": "223",
+          "DOI": "10.1016/0377-2217(80)90053-3",
+          "article-title": "On the measurement of complexity in activity networks",
+          "volume": "5",
+          "author": "Elmaghraby",
+          "year": "1980",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b98",
+          "series-title": "Analyse sous contraintes et aide à la décision pour certains problèmes d’ordonnancement",
+          "author": "Erschler",
+          "year": "1976"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b99",
+          "doi-asserted-by": "crossref",
+          "first-page": "363",
+          "DOI": "10.1051/ro/1979130403631",
+          "article-title": "Potentiels sur un graphe non conjonctif et analyse d’un problème d’ordonnancement à moyens limités",
+          "volume": "13",
+          "author": "Erschler",
+          "year": "1979",
+          "journal-title": "RAIRO-Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b100",
+          "series-title": "International conference on principles and practice of constraint programming",
+          "first-page": "574",
+          "article-title": "A constraint programming approach for non-preemptive evacuation scheduling",
+          "author": "Even",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b101",
+          "doi-asserted-by": "crossref",
+          "first-page": "272",
+          "DOI": "10.1007/s10601-018-9282-9",
+          "article-title": "Linear-time filtering algorithms for the disjunctive constraint and a quadratic filtering algorithm for the cumulative not-first not-last",
+          "volume": "23",
+          "author": "Fahimi",
+          "year": "2018",
+          "journal-title": "Constraints"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b102",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Fahimi, H., & Quimper, C.-G. (2014). Linear-time filtering algorithms for the disjunctive constraint. 28, In Proceedings of the AAAI conference on artificial intelligence.",
+          "DOI": "10.1609/aaai.v28i1.9125"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b103",
+          "series-title": "International conference on principles and practice of constraint programming",
+          "first-page": "352",
+          "article-title": "Lazy clause generation reengineered",
+          "author": "Feydy",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b104",
+          "first-page": "195",
+          "article-title": "On the disjunctive graph for project scheduling",
+          "volume": "22",
+          "author": "Fortemps",
+          "year": "1997",
+          "journal-title": "Foundations of Computing and Decision Sciences"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b105",
+          "doi-asserted-by": "crossref",
+          "first-page": "784",
+          "DOI": "10.1016/j.apm.2013.07.017",
+          "article-title": "Integrated scheduling and batch ordering for construction project",
+          "volume": "38",
+          "author": "Fu",
+          "year": "2014",
+          "journal-title": "Applied Mathematical Modelling"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b106",
+          "doi-asserted-by": "crossref",
+          "first-page": "568",
+          "DOI": "10.1016/j.ejor.2009.09.019",
+          "article-title": "A priority-rule method for project scheduling with work-content constraints",
+          "volume": "203",
+          "author": "Fündeling",
+          "year": "2010",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b107",
+          "doi-asserted-by": "crossref",
+          "first-page": "115",
+          "DOI": "10.1007/s10479-012-1106-5",
+          "article-title": "Approximability results for the resource-constrained project scheduling problem with a single type of resources",
+          "volume": "213",
+          "author": "Gafarov",
+          "year": "2014",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b108",
+          "series-title": "Proceedings of the twenty-ninth international joint conference on artificial intelligence, IJCAI-20",
+          "first-page": "1741",
+          "article-title": "The complexity landscape of resource-constrained scheduling",
+          "author": "Ganian",
+          "year": "2020"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b109",
+          "doi-asserted-by": "crossref",
+          "first-page": "187",
+          "DOI": "10.1137/0204015",
+          "article-title": "Bounds for multiprocessor scheduling with resource constraints",
+          "volume": "4",
+          "author": "Garey",
+          "year": "1975",
+          "journal-title": "SIAM Journal on Computing"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b110",
+          "doi-asserted-by": "crossref",
+          "first-page": "397",
+          "DOI": "10.1137/0204035",
+          "article-title": "Complexity results for multiprocessor scheduling under resource constraints",
+          "volume": "4",
+          "author": "Garey",
+          "year": "1975",
+          "journal-title": "SIAM Journal on Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b111",
+          "series-title": "Computers and intractability: a guide to the theory of NP-completeness",
+          "author": "Garey",
+          "year": "1979"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b112",
+          "series-title": "Principles and practice of constraint programming: 21st international conference, CP 2015, cork, Ireland, August 31–September 4, 2015, proceedings 21",
+          "first-page": "149",
+          "article-title": "Simple and scalable time-table filtering for the cumulative constraint",
+          "author": "Gay",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b113",
+          "unstructured": "Gingras, V., & Quimper, C.-G. (2016). Generalizing the Edge-Finder Rule for the Cumulative Constraint. In IJCAI (pp. 3103–3109)."
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b114",
+          "series-title": "Critical chain: A business novel",
+          "author": "Goldratt",
+          "year": "2017"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b115",
+          "doi-asserted-by": "crossref",
+          "first-page": "958",
+          "DOI": "10.1016/j.ejor.2022.09.033",
+          "article-title": "Resource-constrained multi-project scheduling problem: A survey",
+          "volume": "309",
+          "author": "Gómez Sánchez",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b116",
+          "series-title": "Scheduling equal execution time tasks under unit resource restriction",
+          "author": "Goyal",
+          "year": "1976"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b117",
+          "series-title": "Annals of discrete mathematics",
+          "doi-asserted-by": "crossref",
+          "first-page": "287",
+          "DOI": "10.1016/S0167-5060(08)70356-X",
+          "article-title": "Optimization and approximation in deterministic sequencing and scheduling: a survey",
+          "volume": "vol. 5",
+          "author": "Graham",
+          "year": "1979"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b118",
+          "doi-asserted-by": "crossref",
+          "first-page": "268",
+          "DOI": "10.1287/ijoc.2014.0625",
+          "article-title": "Solving variants of the job shop scheduling problem through conflict-directed search",
+          "volume": "27",
+          "author": "Grimes",
+          "year": "2015",
+          "journal-title": "INFORMS Journal on Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b119",
+          "doi-asserted-by": "crossref",
+          "first-page": "579",
+          "DOI": "10.1016/j.ejor.2022.08.042",
+          "article-title": "A prediction model for ranking branch-and-bound procedures for the resource-constrained project scheduling problem",
+          "volume": "306",
+          "author": "Guo",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b120",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.eswa.2020.114116",
+          "article-title": "Automatic detection of the best performing priority rule for the resource-constrained project scheduling problem",
+          "volume": "167",
+          "author": "Guo",
+          "year": "2021",
+          "journal-title": "Expert Systems with Applications"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b121",
+          "doi-asserted-by": "crossref",
+          "first-page": "237",
+          "DOI": "10.1007/s10951-013-0354-9",
+          "article-title": "A preemptive bound for the resource constrained project scheduling problem",
+          "volume": "17",
+          "author": "Haouari",
+          "year": "2014",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b122",
+          "doi-asserted-by": "crossref",
+          "first-page": "19",
+          "DOI": "10.1016/j.disopt.2007.10.003",
+          "article-title": "Strong valid inequalities for the resource-constrained scheduling problem with uniform resource requirements",
+          "volume": "5",
+          "author": "Hardin",
+          "year": "2008",
+          "journal-title": "Discrete Optimization"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b123",
+          "doi-asserted-by": "crossref",
+          "first-page": "733",
+          "DOI": "10.1002/(SICI)1520-6750(199810)45:7<733::AID-NAV5>3.0.CO;2-C",
+          "article-title": "A competitive genetic algorithm for resource-constrained project scheduling",
+          "volume": "45",
+          "author": "Hartmann",
+          "year": "1998",
+          "journal-title": "Naval Research Logistics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b124",
+          "doi-asserted-by": "crossref",
+          "first-page": "433",
+          "DOI": "10.1002/nav.10029",
+          "article-title": "A self-adapting genetic algorithm for project scheduling under resource constraints",
+          "volume": "49",
+          "author": "Hartmann",
+          "year": "2002",
+          "journal-title": "Naval Research Logistics"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b125",
+          "doi-asserted-by": "crossref",
+          "first-page": "74",
+          "DOI": "10.1007/s10696-012-9141-8",
+          "article-title": "Project scheduling with resource capacities and requests varying with time: A case study",
+          "volume": "25",
+          "author": "Hartmann",
+          "year": "2013",
+          "journal-title": "Flexible Services and Manufacturing Journal"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b126",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/j.ejor.2009.11.005",
+          "article-title": "A survey of variants and extensions of the resource-constrained project scheduling problem",
+          "volume": "207",
+          "author": "Hartmann",
+          "year": "2010",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b127",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/j.ejor.2021.05.004",
+          "article-title": "An updated survey of variants and extensions of the resource-constrained project scheduling problem",
+          "volume": "297",
+          "author": "Hartmann",
+          "year": "2022",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b128",
+          "doi-asserted-by": "crossref",
+          "first-page": "283",
+          "DOI": "10.1002/(SICI)1097-0037(199812)32:4<283::AID-NET5>3.0.CO;2-I",
+          "article-title": "Project scheduling with multiple modes: A comparison of exact algorithms",
+          "volume": "32",
+          "author": "Hartmann",
+          "year": "1998",
+          "journal-title": "Networks"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b129",
+          "doi-asserted-by": "crossref",
+          "first-page": "394",
+          "DOI": "10.1016/S0377-2217(99)00485-3",
+          "article-title": "Experimental evaluation of state-of-the-art heuristics for the resource-constrained project scheduling problem",
+          "volume": "127",
+          "author": "Hartmann",
+          "year": "2000",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b130",
+          "series-title": "Resource constraints in scheduling",
+          "author": "Hebrard",
+          "year": "2017"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b131",
+          "series-title": "Reinforcement learning for search tree size minimization in constraint programming: New results on scheduling benchmarks",
+          "author": "Heinz",
+          "year": "2024"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b132",
+          "doi-asserted-by": "crossref",
+          "first-page": "261",
+          "DOI": "10.1057/jors.1972.48",
+          "article-title": "Resource-constrained project scheduling—the state of the art",
+          "volume": "23",
+          "author": "Herroelen",
+          "year": "1972",
+          "journal-title": "Journal of the Operational Research Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b133",
+          "doi-asserted-by": "crossref",
+          "first-page": "148",
+          "DOI": "10.1057/palgrave.jors.2600680",
+          "article-title": "Phase transitions in project scheduling",
+          "volume": "50",
+          "author": "Herroelen",
+          "year": "1999",
+          "journal-title": "Journal of the Operational Research Society"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b134",
+          "doi-asserted-by": "crossref",
+          "first-page": "279",
+          "DOI": "10.1016/S0305-0548(97)00055-5",
+          "article-title": "Resource-constrained project scheduling: A survey of recent developments",
+          "volume": "25",
+          "author": "Herroelen",
+          "year": "1998",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b135",
+          "series-title": "Project scheduling - recent models, algorithms and applications",
+          "first-page": "1",
+          "article-title": "A classification scheme for project scheduling problems",
+          "author": "Herroelen",
+          "year": "1999"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b136",
+          "doi-asserted-by": "crossref",
+          "first-page": "679",
+          "DOI": "10.1016/S0377-2217(99)00392-6",
+          "article-title": "A note on the paper “resource-constrained project scheduling: Notation, classification, models and methods” by brucker et al.",
+          "volume": "128",
+          "author": "Herroelen",
+          "year": "2001",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.03.024_b137",
+          "doi-asserted-by": "crossref",
+          "first-page": "559",
+          "DOI": "10.1016/S0272-6963(01)00054-7",
+          "article-title": "On the merits and pitfalls of critical chain scheduling",
+          "volume": "19",
+          "author": "Herroelen",
+          "year": "2001",
+          "journal-title": "Journal of Operations Management"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b138",
+          "doi-asserted-by": "crossref",
+          "first-page": "289",
+          "DOI": "10.1016/j.ejor.2004.04.002",
+          "article-title": "Project scheduling under uncertainty: Survey and research potentials",
+          "volume": "165",
+          "author": "Herroelen",
+          "year": "2005",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b139",
+          "doi-asserted-by": "crossref",
+          "first-page": "173",
+          "DOI": "10.1007/s10951-018-0578-9",
+          "article-title": "A multi-mode resource-constrained project scheduling reformulation for the waterway ship scheduling problem",
+          "volume": "22",
+          "author": "Hill",
+          "year": "2019",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b140",
+          "first-page": "205",
+          "article-title": "Global constraints",
+          "author": "van Hoeve",
+          "year": "2006",
+          "journal-title": "Handbook of Constraint Programming"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.03.024_b141",
+          "doi-asserted-by": "crossref",
+          "first-page": "565",
+          "DOI": "10.1111/j.1475-3995.2007.00614.x",
+          "article-title": "A multi-agent system for the decentralized resource-constrained multi-project scheduling problem",
+          "volume": "14",
+          "author": "Homberger",
+          "year": "2007",
+          "journal-title": "International Transactions in Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b142",
+          "doi-asserted-by": "crossref",
+          "first-page": "89",
+          "DOI": "10.1007/s10479-010-0693-2",
+          "article-title": "A boolean satisfiability approach to the resource-constrained project scheduling problem",
+          "volume": "181",
+          "author": "Horbach",
+          "year": "2010",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "issue": "11",
+          "key": "10.1016/j.ejor.2025.03.024_b143",
+          "doi-asserted-by": "crossref",
+          "first-page": "80",
+          "DOI": "10.1108/01443579310046454",
+          "article-title": "Project scheduling problems: a survey",
+          "volume": "13",
+          "author": "Icmeli",
+          "year": "1993",
+          "journal-title": "International Journal of Operations & Production Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b144",
+          "series-title": "29th international conference on principles and practice of constraint programming (CP 2023)",
+          "article-title": "Horizontally elastic edge finder rule for cumulative constraint based on slack and density",
+          "author": "Kameugne",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b145",
+          "series-title": "International conference on the integration of constraint programming, artificial intelligence, and operations research",
+          "first-page": "316",
+          "article-title": "Horizontally elastic not-first/not-last filtering algorithm for cumulative resource constraint",
+          "author": "Kameugne",
+          "year": "2018"
+        },
+        {
+          "issue": "06",
+          "key": "10.1016/j.ejor.2025.03.024_b146",
+          "doi-asserted-by": "crossref",
+          "first-page": "589",
+          "DOI": "10.4236/ajor.2013.36056",
+          "article-title": "Energetic extended edge finding filtering algorithm for cumulative resource constraints",
+          "volume": "3",
+          "author": "Kameugne",
+          "year": "2013",
+          "journal-title": "American Journal of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b147",
+          "first-page": "31",
+          "article-title": "A complete filtering algorithm for cumulative not-first/not-last rule in O (n 2— H— log n)",
+          "author": "Kameugne",
+          "year": "2010",
+          "journal-title": "Proceeding of CSCLP"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b148",
+          "doi-asserted-by": "crossref",
+          "first-page": "95",
+          "DOI": "10.1007/s13226-013-0005-z",
+          "article-title": "A cumulative not-first/not-last filtering algorithm in O (n 2 log (n))",
+          "volume": "44",
+          "author": "Kameugne",
+          "year": "2013",
+          "journal-title": "Indian Journal of Pure and Applied Mathematics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b149",
+          "doi-asserted-by": "crossref",
+          "first-page": "243",
+          "DOI": "10.1007/s10601-013-9157-z",
+          "article-title": "A quadratic edge-finding filtering algorithm for cumulative resource constraints",
+          "volume": "19",
+          "author": "Kameugne",
+          "year": "2014",
+          "journal-title": "Constraints"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b150",
+          "series-title": "Industrial scheduling",
+          "article-title": "The critical path method: resources planning and scheduling",
+          "author": "Kelley",
+          "year": "1963"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b151",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Kelley Jr, J. E., & Walker, M. R. (1959). Critical-path planning and scheduling. In Papers presented at the December 1-3, 1959, eastern joint IRE-AIEE-ACM computer conference (pp. 160–173).",
+          "DOI": "10.1145/1460299.1460318"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b152",
+          "doi-asserted-by": "crossref",
+          "first-page": "293",
+          "DOI": "10.1016/j.cie.2013.06.017",
+          "article-title": "Resource constrained project scheduling problem with discounted earliness–tardiness penalties: Mathematical modeling and solving procedure",
+          "volume": "66",
+          "author": "Khoshjahan",
+          "year": "2013",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b153",
+          "doi-asserted-by": "crossref",
+          "first-page": "322",
+          "DOI": "10.1016/S0377-2217(97)00442-6",
+          "article-title": "Computing lower bounds by destructive improvement: An application to resource-constrained project scheduling",
+          "volume": "112",
+          "author": "Klein",
+          "year": "1999",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b154",
+          "doi-asserted-by": "crossref",
+          "first-page": "358",
+          "DOI": "10.1016/j.ejor.2009.01.015",
+          "article-title": "Scheduling non-professional table-tennis leagues",
+          "volume": "200",
+          "author": "Knust",
+          "year": "2010",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b155",
+          "doi-asserted-by": "crossref",
+          "first-page": "43",
+          "DOI": "10.1007/978-3-319-05443-8_3",
+          "article-title": "Lower bounds on the minimum project duration",
+          "author": "Knust",
+          "year": "2015",
+          "journal-title": "Handbook on Project Management and Scheduling Vol. 1"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b156",
+          "doi-asserted-by": "crossref",
+          "first-page": "496",
+          "DOI": "10.1016/j.ijpe.2006.07.012",
+          "article-title": "A note on the paper by M.A. Al-Fawzan and M. Haouari about a bi-objective problem for robust resource-constrained project scheduling",
+          "volume": "107",
+          "author": "Kobylanski",
+          "year": "2007",
+          "journal-title": "International Journal of Production Economics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b157",
+          "doi-asserted-by": "crossref",
+          "first-page": "320",
+          "DOI": "10.1016/0377-2217(95)00357-6",
+          "article-title": "Serial and parallel resource-constrained project scheduling methods revisited: Theory and computation",
+          "volume": "90",
+          "author": "Kolisch",
+          "year": "1996",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b158",
+          "doi-asserted-by": "crossref",
+          "first-page": "3",
+          "DOI": "10.1007/978-3-319-05443-8_1",
+          "article-title": "Shifts, types, and generation schemes for project schedules",
+          "author": "Kolisch",
+          "year": "2015",
+          "journal-title": "Handbook on Project Management and Scheduling Vol. 1"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b159",
+          "doi-asserted-by": "crossref",
+          "first-page": "987",
+          "DOI": "10.1080/07408179708966417",
+          "article-title": "Local search for nonpreemptive multi-mode resource-constrained project scheduling",
+          "volume": "29",
+          "author": "Kolisch",
+          "year": "1997",
+          "journal-title": "IIE Transactions"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b160",
+          "doi-asserted-by": "crossref",
+          "first-page": "23",
+          "DOI": "10.1016/j.ejor.2005.01.065",
+          "article-title": "Experimental investigation of heuristics for resource-constrained project scheduling: An update",
+          "volume": "174",
+          "author": "Kolisch",
+          "year": "2006",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b161",
+          "doi-asserted-by": "crossref",
+          "first-page": "249",
+          "DOI": "10.1016/S0305-0483(00)00046-3",
+          "article-title": "An integrated survey of deterministic project scheduling",
+          "volume": "29",
+          "author": "Kolisch",
+          "year": "2001",
+          "journal-title": "Omega"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b162",
+          "doi-asserted-by": "crossref",
+          "first-page": "205",
+          "DOI": "10.1016/S0377-2217(96)00170-1",
+          "article-title": "PSPLIB - a project scheduling problem library",
+          "volume": "96",
+          "author": "Kolisch",
+          "year": "1996",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b163",
+          "doi-asserted-by": "crossref",
+          "first-page": "205",
+          "DOI": "10.1016/S0377-2217(96)00170-1",
+          "article-title": "PSPLIB – a project scheduling problem library: OR software – ORSEP operations research software exchange program",
+          "volume": "96",
+          "author": "Kolisch",
+          "year": "1997",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b164",
+          "doi-asserted-by": "crossref",
+          "first-page": "1693",
+          "DOI": "10.1287/mnsc.41.10.1693",
+          "article-title": "Characterization and generation of a general class of resource-constrained project scheduling problems",
+          "volume": "41",
+          "author": "Kolisch",
+          "year": "1995",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b165",
+          "doi-asserted-by": "crossref",
+          "first-page": "3",
+          "DOI": "10.1016/j.cor.2009.12.011",
+          "article-title": "Event-based MILP models for resource-constrained project scheduling problems",
+          "volume": "38",
+          "author": "Koné",
+          "year": "2011",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "issue": "1–3",
+          "key": "10.1016/j.ejor.2025.03.024_b166",
+          "doi-asserted-by": "crossref",
+          "first-page": "253",
+          "DOI": "10.1016/S0166-218X(97)00138-8",
+          "article-title": "Uniform machine scheduling of unit-time jobs subject to resource constraints",
+          "volume": "84",
+          "author": "Kovalyov",
+          "year": "1998",
+          "journal-title": "Discrete Applied Mathematics"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b167",
+          "doi-asserted-by": "crossref",
+          "first-page": "522",
+          "DOI": "10.1145/321906.321917",
+          "article-title": "Analysis of several task-scheduling algorithms for a model of multiprogramming computer systems",
+          "volume": "22",
+          "author": "Krause",
+          "year": "1975",
+          "journal-title": "Journal of the ACM"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b168",
+          "doi-asserted-by": "crossref",
+          "first-page": "369",
+          "DOI": "10.1007/s00291-008-0144-5",
+          "article-title": "Managing and modelling general resource transfers in (multi-) project scheduling",
+          "volume": "32",
+          "author": "Krüger",
+          "year": "2010",
+          "journal-title": "OR Spectrum"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b169",
+          "doi-asserted-by": "crossref",
+          "first-page": "151",
+          "DOI": "10.1016/S0004-3702(02)00362-4",
+          "article-title": "Algorithms for propagating resource constraints in AI planning and scheduling: Existing approaches and new results",
+          "volume": "143",
+          "author": "Laborie",
+          "year": "2003",
+          "journal-title": "Artificial Intelligence"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b170",
+          "series-title": "IJCAI",
+          "first-page": "181",
+          "article-title": "Complete MCS-based search: Application to resource constrained project scheduling",
+          "author": "Laborie",
+          "year": "2005"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b171",
+          "series-title": "24ème congrès de la Société Française de Recherche Opérationnelle et d’Aide à la Décision",
+          "article-title": "Bornes rapides pour l’ordonnancement dans LocalSolver",
+          "author": "Laborie",
+          "year": "2023"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b172",
+          "doi-asserted-by": "crossref",
+          "first-page": "241",
+          "DOI": "10.1051/ro/1982160302411",
+          "article-title": "Ordonnancements. La notion de “parties obligatoires” et son application aux problèmes cumulatifs",
+          "volume": "16",
+          "author": "Lahrichi",
+          "year": "1982",
+          "journal-title": "RAIRO-Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b173",
+          "series-title": "Integer programming and combinatorial optimization – proceedings of the 2nd international IPCO conference",
+          "first-page": "136",
+          "article-title": "Generic scheduling polyhedra and a new mixed-integer formulation for single-machine scheduling",
+          "author": "Lasserre",
+          "year": "1992"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b174",
+          "doi-asserted-by": "crossref",
+          "first-page": "55",
+          "DOI": "10.1049/ise.1994.0009",
+          "article-title": "Implementation of resource constraints in ILOG schedule: A library for the development of constraint-based scheduling systems",
+          "volume": "3",
+          "author": "Le Pape",
+          "year": "1994",
+          "journal-title": "Intelligent Systems Engineering"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b175",
+          "series-title": "Proceedings 1995 INRIA/IEEE symposium on emerging technologies and factory automation. eTFA’95",
+          "first-page": "281",
+          "article-title": "Three mechanisms for managing resource constraints in a library for constraint-based scheduling",
+          "volume": "1",
+          "author": "Le Pape",
+          "year": "1995"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b176",
+          "unstructured": "Le Pape, C., Couronne, P., Vergamini, D., & Gosselin, V. (1994). Time-versus-capacity compromises in projectscheduling. In Proceedings of the thirteenth workshop of the U.k. planning special interest group."
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b177",
+          "doi-asserted-by": "crossref",
+          "first-page": "22",
+          "DOI": "10.1287/opre.26.1.22",
+          "article-title": "Complexity of scheduling under precedence constraints",
+          "volume": "26",
+          "author": "Lenstra",
+          "year": "1978",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b178",
+          "series-title": "International conference on principles and practice of constraint programming",
+          "first-page": "439",
+          "article-title": "A scalable sweep algorithm for the cumulative constraint",
+          "author": "Letort",
+          "year": "2012"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b179",
+          "doi-asserted-by": "crossref",
+          "first-page": "757",
+          "DOI": "10.1016/j.ejor.2016.07.019",
+          "article-title": "Capital- and resource-constrained project scheduling with net present value optimization",
+          "volume": "256",
+          "author": "Leyman",
+          "year": "2017",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b180",
+          "doi-asserted-by": "crossref",
+          "first-page": "25",
+          "DOI": "10.1007/s10479-007-0188-y",
+          "article-title": "A constraint programming approach for the resource-constrained project scheduling problem",
+          "volume": "157",
+          "author": "Liess",
+          "year": "2008",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b181",
+          "series-title": "Approche énergétique pour l’ordonnancement de tâches sous contraintes de temps et de ressources",
+          "author": "Lopez",
+          "year": "1991"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b182",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1145/3200920",
+          "article-title": "Survey on combinatorial register allocation and instruction scheduling",
+          "volume": "52",
+          "author": "Lozano",
+          "year": "2019",
+          "journal-title": "ACM Computing Surveys"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b183",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.eswa.2022.116753",
+          "article-title": "An efficient genetic programming approach to design priority rules for resource-constrained project scheduling problem",
+          "volume": "198",
+          "author": "Luo",
+          "year": "2022",
+          "journal-title": "Expert Systems with Applications"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.03.024_b184",
+          "doi-asserted-by": "crossref",
+          "first-page": "646",
+          "DOI": "10.1287/opre.7.5.646",
+          "article-title": "Application of a technique for research and development program evaluation",
+          "volume": "7",
+          "author": "Malcolm",
+          "year": "1959",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b185",
+          "doi-asserted-by": "crossref",
+          "first-page": "728",
+          "DOI": "10.1287/mnsc.16.11.728",
+          "article-title": "An experimental and comparative evaluation of production line balancing techniques",
+          "volume": "16",
+          "author": "Mastor",
+          "year": "1970",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b186",
+          "doi-asserted-by": "crossref",
+          "first-page": "143",
+          "DOI": "10.1287/ijoc.1070.0226",
+          "article-title": "Edge finding for cumulative scheduling",
+          "volume": "20",
+          "author": "Mercier",
+          "year": "2008",
+          "journal-title": "INFORMS Journal on Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b187",
+          "doi-asserted-by": "crossref",
+          "first-page": "714",
+          "DOI": "10.1287/mnsc.44.5.714",
+          "article-title": "An exact algorithm for the resource constrained project scheduling problem based on a new mathematical formulation",
+          "volume": "44",
+          "author": "Mingozzi",
+          "year": "1998",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b188",
+          "doi-asserted-by": "crossref",
+          "first-page": "330",
+          "DOI": "10.1287/mnsc.49.3.330.12737",
+          "article-title": "Solving project scheduling problems by minimum cut computations",
+          "volume": "49",
+          "author": "Möhring",
+          "year": "2003",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b189",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cor.2021.105688",
+          "article-title": "A project scheduling problem with periodically aggregated resource-constraints",
+          "volume": "141",
+          "author": "Morin",
+          "year": "2022",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b190",
+          "doi-asserted-by": "crossref",
+          "first-page": "79",
+          "DOI": "10.1016/j.disopt.2016.01.005",
+          "article-title": "Branch-and-bound algorithms: A survey of recent advances in searching, branching, and pruning",
+          "volume": "19",
+          "author": "Morrison",
+          "year": "2016",
+          "journal-title": "Discrete Optimization"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b191",
+          "doi-asserted-by": "crossref",
+          "first-page": "360",
+          "DOI": "10.1016/j.ejor.2014.12.037",
+          "article-title": "An effective branch-and-price algorithm for the preemptive resource constrained project scheduling problem based on minimal interval order enumeration",
+          "volume": "244",
+          "author": "Moukrim",
+          "year": "2015",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b192",
+          "doi-asserted-by": "crossref",
+          "first-page": "335",
+          "DOI": "10.1016/j.ejor.2014.05.036",
+          "article-title": "MIP models for resource-constrained project scheduling with flexible resource profiles",
+          "volume": "239",
+          "author": "Naber",
+          "year": "2014",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b193",
+          "doi-asserted-by": "crossref",
+          "first-page": "4372",
+          "DOI": "10.1080/00207543.2023.2262051",
+          "article-title": "A machine learning study to improve the reliability of project cost estimates",
+          "volume": "62",
+          "author": "Narbaev",
+          "year": "2024",
+          "journal-title": "International Journal of Production Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b194",
+          "doi-asserted-by": "crossref",
+          "first-page": "347",
+          "DOI": "10.1016/S0377-2217(97)00402-5",
+          "article-title": "The multiple resource constrained project scheduling problem: A breadth-first approach",
+          "volume": "112",
+          "author": "Nazareth",
+          "year": "1999",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b195",
+          "doi-asserted-by": "crossref",
+          "first-page": "37",
+          "DOI": "10.1002/9780470611227.ch2",
+          "article-title": "Resource and precedence constraint relaxation",
+          "author": "Néron",
+          "year": "2008",
+          "journal-title": "Resource-Constrained Project Scheduling: Models, Algorithms, Extensions and Applications"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b196",
+          "first-page": "167",
+          "article-title": "Lower bounds for resource constrained project scheduling problem: Recent advances",
+          "author": "Neron",
+          "year": "2006",
+          "journal-title": "Perspectives in Modern Project Scheduling"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b197",
+          "doi-asserted-by": "crossref",
+          "first-page": "441",
+          "DOI": "10.1007/s001860000092",
+          "article-title": "Active and stable project scheduling",
+          "volume": "52",
+          "author": "Neumann",
+          "year": "2000",
+          "journal-title": "Mathematical Methods of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b198",
+          "doi-asserted-by": "crossref",
+          "first-page": "513",
+          "DOI": "10.1007/s001860200251",
+          "article-title": "Project scheduling with inventory constraints",
+          "volume": "56",
+          "author": "Neumann",
+          "year": "2002",
+          "journal-title": "Mathematical Methods of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b199",
+          "series-title": "Project scheduling with time windows and scarce resources: temporal and resource-constrained project scheduling with regular and nonregular objective functions",
+          "author": "Neumann",
+          "year": "2002"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.ejor.2025.03.024_b200",
+          "doi-asserted-by": "crossref",
+          "first-page": "2009",
+          "DOI": "10.1111/itor.12253",
+          "article-title": "Multiobjective model for solving resource-leveling problem with discounted cash flows",
+          "volume": "25",
+          "author": "Nikoofal Sahl Abadi",
+          "year": "2018",
+          "journal-title": "International Transactions in Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b201",
+          "series-title": "Time and resource constrained scheduling: a constraint satisfaction approach",
+          "author": "Nuijten",
+          "year": "1994"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b202",
+          "doi-asserted-by": "crossref",
+          "first-page": "357",
+          "DOI": "10.1007/s10601-008-9064-x",
+          "article-title": "Propagation via lazy clause generation",
+          "volume": "14",
+          "author": "Ohrimenko",
+          "year": "2009",
+          "journal-title": "Constraints"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b203",
+          "series-title": "Principles and practice of constraint programming: 19th international conference, CP 2013, uppsala, Sweden, September 16-20, 2013. proceedings 19",
+          "first-page": "562",
+          "article-title": "Time-table extended-edge-finding for the cumulative constraint",
+          "author": "Ouellet",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b204",
+          "series-title": "International conference on the integration of constraint programming, artificial intelligence, and operations research",
+          "first-page": "477",
+          "article-title": "A O(nlog2n) checker and O(n2logn) filtering algorithm for the energetic reasoning",
+          "author": "Ouellet",
+          "year": "2018"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.03.024_b205",
+          "doi-asserted-by": "crossref",
+          "first-page": "574",
+          "DOI": "10.1080/07408179508936773",
+          "article-title": "A survey on the resource-constrained project scheduling problem",
+          "volume": "27",
+          "author": "Özdamar",
+          "year": "1995",
+          "journal-title": "IIE Transactions"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b206",
+          "doi-asserted-by": "crossref",
+          "first-page": "237",
+          "DOI": "10.1023/B:ANOR.0000039521.26237.62",
+          "article-title": "LSSPER: Solving the resource-constrained project scheduling problem with large neighbourhood search",
+          "volume": "131",
+          "author": "Palpant",
+          "year": "2004",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b207",
+          "doi-asserted-by": "crossref",
+          "first-page": "3983",
+          "DOI": "10.1016/j.eswa.2011.09.062",
+          "article-title": "Solving project scheduling problems with resource constraints via an event list-based evolutionary algorithm",
+          "volume": "39",
+          "author": "Paraskevopoulos",
+          "year": "2012",
+          "journal-title": "Expert Systems with Applications"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b208",
+          "first-page": "31",
+          "article-title": "Allocation of resources - CPM",
+          "volume": "38",
+          "author": "Pascoe",
+          "year": "1966",
+          "journal-title": "Revue FranÇaise de Recherche Opérationnelle"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b209",
+          "doi-asserted-by": "crossref",
+          "first-page": "95",
+          "DOI": "10.1002/nav.3800230110",
+          "article-title": "Project scheduling: The effects of problem structure on heuristic scheduling",
+          "volume": "23",
+          "author": "Patterson",
+          "year": "1976",
+          "journal-title": "Naval Research Logistics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b210",
+          "doi-asserted-by": "crossref",
+          "first-page": "854",
+          "DOI": "10.1287/mnsc.30.7.854",
+          "article-title": "A comparison of exact approaches for solving the multiple constrained resource project scheduling problem",
+          "volume": "30",
+          "author": "Patterson",
+          "year": "1984",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b211",
+          "doi-asserted-by": "crossref",
+          "first-page": "990",
+          "DOI": "10.1287/mnsc.20.6.990",
+          "article-title": "A horizon-varying, zero-one approach to project scheduling",
+          "volume": "20",
+          "author": "Patterson",
+          "year": "1974",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b212",
+          "doi-asserted-by": "crossref",
+          "first-page": "395",
+          "DOI": "10.1016/j.ejor.2019.01.063",
+          "article-title": "A survey of hybrid metaheuristics for the resource-constrained project scheduling problem",
+          "volume": "280",
+          "author": "Pellerin",
+          "year": "2020",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b213",
+          "article-title": "Branch and bound methods for the multi-processor job-shop and flow-shop scheduling problems",
+          "author": "Perregaard",
+          "year": "1995",
+          "journal-title": "Master’s Thesis, Datalogisk Institute Kubenhavns Universitet"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b214",
+          "series-title": "CP-SAT",
+          "author": "Perron",
+          "year": "2023"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b215",
+          "doi-asserted-by": "crossref",
+          "first-page": "858",
+          "DOI": "10.1111/itor.13063",
+          "article-title": "Heuristic and metaheuristic methods for the multi-skill project scheduling problem with partial preemption",
+          "volume": "30",
+          "author": "Polo-Mejía",
+          "year": "2023",
+          "journal-title": "International Transactions in Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b216",
+          "doi-asserted-by": "crossref",
+          "first-page": "82",
+          "DOI": "10.1016/j.autcon.2017.01.018",
+          "article-title": "Improved adaptive harmony search algorithm for the resource leveling problem with minimal lags",
+          "volume": "77",
+          "author": "Ponz-Tienda",
+          "year": "2017",
+          "journal-title": "Automation in Construction"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b217",
+          "series-title": "A zero-one programming approach to schedul- ing with limited resources",
+          "author": "Pritsker",
+          "year": "1968"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b218",
+          "doi-asserted-by": "crossref",
+          "first-page": "73",
+          "DOI": "10.1002/nav.20439",
+          "article-title": "A genetic algorithm with neighborhood search for the resource-constrained project scheduling problem",
+          "volume": "58",
+          "author": "Proon",
+          "year": "2011",
+          "journal-title": "Naval Research Logistics"
+        },
+        {
+          "issue": "78",
+          "key": "10.1016/j.ejor.2025.03.024_b219",
+          "doi-asserted-by": "crossref",
+          "first-page": "4708",
+          "DOI": "10.21105/joss.04708",
+          "article-title": "Choco-solver",
+          "volume": "7",
+          "author": "Prud’homme",
+          "year": "2022",
+          "journal-title": "Journal of Open Source Software"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b220",
+          "series-title": "Polyhedral approaches to machine scheduling",
+          "author": "Queyranne",
+          "year": "1994"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b221",
+          "series-title": "Handbook on project management and scheduling vol. 1",
+          "first-page": "231",
+          "article-title": "Integer preemption problems",
+          "author": "Quintanilla",
+          "year": "2015"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b222",
+          "doi-asserted-by": "crossref",
+          "first-page": "27",
+          "DOI": "10.1016/j.ejor.2012.03.003",
+          "article-title": "Mixed-integer linear programming for resource leveling problems",
+          "volume": "221",
+          "author": "Rieck",
+          "year": "2012",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b223",
+          "doi-asserted-by": "crossref",
+          "first-page": "719",
+          "DOI": "10.1016/j.ejor.2016.06.015",
+          "article-title": "Recursive logic-based benders’ decomposition for multi-mode outpatient scheduling",
+          "volume": "255",
+          "author": "Riise",
+          "year": "2016",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b224",
+          "series-title": "Handbook of constraint programming",
+          "author": "Rossi",
+          "year": "2006"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b225",
+          "doi-asserted-by": "crossref",
+          "first-page": "289",
+          "DOI": "10.1016/S0377-2217(97)00341-X",
+          "article-title": "Multi-resource shop scheduling with resource flexibility",
+          "volume": "107",
+          "author": "Roux",
+          "year": "1998",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b226",
+          "first-page": "1",
+          "article-title": "L’ordonnancement par la méthode des potentiels–le programme concord",
+          "volume": "2",
+          "author": "Roy",
+          "year": "1966",
+          "journal-title": "Automatisme"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b227",
+          "first-page": "99",
+          "article-title": "A strong fractional cutting-plane algorithm for resource-constrained project scheduling",
+          "volume": "6",
+          "author": "Sankaran",
+          "year": "1999",
+          "journal-title": "International Journal of Industrial Engineering"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.ejor.2025.03.024_b228",
+          "doi-asserted-by": "crossref",
+          "first-page": "804",
+          "DOI": "10.1002/sres.2743",
+          "article-title": "A design science research approach to closing the gap between the research and practice of project scheduling",
+          "volume": "37",
+          "author": "Scales",
+          "year": "2020",
+          "journal-title": "Systems Research and Behavioral Science"
+        },
+        {
+          "issue": "1–2",
+          "key": "10.1016/j.ejor.2025.03.024_b229",
+          "doi-asserted-by": "crossref",
+          "first-page": "155",
+          "DOI": "10.1016/S0166-218X(96)00042-X",
+          "article-title": "Scheduling with forbidden sets",
+          "volume": "72",
+          "author": "Schäffter",
+          "year": "1997",
+          "journal-title": "Discrete Applied Mathematics"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b230",
+          "series-title": "Integration of AI and OR techniques in constraint programming for combinatorial optimization problems: 10th international conference, cPAIOR 2013, yorktown heights, NY, USA, May 18-22, 2013. proceedings 10",
+          "first-page": "234",
+          "article-title": "Explaining time-table-edge-finding propagation for the cumulative resource constraint",
+          "author": "Schutt",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b231",
+          "series-title": "Principles and practice of constraint programming-CP 2009: 15th international conference, CP 2009 lisbon, Portugal, September 20-24, 2009 proceedings 15",
+          "first-page": "746",
+          "article-title": "Why cumulative decomposition is not as bad as it sounds",
+          "author": "Schutt",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b232",
+          "doi-asserted-by": "crossref",
+          "first-page": "250",
+          "DOI": "10.1007/s10601-010-9103-2",
+          "article-title": "Explaining the cumulative propagator",
+          "volume": "16",
+          "author": "Schutt",
+          "year": "2011",
+          "journal-title": "Constraints"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b233",
+          "series-title": "Handbook on project management and scheduling vol. 1",
+          "first-page": "135",
+          "article-title": "A satisfiability solving approach",
+          "author": "Schutt",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b234",
+          "series-title": "International conference on applications of declarative programming and knowledge management",
+          "first-page": "66",
+          "article-title": "Not-first and not-last detection for cumulative scheduling in",
+          "author": "Schutt",
+          "year": "2005"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b235",
+          "article-title": "A new problem generator for different resource-constrained project scheduling problems with minimal and maximal time lags",
+          "author": "Schwindt",
+          "year": "1995",
+          "journal-title": "WIOR-Report-449. Institut Für Wirtschaftstheorie Und Operations Research, University of Karlsruhe"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b236",
+          "series-title": "Verfahren zur lösung des ressourcenbeschränkten projektdauerminimierungsproblems mit planungsabhängigen zeitfenstern",
+          "author": "Schwindt",
+          "year": "1998"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b237",
+          "doi-asserted-by": "crossref",
+          "first-page": "501",
+          "DOI": "10.1007/s002910000042",
+          "article-title": "Batch scheduling in process industries: an application of resource–constrained project scheduling",
+          "volume": "22",
+          "author": "Schwindt",
+          "year": "2000",
+          "journal-title": "OR-Spektrum"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b238",
+          "series-title": "Handbook on project management and scheduling vol. 1",
+          "author": "Schwindt",
+          "year": "2015"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b239",
+          "doi-asserted-by": "crossref",
+          "first-page": "841",
+          "DOI": "10.1016/j.ejor.2018.09.005",
+          "article-title": "A tabu search procedure for the resource-constrained project scheduling problem with alternative subgraphs",
+          "volume": "273",
+          "author": "Servranckx",
+          "year": "2019",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b240",
+          "doi-asserted-by": "crossref",
+          "first-page": "39",
+          "DOI": "10.1016/j.cie.2017.04.003",
+          "article-title": "Integrated resource management for simultaneous project selection and scheduling",
+          "volume": "109",
+          "author": "Shariatmadari",
+          "year": "2017",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b241",
+          "doi-asserted-by": "crossref",
+          "first-page": "519",
+          "DOI": "10.1007/s12065-021-00675-x",
+          "article-title": "A hybrid metaheuristic method for solving resource constrained project scheduling problem",
+          "volume": "16",
+          "author": "Shuvo",
+          "year": "2023",
+          "journal-title": "Evolutionary Intelligence"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b242",
+          "doi-asserted-by": "crossref",
+          "first-page": "77",
+          "DOI": "10.1007/s10601-014-9169-3",
+          "article-title": "Scheduling scientific experiments for comet exploration",
+          "volume": "20",
+          "author": "Simonin",
+          "year": "2015",
+          "journal-title": "Constraints"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b243",
+          "series-title": "2018 28th international conference on field programmable logic and applications",
+          "first-page": "265",
+          "article-title": "ILP-based modulo scheduling and binding for register minimization",
+          "author": "Sittel",
+          "year": "2018"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b244",
+          "first-page": "711",
+          "article-title": "Two approaches to problems of resource allocation among project activities – a comparative study",
+          "volume": "8",
+          "author": "Slowinski",
+          "year": "1980",
+          "journal-title": "Journal of Operational Research Society"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b245",
+          "doi-asserted-by": "crossref",
+          "first-page": "265",
+          "DOI": "10.1016/0377-2217(81)90348-9",
+          "article-title": "Multiobjective network scheduling with efficient use of renewable and nonrenewable resources",
+          "volume": "7",
+          "author": "Slowinski",
+          "year": "1981",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b246",
+          "doi-asserted-by": "crossref",
+          "first-page": "220",
+          "DOI": "10.1016/0377-2217(94)90353-0",
+          "article-title": "DSS for multiobjective project scheduling",
+          "volume": "79",
+          "author": "Slowinski",
+          "year": "1994",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b247",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1016/j.ejor.2022.05.049",
+          "article-title": "A classification and new benchmark instances for the multi-skilled resource-constrained project scheduling problem",
+          "volume": "307",
+          "author": "Snauwaert",
+          "year": "2023",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b248",
+          "series-title": "Time indexed formulations of non-preemptive single-machine scheduling problems",
+          "author": "Sousa",
+          "year": "1989"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b249",
+          "doi-asserted-by": "crossref",
+          "first-page": "710",
+          "DOI": "10.1287/mnsc.46.5.710.12044",
+          "article-title": "Scheduling resource-constrained projects competitively at modest memory requirements",
+          "volume": "46",
+          "author": "Sprecher",
+          "year": "2000",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b250",
+          "doi-asserted-by": "crossref",
+          "first-page": "94",
+          "DOI": "10.1016/0377-2217(93)E0294-8",
+          "article-title": "Semi-active, active, and non-delay schedules for the resource-constrained project scheduling problem",
+          "volume": "80",
+          "author": "Sprecher",
+          "year": "1995",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b251",
+          "first-page": "252",
+          "article-title": "Multiple resource-constrained scheduling using branch-and-bound",
+          "volume": "10",
+          "author": "Stinson",
+          "year": "1978",
+          "journal-title": "IIE Transactions"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b252",
+          "doi-asserted-by": "crossref",
+          "first-page": "1163",
+          "DOI": "10.1287/mnsc.24.11.1163",
+          "article-title": "An efficient integer programming algorithm with network cuts for solving resource-constrained scheduling problems",
+          "volume": "24",
+          "author": "Talbot",
+          "year": "1978",
+          "journal-title": "Management Science"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b253",
+          "series-title": "Advanced models for project management",
+          "author": "Tavares",
+          "year": "1999"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b254",
+          "series-title": "Proceedings of the 33rd international conference on automated planning and scheduling, ICAPS ’23",
+          "first-page": "623",
+          "article-title": "Fast and robust resource-constrained scheduling with graph neural networks",
+          "author": "Teichteil-Königsbuch",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b255",
+          "series-title": "International conference on principles and practice of constraint programming",
+          "first-page": "493",
+          "article-title": "A nearly exact propagation algorithm for energetic reasoning in",
+          "author": "Tesch",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b256",
+          "series-title": "International conference on principles and practice of constraint programming",
+          "first-page": "629",
+          "article-title": "Improving energetic propagations for cumulative scheduling",
+          "author": "Tesch",
+          "year": "2018"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b257",
+          "doi-asserted-by": "crossref",
+          "first-page": "233",
+          "DOI": "10.1007/s10951-020-00647-6",
+          "article-title": "A polyhedral study of event-based models for the resource-constrained project scheduling problem",
+          "volume": "23",
+          "author": "Tesch",
+          "year": "2020",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b258",
+          "doi-asserted-by": "crossref",
+          "first-page": "65",
+          "DOI": "10.1023/A:1010997814183",
+          "article-title": "A competitive heuristic solution technique for resource-constrained project scheduling",
+          "volume": "102",
+          "author": "Tormos",
+          "year": "2001",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b259",
+          "series-title": "2009 international conference on computers & industrial engineering",
+          "first-page": "1143",
+          "article-title": "Resource-allocation capabilities of commercial project management software: an experimental analysis",
+          "author": "Trautmann",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b260",
+          "doi-asserted-by": "crossref",
+          "first-page": "386",
+          "DOI": "10.1016/j.ejor.2011.07.054",
+          "article-title": "Modeling activity times by the parkinson distribution with a lognormal core: Theory and validation",
+          "volume": "216",
+          "author": "Trietsch",
+          "year": "2012",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b261",
+          "article-title": "Integrating machine learning and network analytics to model project cost, time and quality performance",
+          "volume": "To Appear",
+          "author": "Uddin",
+          "year": "2023",
+          "journal-title": "Production Planning and Control"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b262",
+          "series-title": "Algorithms for deterministic and stochastic scheduling",
+          "author": "Uetz",
+          "year": "2001"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b263",
+          "series-title": "An introduction to project modeling and planning",
+          "first-page": "357",
+          "article-title": "Project scheduling under uncertainty",
+          "author": "Ulusoy",
+          "year": "2021"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b264",
+          "doi-asserted-by": "crossref",
+          "first-page": "511",
+          "DOI": "10.1016/j.ejor.2023.12.029",
+          "article-title": "A hybrid forecasting model to predict the duration and cost performance of projects with Bayesian networks",
+          "volume": "315",
+          "author": "Unsal-Altuncan",
+          "year": "2024",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b265",
+          "doi-asserted-by": "crossref",
+          "first-page": "375",
+          "DOI": "10.1016/j.ejor.2004.04.008",
+          "article-title": "Justification and RCPSP: A technique that pays",
+          "volume": "165",
+          "author": "Valls",
+          "year": "2005",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b266",
+          "doi-asserted-by": "crossref",
+          "first-page": "495",
+          "DOI": "10.1016/j.ejor.2006.12.033",
+          "article-title": "A hybrid genetic algorithm for the resource-constrained project scheduling problem",
+          "volume": "185",
+          "author": "Valls",
+          "year": "2008",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b267",
+          "series-title": "International conference on discrete optimization and operations research",
+          "first-page": "105",
+          "article-title": "Precedence-constrained scheduling problems parameterized by partial order width",
+          "author": "Van Bevern",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b268",
+          "doi-asserted-by": "crossref",
+          "first-page": "301",
+          "DOI": "10.1007/s10951-020-00651-w",
+          "article-title": "Resource-constrained multi-project scheduling: Benchmark datasets and decoupled scheduling",
+          "volume": "23",
+          "author": "Van Eynde",
+          "year": "2020",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b269",
+          "doi-asserted-by": "crossref",
+          "first-page": "853",
+          "DOI": "10.1016/j.ejor.2021.10.006",
+          "article-title": "New summary measures and datasets for the multi-project scheduling",
+          "volume": "299",
+          "author": "Van Eynde",
+          "year": "2022",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b270",
+          "doi-asserted-by": "crossref",
+          "first-page": "3156",
+          "DOI": "10.1287/moor.2021.1237",
+          "article-title": "A theoretical framework for instance complexity of the resource-constrained project scheduling problem",
+          "volume": "47",
+          "author": "Van Eynde",
+          "year": "2022",
+          "journal-title": "Mathematics of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b271",
+          "doi-asserted-by": "crossref",
+          "first-page": "593",
+          "DOI": "10.1007/s10479-023-05470-8",
+          "article-title": "On the summary measures for the resource-constrained project scheduling problem",
+          "volume": "337",
+          "author": "Van Eynde",
+          "year": "2024",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b272",
+          "doi-asserted-by": "crossref",
+          "first-page": "62",
+          "DOI": "10.1016/j.ejor.2013.10.012",
+          "article-title": "An experimental investigation of metaheuristics for the multi-mode resource-constrained project scheduling problem on new dataset instances",
+          "volume": "235",
+          "author": "Van Peteghem",
+          "year": "2014",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b273",
+          "series-title": "Handbook on project management and scheduling vol. 1",
+          "first-page": "339",
+          "article-title": "Heuristic methods for the resource availability cost problem",
+          "author": "Van Peteghem",
+          "year": "2015"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b274",
+          "doi-asserted-by": "crossref",
+          "first-page": "305",
+          "DOI": "10.1287/ijoc.1040.0082",
+          "article-title": "Lower bounds for the head-body-tail problem on parallel machines: a computational study of the multiprocessor flow shop",
+          "volume": "17",
+          "author": "Vandevelde",
+          "year": "2005",
+          "journal-title": "INFORMS Journal on Computing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b275",
+          "series-title": "Project Management with Dynamic Scheduling: Baseline Scheduling, Risk Analysis and Project Control",
+          "author": "Vanhoucke",
+          "year": "2012"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b276",
+          "first-page": "18",
+          "article-title": "Project baseline scheduling: An overview of past experiences",
+          "volume": "1",
+          "author": "Vanhoucke",
+          "year": "2013",
+          "journal-title": "Journal of Modern Project Management"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b277",
+          "series-title": "The illusion of control: Project data, computer algorithms and human intuition for project management and control",
+          "author": "Vanhoucke",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b278",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1007/978-3-031-71507-5",
+          "article-title": "A quest for projects with scarce resources: Seeking schedule intelligence through project data discovery",
+          "author": "Vanhoucke",
+          "year": "2024"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b279",
+          "doi-asserted-by": "crossref",
+          "first-page": "126",
+          "DOI": "10.1016/j.cie.2019.01.037",
+          "article-title": "Fitting activity distributions using human partitioning and statistical calibration",
+          "volume": "129",
+          "author": "Vanhoucke",
+          "year": "2019",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b280",
+          "doi-asserted-by": "crossref",
+          "first-page": "952",
+          "DOI": "10.3390/e21100952",
+          "article-title": "A statistical method for estimating activity uncertainty parameters to improve project forecasting",
+          "volume": "21",
+          "author": "Vanhoucke",
+          "year": "2019",
+          "journal-title": "Entropy"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b281",
+          "doi-asserted-by": "crossref",
+          "first-page": "577",
+          "DOI": "10.1016/j.ejor.2015.08.044",
+          "article-title": "An approach using SAT solvers for the RCPSP with logical constraints",
+          "volume": "249",
+          "author": "Vanhoucke",
+          "year": "2016",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b282",
+          "doi-asserted-by": "crossref",
+          "first-page": "251",
+          "DOI": "10.1016/j.cie.2018.02.001",
+          "article-title": "A tool to test and validate algorithms for the resource-constrained project scheduling problem",
+          "volume": "118",
+          "author": "Vanhoucke",
+          "year": "2018",
+          "journal-title": "Computers & Industrial Engineering"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b283",
+          "doi-asserted-by": "crossref",
+          "first-page": "230",
+          "DOI": "10.1016/j.cor.2019.05.004",
+          "article-title": "Resource-constrained project scheduling with activity splitting and setup times",
+          "volume": "109",
+          "author": "Vanhoucke",
+          "year": "2019",
+          "journal-title": "Computers & Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b284",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.cor.2021.105260",
+          "article-title": "An analysis of network and resource indicators for resource-constrained project scheduling problem instances",
+          "volume": "132",
+          "author": "Vanhoucke",
+          "year": "2021",
+          "journal-title": "Computers and Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b285",
+          "doi-asserted-by": "crossref",
+          "first-page": "711",
+          "DOI": "10.1016/j.ejor.2024.07.016",
+          "article-title": "A matheuristic for the resource- constrained project scheduling problem",
+          "volume": "319",
+          "author": "Vanhoucke",
+          "year": "2024",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b286",
+          "doi-asserted-by": "crossref",
+          "first-page": "511",
+          "DOI": "10.1016/j.ejor.2007.03.032",
+          "article-title": "An evaluation of the adequacy of project network generators with systematically sampled networks",
+          "volume": "187",
+          "author": "Vanhoucke",
+          "year": "2008",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b287",
+          "doi-asserted-by": "crossref",
+          "first-page": "179",
+          "DOI": "10.1023/A:1010958200070",
+          "article-title": "An exact procedure for the resource-constrained weighted earliness-tardiness project scheduling problem",
+          "volume": "102",
+          "author": "Vanhoucke",
+          "year": "2001",
+          "journal-title": "Annals of Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b288",
+          "doi-asserted-by": "crossref",
+          "first-page": "1113",
+          "DOI": "10.1287/mnsc.47.8.1113.10226",
+          "article-title": "On maximizing the net present value of a project under renewable resource constraints",
+          "volume": "47",
+          "author": "Vanhoucke",
+          "year": "2001",
+          "journal-title": "Management Science"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b289",
+          "doi-asserted-by": "crossref",
+          "first-page": "123",
+          "DOI": "10.1007/s10845-013-0767-5",
+          "article-title": "Learning process on priority rules to solve the RCMPSP",
+          "volume": "26",
+          "author": "Vázquez",
+          "year": "2015",
+          "journal-title": "Journal of Intelligent Manufacturing"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b290",
+          "series-title": "Integration of AI and OR techniques in constraint programming for combinatorial optimization problems: first international conference, cPAIOR 2004, nice, France, April 20-22, 2004. proceedings 1",
+          "first-page": "335",
+          "article-title": "O (nlog n) filtering algorithms for unary resource constraint",
+          "author": "Vilím",
+          "year": "2004"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b291",
+          "series-title": "Global constraints in scheduling",
+          "author": "Vilım",
+          "year": "2007"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b292",
+          "series-title": "International conference on principles and practice of constraint programming",
+          "first-page": "802",
+          "article-title": "Edge finding filtering algorithm for discrete cumulative resources in",
+          "author": "Vilím",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b293",
+          "series-title": "International conference on integration of constraint programming, artificial intelligence, and operations research",
+          "first-page": "294",
+          "article-title": "Max energy filtering algorithm for discrete cumulative resources",
+          "author": "Vilím",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b294",
+          "series-title": "International conference on AI and OR techniques in constriant programming for combinatorial optimization problems",
+          "first-page": "230",
+          "article-title": "Timetable edge finding filtering algorithm for discrete cumulative resources",
+          "author": "Vilím",
+          "year": "2011"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b295",
+          "series-title": "Integration of AI and OR techniques in constraint programming: 12th international conference, CPAIOR 2015, Barcelona, Spain, May 18-22, 2015, proceedings 12",
+          "first-page": "437",
+          "article-title": "Failure-directed search for constraint-based scheduling",
+          "author": "Vilím",
+          "year": "2015"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.ejor.2025.03.024_b296",
+          "doi-asserted-by": "crossref",
+          "first-page": "367",
+          "DOI": "10.1080/00207543.2019.1695168",
+          "article-title": "A bi-objective robust resource allocation model for the RCPSP considering resource transfer costs",
+          "volume": "59",
+          "author": "Wang",
+          "year": "2021",
+          "journal-title": "International Journal of Production Research"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b297",
+          "doi-asserted-by": "crossref",
+          "first-page": "95",
+          "DOI": "10.1007/s10951-022-00735-9",
+          "article-title": "A constructive branch-and-bound algorithm for the project duration problem with partially renewable resources and general temporal constraints",
+          "volume": "26",
+          "author": "Watermeyer",
+          "year": "2023",
+          "journal-title": "Journal of Scheduling"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b298",
+          "doi-asserted-by": "crossref",
+          "first-page": "92",
+          "DOI": "10.1016/j.autcon.2014.07.014",
+          "article-title": "Support vector machine regression for project control forecasting",
+          "volume": "47",
+          "author": "Wauters",
+          "year": "2014",
+          "journal-title": "Automation in Construction"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b299",
+          "doi-asserted-by": "crossref",
+          "first-page": "249",
+          "DOI": "10.1016/j.eswa.2015.10.008",
+          "article-title": "A comparative study of artificial intelligence methods for project duration forecasting",
+          "volume": "46",
+          "author": "Wauters",
+          "year": "2016",
+          "journal-title": "Expert Systems with Applications"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b300",
+          "doi-asserted-by": "crossref",
+          "first-page": "177",
+          "DOI": "10.1016/j.ejor.2010.03.037",
+          "article-title": "Project scheduling with finite or infinite number of activity processing modes – a survey",
+          "volume": "208",
+          "author": "Weglarz",
+          "year": "2011",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.ejor.2025.03.024_b301",
+          "doi-asserted-by": "crossref",
+          "first-page": "395",
+          "DOI": "10.1287/opre.12.3.395",
+          "article-title": "Some properties of schedules for large projects with limited resources",
+          "volume": "12",
+          "author": "Wiest",
+          "year": "1964",
+          "journal-title": "Operations Research"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b302",
+          "series-title": "International conference on applications of declarative programming and knowledge management",
+          "first-page": "88",
+          "article-title": "Overload checking for the cumulative constraint and its application",
+          "author": "Wolf",
+          "year": "2005"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.ejor.2025.03.024_b303",
+          "doi-asserted-by": "crossref",
+          "first-page": "154",
+          "DOI": "10.1016/S0377-2217(97)89646-4",
+          "article-title": "MIP modelling of changeovers in production planning and scheduling problems",
+          "volume": "99",
+          "author": "Wolsey",
+          "year": "1997",
+          "journal-title": "European Journal of Operational Research"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.ejor.2025.03.024_b304",
+          "doi-asserted-by": "crossref",
+          "first-page": "302",
+          "DOI": "10.1080/05695557108974820",
+          "article-title": "On the resource constrained project scheduling problem",
+          "volume": "3",
+          "author": "Zaloom",
+          "year": "1971",
+          "journal-title": "AIIE Transactions"
+        },
+        {
+          "key": "10.1016/j.ejor.2025.03.024_b305",
+          "series-title": "2022 IEEE symposium series on computational intelligence",
+          "first-page": "1226",
+          "article-title": "A deep reinforcement learning approach for resource-constrained project scheduling",
+          "author": "Zhao",
+          "year": "2022"
+        }
+      ],
+      "container-title": [
+        "European Journal of Operational Research"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0377221725002218?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0377221725002218?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            9
+          ]
+        ],
+        "date-time": "2025-10-09T00:25:14Z",
+        "timestamp": 1759969514000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0377221725002218"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1
+          ]
+        ]
+      },
+      "references-count": 305,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              1
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "S0377221725002218"
+      ],
+      "URL": "https://doi.org/10.1016/j.ejor.2025.03.024",
+      "relation": {},
+      "ISSN": [
+        "0377-2217"
+      ],
+      "issn-type": [
+        {
+          "value": "0377-2217",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            1
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Fifty years of research on resource-constrained project scheduling explored from different perspectives",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "European Journal of Operational Research",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.ejor.2025.03.024",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "© 2025 The Authors. Published by Elsevier B.V.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  }
+}

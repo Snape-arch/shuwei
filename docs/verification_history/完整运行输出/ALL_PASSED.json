@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "mode": "all",
+  "seconds": 85.50719709999976,
+  "stages": [
+    "verify",
+    "q1",
+    "q2",
+    "q3-full"
+  ],
+  "figures_rebuilt": true
+}

@@ -1,0 +1,305 @@
+{
+  "passed": true,
+  "adopted": 67,
+  "review_overrides": 19,
+  "unchanged_bibliography": true,
+  "contextual_safeguards": {
+    "transfer_selection_condition": true,
+    "test_is_reused": true,
+    "same_pool_not_new_environment": true,
+    "empirical_1_5SE_no_confidence_guarantee": true,
+    "tail_not_improved": true,
+    "adaptive_not_faster_than_old": true,
+    "moment_surrogate_not_stochastic_optimum": true,
+    "single_in_transit_capture_order": true,
+    "zero_delay_next_checkpoint": true,
+    "minimum_reservation_action_budget": true,
+    "free_information_not_algorithm_guarantee": true,
+    "posterior_not_normal_conjugacy": true,
+    "no_censored_complete_feedback": true,
+    "codex_assistance_retained": true,
+    "q1_q2_actual_interface": true,
+    "q3_separate_duration_model": true
+  },
+  "per_file": [
+    {
+      "file": "main.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "references_core.bib",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/01_introduction.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/02_assumptions.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/03_notation.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/04_problem_one.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/05_problem_two.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/07_discussion.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/09_q1_proofs.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/10_q2_proofs.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/11_additional_proofs.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/12_search_and_details.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "sections/13_common_evidence.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "tables/mean_models.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "tables/parameters.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    },
+    {
+      "file": "tables/sensitivity.tex",
+      "numerical_tokens_identical": true,
+      "inline_math_identical": true,
+      "display_math_identical": true,
+      "references_and_labels_identical": true,
+      "table_bodies_identical": true
+    }
+  ],
+  "mathematical_display_blocks": 56,
+  "supplementary_edits": [
+    {
+      "file": "main.tex",
+      "kind": "信息访问术语统一",
+      "original": "legally disclosed demonstration prefixes",
+      "final": "disclosed demonstration prefixes",
+      "count": 1
+    },
+    {
+      "file": "sections/01_introduction.tex",
+      "kind": "信息访问术语统一",
+      "original": "legal demonstration prefixes",
+      "final": "permitted demonstration prefixes",
+      "count": 1
+    },
+    {
+      "file": "sections/05_problem_two.tex",
+      "kind": "信息访问术语统一",
+      "original": "same legal state",
+      "final": "same admissible decision state",
+      "count": 1
+    },
+    {
+      "file": "sections/05_problem_two.tex",
+      "kind": "信息访问术语统一",
+      "original": "a legal supported action flip",
+      "final": "an admissible action flip within the training support domain",
+      "count": 1
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "kind": "信息访问术语统一",
+      "original": "legal 0.2-second prefix",
+      "final": "disclosed 0.2-second prefix",
+      "count": 1
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "kind": "信息访问术语统一",
+      "original": "Legal Information and Conditional Durations",
+      "final": "Information Access and Conditional Durations",
+      "count": 1
+    },
+    {
+      "file": "sections/10_q2_proofs.tex",
+      "kind": "信息访问术语统一",
+      "original": "same legal state",
+      "final": "same admissible decision state",
+      "count": 1
+    },
+    {
+      "file": "sections/10_q2_proofs.tex",
+      "kind": "信息访问术语统一",
+      "original": "finite legal action set",
+      "final": "finite admissible action set",
+      "count": 1
+    },
+    {
+      "file": "sections/11_additional_proofs.tex",
+      "kind": "信息访问术语统一",
+      "original": "legal history",
+      "final": "admissible history",
+      "count": 1
+    },
+    {
+      "file": "sections/11_additional_proofs.tex",
+      "kind": "信息访问术语统一",
+      "original": "must be legal under the 200-action rule",
+      "final": "must be permitted under the 200-action rule",
+      "count": 1
+    },
+    {
+      "file": "sections/11_additional_proofs.tex",
+      "kind": "信息访问术语统一",
+      "original": "Mimicking waits are officially legal",
+      "final": "Mimicking waits are permitted by the official rules",
+      "count": 1
+    },
+    {
+      "file": "sections/11_additional_proofs.tex",
+      "kind": "信息访问术语统一",
+      "original": "one legal scheduling trial",
+      "final": "one admissible scheduling trial",
+      "count": 1
+    },
+    {
+      "file": "sections/04_problem_one.tex",
+      "kind": "上下文与术语复核",
+      "original": "and the covariance of the integrated common forcing is",
+      "final": "The covariance of the integrated common forcing is",
+      "reason": "前一公式已有句点，后续公式引导语另起完整数学句。"
+    },
+    {
+      "file": "sections/07_discussion.tex",
+      "kind": "上下文与术语复核",
+      "original": "State usefulness, correction gains and scheduling returns require environmental isolation and paired replay.",
+      "final": "The usefulness of the state representation, the gains from action correction and the on-time scheduling performance require environment isolation and paired replay for evaluation.",
+      "reason": "与审阅中scheduling returns的指标含义一致，保留环境隔离和配对评价要求。"
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "kind": "上下文与术语复核",
+      "original": "a 0.419-point gain",
+      "final": "a 0.419-percentage-point gain",
+      "reason": "准时率差使用百分点，数值不变。"
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "kind": "上下文与术语复核",
+      "original": "the gain is 0.385 points [0.008, 0.709]",
+      "final": "the gain is 0.385 percentage points [0.008, 0.709]",
+      "reason": "统一百分点单位，区间及对照组不变。"
+    },
+    {
+      "file": "main.tex",
+      "kind": "上下文与术语复核",
+      "original": "\\makeatletter\\setlength{\\@fptop}{0pt}",
+      "final": "\\makeatletter\\setlength{\\@fptop}{0pt}\n\\clubpenalty=\\@M\\widowpenalty=\\@M",
+      "reason": "避免段首孤行或跨页孤词；正文大小、行距和页边距不变。"
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "kind": "上下文与术语复核",
+      "original": "\\begin{table}[htbp]\\centering\\small\\setlength{\\tabcolsep}{5pt}",
+      "final": "\\begin{table}[H]\\centering\\small\\setlength{\\tabcolsep}{5pt}",
+      "reason": "固定主要调度比较表的位置，防止跨页时插入结果段中间。"
+    },
+    {
+      "file": "sections/06_problem_three.tex",
+      "kind": "上下文与术语复核",
+      "original": "\\begin{figure}[htbp]\\centering\\includegraphics[width=\\linewidth]{figures/07_feedback_results.pdf}",
+      "final": "\\begin{figure}[H]\\centering\\includegraphics[width=\\linewidth]{figures/07_feedback_results.pdf}",
+      "reason": "结果图置于完整结果段之后，避免图件隔开半句。"
+    }
+  ],
+  "model_or_experiment_changed": false,
+  "non_prose_assets_unchanged": 0,
+  "all_pages_visually_reviewed": true,
+  "main_pages": 24,
+  "total_pages": 35,
+  "appendix_pages": 11,
+  "summary_one_page": true
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "figure": "01_overall_framework",
+    "sources": [],
+    "meaning": "Original schematic; direct program dependency separated from conceptual progression"
+  },
+  {
+    "figure": "02_motion_memory",
+    "sources": [
+      "q1_memory.csv"
+    ],
+    "meaning": "Full environment curves and paired .5s/2s values; no clipped constant-velocity curve"
+  },
+  {
+    "figure": "03_state_density_results",
+    "sources": [
+      "q1_means.csv",
+      "q1_probability.csv"
+    ],
+    "meaning": "Separate point, density and coverage evidence with unchanged frozen values"
+  },
+  {
+    "figure": "04_observation_mechanism",
+    "sources": [
+      "q2_policy.json"
+    ],
+    "meaning": "Original delay schematic and two-level gate; no simulated data drawn as observations"
+  },
+  {
+    "figure": "05_observation_results",
+    "sources": [
+      "q2_summary.csv",
+      "q2_environment.csv",
+      "q2_cv.csv",
+      "q2_path.csv"
+    ],
+    "meaning": "Matched errors, observed heterogeneity, CV transfer, and empirical region tradeoff"
+  },
+  {
+    "figure": "06_resource_policy",
+    "sources": [
+      "q2_policy.json",
+      "q2_example.csv",
+      "q2_example_selection.json"
+    ],
+    "meaning": "Only observed condition cells; first lexicographic legal supported action-flip window, independent of outcome gains"
+  },
+  {
+    "figure": "07_feedback_results",
+    "sources": [
+      "q3_precision.csv",
+      "q3_clean_effects.csv",
+      "q3_timing.csv"
+    ],
+    "meaning": "Different paired baselines shown explicitly; work and timing measured separately"
+  },
+  {
+    "figure": "08_feedback_schedule",
+    "sources": [
+      "q3_trace_feedback_adaptive.csv",
+      "q3_trace_adaptive_clean.csv",
+      "tasks.csv"
+    ],
+    "meaning": "Fixed first-new-seed example: equal final punctuality, changed order and family beliefs"
+  },
+  {
+    "figure": "09_search_diagnostics",
+    "sources": [
+      "q2_search.csv",
+      "q2_grid.csv"
+    ],
+    "meaning": "Actual discrete evaluations; no surrogate landscape or global optimum inferred"
+  },
+  {
+    "figure": "10_mapping_sensitivity",
+    "sources": [
+      "q3_trials.csv"
+    ],
+    "meaning": "Five official mappings by case, paired fixed-120-seed means"
+  }
+]

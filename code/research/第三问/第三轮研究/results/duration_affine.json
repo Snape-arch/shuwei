@@ -1,0 +1,21 @@
+{
+  "a": -0.3856266211818901,
+  "b": 1.0583723073768663,
+  "trained_on": "training-only LOEO predictions, visible 0.2s prefix; coherent affine Gaussian log-duration law",
+  "thresholds": [
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    12.0,
+    16.0,
+    24.0,
+    32.0
+  ],
+  "nested_outer_environments": 16,
+  "inner_model_never_sees_outer_environment": true,
+  "nested_brier_raw": 0.178177552862289,
+  "nested_brier_calibrated": 0.19561073144182092,
+  "admitted": false,
+  "task_correlation": "Official independent with-replacement source sampling; no common task latent added"
+}

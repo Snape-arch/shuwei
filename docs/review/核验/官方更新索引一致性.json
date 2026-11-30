@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "copies": {
+    "record_split.csv": true,
+    "source_segment_index.csv": true
+  },
+  "source_intervals": 349,
+  "eligible_intervals": 343
+}

@@ -1,0 +1,77 @@
+% !TeX program = xelatex
+\RequirePackage{fontspec}
+\documentclass{swmcmthesis}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Times New Roman}[Path=fonts/,Extension=.ttf,UprightFont=times,BoldFont=timesbd,ItalicFont=timesi,BoldItalicFont=timesbi]
+\AtBeginDocument{\setmainfont{Times New Roman}[Path=fonts/,Extension=.ttf,UprightFont=times,BoldFont=timesbd,ItalicFont=timesi,BoldItalicFont=timesbi]}
+\usepackage{tabularx,placeins,float,etoolbox,needspace}
+\usepackage{colortbl}
+\normalem
+\definecolor{selectedrow}{HTML}{EDF6F5}
+\captionsetup[figure]{font=small,labelfont=bf,textfont=normalfont,labelsep=period,justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{font=small,labelfont=bf,textfont=normalfont,labelsep=period,justification=raggedright,singlelinecheck=false}
+\graphicspath{{figures/}}
+\setlength{\headheight}{20pt}
+\renewcommand{\topfraction}{.95}\renewcommand{\bottomfraction}{.95}
+\renewcommand{\textfraction}{.05}\renewcommand{\floatpagefraction}{.8}
+\linespread{1.08}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\AtBeginEnvironment{thebibliography}{\linespread{1.0}\selectfont}
+\apptocmd{\thebibliography}{\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}}{}{\PackageError{final}{Bibliography spacing patch failed}{Check class}}
+\raggedbottom\emergencystretch=2em
+\makeatletter\setlength{\@fptop}{0pt}
+\clubpenalty=\@M\widowpenalty=\@M\brokenpenalty=\@M
+\patchcmd{\@maketitle}{\fontsize{20pt}{\baselineskip}\selectfont\color{red}\swmcm@tokens@baominghao}{\fontsize{14pt}{16pt}\selectfont\color{black}\swmcm@tokens@baominghao}{}{\PackageError{final}{Team header patch failed}{Check official class}}
+\renewcommand\tableofcontents{\thispagestyle{empty}\centerline{\Large\bfseries Contents}\par\medskip{\normalsize\linespread{1.0}\selectfont\@starttoc{toc}\par}}
+\AtBeginDocument{
+\renewcommand\swmcm@cap@contentsname{Contents}
+\renewcommand\swmcm@cap@refname{References}
+\renewcommand\swmcm@cap@figurename{Figure}
+\renewcommand\swmcm@cap@tablename{Table}
+\renewcommand\swmcm@cap@keywordsname{Keywords:}
+\renewcommand\swmcm@cap@appendixname{Appendix}}
+\makeatother
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\numberwithin{equation}{section}\counterwithin{table}{section}\counterwithin{figure}{section}
+\setcounter{tocdepth}{1}
+\newcommand{\R}{\mathbb R}
+\hypersetup{pdftitle={State Estimation, Active Observation and Feedback Scheduling for Restocking under Incomplete Information},pdfauthor={}}
+\title{State Estimation, Active Observation and Feedback Scheduling for Restocking under Incomplete Information}
+\baominghao{SWBMCM2635565}\zubie{C}\date{2026}
+\abstract{
+\begingroup\linespread{1.0}\selectfont
+Restocking in unmanned supermarkets requires tracking hand movements and coordinating multiple tasks. Hand motion changes, observations go missing, and task durations remain uncertain. Decisions must also respect observation budgets and equipment constraints. We use human operation records from EgoDemo, EgoPro and EgoStandard to study state estimation, active observation and feedback scheduling. Baseline comparisons, ablations and replay experiments assess each part.
+
+\textbf{Problem 1:} Time alignment and quality checks leave 69 records from 24 environments. We represent each hand by the position and velocity of keypoint 0, giving a six-dimensional state. Difference-noise analysis and projected future displacements support finite velocity memory, which we express through a damped Kalman filter. Validation mean distance error, normalized by source scale and macro-averaged across environments, falls from the random-walk baseline's 3.9223 to 3.3040. To account for heavy-tailed prediction errors, we use a multivariate Student-t distribution with four degrees of freedom. With predictive means and empirical regions fixed, the Student-t density lowers mean validation negative log-likelihood by 0.7694 nats per target relative to the calibrated Gaussian model.
+
+\textbf{Problem 2:} We plan observation times by comparing the future costs of requesting and waiting. The finite-horizon dynamic program accounts for the request budget and return delay through an approximate belief state: the state posterior, information age, remaining budget and in-transit requests. Paired replay on the same recorded trajectories corrects action values. A support-domain gate restricts corrections in unfamiliar states. In the main resource setting, the corrected policy reduces mean squared error by 14.90\% on validation data and 6.75\% on the reused test set relative to empirical-risk dynamic programming. Without new requests, validation forecasts retain at least 95\% empirical marginal coverage for 0.1/0.2/0.4 seconds at tolerances 1.7163/3.4326/6.8653, respectively.
+
+\textbf{Problem 3:} The duration model uses disclosed demonstration prefixes. When a task finishes, its returned service duration updates the posterior distribution of the task-family shift using the truncated likelihood. The rolling scheduler accounts for release times, precedence constraints, equipment occupancy, costs and deadlines. We allocate scenarios adaptively to reduce action--scenario evaluations. Over 120 additional assignment seeds from the existing source pool, weighted on-time completion reaches 83.984\%, a gain of 0.385 percentage points over the no-feedback ablation. With the same feedback mechanism, adaptive allocation uses 51.5\% fewer action--scenario evaluations than the fixed-64-scenario method.
+
+Sensitivity analyses, baseline comparisons, ablations and constraint audits complete the evaluation. The available data show gains in state estimation and active-observation decisions. In the studied scheduling scenarios, feedback from completed services improves average on-time performance. Prediction errors and the limited evidence for cross-environment generalization define the scope of these findings.
+\par\endgroup}
+\keywords{Finite motion memory; State estimation; Kalman filtering; Active observation; Feedback scheduling}
+\begin{document}
+\maketitle\tableofcontents\clearpage
+\input{sections/01_introduction}
+\input{sections/02_assumptions}
+\input{sections/03_notation}
+\input{sections/04_problem_one}\FloatBarrier
+\input{sections/05_problem_two}\FloatBarrier
+\input{sections/06_problem_three}\FloatBarrier
+\input{sections/07_discussion}
+\FloatBarrier\bibliographystyle{unsrt}\bibliography{references_core}
+\label{end:main}\clearpage
+\input{AI_Tool_Usage_Report}\clearpage\appendix
+\addtocontents{toc}{\protect\setcounter{tocdepth}{0}}
+\input{sections/09_q1_proofs}
+\input{sections/10_q2_proofs}
+\input{sections/12_search_and_details}
+\input{sections/13_common_evidence}
+\input{sections/11_additional_proofs}
+\input{sections/14_evaluation_history}
+\end{document}

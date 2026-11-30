@@ -1,0 +1,16 @@
+﻿dataset,method,environment_id,Brier
+EgoDemo,frequency,retail_x_supermarket_0074,2.875646376289877e-05
+EgoDemo,frequency,retail_x_supermarket_0147,2.8756463762898774e-05
+EgoDemo,persistence,retail_x_supermarket_0074,0.0
+EgoDemo,persistence,retail_x_supermarket_0147,0.0
+EgoDemo,transition,retail_x_supermarket_0074,1.1900863575008262e-05
+EgoDemo,transition,retail_x_supermarket_0147,1.1900863575008264e-05
+EgoPro,frequency,hospitality_x_restaurant_0004,0.020963446194915372
+EgoPro,frequency,logistics_x_courier_station_0022,0.005908497718989255
+EgoPro,persistence,hospitality_x_restaurant_0004,0.03723404255319149
+EgoPro,persistence,logistics_x_courier_station_0022,0.004744958481613285
+EgoPro,transition,hospitality_x_restaurant_0004,0.02044252909111315
+EgoPro,transition,logistics_x_courier_station_0022,0.004516493363404163
+EgoStandard,frequency,retail_x_supermarket_0074,0.046048242480149715
+EgoStandard,persistence,retail_x_supermarket_0074,0.06395348837209303
+EgoStandard,transition,retail_x_supermarket_0074,0.04365329098571198

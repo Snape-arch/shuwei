@@ -1,0 +1,20 @@
+{
+  "frozen_at": "2026-11-20T13:28:52.471530+00:00",
+  "version": "q1-final-round-v3.0",
+  "test_already_seen": true,
+  "test_claim": "exploratory repeated evaluation",
+  "files": {
+    "第一问\\第三轮\\scripts\\run_v3.py": "4bccf2012f4120d1d48280fd0201c6844d17d23440ba13334c3c300556d88ffd",
+    "第一问\\第三轮\\scripts\\v3_common.py": "d3ae74f134db40d907a451d82e89d0d813ff892e830728a4fa93ec9a72f8f272",
+    "第一问\\第三轮\\scripts\\v3_diagnostics.py": "f976f05e03d25b500c9be905ac13e3f065d51356de45ad60a505c88b9407ecc1",
+    "第一问\\第三轮\\scripts\\v3_heads.py": "5aee138f5ad383b548d3d5da59cd90fea0a55629bae7d6edeab7bdc3fb439f4b",
+    "第一问\\第三轮\\scripts\\verify_v3_heads.py": "5ffee5ec88d8e7b6e341c6d52652512273dace9a3ac566b53ecf7c4dd4e9bc65",
+    "第一问\\第三轮\\实验协议_v3.json": "090613764e70962d0be2b4e23c2f8f2d2a7c8111f1b1741598f57c80f54bbcdc",
+    "第一问\\第三轮\\results\\final_heads.json": "0872d444a70b4b422d16f38cf55d529a8f194b6b32c15f3f5e03949bf3697731",
+    "第一问\\第三轮\\results\\final_calibrators.json": "1497e344d18908cf237b35a1f1a991f2f2c3b61fc8293a98476f5362b2db4383",
+    "第一问\\第三轮\\results\\final_mean.json": "54d9e8cd1ec7477c5c46ed9c574fe585bee47ee0561bb40ac741c7ce5ee32796",
+    "第一问\\第三轮\\results\\final_decision.json": "e41c23e909c48648aeeb94783deb05bde68143c3565d78317a271e2e12365d14",
+    "第一问\\升级研究\\results\\v2_frozen_manifest.json": "aa1a23bb4489a7a19ae13b9c9a5d7c217224de437a06c3f539dcce07cfb16618",
+    "第一问\\升级研究\\results\\environment_roles.json": "d6bca63050d728a972ac4038824d770e8e2cdf4b9e33dcf01704f85c7b978f76"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "edition": "Language-only revision, 2026-11-23",
+  "language": {
+    "passed": true,
+    "scope": "Grammar and wording within existing paragraphs only",
+    "edited_passages": 106,
+    "modified_files": [
+      "main.tex",
+      "sections/01_introduction.tex",
+      "sections/02_assumptions.tex",
+      "sections/04_problem_one.tex",
+      "sections/05_problem_two.tex",
+      "sections/06_problem_three.tex",
+      "sections/07_discussion.tex",
+      "sections/09_q1_proofs.tex",
+      "sections/10_q2_proofs.tex",
+      "sections/11_additional_proofs.tex",
+      "sections/13_common_evidence.tex",
+      "sections/14_evaluation_history.tex"
+    ],
+    "numerical_tokens_unchanged": true,
+    "displayed_and_inline_math_unchanged": true,
+    "headings_order_and_paragraph_boundaries_unchanged": true,
+    "table_figure_code_blocks_and_citation_order_unchanged": true,
+    "ai_report_and_disclosure_text_unchanged": true,
+    "all_other_original_files_byte_identical": true,
+    "files": [
+      {
+        "file": "main.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 0,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/01_introduction.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 0,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/02_assumptions.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 0,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/04_problem_one.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 18,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/05_problem_two.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 6,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/06_problem_three.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 7,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/07_discussion.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 0,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/09_q1_proofs.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 6,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/10_q2_proofs.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 16,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/11_additional_proofs.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 3,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/13_common_evidence.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 0,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      },
+      {
+        "file": "sections/14_evaluation_history.tex",
+        "paragraph_boundaries_unchanged": true,
+        "numbers_unchanged": true,
+        "displayed_math_blocks": 0,
+        "inline_math_unchanged": true,
+        "structure_and_refs_unchanged": true,
+        "tables_figures_and_code_unchanged": true
+      }
+    ]
+  },
+  "layout": {
+    "compiled": true,
+    "main_pages": 25,
+    "issues": [],
+    "passed": true,
+    "total_pages": 40,
+    "ai_report_pages": 2,
+    "appendix_pages": 13,
+    "summary_one_page": true,
+    "contents_on_second_page": true,
+    "english_only_in_paper_and_figures": true,
+    "actual_times_new_roman_embedded": true,
+    "body_font_pt": 12,
+    "A4": true,
+    "team": "SWBMCM2635565",
+    "team_headers_checked": 39,
+    "displayed_math_blocks_preserved": 56,
+    "chinese_working_copy_unchanged": null,
+    "frozen_research_files_unchanged": null,
+    "vector_figure_groups": 10,
+    "summary_blank_space_below_keywords_mm": 31.242591608333342,
+    "visual_review_pending": false,
+    "all_pages_visually_reviewed": true,
+    "figures_unchanged": true,
+    "scope": "Language and grammar only; original structure, numbers, mathematics and AI report preserved"
+  },
+  "ai_report_source_sha256": "8a9bf10c082b8cd299e46266c198fe67663857e2a69ec186344ef9c6456d629a",
+  "ai_report_pdf_text_unchanged": true,
+  "detector_test_performed": false,
+  "detector_score_claimed": false,
+  "model_code_and_figure_artwork_changed": false
+}

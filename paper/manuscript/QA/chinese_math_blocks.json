@@ -1,0 +1,76 @@
+{
+  "01_introduction.tex": [],
+  "02_assumptions.tex": [],
+  "03_notation.tex": [],
+  "04_problem_one.tex": [
+    "\\[\n\\operatorname{Cov}(\\varepsilon_{\\Delta v})\n=\\frac{2r}{\\Delta^2}I_3.\n\\]",
+    "\\[\nx_t=\n\\begin{bmatrix}\np_t\\\\\nv_t\n\\end{bmatrix}\n=\n\\begin{bmatrix}\np_t^\\top & v_t^\\top\n\\end{bmatrix}^{\\top}\n\\in\\mathbb{R}^{6},\n\\]",
+    "\\begin{equation}z_t=H_{\\mathrm{obs}}x_t+\\varepsilon_t,\n\\qquad\nH_{\\mathrm{obs}}=\n\\begin{bmatrix}\nI_3 & 0\n\\end{bmatrix}.\\label{eq:observation}\\end{equation}",
+    "\\begin{equation}\\hat a_{\\mathcal O}(h)=\\frac{\\sum_{t\\in\\mathcal O}(z_{t+h}-z_t)^\\top\\hat v_t}{\\sum_{t\\in\\mathcal O}\\|\\hat v_t\\|^2}.\\label{eq:memory}\\end{equation}",
+    "\\[\nc(h+u)=c(h)c(u).\n\\]",
+    "\\[\nc(h)=e^{-\\gamma h}.\n\\]",
+    "\\begin{equation}\\mathrm dp_t=v_t\\,\\mathrm dt,\\qquad \\mathrm dv_t=-\\gamma v_t\\,\\mathrm dt+\\sqrt{q_d}\\,\\mathrm dW_t,\\quad R_d=r_dI_3.\\label{eq:sde}\\end{equation}",
+    "\\[\nE_h=e^{-\\gamma h},\\qquad\na_h=\\frac{1-E_h}{\\gamma},\\qquad\nb_h=\\frac{1-E_h^2}{2\\gamma}.\n\\]",
+    "\\begin{equation}F(h)=\\begin{bmatrix}I_3&a_hI_3\\\\0&E_hI_3\\end{bmatrix}.\\label{eq:F}\\end{equation}",
+    "\\begin{equation}Q_d(h)=q_d\\begin{bmatrix}(h-2a_h+b_h)/\\gamma^2&(a_h-b_h)/\\gamma\\\\(a_h-b_h)/\\gamma&b_h\\end{bmatrix}\\otimes I_3.\\label{eq:Q}\\end{equation}",
+    "\\[\n\\mu_{t,h}=\\hat p_t+a_h\\hat v_t,\n\\]",
+    "\\begin{align}\n\\hat x_k^-&=F_k\\hat x_{k-1}^+, &P_k^-&=F_kP_{k-1}^+F_k^\\top+Q_k,\\\\\nK_k&=P_k^-H_{\\rm obs}^\\top S_k^{-1},&S_k&=H_{\\rm obs}P_k^-H_{\\rm obs}^\\top+R_d,\\\\\n\\hat x_k^+&=\\hat x_k^-+K_k(z_k-H_{\\rm obs}\\hat x_k^-),&&\\label{eq:kfupdate}\\\\[-6pt]\nP_k^+&=(I-K_kH_{\\rm obs})P_k^-(I-K_kH_{\\rm obs})^\\top+K_kR_dK_k^\\top.\\label{eq:joseph}\n\\end{align}",
+    "\\begin{equation}\\hat\\theta_{d,b}=\\frac{N_{d,b,1}+1}{N_{d,b}+2}.\\label{eq:quality}\\end{equation}",
+    "\\begin{equation}V_{t,h}=H_{\\rm obs}\\{F(h)P_tF(h)^\\top+Q_d(h)\\}H_{\\rm obs}^\\top+R_d.\\label{eq:recordvar}\\end{equation}",
+    "\\[\nZ_{t,h}\\sim t_4\n\\left(\\mu_{t,h},T_{d,h}V_{t,h}\\right).\n\\]",
+    "\\[\nu=(z-\\mu_{t,h})^\\top\nC_0^{-1}(z-\\mu_{t,h}).\n\\]",
+    "\\begin{equation}\\mathcal R_{\\tau,t,h}\n=\n\\left\\{z:u\\leq c_{\\tau,d,h}\\right\\}.\\label{eq:region}\\end{equation}",
+    "\\begin{equation}\\max\\left\\{0,1-\\sum_j\\Pr(A_j^c)\\right\\}\n\\leq\n\\Pr\\left(\\bigcap_j A_j\\right)\n\\leq\n\\min_j\\Pr(A_j).\\label{eq:pathbound}\\end{equation}"
+  ],
+  "05_problem_two.tex": [
+    "\\begin{equation}\\label{eq:q2objective}\n\\min_{\\pi}\\;\\mathbb E_\\pi\\!\\left[\\frac1N\\sum_{k=1}^N\\|\\hat p_k^\\pi-z_k^{\\rm ref}\\|_2^2\\right],\n\\qquad \\sum_{k=1}^N u_k\\le B_{\\rm obs},\\quad u_k\\in\\{0,1\\}.\n\\end{equation}",
+    "\\begin{equation}\\label{eq:q2delay}\n(\\hat x_\\ell^+,P_\\ell^+)\\xrightarrow{F_{c-\\ell},Q_{c-\\ell}}\n(\\hat x_c^-,P_c^-)\\xrightarrow{z_c}(\\hat x_c^+,P_c^+)\n\\xrightarrow{F_{t-c},Q_{t-c}}(\\hat x_t,P_t),\\quad t\\ge a.\n\\end{equation}",
+    "\\begin{equation}\\label{eq:q2loss}\n\\widehat L_0=3v^{\\rm ref},\\qquad\n\\widehat L_1=b_0^{\\rm loss}+b_1^{\\rm loss}3v^{\\rm ref}\n+b_2^{\\rm loss}a_\\omega^2\\|\\hat v_\\ell\\|^2,\\quad\na_\\omega=\\frac{1-e^{-\\gamma\\omega}}{\\gamma}.\n\\end{equation}",
+    "\\begin{equation}\ns_k=(\\hat x_\\ell,P_\\ell,\\omega_k,b_k^{\\rm obs},\\eta_k,T-t_k,B_\\ell).\n\\end{equation}",
+    "\\begin{equation}\\label{eq:q2bellman}\nU_k(s)=\\frac{\\widehat L(s)}N+\\min_{u\\in\\mathcal A_k(s)}Q_k^0(s,u),\\qquad\nQ_k^0(s,u)=\\lambda_{\\rm int}u+U_{k+1}(\\widetilde{\\mathcal T}_k(s,u)).\n\\end{equation}",
+    "\\begin{equation}\\label{eq:q2paired}\nG_k^{\\rm replay}=C_W^{\\pi_0}-C_R^{\\pi_0},\\qquad\nr_k^G=G_k^{\\rm replay}-G_k^0,\\qquad\n\\widehat G_k=G_k^0+\\rho g_\\phi(s_k).\n\\end{equation}"
+  ],
+  "06_problem_three.tex": [
+    "\\begin{equation}\\max_\\pi\\ \\mathbb E\\left[\\frac{\\sum_i w_i\\mathbf1\\{C_i\\le d_i,\\ i\\text{完成}\\}}{\\sum_iw_i}\\right].\\end{equation}",
+    "\\begin{align}\nm_i&=\\mu_Y+\\Sigma_{YO}\\Sigma_{OO}^{-1}(x_O-\\mu_O),\\\\\n\\sigma_i^2&=\\Sigma_{YY}-\\Sigma_{YO}\\Sigma_{OO}^{-1}\\Sigma_{OY}.\n\\end{align}",
+    "\\begin{equation}Y_i\\mid X_i,\\theta_f\\sim\\mathcal N(m_i+\\theta_f,\\sigma_i^2),\\qquad Y_i\\ge\\ell.\\end{equation}",
+    "\\begin{equation}(\\tau_P,\\tau_A,\\tau_L)=(0.816938,0.709122,0.799564).\\end{equation}",
+    "\\begin{equation}\\mathcal L_j(\\theta)=\\frac{\\phi((y_j-m_j-\\theta)/\\sigma_j)}{\\sigma_j\\Phi((m_j+\\theta-\\ell)/\\sigma_j)}\\mathbf1_{y_j\\ge\\ell}.\n\\end{equation}",
+    "\\begin{equation}\\pi_{f,t}(\\theta)=\\frac{\\pi_{f,0}(\\theta)\\prod_{j\\in\\mathcal C_f(t)}\\mathcal L_j(\\theta)}{\\sum_{u\\in\\Theta}\\pi_{f,0}(u)\\prod_{j\\in\\mathcal C_f(t)}\\mathcal L_j(u)}.\\end{equation}",
+    "\\begin{equation}\\overline{r(a)-r(a^*)}+1.5\\frac{s_{a,a^*}}{\\sqrt n}<0,\\end{equation}"
+  ],
+  "07_discussion.tex": [],
+  "09_q1_proofs.tex": [
+    "\\begin{align}\nv_{t+h}&=e^{-\\gamma h}v_t+\\sqrt q\\int_0^h e^{-\\gamma(h-s)}\\,\\mathrm dW_{t+s},\\\\\np_{t+h}&=p_t+a_hv_t+\n\\frac{\\sqrt q}{\\gamma}\\int_0^h(1-e^{-\\gamma(h-s)})\\,\\mathrm dW_{t+s}.\n\\end{align}",
+    "\\begin{align}\nQ_{vv}&=q\\int_0^h e^{-2\\gamma u}\\,\\mathrm du=qb_h,\\\\\nQ_{pv}&=\\frac q\\gamma\\int_0^h(1-e^{-\\gamma u})e^{-\\gamma u}\\,\\mathrm du\n=\\frac q\\gamma(a_h-b_h),\\\\\nQ_{pp}&=\\frac q{\\gamma^2}\\int_0^h(1-e^{-\\gamma u})^2\\,\\mathrm du\n=\\frac q{\\gamma^2}(h-2a_h+b_h).\n\\end{align}",
+    "\\begin{equation}\nP(K)=P^- -P^-H_{\\mathrm{obs}}^\\top S^{-1}H_{\\mathrm{obs}}P^-\n +(K-K_*)S(K-K_*)^\\top.\n\\end{equation}",
+    "\\begin{equation}\n\\operatorname{Cov}(Z)\n=\\mathbb E\\{\\operatorname{Cov}(Z\\mid U)\\}\n=\\frac{\\nu}{\\nu-2}\\Sigma.\n\\end{equation}",
+    "\\begin{equation}\nL_G(\\kappa)=\\tfrac32\\log\\kappa+\\frac{m}{2\\kappa},\n\\qquad m=\\sum_iw_iD_i.\n\\end{equation}",
+    "\\begin{equation}\n\\frac{\\mathrm dL_t}{\\mathrm d\\log T}\n=\\frac32-\\frac72\\sum_iw_i\\frac{D_i}{4T+D_i},\\qquad\n\\frac{\\mathrm d^2L_t}{\\mathrm d(\\log T)^2}\n=\\frac72\\sum_iw_i\\frac{4TD_i}{(4T+D_i)^2}.\n\\end{equation}"
+  ],
+  "10_q2_proofs.tex": [
+    "\\begin{equation}\nP_{pp}(h)=P_{pp}+2a_hP_{pv}+a_h^2P_{vv}+Q_{pp}(h).\n\\end{equation}",
+    "\\begin{equation}\nv^{\\rm ref}(h)=P_{pp}(h)+r_d.\n\\end{equation}",
+    "\\begin{align}\n\\hat x_c^-&=F_{c-\\ell}\\hat x_\\ell^+,&P_c^-&=F_{c-\\ell}P_\\ell^+F_{c-\\ell}^{\\top}+Q_{c-\\ell},\\\\\n\\nu_c&=z_c-H_{\\rm obs}\\hat x_c^-,&S_c&=H_{\\rm obs}P_c^-H_{\\rm obs}^{\\top}+R_d,\\\\\nK_c&=P_c^-H_{\\rm obs}^{\\top}S_c^{-1},&\\hat x_c^+&=\\hat x_c^-+K_c\\nu_c.\n\\end{align}",
+    "\\begin{align}\nP_c^+&=(I-K_cH_{\\rm obs})P_c^-(I-K_cH_{\\rm obs})^{\\top}+K_cR_dK_c^{\\top},\\\\\n\\hat x_t&=F_{t-c}\\hat x_c^+,\\qquad P_t=F_{t-c}P_c^+F_{t-c}^{\\top}+Q_{t-c}.\n\\end{align}",
+    "\\begin{equation}\nP_k^-=F_kP_{k-1}^+F_k^\\top+Q_k,\\quad\nP_k^+=P_k^--P_k^-H^\\top(HP_k^-H^\\top+R_k)^{-1}HP_k^-.\n\\end{equation}",
+    "\\begin{align}\n\\mathbb E[\\|e\\|^2\\mid\\mathcal I]\n&=\\mathbb E[\\|e-\\mu_e\\|^2\\mid\\mathcal I]+\\|\\mu_e\\|^2\\\\\n&=\\operatorname{tr}\\operatorname{Cov}(e\\mid\\mathcal I)+\\|\\mu_e\\|^2.\\label{eq:q2biasvariance}\n\\end{align}",
+    "\\begin{align}\n\\widetilde{\\mathbb E}\\|\\hat v_c^+\\|^2\n&=\\widetilde{\\mathbb E}\\|\\hat v_c^-+K_{v,c}\\nu_c\\|^2\\\\\n&=\\|\\hat v_c^-\\|^2+\\operatorname{tr}(K_{v,c}S_cK_{v,c}^\\top).\n\\end{align}",
+    "\\begin{equation}\nU_k(s)=\\frac{\\widehat L(s)}N+\n\\min_{u\\in\\mathcal A_k(s)}\\{\\lambda_{\\rm int}u+U_{k+1}(\\widetilde{\\mathcal T}_k(s,u))\\}.\n\\end{equation}",
+    "\\begin{equation}\nG_k^0=U_{k+1}(\\widetilde{\\mathcal T}_k(s,0))-\n\\lambda_{\\rm int}-U_{k+1}(\\widetilde{\\mathcal T}_k(s,1)).\n\\end{equation}",
+    "\\begin{equation}\n\\psi(s)=\\bigl(1,\\zeta_1,\\ldots,\\zeta_9,\n\\{(\\zeta_j-\\xi_{jm})_+\\}_{j=1,\\ldots,9;m=1,2,3}\\bigr)^\\top.\n\\end{equation}",
+    "\\begin{equation}\n\\hat\\phi=\\arg\\min_\\phi\\{(\\tilde r-\\Psi\\phi)^\\top W(\\tilde r-\\Psi\\phi)+\\phi^\\top\\Lambda\\phi\\}\n=(\\Psi^\\top W\\Psi+\\Lambda)^{-1}\\Psi^\\top W\\tilde r,\n\\end{equation}",
+    "\\begin{equation}\n\\mathcal R(s)=|G^{\\pi_0}|\\mathbf1\\{\\hat u\\ne u^*\\}\n\\le |\\widehat G-G^{\\pi_0}|.\n\\end{equation}",
+    "\\begin{equation}\nm_i=\\max_{k\\in\\mathcal K_i}\\frac{\\|z_{ik}^{\\rm ref}-\\hat p_{ik}\\|^2}{(r_{ik}^{(0)})^2},\\quad\nc=\\max\\{1,\\hat q_{.95}(m_i)\\},\\quad r_{ik}^{\\rm path}=\\sqrt c\\,r_{ik}^{(0)}.\n\\end{equation}",
+    "\\begin{equation}\n\\max\\{0,1-\\textstyle\\sum_k[1-P(A_k)]\\}\\le P(\\cap_k A_k)\\le\\min_kP(A_k).\n\\end{equation}",
+    "\\begin{align}\n\\operatorname{EI}(\\theta)&=\\mathbb E[(a-F_\\theta)_+]\n=\\int_{-\\infty}^{a}(a-f)\\frac1{\\sigma_\\theta}\\varphi\\!\\left(\\frac{f-\\mu_\\theta}{\\sigma_\\theta}\\right)\\,\\mathrm df\\\\\n&=(a-\\mu_\\theta)\\Phi(z)+\\sigma_\\theta\\varphi(z),\\qquad z=(a-\\mu_\\theta)/\\sigma_\\theta.\n\\end{align}",
+    "\\begin{equation}\nm-1<rm\\le m\\quad\\Longrightarrow\\quad\\lceil rm\\rceil=m,\n\\end{equation}"
+  ],
+  "11_additional_proofs.tex": [
+    "\\begin{equation}\\mathcal O_2=\\begin{bmatrix}H_{\\rm obs}\\\\H_{\\rm obs}F(h)\\end{bmatrix}\n=\\begin{bmatrix}I_3&0\\\\I_3&a_hI_3\\end{bmatrix}.\n\\end{equation}",
+    "\\begin{align}\nh_n=\\min\\Bigg\\{&\\sqrt{\\frac{2\\log(4K/\\alpha_0)}n},\\\\[-4pt]\n&\\sqrt{\\frac{2s_D^2\\log(8K/\\alpha_0)}n}+\\frac{14\\log(8K/\\alpha_0)}{3(n-1)}\\Bigg\\}.\\notag\n\\end{align}",
+    "\\begin{equation}\\Pr\\{\\max_a|\\widehat Q_M(a)-Q(a)|>\\epsilon\\}\\le2A\\exp(-2M\\epsilon^2).\\end{equation}"
+  ],
+  "12_search_and_details.tex": [],
+  "13_common_evidence.tex": []
+}

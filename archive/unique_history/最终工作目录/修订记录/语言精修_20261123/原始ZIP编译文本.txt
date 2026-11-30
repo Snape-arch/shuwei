@@ -1,0 +1,1963 @@
+     Problem Chosen                        2026                      Team Control Number
+                                        ShuWei Cup
+            C                          Summary Sheet                   SWBMCM2635565
+
+     State Estimation, Active Observation and Feedback
+   Scheduling for Restocking under Incomplete Information
+                                        Summary
+    Restocking in unmanned supermarkets involves continuous hand movements and multiple
+tasks. Changes in hand motion, missing observations and uncertain task durations complicate
+decisions under observation budgets and equipment constraints. Using human operation records
+from EgoDemo, EgoPro and EgoStandard, we build a three-part modeling framework for state
+estimation, active observation and feedback scheduling. We evaluate the framework through
+baseline comparisons, ablation studies and replay experiments.
+    Problem 1: Time alignment and quality checks yield 69 records from 24 environments.
+Each hand has a six-dimensional state comprising the position and velocity of keypoint 0.
+Difference-noise analysis and future-displacement projections provide evidence of finite ve-
+locity memory, motivating a Kalman filter with velocity damping. Validation mean distance
+error is normalized by source scale and macro-averaged across environments. It decreases from
+3.9223 for the random-walk baseline to 3.3040 for the damped filter. A multivariate Student-t
+distribution with four degrees of freedom models the heavy tails in the prediction errors. With
+predictive means and empirical regions fixed, the Student-t model lowers mean validation
+negative log-likelihood by 0.7694 nats per target relative to the calibrated Gaussian model.
+    Problem 2: Under request budgets and return delays, a finite-horizon dynamic program uses
+an approximate belief state containing the state posterior, information age, remaining budget
+and in-transit requests. It compares the future costs of requesting and waiting to determine
+observation times. Paired replay on the same recorded trajectories corrects the estimated action
+values, while support-domain gating limits unreliable corrections in unfamiliar states. In the
+main resource setting, the corrected policy reduces mean squared error by 14.90% on validation
+data and 6.75% on the reused test set relative to the empirical-risk dynamic program. Without
+new requests, validation forecasts meet at least 95% empirical marginal coverage for 0.1/0.2/0.4
+seconds at the given tolerances 1.7163/3.4326/6.8653, respectively.
+    Problem 3: A conditional duration model uses disclosed demonstration prefixes. After
+each task completes, we use its returned service duration to update the posterior of the task-
+family shift under the truncated likelihood. The rolling scheduler accounts for release times,
+precedence constraints, equipment occupancy, costs and deadlines. Adaptive scenario allocation
+reduces the number of action–scenario evaluations. Across 120 additional assignment seeds
+from the existing source pool, weighted on-time completion reaches 83.984%, improving on
+the no-feedback ablation by 0.385 percentage points. Action–scenario evaluations decrease by
+51.5% relative to the fixed-64-scenario method with the same feedback mechanism.
+    We further assess the models through sensitivity analyses, baseline comparisons, ablations
+and constraint audits. On the available datasets, the framework improves state estimation and
+active-observation decisions. In the studied scheduling scenarios, naturally returned service-
+duration feedback improves average on-time performance. Prediction errors and limited cross-
+environment generalization qualify these conclusions.
+Keywords: Finite motion memory; State estimation; Kalman filtering; Active observation;
+Feedback scheduling
+                                                             Contents
+1 Background, Problem Restatement and Overall Analysis. . . . . . . . . . . . . . . . . . . . . .                                           3
+2 Model Assumptions and Experimental Conventions . . . . . . . . . . . . . . . . . . . . . . . . . .                                        5
+3 Notation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     5
+4 Problem 1: Operational States and Observation Reliability . . . . . . . . . . . . . . . . . . . .                                         6
+5 Problem 2: Prediction and Re-observation during Observation Gaps. . . . . . . . . . . .                                                  12
+6 Problem 3: Feedback-Adaptive Scheduling . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                19
+7 Model Evaluation and Overall Conclusions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                               24
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   25
+AI Tool Usage Report . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             26
+Team # SWBMCM2635565                                                                Page 3 of 40
+
+1    Background, Problem Restatement and Overall Analysis
+1.1 Background
+Machine vision, connected sensing and electronic payment have advanced product recognition
+and checkout in unmanned retail. Reliable operation nevertheless depends on timely, affordable
+restocking. Hand motion changes during reaching, picking, placing and arranging. Shelf edges,
+limbs and moving carts can also obscure observations. A system must therefore estimate the
+current state, assess how long its prediction remains useful, and allocate further observations
+before scheduling subsequent work.
+    The supplied EgoDemo, EgoPro and EgoStandard records contain video, three-dimensional
+hand trajectories, camera parameters, timestamps, quality flags and semantic intervals. We use
+these human records for state inference and observation replay. The recorded operation durations
+and their uncertainty also inform the prescribed scheduling scenarios [1]. Recorded hand states
+and scenario service times remain distinct from physical product states and measured robot
+performance.
+
+
+1.2 Problem Restatement
+Problem 1: Operational states and observation reliability. Organize the three datasets;
+verify time, coordinate conventions, duplicates and quality flags; and justify sample eligibility.
+Define a representative hand point and state, model state evolution and observation reliabil-
+ity, and examine task, environment or stage differences. Include simple reproducible baselines,
+parameter uncertainty and failure analysis.
+
+Problem 2: Prediction and re-observation during missing observations. Retain the first
+problem’s state representation. Study error and uncertainty as information ages, identify ac-
+ceptable prediction durations, and determine request and waiting decisions. Compare methods
+under identical masking windows, budgets, costs and delays; report error, region coverage and
+size, observation expenditure and computation. Analyze natural degradation and recovery with-
+out using information before it returns.
+
+Problem 3: Scheduling under duration uncertainty. Estimate duration distributions from
+the records. For S1–S3, choose jobs, order, reservations, paid reviews, waiting and stopping
+under release, precedence, equipment, time and cost constraints. Use disclosed prefixes and
+returned feedback only. Compare paired assignments across all five duration mappings and
+retain every common metric and event log.
+
+
+1.3 Overall Analysis and a Unified Framework
+All three problems ask how incomplete information should influence decisions. Problem 1
+identifies a compact motion state and separates motion uncertainty from observation quality.
+Problem 2 values an additional observation relative to waiting. Problem 3 updates its duration
+Team # SWBMCM2635565                                                                                                            Page 4 of 40
+
+model using feedback from completed tasks and applies it to constrained scheduling. Figure 1.1
+summarizes these dependencies and the evidence used at each stage.
+
+
+                    FROM INCOMPLETE OBSERVATIONS TO RESOURCE DECISIONS
+
+     01 DATA & ACCESS
+
+       Human operation records                         Integrity & common split                        Online access
+
+       EgoDemo / EgoPro / EgoStandard                  69 records / 24 environments                    Disclosed prefixes / returned data
+
+
+   02 MODELING
+
+       Q1 Infer the motion state                       Q2 Acquire information                          Q3 Learn and schedule
+       Position + velocity (6D / hand)                 Budget + return-delay planning                  Prefix-conditioned duration
+       Finite-memory Kalman filter                     Paired action-gap correction                    Returned service feedback
+       Quality-risk side branch                        Resource switch + support gate                  Family posterior update
+       Student density + empirical sets                Update only after arrival                       Common-scenario rolling policy
+
+
+
+                                    Posterior + capture time                      Information-value principle
+
+   03 EVALUATION
+
+       State / distribution evidence                   Observation evidence                            Scheduling evidence
+
+       RW3 vs CV6 / CA9 / damping                      Common windows / budgets / delay                Paired seeds / 5 duration mappings
+       Distance, density and set coverage              Error, requests and coverage--size              Punctuality, risk, cost and work
+
+
+
+                           Independent trial resets | Frozen comparisons | Event-level compliance audit
+
+
+
+
+Figure 1.1. Unified framework. Solid arrows denote implemented information flow; the dashed link
+            transfers the information-value principle to a separate scheduling model. All online
+            decisions use returned information only. AI
+
+     Interfaces. The six-dimensional posterior and capture time from Problem 1 directly ini-
+tialize Problem 2. Problem 3 builds a separate duration model from permitted demonstration
+prefixes: a hand position is neither a product position nor a substitute for task duration.
+     Information mechanisms. A request in Problem 2 returns an existing, temporarily hidden
+coordinate after a fixed delay. A paid review in Problem 3 extends a demonstration prefix from
+0.2 to 0.6 or 1.0 source seconds. These mechanisms have different accounting rules. Completed
+service durations provide additional free feedback within the current scheduling trial.
+     Evidence. Environment-level splits separate fitting, calibration and evaluation. For state
+prediction, we assess point error, predictive density and coverage separately. Observation poli-
+cies are compared by request value and resource use. Scheduling is assessed by completion,
+punctuality, tardiness, cost and occupancy. An improvement in one measure does not establish
+an improvement in all others. Each solution follows the same chain: structural limitation, model
+construction, computation, controlled comparison and scope of validity.
+Team # SWBMCM2635565                                                                 Page 5 of 40
+
+2      Model Assumptions and Experimental Conventions
+Observation quality. Eligible records are noisy references, not independent physical truth. We
+score coordinate errors only for observations with valid temporal alignment, complete required
+fields and eligible reference targets. Other observations are used to analyze quality and recovery;
+an observation with finite coordinates may still update the main filter if it arrives on time.
+    Coordinate scale. Within-record geometry supports local motion modeling. Because phys-
+ical units and anatomical correspondence across sources are not fully established, fixed source
+scales normalize coordinates. These errors should not be interpreted as measures of physical
+product-location accuracy.
+    Information availability. Online decisions use disclosed or returned information only. Fu-
+ture training records may define offline targets and groups. Held-out future information is used
+for evaluation, and undisclosed information never enters a policy. Each environment is kept
+entirely within a single split.
+    Replay. A request changes when a recorded observation becomes available, without chang-
+ing the operator’s subsequent motion. The same trajectory can therefore compare observation
+arrangements, but does not establish real robot closed-loop performance.
+    State simplification. The hands are estimated separately, with source-specific noise param-
+eters. This simplifies estimation; it does not imply that the two hands or different environments
+are physically independent.
+    Scheduling trials. We follow the prescribed tasks, independent sampling with replacement,
+and time and cost rules. Family shifts represent uncertain duration parameters. Their posteriors
+use completed tasks’ returned service times and reset at the start of every trial.
+    Linear transitions, Gaussian working noise, finite motion memory and moment approxima-
+tions are justified in the corresponding sections. We do not assume that real movements exactly
+follow exponential damping, that new environments attain nominal coverage, or that approxi-
+mate rolling decisions are globally optimal.
+
+
+3      Notation
+Time index 𝑡 describes motion and index 𝑖 describes a job. 𝐻obs is the observation matrix; 𝐻sc
+is the scheduling horizon. Intermediate quantities are defined where introduced.
+
+    Symbol                 Meaning and scope
+    𝑡, Δ, ℎ, I𝑡            Capture time, sampling interval, forecast lead and returned history
+     𝑝 𝑡 , 𝑣 𝑡 , 𝑥𝑡        Representative point, latent velocity and six-dimensional state
+    𝑧𝑡 , 𝐻obs , 𝐵𝑡         Recorded position, observation matrix and low-quality flag
+    𝑑, ℓ𝑑ﬁt , ℓ𝑑ev         Source, fitting scale and locked evaluation scale
+    𝛾, 𝑞 𝑑 , 𝑟 𝑑           Damping rate, driving variance intensity and observation variance
+    𝐹 (ℎ), 𝑄 𝑑 (ℎ), 𝑅𝑑     Transition, process covariance and observation covariance
+    𝑥ˆ𝑡 , 𝑃𝑡 , 𝐾𝑡 , 𝑆𝑡     Posterior mean/covariance, Kalman gain and innovation covari-
+                           ance
+Team # SWBMCM2635565                                                                Page 6 of 40
+
+
+    Symbol                    Meaning and scope (continued)
+    𝜇𝑡,ℎ , 𝑉𝑡,ℎ , 𝑇𝑑,ℎ        Future-reference mean, working covariance and Student-t scatter
+                              temperature
+    𝜏, 𝑐 𝜏,𝑑,ℎ , R 𝜏,𝑡,ℎ      Target coverage, empirical threshold and prediction region
+    𝐽, 𝑘 path                 Multi-lead macro-averaged distance error and path-threshold mul-
+                              tiplier
+    𝐵obs , 𝛿obs , 𝑢 𝑘         Request budget, return delay and request/wait action
+    𝑠𝑘 , 𝜔𝑘 , 𝜂𝑘              Working decision state, information age and in-transit status
+    𝑈 𝑘 , 𝑄 0𝑘 , 𝐺 0𝑘         Surrogate cost-to-go, action value and request benefit
+    𝑔𝜙 , 𝜌, 𝜅                 Action-gap correction, strength and disagreement gate
+    𝜆 int , 𝜖 tol             Request penalty and illustrative error tolerance
+    𝐷 𝑖 , 𝐿 𝑖 , 𝛼, 𝛽          Source duration, service duration and mapping 𝐿 𝑖 = 𝛼𝐷 𝑖 + 𝛽
+    𝑤 𝑖 , 𝑑𝑖 , 𝐶𝑖 , 𝑠𝑖 , 𝑏𝑖   Job weight, due time, completion, service start and reservation
+    𝐻sc , 𝐵sc , 𝐾rev          Scenario horizon, cost budget and review limit
+    𝑚𝑖 , 𝜎𝑖 , 𝜃 𝑓 , 𝜏 𝑓       Conditional log-duration mean/SD, family shift and prior scale
+    𝜋 𝑓 ,𝑡 , 𝑀, 𝑟 (𝑎, 𝜔)      Family posterior, scenario count and normalized on-time return
+
+
+
+4        Problem 1: Operational States and Observation Reliability
+4.1 Analysis and Solution Strategy
+Hand-position forecasts can fail for two main reasons: the current motion trend may not per-
+sist, and occlusion or posture changes may degrade recorded coordinates. We therefore model
+motion states and short-term observation degradation separately. Position alone omits motion
+trends, while raw differences amplify noise. A joint position–velocity state permits recursive
+estimation, with three- and nine-dimensional alternatives testing whether additional states are
+useful. Quality flags describe recording conditions rather than known noise variances; their use
+in the main filter must be tested rather than assumed.
+
+
+4.2 Preprocessing and Eligible Samples
+After CRC checks and deduplication by acquisition identifier, the dataset contains 69 records
+in 24 environments. These records contain 66,070 source timestamps and 132,140 single-hand
+observations. All 21 keypoints, rotations and related fields are retained. Integer-nanosecond
+timestamps are centered on the record origin before conversion to seconds; EgoDemo’s native
+second timestamps are preserved. We check timestamp monotonicity, left- and right-hand chan-
+nel pairing, and the correspondence of quality flags. The actual intervals between successive
+observations are retained in the recursive updates. Coordinates are translated within records and
+normalized by fixed source scales; different records do not form a shared spatial map.
+    All positions are finite. The 1,000 flagged observations account for 0.7568% of hand ob-
+servations. The main filter uses finite coordinates returned on time; downweighting or skipping
+flagged updates are alternatives. Only eligible reference targets contribute coordinate error.
+Team # SWBMCM2635565                                                                 Page 7 of 40
+
+Quality-based eligibility is fixed independently of model error. When natural degradation has no
+independent reference, we analyze missingness and recovery but do not calculate true-position
+error.
+    The official split contains 16 training, four validation and four test environments. Training
+is further divided into 12 fitting environments (47 records) and four calibration environments
+(eight records); validation and test each contain seven records. Environments remain intact.
+Operator overlap across sources and splits prevents an interpretation as entirely unseen-operator
+generalization.
+    We estimate fitting scales from the corresponding fitting subset. Common evaluation scales
+follow the earlier convention locked on official training data. Predictions are converted by their
+scale ratio before scoring. Errors are not labeled in metres because physical units and cross-
+source keypoint anatomy remain uncertain. At each origin, only captured and returned history
+is available. Training futures may form offline fitting/calibration targets; held-out futures are
+for evaluation only.
+
+
+4.3 Constructing and Selecting the Operational State
+We compare position-only (3D), position–velocity (6D), and position–velocity–acceleration
+(9D) representations. Keypoint 0 of each hand is the position target. Let 𝑝 𝑡 and 𝑣 𝑡 denote
+its position and latent velocity. With independent observation noise of per-axis variance 𝑟 at
+interval Δ, differencing produces
+                                                     2𝑟
+                                        Cov(𝜀Δ𝑣 ) = 2 𝐼3 .
+                                                     Δ
+Shorter intervals therefore amplify noise; further differences for acceleration amplify it again.
+Joint estimation avoids treating these noisy differences as exact velocity measurements. Define
+                                        
+                                         𝑝             ⊤
+                                  𝑥𝑡 = 𝑡 = 𝑝 𝑡⊤ 𝑣 𝑡⊤ ∈ R6 ,
+                                         𝑣𝑡
+                                                                  
+                              𝑧𝑡 = 𝐻obs 𝑥𝑡 + 𝜀𝑡 ,   𝐻obs = 𝐼3 0 .                           (4.1)
+Here 𝑝 𝑡 , 𝑣 𝑡 ∈ R3 , 𝑧𝑡 is the recorded position and 𝜀𝑡 is observation noise. Position is observed
+directly, while velocity is inferred through history and dynamics. For an ideal differentiable path
+observed continuously without noise, velocity is the time derivative of position. Discrete noisy
+or missing records do not provide that derivative exactly. Six dimensions are a parsimonious
+candidate, not a proof of global optimality or statistical sufficiency. Matched three- and nine-
+dimensional comparisons test the value of the added components.
+
+
+4.4 State Evolution with Finite Motion Memory
+4.4.1   From Constant Extrapolation to Velocity Damping
+
+Smoothing the current velocity does not imply that it persists into the future. For a common set
+of eligible origins O, project future displacement onto the estimated initial velocity:
+                                              Í                    ⊤
+                                               𝑡∈O (𝑧 𝑡+ℎ − 𝑧 𝑡 ) 𝑣ˆ 𝑡
+                                   𝑎ˆ O (ℎ) =    Í                     .                   (4.2)
+                                                    𝑡∈O ∥ 𝑣ˆ 𝑡 ∥
+                                                                 2
+Team # SWBMCM2635565                                                                                                                                              Page 8 of 40
+
+For a nonzero denominator, this measures projected displacement contribution in seconds; it is
+not a velocity autocorrelation. Environment medians at leads 0.1, 0.2, 0.5, 1, 2 seconds are ap-
+proximately 0.094, 0.156, 0.265, 0.264, 0.154 seconds. Eight of 12 comparable environments
+have a lower two-second value than their half-second value (Figure 4.1). This diagnostic moti-
+vates finite predictive memory, but its interpretation depends on the velocity estimate used. To
+a                                    Finite predictive memory                                                               b               Paired environment diagnosis
+                               2.0                                                                                                    1.0   8 of 12 decline
+                                          Environment median
+ Displacement projection (s)
+
+
+
+
+                                                                                                        Displacement projection (s)
+                                          Constant-velocity reference
+                               1.5                                                                                                    0.8
+
+                                                                                                                                      0.6
+                               1.0
+                                                                                                                                      0.4
+                               0.5
+                                                                                                                                      0.2
+
+                               0.0
+                                 0.00    0.25   0.50     0.75    1.00     1.25     1.50   1.75   2.00                                          0.5 s                       2.0 s
+                                                          Forecast lead (s)
+
+
+Figure 4.1. Empirical motivation for finite motion memory. Each thin line is one environment. The
+            right panel pairs the 0.5- and 2-second projections; it describes motion persistence, not an
+            independently measured physical autocorrelation.
+
+obtain a recursive model, let 𝑐(ℎ) be the retained velocity contribution, with 𝑐(0) = 1. Assume
+continuity, differentiability and the simplified multiplicative memory relation
+
+                                                                                  𝑐(ℎ + 𝑢) = 𝑐(ℎ)𝑐(𝑢).
+
+Then 𝑐′ (ℎ) = 𝑐′ (0)𝑐(ℎ). Writing 𝑐′ (0) = −𝛾, 𝛾 ≥ 0, gives
+
+                                                                                      𝑐(ℎ) = 𝑒 −𝛾ℎ .
+
+Combining this deterministic retention with random forcing yields
+                                                     √
+                  d𝑝 𝑡 = 𝑣 𝑡 d𝑡,    d𝑣 𝑡 = −𝛾𝑣 𝑡 d𝑡 + 𝑞 𝑑 d𝑊𝑡 , 𝑅𝑑 = 𝑟 𝑑 𝐼3 .                                                                                                  (4.3)
+                                                               √
+The variance intensity is 𝑞 𝑑 , so the diffusion coefficient is 𝑞 𝑑 , and 𝑅𝑑 = 𝑟 𝑑 𝐼3 is the observation
+covariance. Process increments, observation noise and prior errors are independent; axes share
+noise intensities. These parameters describe the records statistically, rather than identified robot
+dynamics.
+
+4.4.2                                Exact Discretization and Recursive Fusion
+
+Irregular observations require a transition for any interval ℎ. For 𝛾 > 0, set
+
+                                                                        −𝛾ℎ              1 − 𝐸ℎ                                                1 − 𝐸 ℎ2
+                                                          𝐸ℎ = 𝑒              ,     𝑎ℎ =        ,                                      𝑏ℎ =               .
+                                                                                            𝛾                                                     2𝛾
+Integrating the state equations gives
+                                                                                                   
+                                                                                          𝐼3 𝑎 ℎ 𝐼3
+                                                                                  𝐹 (ℎ) =             .                                                                        (4.4)
+                                                                                          0 𝐸 ℎ 𝐼3
+Team # SWBMCM2635565                                                                           Page 9 of 40
+
+The covariance of the integrated common forcing is
+                                                                        
+                                    (ℎ − 2𝑎 ℎ + 𝑏 ℎ )/𝛾 2 (𝑎 ℎ − 𝑏 ℎ )/𝛾
+                    𝑄 𝑑 (ℎ) = 𝑞 𝑑                                          ⊗ 𝐼3 .                     (4.5)
+                                       (𝑎 ℎ − 𝑏 ℎ )/𝛾           𝑏ℎ
+The resulting mean position is
+                                             𝜇𝑡,ℎ = 𝑝ˆ𝑡 + 𝑎 ℎ 𝑣ˆ 𝑡 ,
+Since 𝑎 ℎ → 1/𝛾, the initial velocity’s mean contribution saturates, whereas constant-velocity
+extrapolation grows linearly. Shared forcing generates the position–velocity cross-covariance,
+which must be retained. As 𝛾 → 0, the model reduces to a constant-velocity state driven by
+white acceleration noise. Saturating mean displacement does not bound uncertainty: forcing
+continues to accumulate. Persistent straight motion, sudden stops and reversals can still violate
+a single exponential-memory approximation.
+    At observation time 𝑡 𝑘 , let Δ 𝑘 = 𝑡 𝑘 − 𝑡 𝑘−1 , 𝐹𝑘 = 𝐹 (Δ 𝑘 ) and 𝑄 𝑘 = 𝑄 𝑑 (Δ 𝑘 ). Prediction and
+update are
+      𝑥ˆ −𝑘 = 𝐹𝑘 𝑥ˆ +𝑘−1 ,                                             𝑃−𝑘 = 𝐹𝑘 𝑃+𝑘−1 𝐹𝑘⊤ + 𝑄 𝑘 ,     (4.6)
+      𝐾 𝑘 = 𝑃−𝑘 𝐻obs  ⊤ −1
+                         𝑆𝑘 ,                                                          ⊤
+                                                                       𝑆 𝑘 = 𝐻obs 𝑃−𝑘 𝐻obs + 𝑅𝑑 ,     (4.7)
+      𝑥ˆ +𝑘 = 𝑥ˆ −𝑘 + 𝐾 𝑘 (𝑧 𝑘 − 𝐻obs 𝑥ˆ −𝑘 ),                                                        (4.8)
+      𝑃+𝑘 = (𝐼 − 𝐾 𝑘 𝐻obs )𝑃−𝑘 (𝐼 − 𝐾 𝑘 𝐻obs ) ⊤ + 𝐾 𝑘 𝑅𝑑 𝐾 𝑘⊤ .                                      (4.9)
+Under the stated second-moment and unbiasedness conditions, the Kalman gain minimizes the
+error covariance within the class of linear fusion estimators. Under a correct linear Gaussian
+model, the resulting filtered state estimate is also the conditional mean [2]. Missing observations
+trigger prediction only. Returned observations update the state; missing coordinates are never
+filled with artificial zeros. Source-specific 𝑄 𝑑 , 𝑅𝑑 are fitted and fixed in the final model, with
+adaptive and robust variants retained as comparisons.
+
+
+4.5 Short-Term Observation-Quality Risk
+A source-wide degradation rate does not capture how degradation risk depends on the current
+quality flag. Let 𝐵𝑡 = 1 indicate a low-quality flag. For source 𝑑 and current flag 𝑏, estimate
+the probability that the next observation at nominal lead 0.2 seconds is flagged. A Beta(1, 1)
+prior smooths sparse events:
+                                                𝑁 𝑑,𝑏,1 + 1
+                                        𝜃ˆ𝑑,𝑏 =             .                            (4.10)
+                                                𝑁 𝑑,𝑏 + 2
+Here 𝑁 𝑑,𝑏 counts training pairs and 𝑁 𝑑,𝑏,1 counts flagged targets among them. The estimate
+conditions only on the current flag. It neither asserts a universal Markov process nor converts
+quality probability into a known coordinate-noise variance. We compare it with the source-wide
+event rate using Brier score and average precision (AP); overall classification accuracy alone
+would conceal rare-event performance.
+
+
+4.6 Multi-Lead Predictive Distributions and Calibration
+To predict future recorded coordinates, propagate the posterior and include future reference
+noise:
+                                                               ⊤
+                       𝑉𝑡,ℎ = 𝐻obs {𝐹 (ℎ)𝑃𝑡 𝐹 (ℎ) ⊤ + 𝑄 𝑑 (ℎ)}𝐻obs + 𝑅𝑑 .              (4.11)
+Team # SWBMCM2635565                                                              Page 10 of 40
+
+𝑃𝑡 is the origin posterior covariance. The additional 𝑅𝑑 is necessary because the scored target
+is a noisy future observation. A working covariance does not ensure Gaussian errors. We first
+calibrate scale at a fixed mean, then model heavy tails by
+                                                              
+                                     𝑍𝑡,ℎ ∼ 𝑡4 𝜇𝑡,ℎ , 𝑇𝑑,ℎ𝑉𝑡,ℎ .
+
+We fit the source/lead temperature 𝑇𝑑,ℎ by minimizing weighted calibration NLL, then shrink it
+toward the pooled value at that lead. The second argument is scatter: actual Student-t covariance
+is 2𝑇𝑑,ℎ𝑉𝑡,ℎ . This density adjustment does not modify filter updates.
+    Coverage is assessed separately. Fix the region shape 𝐶0 = 2𝑉𝑡,ℎ and score
+
+                                 𝑢 = (𝑧 − 𝜇𝑡,ℎ ) ⊤𝐶0−1 (𝑧 − 𝜇𝑡,ℎ ).
+
+An empirical calibration quantile defines
+                                            
+                                   R 𝜏,𝑡,ℎ = 𝑧 : 𝑢 ≤ 𝑐 𝜏,𝑑,ℎ .                            (4.12)
+
+The threshold 𝑐 𝜏,𝑑,ℎ targets coverage 𝜏 using hierarchical weights over environments, records,
+hands and origins. This empirical threshold is not the theoretical Student-t quantile. Density
+comparisons therefore keep means and region settings fixed, separating heavy-tail density gains
+from empirical coverage changes.
+
+
+4.7 Parameter Estimation and Common Experimental Design
+Fitting environments estimate source noise; calibration environments set density temperatures
+and region thresholds. State and mean models share targets, origins, fitting environments and
+computational budgets. The main score 𝐽 averages source-normalized mean distance error
+(MDE) over environments, then equally over leads 0.2, 0.5 and 1 second. NLL, coverage and
+equal-volume radius assess different aspects of uncertainty; results from different forecast bud-
+gets or calibration roles are not pooled.
+    We preselect complex candidates using environment-level cross-validation and accept them
+on the validation set only if the score, coverage and region size jointly satisfy the specified
+criteria. The already-used test set is a frozen-model re-evaluation, not a new independent con-
+firmation, and isolated test improvements do not trigger reselection. For each source, we cal-
+culate conditional parameter intervals from 100 whole-environment resamples. These intervals
+condition on the selected model, damping and scales, and exclude model-selection uncertainty.
+
+
+4.8 Results and Model Selection
+Table 4.1 and Figure 4.2 show why dimensionality alone is insufficient. The 9D acceleration
+model has no stable advantage. Fixed damping reduces validation 𝐽 from 3.9223 for RW3 to
+3.3040. Conditional damping improves internal CV but attains 3.3238 on validation, so 𝛾 = 4 is
+retained. These results support finite memory plus recursive noise handling, not universal supe-
+riority of every 6D model over every 3D or acceleration model. Quality conditioning improves
+the validation Brier score from 0.01348 to 0.01267 in EgoPro and from 0.04605 to 0.04487 in
+EgoStandard, but only 18 and eight positive pairs are observed; EgoDemo has no positive vali-
+dation pairs. This sparsity limits inference. Quality-adaptive 𝑅 has limited early benefit, while
+Team # SWBMCM2635565                                                                                                                                        Page 11 of 40
+
+Table 4.1. Equal-budget state and mean comparisons. Lower J is better; values on the reused test set are
+           exploratory.
+
+               Model                                     Environment CV J                            Validation J                          Reused test J
+
+               Random walk (3D)                                                         3.0815              3.9223                                      3.6778
+               Constant velocity (6D)                                                   3.2376              5.0147                                      3.4182
+               Constant acceleration (9D)                                             10.9388              17.1837                                     10.8259
+               Fixed damping (6D)                                                       2.4793              3.3040                                      2.8655
+               Conditional damping                                                      2.3684              3.3238                                      2.6033
+               AR2                                                                      2.5042              3.4195                                      2.6783
+
+         a State and dynamics                                              b Density at a fixed mean                                      c P0 empirical regions
+                                                                           10                                                                                     Nominal 95%
+    RW (3D)                                                                                                                               96
+
+
+
+
+                                                                                                                 Empirical coverage (%)
+                                                                                                                                          95
+                                                     NLL (nats / target)
+
+
+
+
+                                                                           8
+    CV (6D)                                                                                                                               94
+
+                                                                                                                                          93
+                                                                           6
+     CA (9D)                                                                                                                              92
+                                                                                                                                                                           92.29
+                                                                                                                                               91.99
+                                                                                          Raw Gaussian                                    91              91.65
+                                  Training CV                              4              Calibrated Gaussian
+Damped (6D)                       Validation                                              Student t4                                      90
+
+                  3      5        10            20                              0.2      0.5               1.0                                 0.2        0.5              1.0
+                Distance score J (log scale)                                          Forecast lead (s)                                                Forecast lead (s)
+
+
+Figure 4.2. State and uncertainty evidence. (a) Matched state/dynamics comparisons. (b) Density
+            calibration at fixed means. (c) Empirical P0 coverage versus the nominal 95% target.
+            Heavy-tail NLL gains do not imply better point forecasts or unchanged-size coverage
+            guarantees.
+
+history-adaptive 𝑄 and robust updates give no stable gain. The quality model remains a separate
+auxiliary branch.
+     The Student-𝑡4 predictive density reduces validation NLL by 0.7694 nats/target against cal-
+ibrated Gaussian densities with identical means and region settings. Nominal 95% regions nev-
+ertheless cover only 91.99%, 91.65% and 92.29% at the three main leads. A directional/history-
+conditioned covariance candidate, P3, improves nested-CV scoring but enlarges validation ra-
+dius by 12.23% and reduces one-second coverage by 2.0109 percentage points. It does not meet
+the joint acceptance criteria. The final P0 configuration combines a fixed-damping Kalman fil-
+ter, a Student-t predictive density and lead-specific empirical regions; rejected candidates remain
+documented.
+
+
+4.9 Robustness, Failure Analysis and Summary
+For 𝛾 ∈ {3, 4, 5} and one-factor multipliers 0.5/2 on 𝑄 or 𝑅, validation 𝐽 changes by at most
+0.8% and 0.5%, respectively. This establishes local point-score stability, not coverage stability.
+Team # SWBMCM2635565                                                              Page 12 of 40
+
+EgoPro has only two fitting environments and wide parameter intervals; Appendix F reports
+estimates and perturbations.
+    Marginal coverage does not ensure whole-path coverage. If 𝐴 𝑗 is the event that eligible
+reference 𝑗 lies in its region, the union bound gives
+                            (                    )          !
+                                    Õ                  Ù
+                      max 0, 1 −        Pr( 𝐴𝑐𝑗 ) ≤ Pr   𝐴 𝑗 ≤ min Pr( 𝐴 𝑗 ).        (4.13)
+                                                                 𝑗
+                                   𝑗                  𝑗
+
+Calibrating the maximum standardized score over ten checkpoints from 0.1 to 1 second en-
+larges P0 radii by 25.13%. Joint coverage rises from 85.33% to 93.67% on validation and from
+81.12% to 90.39% on the reused test set. This improves joint coverage at the cost of larger
+prediction regions at the specified discrete checkpoints; it does not provide a continuous-time,
+new-environment or physical-safety guarantee.
+    Fixed damping and source scaling can fail when motion reverses, the observation regime
+changes or motion patterns shift. References themselves contain measurement error. The in-
+terface to Problem 2 supplies the six-dimensional posterior, capture time and forecast functions
+using returned history only. The observation policy determines when to refresh this information
+under observation budgets and delays.
+
+
+5    Problem 2: Prediction and Re-observation during Obser-
+     vation Gaps
+5.1 Analysis and Overall Solution
+Problem 1 provides a motion posterior, but growing uncertainty alone does not determine when
+to refresh it. An early request may exhaust opportunities needed later; a late request may return
+too late to help. We fix the forecaster and optimize observation timing over the whole window
+under common resources:
+                         "                    #
+                           1 Õ 𝜋                    Õ
+                              𝑁                      𝑁
+                min E𝜋          ∥ 𝑝ˆ − 𝑧 𝑘 ∥ 2 ,
+                                        ref 2
+                                                        𝑢 𝑘 ≤ 𝐵obs , 𝑢 𝑘 ∈ {0, 1}.          (5.1)
+                  𝜋        𝑁 𝑘=1 𝑘                  𝑘=1
+
+Reference observations are used to score offline predictions and never enter online decisions.
+The main comparison fixes the request budget without an extra request penalty; costs and tol-
+erances are studied separately. We estimate losses during missing observations with a motion-
+informed risk proxy. A finite-horizon planner then compares the values of requesting and wait-
+ing, and paired replay corrects its action-value bias.
+
+
+5.2 Replay and Capture-Time Updates
+We retain each hand’s 6D state, 𝛾 = 4, source-specific fixed noise, environment split and locked
+evaluation scales. Qualified coordinates are noisy references. The main replay uses a one-
+second masking window, two requests and 0.1-second return delay. Origins have at least 0.5
+seconds of history. A checkpoint is the first recorded frame following each nominal 0.1-second
+Team # SWBMCM2635565                                                                                                               Page 13 of 40
+
+increment. At each checkpoint, we process observations that have arrived and score predictions
+before deciding whether to issue a request. Requests are charged immediately and at most one
+is in transit.
+     The calibration, validation and reused test sets contain 841, 413 and 772 eligible single-hand
+windows, respectively. We apply hierarchical equal weighting across environments, records,
+hands and windows. Natural-degradation cohorts contain 30, 20 and 26 windows. Window,
+budget and delay are our prespecified common experimental conditions, not additional official
+constants.
+     A measurement 𝑧 𝑐 captured at 𝑐 becomes available at 𝑎 = 𝑐 + 𝛿obs . Starting from the latest
+posterior at capture time ℓ based on returned observations, we propagate to the new capture time
+and update with the measurement. We then propagate to the current time 𝑡 ≥ 𝑎:
+                                    𝐹𝑐−ℓ ,𝑄 𝑐−ℓ                     𝑧𝑐                    𝐹𝑡 −𝑐 ,𝑄 𝑡 −𝑐
+                    ( 𝑥ˆℓ+ , 𝑃ℓ+ ) −−−−−−−−→ ( 𝑥ˆ𝑐− , 𝑃𝑐− ) −→ ( 𝑥ˆ𝑐+ , 𝑃𝑐+ ) −−−−−−−→ ( 𝑥ˆ𝑡 , 𝑃𝑡 ),                        𝑡 ≥ 𝑎.               (5.2)
+
+This prevents a delayed coordinate from being treated as a current measurement. Under the
+single-in-transit rule, it matches filtering all returned observations in capture order (Appendix E).
+Figure 5.1 combines the delay mechanism with the two distinct safeguards used by the decision
+system.
+ a      Capture time is different from information availability
+
+
+           ℓ                                             c                                     a=c+δ                                      t
+
+ Last returned posterior                        Request + capture                             Payload arrives                     Current checkpoint
+                                                                         Hidden payload
+                    Propagate, then update at c                                   Propagate updated state to t
+
+
+
+ b      Two safeguards operate at different levels
+
+
+           1 Resource condition                              2 Action-level gate                                Request or wait
+           CV gain >= 1%                                     Inside training support                            Fixed request budget
+           At least 2 / 3 fold wins                          Gap exceeds disagreement                           At most one pending packet
+           Otherwise: covariance DP                          Otherwise: risk-DP action                          Replan when data return
+
+
+
+                           Offline paired replay estimates the action-gap residual; future targets never enter online features.
+
+
+
+Figure 5.1. Observation timing and model correction. A captured payload remains hidden until arrival.
+            Resource-level selection determines whether correction is enabled; an enabled policy then
+            applies a separate support/disagreement gate to each proposed action flip. AI
+
+
+
+5.3 Predictive-Loss Proxies and Motion Information
+With fixed linear KF parameters, covariance depends on initial uncertainty and observation
+times, not measurement values. Two different motions can therefore share a covariance plan.
+Conditional MSE contains both covariance trace and squared conditional bias, so covariance
+Team # SWBMCM2635565                                                                                Page 14 of 40
+
+alone can miss systematic motion errors. For per-axis future-reference variance 𝑣 ref , use
+
+           b                  b                                                              1 − 𝑒 −𝛾𝜔
+           𝐿 0 = 3𝑣 ref ,             0 + 𝑏 1 3𝑣
+                              𝐿 1 = 𝑏 loss  loss ref
+                                                         2 𝑎 𝜔 ∥ 𝑣ˆ ℓ ∥ ,
+                                                     + 𝑏 loss 2        2
+                                                                                      𝑎𝜔 =             .    (5.3)
+                                                                                                 𝛾
+
+Here 𝜔 = 𝑡 − ℓ is information age. b     𝐿 0 is exact only for unbiased predictions with matched
+           b
+variance. 𝐿 1 combines an intercept, covariance and a velocity-based displacement scale; the
+last feature adds motion information, rather than identifying an exact bias term. Nonnegative
+coefficients are fitted with regularization in training-environment CV replay.
+    No-request errors grow with information age in continuously qualified two-second windows.
+We use illustrative tolerances of 1.7163, 3.4326 and 6.8653. For each tolerance, we find the
+longest initial sequence of checkpoints with at least 95% empirical marginal coverage. In that
+order, these sequences last 0.1/0.2/0.4 seconds on validation and 0.1/0.3/0.5 seconds on the
+reused test set. These results give empirical limits on acceptable prediction horizons based
+on marginal coverage at individual checkpoints; they are not joint-path guarantees. Motion
+features use returned history only; undisclosed semantic-stage labels are excluded. Appendix G
+describes task and operation-interval heterogeneity.
+
+
+5.4 Finite-Horizon Planning under Budget and Delay
+The working decision state collects the posterior, information age, remaining budget, in-transit
+status and remaining time:
+
+                                                          𝑘 , 𝜂 𝑘 , 𝑇 − 𝑡 𝑘 , 𝐵ℓ ).
+                               𝑠 𝑘 = ( 𝑥ˆℓ , 𝑃ℓ , 𝜔 𝑘 , 𝑏 obs                                               (5.4)
+
+𝜂 𝑘 records a pending request and its arrival time; 𝐵ℓ is the most recently returned quality flag.
+The working state summarizes the available observations and resources [3]. The planner ap-
+proximates future observations that have not yet returned using zero-mean innovations and their
+second moments. This approximation yields a deterministic summary transition T       e𝑘 . With no
+budget, an in-transit request, or the final checkpoint, only waiting is allowed. The recursion is
+
+                       b
+                       𝐿 (𝑠)
+           𝑈 𝑘 (𝑠) =         + min 𝑄 0𝑘 (𝑠, 𝑢),                                             e𝑘 (𝑠, 𝑢)).
+                                                            𝑄 0𝑘 (𝑠, 𝑢) = 𝜆 int 𝑢 + 𝑈 𝑘+1 ( T               (5.5)
+                        𝑁     𝑢∈A 𝑘 (𝑠)
+
+Set 𝑈𝑁+1 = 0. Both actions share the current scoring loss, which cancels from their value dif-
+ference. The main setting has 𝜆 int = 0, with ties resolved by waiting. Actual arrivals update the
+filter using their innovations and trigger replanning. Backward induction is optimal for this de-
+terministic surrogate tree, not the original stochastic observation problem. Eighteen independent
+enumeration cases reproduce its minimum cost.
+
+
+5.5 Paired Replay for Action-Value Correction
+High forecast risk need not justify an immediate request: arrival can miss the useful cor-
+rection period or consume a later opportunity. We therefore compare 𝐺 0𝑘 = 𝑄 0𝑘 (𝑠, Wait) −
+𝑄 0𝑘 (𝑠, Request). Any request fee appears exactly once in its action branch; no separate infor-
+mation reward is added. With 𝜆 int = 0, we force each first action from the same admissible
+Team # SWBMCM2635565                                                                     Page 15 of 40
+
+decision state. Each branch then follows the fixed empirical-risk DP rule 𝜋0 and replans using
+its own returned information. Define
+
+            𝐺𝑘
+              replay      𝜋0
+                       = 𝐶𝑊  − 𝐶 𝑅𝜋0 ,   𝑟 𝑘𝐺 = 𝐺 𝑘
+                                                 replay
+                                                          − 𝐺 0𝑘 ,   b𝑘 = 𝐺 0 + 𝜌𝑔𝜙 (𝑠 𝑘 ).
+                                                                     𝐺                           (5.6)
+                                                                            𝑘
+
+Remaining replay costs are normalized by the full window’s number of scored checkpoints. Re-
+quests change information arrival, not the underlying recorded motion, enabling paired compar-
+ison on one trajectory. Nested environment CV on 12 training environments generates 45,090
+labels. Future references calculate offline targets only.
+     We compare ridge regression, additive splines and small trees using online covariance, ve-
+locity, age and resource features. Fitting the action gap aligns learning with the ranking of
+request and wait [4]. A proposed flip is accepted only in the training support domain and when
+|𝐺b𝑘 | > 𝜅𝜌 𝜎
+            ˆ 𝑔 , where 𝜎
+                        ˆ 𝑔 is the prediction disagreement of leave-one-environment-out correc-
+tion models. Otherwise retain the original empirical-risk DP action. Support restrictions limit
+extrapolation; disagreement discourages flips that depend strongly on the training environment.
+Full-window replay evaluates the resulting policy, because locally improved action labels do
+not guarantee better trajectories.
+
+
+5.6 Parameter Selection and Resource-Condition Fallback
+5.6.1   Equal-Budget Parameter Search
+
+Outer training-environment CV minimizes full-window MSE over correction strength, gating
+and lookahead. Grid search, random search [5] and fixed-kernel GP-EI Bayesian optimization
+(BO) [6] each use three seeds and 12 candidate evaluations. For each seed, the methods share
+the first four points. Median terminal MSE is 2.13653, 2.14738 and 2.13446, respectively. BO
+improves on the grid by only 0.097%, below the 1% adoption threshold; online planning retains
+fixed parameters.
+
+5.6.2   Gating and Equivalent Lookahead
+
+Among candidates within 1% of the minimum training MSE, we prefer smaller correction
+strength. This selects additive splines with 𝜌 = 0.6704 and 𝜅 = 0.5124. At most nine decision
+steps remain. The selected lookahead ratio 𝑟 = 0.9083682 satisfies ⌈𝑟𝑚⌉ = 𝑚, so the deployed
+planner uses the equivalent full horizon. A separate 55-point full-horizon grid attains MSE
+2.13174; the frozen setting is only 0.73% higher. Search trajectories and the discrete parameter
+grid appear in Appendix F.
+
+5.6.3   Separate Resource Selection from Action Gating
+
+We enable correction under a resource condition only if its overall training-CV MSE is at least
+1% lower than the baseline and its MSE is lower in at least two of the three folds. Only the main
+condition passes among seven evaluated settings. We use covariance DP for all other evaluated
+settings and for new combinations within the implementation range. This resource-level switch
+differs from the per-action support gate: the former handles resource transfer; the latter controls
+local extrapolation after correction is enabled.
+Team # SWBMCM2635565                                                                      Page 16 of 40
+
+5.7 Policy Performance, Mechanism and Reliability
+
+Table 5.1. Main-setting normalized reference errors. The test column is a frozen-policy re-evaluation.
+
+                                            Validation        Reused test
+
+                Policy                     MSE      MDE      MSE      MDE Requests
+
+                Periodic                 5.3457 1.5859 2.6079 1.1470                2.0
+                Covariance DP            5.6150 1.5498 2.3563 1.0868                2.0
+                Empirical-risk DP        5.1179 1.4863 2.5383 1.1197                2.0
+                Distance-loss DP         4.5149 1.4791 2.5394 1.1199                2.0
+                Action-gap correction 4.3552 1.4514 2.3670 1.0939                   2.0
+                One policy iteration     4.3536 1.4509 2.3415 1.0900                2.0
+
+    All active main-setting policies request twice per window, so differences arise from timing.
+Compared with the empirical-risk DP, correction reduces MSE by 14.90% on validation and
+6.75% on the reused test set. It improves MSE in three of the four validation environments;
+the descriptive 95% environment-paired bootstrap interval for the aggregate improvement is
+[−0.79%, 23.92%]. Against covariance DP it improves validation by 22.44%, but is 0.45%
+worse on the reused test set. Distance-loss DP improves validation yet reaches test MSE 2.5394.
+One additional policy iteration improves training MSE by only 0.10%; the single correction is
+retained. These results support the value of request timing, but not uniform superiority of action
+correction across environments or error measures. High-impact labels have |𝐺 replay | exceed-
+ing 1% of training no-request MSE; near-zero labels are analyzed separately. On reused test
+data, sign accuracy increases from 81.03% to 82.96%. On validation data, single-step paired
+loss rises slightly, whereas full-window MSE falls. The state distribution encountered during
+policy execution differs from the distribution represented by the locally generated action la-
+bels. When correction is always enabled, its training MSE exceeds that of covariance DP by
+about 5.1%, 9.2%, 11.4% and 5.9% under short windows, long windows, a one-request bud-
+get and zero delay, respectively. Resource switching avoids these observed training failures,
+while within-main-setting environment variation remains. Figure 5.3 shows the observed bud-
+get/delay conditions and a representative timing trace. To examine error–cost tradeoffs, we set
+tolerances to 0.25/0.5/1 times the training no-request RMS. Among five request-fee candidates,
+we select the one with the lowest mean number of requests subject to a training exceedance
+rate of at most 5%. No candidate meets the training exceedance constraint at the strictest error
+tolerance. Validation exceedance is 9.50% at the middle tolerance; the loose tolerance reduces
+requests to 1.020 with 3.88% exceedance.
+Team # SWBMCM2635565                                                                                                                                                         Page 17 of 40
+
+                     a                        Identical budget: two requests                                                 b            Gains vary by environment
+                                      6                                                                                             V1
+                                                                                                                                    V2
+                      Reference MSE
+
+                                                                                                                                    V3
+                                      4                                                                                             V4
+
+
+                                                                                                                                    T1
+                                      2
+                                                                                                                                    T2
+                                                     Validation
+                                                                                                                                    T3
+                                                     Reused test
+                                                                                                                                    T4
+                                      0
+                                              Periodic       Covariance           Risk DP     Correction                                   −5       0         5       10    15         20     25
+                                                                                                                                                        MSE gain vs risk DP (%)
+
+
+                     c                        Training-CV resource transfer                                                  d            Coverage costs region size
+                                                                                                                                    100
+        Window 2 s
+                                                                                                                                    95
+
+
+
+
+                                                                                                                Path coverage (%)
+                 Budget 4
+          Delay 0.2 s                                                                                                               90
+
+      Main setting                                                                                                                  85
+             Zero delay                                                                                                             80
+                 Budget 1                                                                                                                                                              Validation
+                                                                                                                                    75
+Window 0.5 s                                                                                                                                                                           Reused test
+                                                                                                                                    70
+                                                 −10               −5              0          5                                                 3                 4              5               6
+                                               Always-corrected gain vs covariance DP (%)                                                       Mean region radius (normalized)
+
+
+Figure 5.2. Controlled policy evidence: matched-budget errors, environment-specific gains, resource
+            transfer and coverage–size tradeoff. Training selection and held-out performance are shown
+            separately.
+
+
+
+
+a                    Observed resource switch                                                        b         Timing on one common trajectory
+
+                               Not                       Cov. DP           Not                      Periodic
+                 1          evaluated                    -11.4%         evaluated
+Request budget
+
+
+
+
+                                                                                            Covariance DP
+                               Cov. DP                   Corrected        Cov. DP
+                 2              -5.9%                     +7.2%            +1.4%
+                                                                                                    Risk DP
+                               Not                       Cov. DP           Not
+                 4          evaluated                     -0.6%         evaluated                 Correction
+
+                                          0                0.1              0.2                                0.0                        0.2           0.4           0.6        0.8           1.0
+                                                  Return delay (s)                                                                              Time since masking (s)
+                                                                                                                                    Request             First used
+
+
+
+Figure 5.3. Resource-dependent policy and timing. Only evaluated combinations are colored; cell
+            percentages are training-CV gains. The trace is the first validation window in identifier
+            order with an admissible action flip within the training support domain, selected without
+            using error gains. At 0.2 seconds, correction changes the request benefit from 0.2621 to
+            −0.1200, replacing request with wait.
+Team # SWBMCM2635565                                                                  Page 18 of 40
+
+Table 5.2. Ten-checkpoint path coverage (%) and mean radius for the final policy.
+
+           Split         Original coverage   Recalibrated   Original radius   Recalibrated
+
+           Validation                76.73          93.65             4.027         5.975
+           Reused test               78.64          96.27             2.539         3.767
+
+    After freezing the policy, we recalibrate the path regions using window-maximum standard-
+ized errors from four calibration environments (Appendix E). The resulting pathwise regions
+are evaluated at the specified discrete checkpoints [7]. Recalibration raises validation coverage
+from 76.73% to 93.65% and coverage on the reused test set from 78.64% to 96.27%, while in-
+creasing mean region radii by approximately 48.4%. Natural-degradation errors use eligible
+recovery points only. The supporting tables report results for all resource settings, request fees,
+waiting policies and runtime measures.
+
+
+5.8 Summary
+The budget- and delay-constrained planner allocates request opportunities. Paired replay cor-
+rects action values, while resource switching and action gating address different forms of mis-
+match. Tolerance experiments quantify request expenditure, while path recalibration accounts
+for residual uncertainty at the cost of larger prediction regions. Problem 3 carries forward the
+principle of valuing actions under available information, but uses its own duration and review
+model.
+Team # SWBMCM2635565                                                                   Page 19 of 40
+
+6    Problem 3: Feedback-Adaptive Scheduling
+6.1 Analysis and Solution Strategy
+A short disclosed prefix cannot determine realized duration. Job order also changes travel cost,
+equipment location and later punctuality. We model task duration conditional on the permitted
+prefixes. At each event time, we compare feasible first actions by simulating complete heuristic
+continuations [8, 9]. The objective is
+                                   Í                                 
+                                       𝑖 𝑤 𝑖 1{𝐶𝑖 ≤ 𝑑𝑖 , 𝑖 completed}
+                           max E                   Í                    .                  (6.1)
+                             𝜋                       𝑖 𝑤𝑖
+
+Weights, due times and completion times are 𝑤 𝑖 , 𝑑𝑖 , 𝐶𝑖 . We refer to this weighted on-time com-
+pletion rate as punctuality. Policy 𝜋 uses only disclosed information; the scheduling horizon,
+cost budget, release times, precedence constraints and single-equipment occupancy are enforced
+as hard constraints. More scenarios reduce Monte Carlo error under a given duration model, but
+cannot remove distribution-shift bias. Cross-environment diagnostics show that duration shifts
+can change action rankings. We therefore update task-family duration shifts from completed-
+service feedback within each trial and use them in subsequent rolling decisions.
+
+
+6.2 Information Access and Conditional Durations
+Let F𝑡 contain current time, cost, equipment zone, completed/attempted jobs, public task at-
+tributes, disclosed numerical prefixes and returned service durations. It also contains the poste-
+rior derived from this information. Hidden record identities, undisclosed prefix data and unex-
+ecuted true durations are excluded.
+    Eligible source durations satisfy 𝐷 𝑖 ≥ 1.2, and service duration is 𝐿 𝑖 = 𝛼𝐷 𝑖 + 𝛽. We extract
+six principal components for each allowed prefix level and combine them with 𝑌𝑖 = log 𝐷 𝑖 in
+one shrinkage Gaussian joint model. Conditional on 𝑋𝑂 = 𝑥𝑂 ,
+                                                 −1
+                                  𝑚𝑖 = 𝜇𝑌 + Σ𝑌𝑂 Σ𝑂𝑂 (𝑥𝑂 − 𝜇𝑂 ),                                 (6.2)
+                                                   −1
+                                  𝜎𝑖2 = Σ𝑌𝑌 − Σ𝑌𝑂 Σ𝑂𝑂 Σ𝑂𝑌 .                                     (6.3)
+
+Truncate at 𝑌𝑖 ≥ ℓ = log 1.2. The same joint model simulates all three prefix levels, maintaining
+information consistency. The final policy buys no extra reviews: initial predictions use the
+disclosed 0.2-second prefix and later updates use returned service feedback.
+
+
+6.3 A Structural Simplification of Reservations
+Service starts at 𝑠𝑖 , completes at 𝑠𝑖 + 𝐿 𝑖 , and releases the equipment at 𝑠𝑖 + max(𝐿 𝑖 , 𝑏𝑖 ). Exe-
+cution cost includes 0.1𝑏𝑖 with 𝑏𝑖 ≥ 0.2. For a punctuality objective, reducing the reservation
+leaves completion unchanged and relaxes the admission and cost constraints. It also makes the
+equipment available no later than under the original reservation. If the action budget permits
+the extra waits needed to mimic a larger-reservation policy, those waits reproduce its later ac-
+tions. Thus 𝑏𝑖 = 0.2 weakly dominates larger reservations within that policy class. Appendix H
+supplies sufficient conditions under the 200-action limit.
+Team # SWBMCM2635565                                                                   Page 20 of 40
+
+    S1–S3 contain 8/12/16 jobs, with horizons 100/100/125 seconds, budgets 32/34/40 and re-
+view limits 4/6/8. For zone distance 𝑑𝑖zone , service starts at 𝑠𝑖 = 𝑡 + 𝑑𝑖zone + 0.5 and costs
+2 + 0.1𝑏𝑖 + 0.2𝑑𝑖zone . Admission checks the reservation interval and cumulative cost before ex-
+ecution. This simplification does not minimize overrun; a different penalty or reservation rule
+needs a new analysis. The resulting final action set is execute a feasible job, wait until the next
+release, or stop.
+
+
+6.4 Learning Family Distributions from Natural Feedback
+6.4.1   Family Shifts as Parameter Uncertainty
+
+The official mechanism samples records independently with replacement. We preserve it and
+introduce 𝜃 𝑓 to express uncertainty about the current family’s duration law relative to the base
+model:
+                           𝑌𝑖 | 𝑋𝑖 , 𝜃 𝑓 ∼ N (𝑚𝑖 + 𝜃 𝑓 , 𝜎𝑖2 ), 𝑌𝑖 ≥ ℓ.                     (6.4)
+Completed tasks inform later members of the same family without assuming an extra common
+physical shock in the official simulator. We estimate prior scales from group-mean residuals
+obtained by leaving out one training environment at a time. We subtract the within-group noise
+contribution to the variance of the group means and shrink the resulting variance estimates to-
+ward the pooled variance:
+                         (𝜏𝑃 , 𝜏𝐴 , 𝜏𝐿 ) = (0.816938, 0.709122, 0.799564).                       (6.5)
+An 81-point grid Θ = {−2, −1.95, . . . , 2} has initial weights 𝜋 𝑓 ,0 (𝜃) ∝ exp[−𝜃 2 /(2𝜏 2𝑓 )], form-
+ing a finite-support discrete normal approximation. We reset these prior weights at the start of
+every trial.
+
+6.4.2   Updating with the Minimum-Duration Constraint
+
+When task 𝑗 completes and its service duration 𝐿 𝑗 is returned, we reconstruct 𝑦 𝑗 = log[(𝐿 𝑗 −
+𝛽)/𝛼]. Let C 𝑓 (𝑡) denote the set of same-family tasks whose complete service-duration feedback
+has arrived. For each task in this set, the truncated-normal likelihood is
+                                           𝜙((𝑦 𝑗 − 𝑚 𝑗 − 𝜃)/𝜎 𝑗 )
+                              L 𝑗 (𝜃) =                            1𝑦 ≥ℓ .                       (6.6)
+                                          𝜎 𝑗 Φ((𝑚 𝑗 + 𝜃 − ℓ)/𝜎 𝑗 ) 𝑗
+The truncation normalizer depends on 𝜃 and cannot be dropped. Bayes’ rule gives
+                                                         Î
+                                              𝜋 𝑓 ,0 (𝜃) 𝑗 ∈C 𝑓 (𝑡) L 𝑗 (𝜃)
+                               𝜋 𝑓 ,𝑡 (𝜃) = Í               Î                    .           (6.7)
+                                             𝑢∈Θ 𝜋 𝑓 ,0 (𝑢)   𝑗 ∈C 𝑓 (𝑡) L 𝑗 (𝑢)
+                 Í
+We use b 𝜃 𝑓 ,𝑡 = 𝑢∈Θ 𝑢𝜋 𝑓 ,𝑡 (𝑢) to shift the joint model’s 𝑌 mean while keeping covariance un-
+changed. We then draw future duration scenarios. The prior tempers extreme updates based on
+limited feedback; accumulated data increasingly influence the posterior. Recomputing visible-
+history log-likelihoods avoids double-counting a task.
+    The update is measurable with respect to F𝑡 . Subsequent simulation and action selection
+remain nonanticipative when they use these quantities only. Optimal policies allowed free feed-
+back include policies that ignore it, so optimal information value is nonnegative. Posterior-mean
+Team # SWBMCM2635565                                                                 Page 21 of 40
+
+substitution, finite scenarios and heuristic continuation are approximations whose actual gains
+require experiments. If a task is censored at the horizon, the trial ends and no further scheduling
+decision is made. Its unobserved full duration is not used to update the posterior.
+
+
+6.5 Adaptive Action Comparison with Common Scenarios
+For each candidate action 𝑎, common scenarios simulate the first action and its full nonanticipa-
+tive continuation, with normalized on-time return 𝑟 (𝑎, 𝜔𝑚 ) ∈ [0, 1]. We start with 16 scenarios
+and identify the leading surviving action 𝑎 ∗ . If
+                                                        𝑠𝑎,𝑎∗
+                                  𝑟 (𝑎) − 𝑟 (𝑎 ∗ ) + 1.5 √ < 0,                               (6.8)
+                                                           𝑛
+
+we stop evaluating action 𝑎 and eliminate it; the remaining candidates advance to 32 and then
+64 scenarios. At the scenario cap, we select among the remaining actions, breaking primary ties
+by completion, then tardiness and finally cost. We generate 64 common scenarios per decision;
+computational savings come from evaluating fewer action–scenario pairs.
+     The 1.5-standard-error rule is empirical, not a confidence guarantee. A separate Hoeffding–
+empirical-Bernstein rule [10] uses three scheduled looks and constructs simultaneous bounds for
+all action pairs. This rule differs from time-uniform confidence sequences [11]. The rule often
+cannot certify a decision within the 64-scenario budget. We include it as a statistical control, not
+as a guarantee for the final allocation rule. Figure 6.2 combines a returned-feedback mechanism
+trace with the resulting schedule changes.
+
+
+6.6 Environment Isolation and Frozen Experiments
+The training split contains 16 environments and 246 source intervals. Duration diagnostics use
+leave-one-environment-out evaluation; affine calibration uses nested folds grouped by envi-
+ronment. We obtain 632 terminal-value labels from isolated teacher trajectories. We estimate
+feedback priors using only out-of-fold residuals from the training split. For transfer evaluation,
+we divide the training environments into two groups of eight. Each model is fitted on one group
+and evaluated on the other; each held-out group contains P/A/L source pools.
+    We run 55 × 3 × 5 × 30 = 24,750 validation trials across fifty-five methods and 3,240
+transfer trials across 18 methods. We retain only candidates whose mean transfer performance
+is no worse than that of the previous method. Among candidates within 0.2 percentage points
+of the best validation score, we select the one with the fewest action–scenario evaluations. The
+selected method is feedback-adaptive scheduling, which is then frozen.
+    We then run ten prespecified comparisons over 4,500 trials using 30 new seeds. The paired
+difference interval for the first confirmation batch includes zero. We therefore keep the models
+and parameters fixed. Before running the fixed 7,200-trial precision extension, we specify 120
+further seeds and four required comparisons in the experiment protocol. Both batches use new
+assignments drawn from the same four test environments; neither constitutes a blind test on
+unseen environments. We calculate difference intervals from 10,000 paired seed-block bootstrap
+resamples. Each resample retains all cases and mappings within each seed [12].
+Team # SWBMCM2635565                                                                                                                                                                    Page 22 of 40
+
+6.7 Results, Ablations and Model Selection
+Table 6.1 reports weighted on-time completion (%). Columns use different source pools and
+assignments, so their absolute levels are not directly comparable.
+Table 6.1. Principal scheduling comparisons. Dashes denote evaluations not run.
+
+            Method                                   Validation Transfer New 30 seeds New 120 seeds
+
+            Previous adaptive                              87.759                                         73.819                 83.935                                             83.565
+            Clean no-feedback ablation                     87.766                                         73.819                 83.917                                             83.598
+            Fixed 64 scenarios                             87.690                                         73.796                 83.829                                                   —
+            Fixed 128 scenarios                            88.072                                                —               83.525                                                   —
+            Feedback + fixed 64                            88.083                                         74.537                 84.387                                             84.001
+            Feedback + adaptive                            88.248                                         74.769                 84.442                                             83.984
+            Affine duration calibration                    88.412                                         71.753                 85.081                                                   —
+
+
+    Across 120 additional seeds, the final policy achieves 83.984% versus 83.565% previously:
+a gain of 0.419 percentage points, with a 95% interval of [0.040, 0.742]. Against the clean
+no-feedback ablation, the gain is 0.385 percentage points [0.008, 0.709]. These comparisons
+indicate that natural feedback improves average on-time completion (Figure 6.1).
+
+             a Paired gain, 120 new seeds                                                          b Scenario-work ablation                                               c Matched-order timing
+                                                                                                 6000
+                                                           Action-scenario evaluations / trial
+
+
+
+
+                                                                                                                                     Measured policy time (ms / trial)
+
+
+
+
+                                                                                                               51.5% fewer
+                                                                                                          vs same-feedback M64                                                                    99.48
+                                                                                                 5000                                                                    100
+                                     0.419
+                                                                                                                           4,374
+     vs previous                                                                                 4000                                                                    80              72.13
+                                                                                                                                                                                59.54
+                                                                                                 3000                                                                    60
+                                                                                                         2,307    2,123
+                                   0.385
+                                                                                                 2000                                                                    40
+vs clean ablation
+                                                                                                 1000                                                                    20
+
+                                                                                                   0                                                                      0
+                     0.0     0.2     0.4     0.6                                                        Previous Feedback Feedback                                             Previous Feedback Feedback
+                                                                                                                 adaptive fixed 64                                                      adaptive fixed 64
+                    Punctuality gain (percentage points)
+
+
+Figure 6.1. Feedback gains and computational tradeoffs in the fixed 120-seed extension. Intervals
+            resample assignment-seed blocks, not new environments. Scenario-work savings and
+            measured runtime are separate quantities.
+
+    Table 6.2 separates duration accuracy, feedback gains and computational savings. The sep-
+arate timing benchmark uses three cases, four confirmation seeds and three repetitions under
+the nominal mapping, with method order rotated; policy time excludes simulator stepping. Dis-
+tribution updates add overhead: the final policy’s 72.13 ms/trial exceeds the previous adaptive
+policy’s 59.54 ms/trial.
+    A terminal residual model reduces out-of-fold MSE from 0.017416 to 0.014299 without
+improving scheduling. Second-action optimization, CVaR mixtures and other heuristic combi-
+nations likewise did not meet the joint selection criteria. Affine duration calibration performs
+Team # SWBMCM2635565                                                                                                                                 Page 23 of 40
+
+well on the first batch of new assignments. However, its mean score on the environment-transfer
+evaluation is 2.066 percentage points below that of the previous adaptive policy, and the nested
+Brier score worsens from 0.178178 to 0.195611. We therefore do not adopt it based on its score
+on a single source pool.
+                              a Family P posterior                       b Family A posterior                               c Family L posterior
+                               1
+         Log-duration shift
+
+
+
+
+                               0
+
+
+
+                              −1
+                                   0          60                  120        0              60                  120             0                    60                    120
+
+
+d                                  Changed order on identical source assignments
+
+
+    No feedback                        03    05     01       09         07       08   11        04         13              12        14        16        06        15     10*
+
+
+
+
+      Feedback                         03     01        05   09         07       11   08   04         13              12        14        06        15        16        10*
+
+                                                                                                                90.625% on-time in both traces; * horizon-censored
+                                   0               20                   40                 60                    80                        100                          120
+                                                                                      Scenario time (s)
+
+
+Figure 6.2. Fixed illustrative S3 trial: nominal mapping, first additional seed 2026112200. Feedback
+            changes family beliefs and job order; both policies attain 90.625% weighted punctuality.
+            This illustrates mechanism, not average gain. Bands show posterior mean ±1 SD, not
+            confidence intervals. AI
+
+
+Table 6.2. What each scheduling component contributes.
+
+Component                                   Evidence and interpretation
+Prefix model        MAE: 6.841 s for the family prior versus 7.065/7.123/7.252 s for 0.2/0.6/1.0 s pre-
+                    fixes (Table G.1). No duration-accuracy gain here.
+Feedback            Gain over the clean no-feedback ablation: 0.385 percentage points, paired 95%
+                    interval [0.008, 0.709], across 120 new assignment seeds within existing source
+                    pools.
+Adaptive allocation With identical feedback: 83.984% versus 84.001% punctuality, 51.5% fewer
+                    action–scenario evaluations; separate matched policy timing: 72.13 versus 99.48
+                    ms/trial, relative to fixed 64 scenarios.
+
+
+
+6.8 Sensitivity, Failure Modes and Scope
+The five (𝛼, 𝛽) duration mappings across the three cases yield 15 sensitivity conditions. Fur-
+ther comparisons vary prior scale by 0.5/1/2, remove shrinkage, add posterior-variance noise,
+and change scenario budgets. Broad priors or posterior updates based on only a few residuals
+can amplify anomalous observations. Converting all parameter uncertainty into independent
+duration noise can also change job rankings excessively.
+Team # SWBMCM2635565                                                                      Page 24 of 40
+
+     In the 120-seed sample, the final policy’s mean return over the worst-performing 20% of
+trials is 51.351%, versus 51.875% previously: the lower tail does not improve. Neither trans-
+fer group has a lower mean score, but the wide intervals do not establish performance in ar-
+bitrary environments. Location shifts, a finite grid and posterior-mean substitution can miss
+multimodality, scale changes and within-family heterogeneity. Continuations omit counterfac-
+tual feedback updates, so this is an approximate feedback-adaptive rolling scheduler, not a full
+Bayes-adaptive dynamic program.
+
+
+7    Model Evaluation and Overall Conclusions
+7.1 Contributions and Their Evidence
+The three problems link state estimation, information acquisition and scheduling. Motion diag-
+nostics support finite velocity memory. Matched-budget replay assesses request timing, while
+paired scheduling ablations separate feedback gains from computational savings. Density scores
+and empirical coverage are calibrated separately.
+     Theory and experiments support different claims. Exact discretization, structural observabil-
+ity, positive-semidefinite covariance, finite-horizon Bellman recursion and posterior measura-
+bility establish mathematical properties under stated conditions. Parameter searches compare
+configurations but do not replace independent evaluation.
+
+
+7.2 Limitations and Transferable Scope
+Earlier validation and test sets informed multiple research rounds (Table 7.1). Later freezes es-
+tablish within-round order and reproducibility, not independent test status. Additional schedul-
+ing seeds change assignments within existing source pools, not environments. Appendix K
+reconstructs the retained records and extension protocol.
+Table 7.1. Model development after the earliest retained test evaluation.
+
+        Initially frozen            Later changes and supported scope
+P1      Six-dimensional KF and      Later damping and probability models; development and reused-test
+        baselines                   evidence.
+P2      Loss proxies and plan-      Later action correction and gates; timing gains in the reported replay
+        ning baselines              settings.
+P3      Joint duration model and    Later adaptive allocation and feedback; new assignments from exist-
+        review screening            ing source pools.
+
+
+    Eligible records remain noisy, so normalized distance is a relative score, not measured
+product-location accuracy.
+    Prediction regions can under-cover; action correction does not dominate across resources or
+environments; average scheduling gains do not imply lower-tail gains; and fewer simulations do
+not necessarily reduce runtime. The modeling principles may transfer, but the current parameters
+and scores do not establish performance elsewhere. Physical deployment requires independent
+Team # SWBMCM2635565                                                              Page 25 of 40
+
+calibration of coordinates, product states and durations, and tests of how control actions alter
+subsequent motion.
+AI disclosure. OpenAI Codex (GPT-6.1 Sol) assisted the marked material; its scope and veri-
+fication are documented in the report after the references [13].
+
+
+References
+ [1] 2026 ShuWei Cup. 2026 ShuWei Cup: Problem C. Competition problem statement and
+     supplied official supplementary evaluation protocols, 2026. Original English statement
+     and official supplementary files supplied with the competition.
+ [2] R. E. Kalman. A New Approach to Linear Filtering and Prediction Problems. Journal of
+     Basic Engineering, 82(1):35–45, 1960.
+ [3] Leslie Pack Kaelbling, Michael L. Littman, and Anthony R. Cassandra. Planning and
+     acting in partially observable stochastic domains. Artificial Intelligence, 101(1-2):99–134,
+     1998.
+ [4] Jayanta Mandi, Víctor Bucarey, Maxime Mulamba Ke Tchomba, and Tias Guns. Decision-
+     Focused Learning: Through the Lens of Learning to Rank. In Proceedings of the 39th
+     International Conference on Machine Learning, volume 162 of Proceedings of Machine
+     Learning Research, pages 14935–14947. PMLR, 2022.
+ [5] James Bergstra and Yoshua Bengio. Random Search for Hyper-Parameter Optimization.
+     Journal of Machine Learning Research, 13(10):281–305, 2012.
+ [6] Jasper Snoek, Hugo Larochelle, and Ryan P. Adams. Practical Bayesian Optimization of
+     Machine Learning Algorithms. In Advances in Neural Information Processing Systems,
+     volume 25. Curran Associates, Inc., 2012.
+ [7] Yanfei Zhou, Lars Lindemann, and Matteo Sesia. Conformalized Adaptive Forecasting of
+     Heterogeneous Trajectories. In Proceedings of the 41st International Conference on Ma-
+     chine Learning, volume 235 of Proceedings of Machine Learning Research, pages 62002–
+     62056. PMLR, 2024.
+ [8] Anton J. Kleywegt, Alexander Shapiro, and Tito Homem-de Mello. The Sample Average
+     Approximation Method for Stochastic Discrete Optimization. SIAM Journal on Optimiza-
+     tion, 12(2):479–502, 2002.
+ [9] Djamila Ouelhadj and Sanja Petrovic. A survey of dynamic scheduling in manufacturing
+     systems. Journal of Scheduling, 12(4):417–431, 2009.
+[10] Andreas Maurer and Massimiliano Pontil. Empirical bernstein bounds and sample variance
+     penalization, 2009. COLT 2009.
+[11] Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, and Jasjeet Sekhon. Time-
+     uniform, nonparametric, nonasymptotic confidence sequences. The Annals of Statistics,
+     49(2):1055–1080, 2021.
+[12] Bradley Efron. Bootstrap Methods: Another Look at the Jackknife. The Annals of Statis-
+     tics, 7(1):1–26, 1979.
+[13] OpenAI. OpenAI Codex, GPT-6.1 Sol (gpt-6.1-sol). OpenAI AI tool; used 2026-11-20–
+     2026-11-23, 2026. Model released 2026-09-29.
+Team # SWBMCM2635565                                                              Page 26 of 40
+
+AI Tool Usage Report
+Team: SWBMCM2635565. This report documents assistance used in this project. It is placed
+after the references and is excluded from the main-paper page limit under the competition’s 2026
+AI-tool rules.
+Tool                    OpenAI Codex
+Model/version           GPT-6.1 Sol (gpt-6.1-sol), identified by the team
+Developer               OpenAI
+Model release           29 September 2026; verified against OpenAI’s release record and
+                        system-card addendum
+Recorded use            20–23 November 2026 in the retained development and editing records;
+                        earlier preparatory exchanges are not fully timestamped
+Affected material       Implementations and analysis for Problems 1–3, mathematical exposi-
+                        tion, figures, references, translation, editing and reproducibility pack-
+                        aging
+Markers                 Superscript AI identifies assisted method/proof exposition or figure
+                        preparation. It does not denote AI-generated observations or physical
+                        ground truth.
+
+
+Scope of assistance. The team supplied modeling notes and successive review documents
+covering state definitions, observation planning, feedback scheduling and language. Codex
+helped organize these proposals, suggest alternatives, check experiments and analyze results.
+It also assisted source checking, Chinese-to-English translation, LaTeX preparation and final
+code packaging. Its role was broader than translation alone.
+
+Representative prompts and output summaries.          The following are English summaries of
+actual user requests.
+ 1. Check the first state definition and compare multiple baselines. Outputs included
+    fixed/adaptive Kalman variants, diagnostics and comparison tables.
+ 2. Review the second-problem plan and make an improvement and evaluation. Outputs in-
+    cluded delayed-update replay, finite-horizon observation planning, paired action-value cor-
+    rections, resource gates and search comparisons.
+ 3. Extend the third-problem model and validate the improvement. Outputs included prefix-
+    duration models, feedback updates, common-scenario scheduling, ablations and paired-
+    seed evaluations.
+ 4. Verify that each necessary reference exists. Outputs included bibliographic checks and
+    source records; model facts were checked against programs and frozen outputs.
+ 5. Translate the complete paper and rebuild useful scientific figures. Outputs included the
+    English manuscript, editable vector figures and layout checks.
+ 6. Review the remaining language issues without changing models, numbers or limitations.
+    The team supplied several detailed review lists; the wording was revised against those lists
+    and the Chinese draft.
+Team # SWBMCM2635565                                                                   Page 27 of 40
+
+  7. Organize all supporting code and AI disclosures, and confirm that the delivered programs
+     run. Outputs included dependency locks, portable library loading, reproduction commands
+     and isolated-environment verification.
+
+Adopted content and changes. The adopted implementations correspond to the final six-
+dimensional damped filter and calibrated predictive model, the guarded action-gap observa-
+tion policy, and feedback-adaptive scheduling. Alternative covariance, search, calibration and
+scheduling candidates are retained as comparisons or rejected approaches where reported. The
+team directed revisions through the supplied modeling and language documents. The final edit-
+ing pass retained precise results, clarified the statistical unit of tail summaries and corrected a
+missing method-count factor in a trial-count expression. No observations, physical reference
+states or experimental improvements were invented for the report.
+
+Verification recorded in the project. Programs checked information access, delayed arrivals,
+trial resets, action constraints, matrix identities, formulas, data splits and frozen-file consistency.
+Some figures are generated from those records. Language revisions were compared with the
+Chinese manuscript and the team’s review lists. Compilation, embedded fonts, page counts,
+citations and rendered pages were also checked.
+
+Sources and retained records. The supporting archive contains this disclosure, representative
+prompt records, code annotations and execution evidence. The model identification was sup-
+plied by the team. The release date was independently checked on 23 November 2026 against
+the OpenAI API release record and the GPT-6.1 Sol system-card addendum. The tool reference
+appears in the bibliography. This report documents the recorded contributions; it does not invent
+missing historical message timestamps or human verification events.
+Team # SWBMCM2635565                                                                 Page 28 of 40
+
+A     Exact Discretization of the Damped State Equation
+We first derive the one-dimensional case and then extend it to three dimensions using 𝐼3 , as-
+suming independent axes with equal noise intensity. Applying an integrating factor to d𝑣 =
+         √
+−𝛾𝑣 d𝑡 + 𝑞 d𝑊 and integrating d𝑝 = 𝑣 d𝑡 gives
+                                                   ∫ ℎ
+                                    −𝛾ℎ       √
+                        𝑣 𝑡+ℎ = 𝑒         𝑣𝑡 + 𝑞    𝑒 −𝛾(ℎ−𝑠) d𝑊𝑡+𝑠 ,                         (A.1)
+                                                  0
+                                                √ ∫ ℎ
+                                                  𝑞
+                        𝑝 𝑡+ℎ = 𝑝 𝑡 + 𝑎 ℎ 𝑣 𝑡 +         (1 − 𝑒 −𝛾(ℎ−𝑠) ) d𝑊𝑡+𝑠 .              (A.2)
+                                                 𝛾 0
+
+The stochastic integrals have zero mean. With 𝑔(𝑢) = ((1 − 𝑒 −𝛾𝑢 )/𝛾, 𝑒 −𝛾𝑢 ) ⊤ , Itô’s isometry and
+the corresponding cross-covariance identity give
+                                  ∫ ℎ
+                       𝑄 𝑣𝑣 = 𝑞           𝑒 −2𝛾𝑢 d𝑢 = 𝑞𝑏 ℎ ,                                  (A.3)
+                                    0
+                                ∫ ℎ
+                              𝑞                            𝑞
+                       𝑄 𝑝𝑣 =       (1 − 𝑒 −𝛾𝑢 )𝑒 −𝛾𝑢 d𝑢 = (𝑎 ℎ − 𝑏 ℎ ),                      (A.4)
+                              𝛾 0                          𝛾
+                                 ∫ ℎ
+                              𝑞                          𝑞
+                       𝑄𝑝𝑝 = 2       (1 − 𝑒 −𝛾𝑢 ) 2 d𝑢 = 2 (ℎ − 2𝑎 ℎ + 𝑏 ℎ ).                 (A.5)
+                              𝛾 0                        𝛾
+These are the entries of (4.5), including the common-forcing position–velocity covariance. For
+                               ∫ℎ
+any vector 𝑦, 𝑦 ⊤ 𝑄(ℎ)𝑦 = 𝑞 0 (𝑦 ⊤ 𝑔(𝑢)) 2 d𝑢 ≥ 0, so 𝑄 is positive semidefinite. For finite ℎ,
+𝑔(𝑢) → (𝑢, 1) ⊤ as 𝛾 → 0. The integral limit gives the constant-velocity covariance entries
+ℎ3 /3, ℎ2 /2, ℎ. This establishes exactness relative to the assumed SDE, not that real movements
+follow it exactly.
+
+
+B Linear Observation Fusion and Difference Noise
+When prediction errors and observation noise are uncorrelated, the covariance of the linear up-
+                                                                   ⊤ +𝑅 ≻ 0 and 𝐾 = 𝑃 − 𝐻 ⊤ 𝑆 −1 .
+date 𝑥ˆ = 𝑥ˆ − +𝐾 (𝑧−𝐻obs 𝑥ˆ − ) has Joseph form. Let 𝑆 = 𝐻obs 𝑃− 𝐻obs           ∗       obs
+Completing the square gives
+                                   ⊤ −1
+                   𝑃(𝐾) = 𝑃− − 𝑃− 𝐻obs 𝑆 𝐻obs 𝑃− + (𝐾 − 𝐾∗ )𝑆(𝐾 − 𝐾∗ ) ⊤ .                    (B.1)
+
+The last term is positive semidefinite. Thus 𝐾∗ minimizes error covariance and its trace in this
+unbiased linear fusion class. With a correct Gaussian model, the linear mean is the conditional
+mean. The optimality result need not hold empirically when the model or parameters are mis-
+matched.
+    For the two-frame illustration, suppose the true position is locally constant-velocity and
+independent per-axis noise has variance 𝑟. Holding the latest observation has MSE ℎ2 ∥𝑣∥ 2 +
+3𝑟. Two-frame extrapolation has noise (1 + ℎ/Δ)𝜀𝑡 − (ℎ/Δ)𝜀𝑡−Δ , and MSE 3𝑟{(1 + ℎ/Δ) 2 +
+(ℎ/Δ) 2 }. The first method incurs motion bias; the second amplifies noise. Neither dominates
+unconditionally. This illustration motivates noisy-state estimation; it is not the complete risk of
+the implemented local regression or KF.
+Team # SWBMCM2635565                                                                   Page 29 of 40
+
+C     Student-t Scatter, Density Temperature and Empirical Re-
+      gions
+C.1    Scatter and Covariance
+                                                               p
+For independent 𝐺 ∼ 𝑁 (0, Σ) and 𝑈 ∼ 𝜒𝜈2 , let 𝑍 = 𝜇 + 𝐺/ 𝑈/𝜈. Then 𝑍 has multivariate
+𝑡 𝜈 (𝜇, Σ) distribution. Its Gamma representation gives E(𝑈 −1 ) = Γ(𝜈/2 − 1)/(2Γ(𝜈/2)) =
+1/(𝜈 − 2) for 𝜈 > 2. Hence
+                                                             𝜈
+                               Cov(𝑍) = E{Cov(𝑍 | 𝑈)} =          Σ.                        (C.1)
+                                                           𝜈−2
+For 𝜈 = 4, covariance is 2Σ, or 2𝑇𝑑,ℎ𝑉𝑡,ℎ here. This identity does not establish empirical refer-
+ence coverage.
+
+
+C.2    Fitting a Single-Group Temperature
+Fix 𝜇𝑖 , 𝑉𝑖 ≻ 0, define 𝐷 𝑖 = (𝑦𝑖 − 𝜇𝑖 ) ⊤𝑉𝑖−1 (𝑦𝑖 − 𝜇𝑖 ), and use nonnegative weights summing to
+one. Up to temperature-independent terms, Gaussian NLL for covariance 𝜅𝑉𝑖 is
+                                                  𝑚             Õ
+                            𝐿 𝐺 (𝜅) = 32 log 𝜅 + ,          𝑚=      𝑤𝑖 𝐷 𝑖 .                (C.2)
+                                                  2𝜅              𝑖
+
+If 𝑚 > 0, setting 𝜂 = log 𝜅 gives 𝐿 ′′𝐺 (𝜂) = 𝑚𝑒 −𝜂 /2 > 0. The unique unrestricted solution is
+𝜅∗ = 𝑚/3, clipped to [0.05, 100] when constrained. If 𝑚 = 0, select the lower bound. For
+Student-t scatter 𝑇𝑉𝑖 with 4 degrees of freedom,
+              d𝐿 𝑡     3 7Õ            𝐷𝑖             d2 𝐿 𝑡   7Õ         4𝑇 𝐷 𝑖
+                    = −          𝑤𝑖          ,               =      𝑤 𝑖               .   (C.3)
+            d log 𝑇 2 2 𝑖           4𝑇 + 𝐷 𝑖       d(log 𝑇) 2 2 𝑖       (4𝑇 + 𝐷 𝑖 ) 2
+A positive weighted residual gives positive second derivative, so there is at most one inte-
+rior root; if no root lies in the feasible interval, select the appropriate boundary. This is the
+pre-shrinkage single-group solution. The implementation additionally shrinks source log-
+temperatures toward the pooled value at that lead, so the resulting source temperatures are not
+independent exact NLL minimizers.
+
+
+C.3    Empirical and Theoretical Probability Regions
+For a three-dimensional 𝑡 𝜈 , the theoretical 𝜏 threshold relative to actual covariance is
+           −1 (𝜏)/𝜈. We instead use empirical calibration threshold 𝑐
+3(𝜈 − 2)𝐹3,𝜈                                                            𝜏,𝑑,ℎ . Ellipsoid vol-
+                                                            √
+ume is 3 𝑐 det(𝐶0 ) ; its equal-volume ball radius is 𝑐 det(𝐶0 ) . Multiplying the
+        4𝜋 3/2         1/2                                             1/6
+                                             p
+path threshold by 𝑘 path multiplies radius by 𝑘 path . The joint-coverage bound requires no
+independence between checkpoints.
+
+
+D     Validity of a Conditional-Covariance Candidate
+For candidate P3, let 𝑈 = 𝑣𝑣 ⊤ /(∥𝑣∥ 2 + 𝑣 20 ), 𝐴 = 𝑎 ⊥ 𝐼 + (𝑎 ∥ − 𝑎 ⊥ )𝑈, and 𝐶 = 𝐴𝐶0 𝐴⊤ + 𝜖 𝐼, with
+positive scales and 𝜖. The eigenvalues of 𝑈 are 0, 0, 𝜌, 0 ≤ 𝜌 < 1. The longitudinal eigenvalue
+Team # SWBMCM2635565                                                                                Page 30 of 40
+
+of 𝐴 is (1 − 𝜌)𝑎 ⊥ + 𝜌𝑎 ∥ > 0; transverse eigenvalues are 𝑎 ⊥ > 0. For 𝐶0 ⪰ 0 and nonzero 𝑦,
+𝑦 ⊤𝐶 𝑦 = ( 𝐴⊤ 𝑦) ⊤𝐶0 ( 𝐴⊤ 𝑦) + 𝜖 ∥𝑦∥ 2 > 0. Matrix validity does not imply transfer benefit; P3 fails
+the main acceptance criteria.
+
+
+E Derivations for Observation Planning
+We derive future-reference variance, capture-time updates, moment planning and action-gap
+correction. State transitions follow Appendix A.
+
+
+E.1    Variance of a Future Recorded Reference
+                                                                                             h                i
+                                                                                                 𝑃 𝑝 𝑝 𝑃 𝑝𝑣
+Let 𝐸 ℎ = 𝑒 −𝛾ℎ , 𝑎 ℎ = (1 − 𝐸 ℎ )/𝛾, and let a single-axis posterior be 𝑃ℓ =                    𝑃 𝑝𝑣 𝑃𝑣𝑣         . From
+𝑝 ℓ+ℎ = 𝑝 ℓ + 𝑎 ℎ 𝑣 ℓ + 𝑤 𝑝 and independent future forcing,
+
+                             𝑃 𝑝 𝑝 (ℎ) = 𝑃 𝑝 𝑝 + 2𝑎 ℎ 𝑃 𝑝𝑣 + 𝑎 2ℎ 𝑃𝑣𝑣 + 𝑄 𝑝 𝑝 (ℎ).                                 (E.1)
+
+If 𝑧ℓ+ℎ = 𝑝 ℓ+ℎ + 𝜀ℓ+ℎ has independent observation-noise variance 𝑟 𝑑 ,
+
+                                           𝑣 ref (ℎ) = 𝑃 𝑝 𝑝 (ℎ) + 𝑟 𝑑 .                                           (E.2)
+
+This is the filter’s working variance. For the Student-t distribution with 4 degrees of freedom,
+scatter, density covariance and empirical-region shape are respectively 𝑇𝑑,ℎ𝑉𝑡,ℎ , 2𝑇𝑑,ℎ𝑉𝑡,ℎ and
+2𝑉𝑡,ℎ , serving different evaluations.
+
+
+E.2    Processing a Delayed Observation at Capture Time
+The most recent returned observation was captured at ℓ. A new coordinate is captured at 𝑐 and
+returned at 𝑎 = 𝑐 + 𝛿obs , with no intervening update. Propagate to 𝑐 and update using 𝑧 𝑐 :
+
+                  𝑥ˆ𝑐− = 𝐹𝑐−ℓ 𝑥ˆℓ+ ,                                           ⊤
+                                                               𝑃𝑐− = 𝐹𝑐−ℓ 𝑃ℓ+ 𝐹𝑐−ℓ + 𝑄 𝑐−ℓ ,                       (E.3)
+                  𝜈𝑐 = 𝑧 𝑐 − 𝐻obs 𝑥ˆ𝑐− ,                                        ⊤
+                                                                𝑆 𝑐 = 𝐻obs 𝑃𝑐− 𝐻obs + 𝑅𝑑 ,                         (E.4)
+                            ⊤ −1
+                  𝐾𝑐 = 𝑃𝑐− 𝐻obs 𝑆𝑐 ,                           𝑥ˆ𝑐+ = 𝑥ˆ𝑐− + 𝐾𝑐 𝜈𝑐 .                               (E.5)
+
+The Joseph covariance and propagation to current scoring time 𝑡 are
+
+                          𝑃𝑐+ = (𝐼 − 𝐾𝑐 𝐻obs )𝑃𝑐− (𝐼 − 𝐾𝑐 𝐻obs ) ⊤ + 𝐾𝑐 𝑅𝑑 𝐾𝑐⊤ ,                                   (E.6)
+                           𝑥ˆ𝑡 = 𝐹𝑡−𝑐 𝑥ˆ𝑐+ ,                     ⊤
+                                                  𝑃𝑡 = 𝐹𝑡−𝑐 𝑃𝑐+ 𝐹𝑡−𝑐 + 𝑄 𝑡−𝑐 .                                     (E.7)
+
+These operations are identical to sequential filtering in capture order over returned measure-
+ments. Arrival determines when the update is permitted, but the observation equation remains
+indexed by 𝑐. The single-in-transit constraint keeps successive capture times ordered. A request
+issued at checkpoint 𝑘 first becomes usable at min{ 𝑗 > 𝑘 : 𝑡 𝑗 ≥ 𝑎}. Because the current check-
+point is scored before a new request is issued, even a zero-delay request can first be used at a
+later checkpoint.
+Team # SWBMCM2635565                                                                      Page 31 of 40
+
+E.3    Covariance, Motion Information and Squared Loss
+For fixed 𝐹, 𝑄, 𝐻, 𝑅 and observation times,
+
+              𝑃−𝑘 = 𝐹𝑘 𝑃+𝑘−1 𝐹𝑘⊤ + 𝑄 𝑘 ,    𝑃+𝑘 = 𝑃−𝑘 − 𝑃−𝑘 𝐻 ⊤ (𝐻𝑃−𝑘 𝐻 ⊤ + 𝑅 𝑘 ) −1 𝐻𝑃−𝑘 .       (E.8)
+
+Coordinates do not appear on the right. Induction therefore gives identical covariance trajecto-
+ries for identical initial covariances and observation schedules, despite different motions. For
+any conditional error 𝑒 with finite second moment, write 𝜇 𝑒 = E[𝑒 | I]:
+
+                            E[∥𝑒∥ 2 | I] = E[∥𝑒 − 𝜇 𝑒 ∥ 2 | I] + ∥𝜇 𝑒 ∥ 2                         (E.9)
+                                            = tr Cov(𝑒 | I) + ∥𝜇 𝑒 ∥ 2 .                         (E.10)
+
+The cross term vanishes because E[𝑒−𝜇 𝑒 | I] = 0. Thus 3𝑣 ref gives unbiased, variance-matched
+risk; additional information is needed for conditional bias. The damped mean displacement 𝑎 𝜔 𝑣ˆ ℓ
+motivates its squared norm as a training feature, with fitted nonnegative coefficients.
+
+
+E.4    Moment Transitions for Unseen Future Observations
+                       E𝜈𝑐 = 0 and e
+The working model uses e           E𝜈𝑐 𝜈𝑐⊤ = 𝑆 𝑐 . For the velocity gain block 𝐾𝑣,𝑐 ,
+                                e
+                                E∥ 𝑣ˆ +𝑐 ∥ 2 = e
+                                               E∥ 𝑣ˆ −𝑐 + 𝐾𝑣,𝑐 𝜈𝑐 ∥ 2                            (E.11)
+                                           = ∥ 𝑣ˆ −𝑐 ∥ 2 + tr(𝐾𝑣,𝑐 𝑆 𝑐 𝐾𝑣,𝑐
+                                                                        ⊤
+                                                                            ).                   (E.12)
+
+With independent identical axes, the increment is 3(𝑃−𝑝𝑣,𝑐 ) 2 /𝑆 𝑐 . Between updates, the velocity
+squared moment decays by 𝑒 −2𝛾ℎ . Covariance, this moment, budget and pending-request sta-
+                                             e𝑘 . Future observation branches are compressed to
+tus define deterministic planning transition T
+moments; actual returned innovations reset the filter’s state estimates.
+
+
+E.5    Finite-Horizon Recursion and Action Differences
+Let 𝑈 𝑘 be the minimum remaining surrogate cost from checkpoint 𝑘, with 𝑈𝑁+1 = 0. Scoring
+precedes action, so
+                                    b
+                                    𝐿(𝑠)
+                        𝑈 𝑘 (𝑠) =                                 e𝑘 (𝑠, 𝑢))}.
+                                         + min {𝜆 int 𝑢 + 𝑈 𝑘+1 ( T                              (E.13)
+                                     𝑁    𝑢∈A 𝑘 (𝑠)
+
+Backward-induction argument. Only waiting is allowed at the final checkpoint, giving its
+scoring loss. If 𝑈 𝑘+1 is minimal for every successor, the bracketed cost is minimal conditional
+on each current action. Minimizing over the finite admissible action set gives 𝑈 𝑘 . Induction from
+𝑁 solves the deterministic surrogate tree. Future-innovation moment compression distinguishes
+it from the original stochastic decision problem.
+     Both actions share current loss, leaving request benefit
+                                                                      e𝑘 (𝑠, 1)).
+                                         e𝑘 (𝑠, 0)) − 𝜆 int − 𝑈 𝑘+1 ( T
+                          𝐺 0𝑘 = 𝑈 𝑘+1 ( T                                                       (E.14)
+
+If arrival is after the window, removing the request leaves all within-window information un-
+changed, avoids nonnegative cost and preserves budget. Waiting is therefore weakly preferable.
+When costs are zero and values tie, choose waiting.
+Team # SWBMCM2635565                                                                              Page 32 of 40
+
+E.6     Paired Action Gaps and Wrong-Action Loss
+Fix continuation rule 𝜋0 in the main 𝜆 int = 0 setting. Force waiting or requesting from the
+same admissible decision state, then follow 𝜋0 using each branch’s returned history. The com-
+                                               𝜋0
+mon recorded motion yields 𝐺 replay = 𝐶𝑊            − 𝐶 𝑅𝜋0 , whose conditional expectation is 𝐺 𝜋0 . The
+correction target is 𝐺 replay − 𝐺 0 .
+    Center each of nine online features by its training median and divide by the larger of its IQR
+and 0.1, giving 𝜁 𝑗 . Feature-wise training quartiles 𝜉 𝑗 𝑚 form piecewise-linear bases
+                                                                                       ⊤
+                       𝜓(𝑠) = 1, 𝜁1 , . . . , 𝜁9 , {(𝜁 𝑗 − 𝜉 𝑗 𝑚 )+ } 𝑗=1,...,9;𝑚=1,2,3 .         (E.15)
+
+Let 𝑆ﬁt be training no-request MSE. Normalize residuals by 𝑆ﬁt and clip to training 1%/99%
+quantiles, giving 𝑟˜𝑖 . Weights balance resource condition, history policy, environment, record,
+hand, window and sampled time, and sum to one. With design matrix Ψ and 𝑊 = diag(𝑤 𝑖 ),
+
+         𝜙ˆ = arg min{(𝑟˜ − Ψ𝜙) ⊤𝑊 (𝑟˜ − Ψ𝜙) + 𝜙⊤ Λ𝜙} = (Ψ⊤𝑊 Ψ + Λ) −1 Ψ⊤𝑊 𝑟,
+                                                                           ˜                             (E.16)
+                   𝜙
+
+Here Λ = diag(0.01, 1, . . . , 1). Differentiation gives the closed form. Positive-definite Λ makes
+the Hessian positive definite, so the solution is unique. Scale back by 𝑔𝜙 (𝑠) = 𝑆ﬁt 𝜙ˆ⊤ 𝜓(𝑠).
+    Let 𝑢 ∗ = 1{𝐺 𝜋0 > 0} and 𝑢ˆ = 1{𝐺  b > 0}. With the same continuation,
+
+                                                                    b − 𝐺 𝜋0 |.
+                                    R (𝑠) = |𝐺 𝜋0 |1{𝑢ˆ ≠ 𝑢 ∗ } ≤ | 𝐺                                    (E.17)
+
+Proof. Matching actions give zero left-hand side. If 𝐺 𝜋0 > 0 and 𝐺 b ≤ 0, then |𝐺 𝜋0 | ≤ 𝐺 𝜋0 − 𝐺. b
+    𝜋
+If 𝐺 0 ≤ 0 and 𝐺b > 0, then |𝐺 0 | ≤ 𝐺
+                               𝜋       b − 𝐺 0 . These cover all wrong-action cases.
+                                              𝜋
+
+    The bound supports learning action differences directly. It does not establish global im-
+provement for the final replanning policy. Its complete-window behavior is evaluated by replay.
+The gate uses disagreement among leave-one-environment-out models, 𝜎        ˆ 𝑔 (𝑠) = sd𝑒 [𝑔𝜙(−𝑒) (𝑠)].
+A proposed action flip is accepted only when the current state lies within the training support
+                       b| > 𝜅𝜌 𝜎
+domain and satisfies | 𝐺       ˆ 𝑔 . This disagreement measures how consistently models trained
+on different environment subsets predict at the same state. It is not a strict confidence interval.
+
+
+E.7     Empirical Path Regions
+                              q
+                  (0)
+With base radius 𝑟𝑖𝑘  =        2𝑐 .95,𝑑,ℎ 𝑣 𝑖𝑘
+                                            ref , define
+
+
+                                ref − 𝑝ˆ ∥ 2
+                              ∥𝑧𝑖𝑘      𝑖𝑘                                         path    √ (0)
+               𝑚𝑖 = max             (0) 2
+                                               ,   𝑐 = max{1, 𝑞ˆ .95 (𝑚𝑖 )},      𝑟𝑖𝑘     = 𝑐 𝑟𝑖𝑘 .      (E.18)
+                       𝑘∈K𝑖       (𝑟𝑖𝑘 )
+
+Quantiles balance environment, record, hand and window. By the maximum’s definition, 𝑚𝑖 ≤ 𝑐
+is equivalent to all scored checkpoints lying within the expanded regions. For coverage events
+𝐴 𝑘 , inclusion ∩ 𝑘 𝐴 𝑘 ⊆ 𝐴 𝑗 and the union bound imply
+                                      Í
+                       max{0, 1 −         𝑘 [1 − 𝑃( 𝐴 𝑘 )]} ≤ 𝑃(∩ 𝑘 𝐴 𝑘 ) ≤ min 𝑘 𝑃( 𝐴 𝑘 ).              (E.19)
+
+Path calibration is therefore separate from marginal calibration. Four calibration environments
+set the multiplier; held-out replay reports actual coverage and radius at discrete checkpoints.
+Team # SWBMCM2635565                                                                                                                           Page 33 of 40
+
+E.8                          Search Criterion and Equivalent Lookahead
+The outer objective 𝑓 (𝜃) is full-window training-CV MSE. Let the GP posterior be 𝐹𝜃 ∼
+𝑁 (𝜇𝜃 , 𝜎𝜃2 ), current minimum 𝑓∗ , and 𝑎 = 𝑓∗ − 𝜉. For positive 𝜎𝜃 , substitute 𝑦 = ( 𝑓 − 𝜇𝜃 )/𝜎𝜃 :
+                                                ∫ 𝑎                      
+                                                            1     𝑓 − 𝜇𝜃
+                       EI(𝜃) = E[(𝑎 − 𝐹𝜃 )+ ] =     (𝑎 − 𝑓 ) 𝜑              d𝑓                (E.20)
+                                                 −∞         𝜎𝜃      𝜎𝜃
+                                                    = (𝑎 − 𝜇𝜃 )Φ(𝑧) + 𝜎𝜃 𝜑(𝑧),                              𝑧 = (𝑎 − 𝜇𝜃 )/𝜎𝜃 .                        (E.21)
+                  ∫𝑧
+The last step uses −∞ 𝑦𝜑(𝑦) d𝑦 = −𝜑(𝑧). For zero posterior SD, use (𝑎 − 𝜇𝜃 )+ . Search uses a
+fixed Matérn-5/2 kernel, unit-cube length scale 0.35, diagonal GP noise 10−6 and 𝜉 = 0.005.
+Each step maximizes EI over 512 random proposals; search methods share logical candidate-
+evaluation budgets.
+    At most nine steps remain. For 8/9 < 𝑟 ≤ 1,
+
+                                                      𝑚 − 1 < 𝑟𝑚 ≤ 𝑚                  =⇒                ⌈𝑟𝑚⌉ = 𝑚,                                     (E.22)
+
+because (𝑚 − 1)/𝑚 ≤ 8/9. The selected 𝑟 = 0.9083682 is therefore equivalent to the full
+horizon. The separate grid uses 𝜌 ∈ {0, 0.1, . . . , 1} and 𝜅 ∈ {0, 0.25, 0.5, 0.75, 1}: 55 points,
+minimum MSE 2.13174, and a 0.73% gap for the frozen setting. This diagnostic is not pooled
+with the 12-candidate search comparison.
+
+
+F                            Search and Parameter Diagnostics
+Grid, random and GP-EI search each use three seeds and 12 logical candidate evaluations, shar-
+ing the first four candidates. Terminal MSE medians are 2.136534, 2.147376 and 2.134465.
+BO’s 0.0969% gain over grid falls below the 1% adoption threshold. A separate full-horizon 55-
+point strength/gate grid reaches 2.131743, versus 2.147376 at the frozen parameters, a 0.7333%
+gap. These evaluation budgets remain separate.
+
+         a                   Equal search budgets, three seeds                              b         Actual 55-point full-horizon grid
+                       4.0
+                                                                 Grid                           1.0
+                                                                 Random                                                                              2.275
+Best training-CV MSE
+
+
+
+
+                                                                            Disagreement gate
+
+
+
+
+                                                                 GP-EI BO                       0.8
+                                                                                                                                                             Training-CV MSE
+
+
+
+
+                       3.5                                                                                                                           2.250
+
+                                                                                                0.6                                                  2.225
+                       3.0
+                                                                                                0.4                                                  2.200
+
+                       2.5                                                                      0.2                                                  2.175
+
+                                                                                                0.0                                                  2.150
+
+                                 2      4       6      8        10     12                             0.0    0.2       0.4    0.6        0.8   1.0
+                                        Candidate evaluations                                                      Correction strength
+
+
+Figure F.1. Actual search records and the discrete parameter grid. Shading is the three-seed
+            minimum–maximum range; the star marks the frozen setting. No interpolated surface is
+            treated as an evaluated outcome.
+Team # SWBMCM2635565                                                                          Page 34 of 40
+
+Table F.1. Final motion parameters and conditional descriptive 95% intervals. Counts are
+           source-specific fitting environments; the r column is scaled by 10−4 .
+
+            Source (environments)           q: estimate [interval]   𝑟/10−4 : estimate [interval]
+
+            EgoDemo (9)                 140.41 [98.91, 185.28]             3.300 [0.935, 6.421]
+            EgoPro (2)                 570.52 [134.85, 993.35]           15.168 [0.104, 30.682]
+            EgoStandard (4)                 75.45 [55.88, 87.66]           1.395 [0.342, 2.461]
+
+Table F.2. Local perturbations of the frozen model: relative change in J; negative values indicate lower
+           error.
+
+                       Perturbation    Out-of-fold J change      Validation J change
+
+                       𝛾=3                           -1.579%                +0.594%
+                       𝛾=5                           +2.067%                +0.781%
+                       𝑄 × 0.5                       +0.356%                +0.484%
+                       𝑄×2                           -0.223%                 -0.321%
+                       𝑅 × 0.5                       -0.223%                 -0.321%
+                       𝑅×2                           +0.356%                +0.484%
+
+G      Duration Error, Natural Degradation and Common Met-
+       rics
+Source-duration diagnostics use 62 intervals from four reused test environments. Table G.1
+uses source seconds, not mapped scenario service times; coverage refers to nominal 90% dura-
+tion intervals. These diagnostics evaluate the frozen duration model separately from schedul-
+ing performance; they are not a new independent test. These are existing evaluations of the
+Table G.1. Frozen-model source-duration diagnostics on reused test environments.
+
+        Model                 Prefix (s)     MAE     RMSE      CRPS      Coverage (%)     Width (s)
+
+        Family prior                  0.2    6.841   10.711     3.740             95.83      27.259
+        Family prior                  0.6    6.841   10.711     3.740             95.83      27.259
+        Family prior                  1.0    6.841   10.711     3.740             95.83      27.259
+        Joint prefix model            0.2    7.065   10.847     3.834             95.83      27.528
+        Joint prefix model            0.6    7.123   10.918     3.885             94.64      27.346
+        Joint prefix model            1.0    7.252   11.085     3.960             94.64      27.581
+
+frozen base model; the joint prefix model does not outperform the family prior here. Feed-
+back’s scheduling benefit is tested on new assignments separately, rather than interpreted as an
+unseen-environment duration gain.
+Team # SWBMCM2635565                                                                  Page 35 of 40
+
+    Task names and original semantic intervals are used only to define descriptive groups for
+offline analysis; they are never used as online inputs. At 0.5-second validation lead, normalized
+MDE is 4.3074 for Bottled Water Placement and 2.5582 for Adjust Shelf Labels. Both groups
+contain only one environment, confounding task and environment. Semantic groups “place
+mineral water on the shelf and organize it” and “continue taking mineral-water bottles out of a
+plastic bag and placing them on the table” have MDE 1.6348 and 5.5266. These results show
+heterogeneity. They neither define a common stage taxonomy nor justify model reselection
+using held-out results.
+    There are 1,000 low-quality hand observations. We group these observations into con-
+tiguous flagged runs for each hand. A run’s recorded span is the last flagged timestamp mi-
+nus the first; it is zero for a singleton and is not the true occlusion duration. EgoDemo/Ego-
+Pro/EgoStandard have 26/85/75 runs and 159/440/401 flagged observations, with median spans
+0.1333/0.0667/0.0667 seconds. Full split-specific counts and quantiles are retained. Natural-
+degradation coordinate errors use eligible recovery points only, not unreferenced hidden posi-
+tions.
+    For common scheduling, 343 of the 349 indexed source intervals satisfy the minimum 1.2-
+second eligibility condition; the remaining six stay indexed but are not sampled. A work unit is
+an annotation interval, not a product count. We sort jobs by ID and draw a source-family row
+independently with replacement for each job. The rows follow official index order, and sampling
+uses Python random.Random(seed).choice. Seeds and hidden source identities are not policy
+inputs. Public validation seeds are 2026111700–2026111729. Additional locally fixed seeds are
+not organizer-issued final-test seeds.
+    The five duration mappings comprise the nominal setting (1, 0.5), two changes to 𝛼 (0.75
+and 1.5) with 𝛽 = 0.5, and two changes to 𝛽 (0 and 1) with 𝛼 = 1. They are not a factorial design.
+Each paid review occupies one scenario second and costs one unit. Reviews expose cumulative
+source prefixes of 0.6 and then 1.0 seconds. Waiting alone does not reveal additional samples.
+    Table G.2 reports nominal official-validation means. The trial records for all 55 methods and
+five duration mappings retain every common metric. Unfinished tasks remain in the denomi-
+nators; for tardiness calculations, we set 𝐶𝑖 = 𝐻sc . Overrun is observed only until termination.
+The accounting includes reviews, idle time, censored tasks, invalid commands and equipment
+occupancy. In these nominal validation results, no paid reviews or reserved idle time occur in
+Table G.2. Final-policy means on the 30 official validation seeds, nominal mapping.
+
+          Case   Completed (%)     On-time (%)    Tardiness    Cost   End (s)   Overrun (s)
+
+          S1             100.00           98.33        4.27   18.18     70.89         54.97
+          S2              94.58           88.61     118.20    25.43     97.50         78.12
+          S3              91.56           83.85     195.54    32.36   122.68          98.12
+
+any of the three cases. Trial records retain censoring, cost components and occupancy. The
+nominal mean on-time rate exceeds 0.50 in all three cases, although this does not guarantee
+performance in new environments.
+Team # SWBMCM2635565                                                                   Page 36 of 40
+
+H     Observability, Covariance and Action-Budget Conditions
+H.1     Structural Observability from Position
+For fixed ℎ > 0 and 𝛾 > 0, 𝑎 ℎ = (1 − 𝑒 −𝛾ℎ )/𝛾 > 0. The first two blocks of the observability
+matrix are                                                 
+                                       𝐻obs         𝐼3   0
+                              O2 =               =              .                       (H.1)
+                                     𝐻obs 𝐹 (ℎ)     𝐼3 𝑎 ℎ 𝐼3
+Subtracting the first block row leaves diagonal blocks 𝐼3 and 𝑎 ℎ 𝐼3 , giving rank six. This is struc-
+tural observability, not a velocity-accuracy guarantee: short intervals can be ill-conditioned and
+missing or anomalous measurements affect estimation. Position directions have unit eigenval-
+ues, so velocity damping does not establish full-state open-loop asymptotic stability.
+    If 𝑃 ⪰ 0, 𝑄 ⪰ 0, 𝑅 ≻ 0, both the prediction step and the Joseph-form update preserve positive
+semidefiniteness because they consist of sums of positive-semidefinite congruence terms. This
+property does not require empirical errors to be Gaussian. Irregular sampling and missingness
+do not justify a blanket time-invariant Riccati convergence claim.
+
+
+H.2     Minimum Reservations and the 200-Action Limit
+Proposition. Fix the realized task durations. If enough action budget remains for waits until
+the original equipment-availability times, reducing each reservation to 0.2 seconds allows a
+nonanticipative policy to mimic the original feasible policy. On-time completion is unchanged
+and cost is no greater.
+    Proof. Completion 𝑠𝑖 + 𝐿 𝑖 is unchanged. Availability 𝑠𝑖 + max(𝐿 𝑖 , 𝑏𝑖 ) is no later, while
+admission 𝑠𝑖 + 𝑏𝑖 ≤ 𝐻sc and cost are relaxed. If free early, wait until the original availability
+time, using only returned information and ignoring any newly disclosed extra prefixes. Induc-
+tion preserves subsequent original decision times, equipment zones and feasible completions;
+executing the same tasks costs no more. These additional waits must be permitted under the
+200-action rule.
+    Our event-driven class explicitly waits for future releases at most 𝑛 times, executes each
+job at most once, and reviews it at most twice. Mimicking larger reservations adds at most
+one wait per executed job. Including stop, at most 5𝑛 + 1 ≤ 81 commands suffice for 𝑛 ≤
+16. Thus the cap does not prevent this construction. This argument does not cover arbitrary
+policies that divide waiting into many separate commands and thereby exhaust the 200-action
+budget. Mimicking waits are permitted by the official rules but need not be candidates of the
+particular rolling heuristic; feasible-policy existence does not prove that every earlier heuristic
+rescheduling improves realized reward.
+
+
+H.3     Finite-Grid Posterior and Nonanticipation
+Prior grid weights are positive. For finite 𝜃, positive 𝜎 𝑗 and eligible returned feedback, the
+truncated-normal likelihood is positive, and its finite product sums can be normalized. Log-
+domain evaluation avoids underflow. The priors are fixed, the conditional parameters come
+from disclosed prefixes, and complete feedback has already returned. Under these conditions,
+Team # SWBMCM2635565                                                                Page 37 of 40
+
+multiplication, summation and normalization are measurable functions of admissible history.
+Resetting at each trial prevents learning from other validation/test trials’ truths.
+    Posterior-mean substitution changes only the joint model’s log-duration mean, preserving
+covariance. It is not full posterior integration of a shared parameter. Truncation destroys or-
+dinary normal conjugacy; grid computation does not use an untruncated closed-form update or
+imply that every observation reduces posterior variance.
+
+
+H.4    Free Information and Algorithmic Benefits
+The feasible policy class that permits free feedback includes every policy that ignores it. Al-
+lowing free feedback therefore cannot decrease Bayes-optimal expected return. This does not
+establish nondecreasing performance for finite scenarios, mean substitution or heuristic con-
+tinuation; frozen experiments test the actual algorithm. Paid, time-consuming reviews require
+accounting for opportunity cost and do not inherit an unconditional free-information conclusion.
+
+
+I     Statistical Comparisons and Additional Scheduling Results
+Candidate actions are evaluated on the same set of independent simulation scenarios. When at
+least two actions compete, let return difference 𝐷 𝑚 ∈ [−1, 1], candidate count 𝐴 ≥ 2, scheduled
+sample sizes 16/32/64, 𝐾 = 3𝐴( 𝐴 − 1)/2, and failure probability 𝛼0 = 0.05. The statistical
+control uses
+                                 (r
+                                      2 log(4𝐾/𝛼0 )
+                      ℎ𝑛 = min                      ,                                       (I.1)
+                                            𝑛
+                                   s                                     )
+                                     2𝑠2𝐷 log(8𝐾/𝛼0 ) 14 log(8𝐾/𝛼0 )
+                                                       +                   .
+                                             𝑛              3(𝑛 − 1)
+
+A union bound covers pairs, scheduled looks, tails and choice of bounds within one deci-
+sion [10]. If the scenario cap is reached before near-optimality can be certified, we report budget
+termination rather than certification. The final empirical 1.5SE rule does not inherit this guar-
+antee. A finite scheduled-look bound is not a time-uniform confidence sequence [11] and does
+not control unknown-environment model error.
+    For a fixed state, finite candidate set and fixed continuation, independent scenarios with
+returns in [0, 1] give the fixed-𝑀 SAA bound
+
+                                b𝑀 (𝑎) − 𝑄(𝑎)| > 𝜖 } ≤ 2𝐴 exp(−2𝑀𝜖 2 ).
+                       Pr{max | 𝑄                                                             (I.2)
+                            𝑎
+
+This combines per-action Hoeffding bounds and requires no independence between actions
+within a scenario. If all empirical values are within 𝜖, the chosen candidate is within 2𝜖 of the
+best true candidate: 𝑄(𝑎 ∗ ) − 𝑄( 𝑎)             b ∗ )] + [𝑄(
+                                  ˆ ≤ [𝑄(𝑎 ∗ ) − 𝑄(𝑎         b 𝑎)
+                                                                ˆ − 𝑄( 𝑎)].
+                                                                       ˆ The bound concerns
+finite-candidate estimation under the assumed simulator. It does not establish globally optimal
+continuation or performance in unknown environments. The empirical adaptive elimination rule
+cannot directly use this fixed-𝑀 result.
+Team # SWBMCM2635565                                                                     Page 38 of 40
+
+
+
+
+                                                                                                    Gain vs previous (percentage points)
+    S1      +0.00           +0.00           +0.52           +0.00          +0.16             1.0
+
+
+                                                                                             0.5
+
+
+    S2      +1.42           +0.49           +0.31           +1.08          +1.22             0.0
+
+
+                                                                                             −0.5
+
+    S3      -0.03           -0.70           +0.62           +0.60          +0.60             −1.0
+
+
+           (1, 0.5)       (0.75, 0.5)     (1.5, 0.5)        (1, 0)          (1, 1)
+                               Duration mapping (alpha, beta)
+
+Figure I.1. Final versus previous adaptive scheduling across the five official mappings and three cases;
+            values are paired percentage-point gains. AI
+
+J    Software, Reproducibility and Assistance
+Implementation uses Python, NumPy, SciPy, pandas and scikit-learn, with C/C++ kernels for
+state recursion and scenario continuation. Matplotlib generates editable vector PDF/SVG fig-
+ures; the official LaTeX class and XeLaTeX generate this report. Supporting material includes
+authored source code, frozen configurations, principal results, event-log indexes and environ-
+ment details; complete research records are archived separately. Data can be regenerated from
+the official raw archives. Evaluation tables containing future targets are not policy inputs.
+    After installing the pinned Python dependencies, run from the supporting archive’s root di-
+rectory:
+
+python -X utf8 run_delivery.py --mode verify
+python -X utf8 run_delivery.py --mode all
+
+In the paper project, rebuild the figures from bundled frozen tables and compile the PDF with:
+
+python scripts/make_figures.py
+python scripts/build_english.py
+
+The verify mode checks causal interfaces and one admissible scheduling trial. The all mode
+replays the final models and principal comparisons, including 2,250 scheduling trials, and re-
+builds all ten figure groups. The supplied lossless observation caches suffice for these runs. Full
+raw-data preprocessing or retraining of every historical candidate requires the official archives
+and the research-stage preparation steps; neither is claimed by the all mode.
+    OpenAI Codex assisted discussion organization, implementation and execution, numerical
+and information-access checks, figure generation, English translation and typesetting. Records
+of Codex use are retained; reproducible code and frozen results determine the reported model
+facts and numerical claims.
+Team # SWBMCM2635565                                                                Page 39 of 40
+
+K     Evaluation History and the Scope of Frozen Results
+The retained manifests distinguish a freeze before a particular evaluation from a final model
+fixed before any test results were inspected. They document the former. A complete log of hu-
+man inspection is unavailable, so the first inspection time cannot be reconstructed for every prob-
+lem. Times below are UTC and are taken from the original manifests, not file modification times.
+Original records and their hashes are supplied in audit_evidence/evaluation_history/.
+
+
+K.1    Problem 1: Repeated Development on the Same Splits
+The initial six-dimensional KF and baseline specifications were frozen on 20 November at
+11:11:16; the earliest retained test-evaluation record is dated 11:11:58. This freeze does not
+include the final damped dynamics or Student-t calibration. The second round added fixed and
+conditional damping, alternative state dimensions and probability models. Its 12:09:24 freeze
+explicitly records that the original test results had already been seen; the reused-test evaluation
+is dated 12:10:02. Mean-model selection used training-environment CV, while the probability-
+model choice used validation results.
+    The third-round freeze is dated 13:28:52, followed by reused-test evaluation at 13:33:33. Its
+validation acceptance rule rejects candidate P3: the radius ratio is 1.1223, above 1.10, and the
+largest coverage drop is 2.0109 percentage points, above 2. The final model retains the earlier
+P0 distribution and fixed damped mean. The records report no test-based parameter refitting
+in these rounds. This narrower statement does not exclude influence from earlier inspection on
+the research agenda. Final validation and test scores are therefore development and exploratory
+re-evaluation evidence, respectively.
+
+
+K.2    Problem 2: Baseline Freeze and Later Action Correction
+The initial policy_freeze.json contains loss-proxy coefficients and the baseline replay pro-
+tocol and declares a freeze before that round’s test evaluation. It has no timestamp establishing
+the first human inspection. Later work introduced action-gap regression, support/disagreement
+gates, resource switching and a policy-iteration comparison. The final-round freeze is dated 21
+November at 04:05:58 and covers the protocol, policy, learned value model and distance-loss
+heads. The evaluation audit reports that this freeze remained unchanged.
+    These records support fixed-policy replay within the final round, not a final policy chosen
+before the original test data were ever inspected. In the main setting all active methods use
+two requests. Relative to empirical-risk DP, the final policy wins in three of four validation
+environments, with 14.90% aggregate MSE improvement and a descriptive environment-paired
+95% bootstrap interval of [−0.79%, 23.92%]. It is 0.45% worse than covariance DP on the
+reused test set. This supports useful timing choices under the reported conditions, not uniform
+policy superiority.
+Team # SWBMCM2635565                                                              Page 40 of 40
+
+K.3    Problem 3: Frozen New Assignments within Existing Environments
+The first-round freeze, dated 21 November at 09:56:07, contains the joint duration model and
+the review-screening policy. Later rounds introduced adaptive allocation and natural completion
+feedback. The final feedback-adaptive freeze is dated 16:54:30, before the third-round 30-seed
+assignment results. These assignments still use the four previously inspected test environments.
+    After the initial 30-seed paired interval included zero, a separate fixed-size extension was
+registered at 16:58:50. The registration lists 120 seeds and four comparisons, with no model
+tuning or optional stopping. The two batches are reported separately. Their order supports
+evaluation of a fixed policy on new assignments from the existing pools; it does not support
+a blind test in new environments or erase earlier development on those pools. The reported
+bootstrap intervals describe assignment-seed variation conditional on those pools, rather than
+uncertainty from unseen environments.
+

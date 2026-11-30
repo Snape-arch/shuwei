@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "protected_manuscript_files": 53,
+  "frozen_research_files": 127,
+  "all_protected_hashes_unchanged": true,
+  "equations": "4.1--4.13",
+  "restored_equation_numbers_verified": true,
+  "pages": {
+    "中文版": {
+      "main_pages_including_summary_toc_references": 24,
+      "total_pages": 34,
+      "summary_one_page": true,
+      "toc_page": 2,
+      "sha256": "68a683e7102778b662f992de1e2584d17bd8da575cc760a3682f1951868618ec"
+    },
+    "Overleaf版": {
+      "main_pages_including_summary_toc_references": 24,
+      "total_pages": 34,
+      "summary_one_page": true,
+      "toc_page": 2,
+      "sha256": "7241f909f1cd48ebf4dd61ccca611636d37d262fd34b42d59baba2ae3ebd0f04"
+    }
+  },
+  "zip": {
+    "path": "C:\\Users\\34712\\Desktop\\数维杯\\最终整合\\数维杯C题_Overleaf中文版总稿_文字打磨v2.zip",
+    "files": 34,
+    "sha256": "9354085eeab7abfe133206795549e33e126aec3ec59beb4b2829254449cf4eb5",
+    "crc_passed": true
+  },
+  "local_xelatex_compile_passed": true,
+  "online_overleaf_compile_tested": false,
+  "visual_review_pending": false,
+  "all_page_contact_sheets_reviewed": true,
+  "visual_review_result": "通过；摘要、状态方程与KF递推另行放大检查"
+}

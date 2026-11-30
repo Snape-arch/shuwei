@@ -1,0 +1,27 @@
+\section{符号说明}
+主要符号在此统一，临时中间量在首次出现处定义。下标$t$描述运动时刻，下标$i$描述调度任务；
+观测矩阵为$H_{\rm obs}$，调度时限为$H_{\rm sc}$，避免将二者混同。
+\begin{longtable}{p{.24\linewidth}p{.69\linewidth}}
+\toprule 符号 & 含义与使用范围\\\midrule\endfirsthead
+\toprule 符号 & 含义与使用范围（续）\\\midrule\endhead\bottomrule\endfoot
+$t,\Delta,h,\mathcal I_t$ & 采集时刻、实际采样间隔、预测时距及已返回信息\\
+$p_t,v_t,x_t$ & 代表点位置、潜在速度及六维状态$(p_t^\top,v_t^\top)^\top$\\
+$z_t,H_{\rm obs},B_t$ & 记录位置、位置观测矩阵及已知低质量标记\\
+$d,\ell_d^{\rm fit},\ell_d^{\rm ev}$ & 来源索引、拟合与已锁定评价归一化尺度\\
+$\gamma,q_d,r_d$ & 速度衰减率、连续驱动方差强度、观测方差\\
+$F(h),Q_d(h),R_d$ & 状态转移与过程、观测噪声协方差\\
+$\hat x_t,P_t,K_t,S_t$ & 状态后验均值、协方差、卡尔曼增益及创新协方差\\
+$\mu_{t,h},V_{t,h},T_{d,h}$ & 未来记录均值、工作协方差及Student散布温度\\
+$\tau,c_{\tau,d,h},\mathcal R_{\tau,t,h}$ & 经验区域目标水平、校准阈值及预测区域\\
+$J,k_{\rm path}$ & 多时距环境宏平均距离误差、路径阈值放大因子\\
+$B_{\rm obs},\delta_{\rm obs},u_k$ & 第二问总请求预算、返回延迟及请求/等待动作\\
+$s_k,\omega_k,\eta_k$ & 第二问工作决策状态、信息年龄及在途包状态\\
+$U_k,Q_k^0,G_k^0$ & 有限时域代理代价、动作值及请求净收益差\\
+$g_\phi,\rho,\kappa$ & 行动差校正器、修正强度及环境分歧门控系数\\
+$\lambda_{\rm int},\epsilon_{\rm tol}$ & 请求费用权重与示例容忍误差\\
+$D_i,L_i,\alpha,\beta$ & 源区间时长、服务时长及映射$L_i=\alpha D_i+\beta$\\
+$w_i,d_i,C_i,s_i,b_i$ & 任务权重、截止、完成、服务开始及预留时长\\
+$H_{\rm sc},B_{\rm sc},K_{\rm rev}$ & 第三问时限、费用预算和付费复核次数上限\\
+$m_i,\sigma_i,\theta_f,\tau_f$ & 条件对数时长均值、标准差、族偏移及其先验尺度\\
+$\pi_{f,t},M,r(a,\omega)$ & 族后验、情景数及动作在情景中的归一化准时回报\\
+\end{longtable}

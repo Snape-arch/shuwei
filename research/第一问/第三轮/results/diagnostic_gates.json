@@ -1,0 +1,20 @@
+{
+  "mean_head_triggered": true,
+  "directional_variance_supported": true,
+  "direction_environment_counts": {
+    "0.2": 12,
+    "0.5": 12,
+    "1.0": 11
+  },
+  "thresholds": {
+    "log_speed": [
+      1.3575528615136538,
+      2.211345263918233
+    ],
+    "log_motion_change": [
+      3.669698541220718,
+      4.14298603273702
+    ]
+  },
+  "diagnostics_role": "development OOF evidence, not independent confirmation"
+}

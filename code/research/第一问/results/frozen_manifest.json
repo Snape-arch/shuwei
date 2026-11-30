@@ -1,0 +1,70 @@
+{
+  "frozen_at": "2026-11-20T11:11:16.224923+00:00",
+  "experiment": "q1-experiments-v1.1",
+  "selected": {
+    "B0": {
+      "kind": "hold"
+    },
+    "B1_CV": {
+      "kind": "poly",
+      "degree": 1,
+      "window": 0.1
+    },
+    "B2_quadratic": {
+      "kind": "poly",
+      "degree": 2,
+      "window": 0.5
+    },
+    "M0_KF": {
+      "kind": "kf"
+    },
+    "Mdrop": {
+      "kind": "kf",
+      "drop": true
+    },
+    "M1_R": {
+      "kind": "kf",
+      "quality": true
+    },
+    "M2_Q": {
+      "kind": "kf",
+      "gain": 0.0
+    },
+    "M3_robust": {
+      "kind": "kf",
+      "tau": 1e+30
+    },
+    "M4_RQ": {
+      "kind": "kf",
+      "quality": true,
+      "gain": 0.0
+    },
+    "M5_RQrobust": {
+      "kind": "kf",
+      "quality": true,
+      "gain": 0.0,
+      "tau": 1e+30
+    },
+    "D0_damped_KF": {
+      "kind": "kf",
+      "gamma": 4.0
+    }
+  },
+  "files": {
+    "第一问\\scripts\\check_protocol_support.py": "6d1ca3613128f932124eefc8f74ec88eef82e531a26342875a550cc9c33b41d7",
+    "第一问\\scripts\\q1_common.py": "b4a489ff725bd01596e71958b685a118913d6f941ac96ee27191118d3fb2d2cb",
+    "第一问\\scripts\\run_experiments.py": "dc63da88208ccd783e5c3f3f8c310c10ce12a49aa8043e4f43b7e610b09ec3d8",
+    "第一问\\scripts\\verify_experiment_engine.py": "f48c571d6a9b3c4af698198bfc299d2581d4dba22fe40a4572ab242a60dfb167",
+    "第一问\\scripts\\kf_core.cpp": "dffe933f46dd514b8aafd1f895526bb805271e45c78f27ba24e63b8818a699bd",
+    "第一问\\配置\\状态与评价协议_v1.json": "33ba499983e392f30114fb2b868302a6c89be0917efcf3fc8561e38af9664d1f",
+    "第一问\\配置\\实验实现_v1_1.json": "51ad544bd5a9bc09bab75164ab19b04b5df15752d32c0f62c969f3eb7ab73f2a",
+    "第一问\\results\\training_parameters.json": "62cb61cc48f94fbf60c7686fda37fd2626abcf8b19a350c77eac0c5bf18c43f7",
+    "第一问\\results\\selected_models.json": "1b0918763dfa92a7ca3371b4e3adbc5f75ef9f7e398fc950bf2c0d754e8dcff9",
+    "第一问\\results\\quality_parameters.json": "212d2498bae1496642ef64dada5d42f6b4507891bb3f473ec52a161f16cfb97f",
+    "C题数据处理\\processed\\splits\\train_hand_observations.parquet": "3c55f5c6be975112bde6a985735c3fcc590358d46e63e13a73ef0354b50a4e44",
+    "C题数据处理\\processed\\splits\\validation_hand_observations.parquet": "51a6e7b32edea49512f3905ce59df6babf2fd6f19c135234449f2a738ad5fb41"
+  },
+  "test_predictions_previously_evaluated": false,
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0"
+}

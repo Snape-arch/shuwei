@@ -1,0 +1,461 @@
+6   问题三：自然反馈驱动的随机滚动调度                                                                                                            1
+
+
+                           6 问题三：自然反馈驱动的随机滚动调度
+
+6.1   问题分析与求解思路
+
+      任务执行时长无法直接从短前缀确定，而执行顺序又影响预算、设备位置、前置关系和后续
+任务的准时机会。因此，以合法前缀建立条件时长分布，在每个事件时刻比较可行动作，并模拟
+其后续完整任务序列 [3, 5]。目标为
+                                               P                               
+                                                     i wi 1{C i ≤ di , i完成}
+                                    max E                   P                       .                                      (1)
+                                                              i wi
+                                      π
+
+
+其中 wi , di , Ci 分别为任务权重、截止时刻和完成时刻，π 只能依赖当时已经披露的信息。时间上
+限、费用预算、任务释放、前置关系和单设备占用均作为硬约束。
+      基础滚动对每个首动作均续接至场景终点，后续使用固定启发式。增加粒子只能减小该模拟
+模型下的价值估计误差。跨环境诊断发现，时长分布偏移仍会系统性改变排序。为此，利用题目
+允许的执行完成反馈，在一次试验内学习任务族的时长偏移，并将更新后的分布用于下一轮决策。
+图1给出闭环。
+
+
+
+
+        Legal history             Bayesian update             Decision simulation                 Act and replan
+
+
+      Released 0.2 s prefix    Completed service feedback       Common scenarios                 Execute / wait / stop
+      Public task attributes      Family shift posterior       16 / 32 / 64 allocation              No paid review
+
+
+
+
+                                                                        Returned feedback only; posterior reset at every trial
+
+
+
+
+                           图 1: 合法历史、族分布更新与自适应滚动调度的闭环。
+
+
+
+6.2   合法信息与条件时长分布
+
+      设 Ft 为当前合法信息，包括时间、费用、设备区域、完成与尝试集合、公开任务属性、已披
+露运动前缀和已返回服务时长。状态还包含由这些信息更新的任务族参数后验。策略不接收源记
+录身份、未披露前缀或未执行任务真实时长。
+      源时长 Di ≥ 1.2，服务时长为 pi = αDi + β。对三级允许前缀分别提取六个主成分，与
+Yi = log Di 建立同一个收缩高斯联合模型。已观测部分为 XO = xO 时，条件参数为
+
+                                      mi = µY + ΣY O Σ−1
+                                                      OO (xO − µO ),                                                       (2)
+                                       s2i = ΣY Y − ΣY O Σ−1
+                                                          OO ΣOY .                                                         (3)
+
+再将条件分布截断至 Yi ≥ ℓ = log 1.2。同一个联合模型用于三级前缀模拟，保持信息演化的一致
+性。最终策略不购买额外复核，反馈更新使用已经合法披露的 0.2 秒前缀。
+6   问题三：自然反馈驱动的随机滚动调度                                                          2
+
+
+6.3     预留决策的结构化简
+
+      服务从 si 开始，实际完成于 si + pi ，设备再次可用时刻为 si + max(pi , bi )，执行费用含 0.1bi ，
+且 bi ≥ 0.2。在题目规定的准时率目标下，缩小预留不改变实际完成时刻，却放宽准入与费用条
+件，并使设备更早可用。通过等待可重现原预留策略的后续时刻和动作，因而 bi = 0.2 在可达最
+优准时收益上条件弱支配较大预留。
+      这一化简不要求超时量同时改善。若另加超时惩罚或改变预留规则，应重新分析。化简后只
+需比较执行一个当前可行任务、等待下一释放、停止三类动作。
+
+
+6.4     基于自然反馈的任务族分布更新
+
+6.4.1   从环境偏移建立参数后验
+
+      官方按任务独立有放回抽取源记录。模型保留该生成机制，并用任务族参数 θf 描述对当前
+族时长规律的认识不确定性：
+
+                            Yi | Xi , θf ∼ N (mi + θf , s2i ),   Yi ≥ ℓ.      (4)
+
+这使同族完成任务的反馈能够帮助判断后续任务，无需假定官方额外设置共同随机冲击。先验由
+训练环境留一预测的组均值残差估计，扣除组内噪声并收缩至汇总方差，得到
+
+                          (τP , τA , τL ) = (0.816938, 0.709122, 0.799564).   (5)
+
+实现采用 81 点网格 Θ = {−2, −1.95, . . . , 2}，先验权重为 πf,0 (θ) ∝ exp[−θ2 /(2τf2 )]，即有限支持
+的离散正态形状近似。每次试验重新初始化。
+
+
+6.4.2   含最短时长约束的更新
+
+      完成任务 j 返回 pj 后，重建 yj = log[(pj − β)/α]。令 Cf (t) 仅包含此前已经返回完整反馈的
+同族完成任务，似然为
+                                          ϕ((yj − mj − θ)/sj )
+                              Lj (θ) =                         1y ≥ℓ .        (6)
+                                         sj Φ((mj + θ − ℓ)/sj ) j
+截断归一化项随 θ 改变，更新时予以保留。后验为
+                                    Q
+                            πf,0 (θ) j∈Cf (t) Lj (θ)
+              πf,t (θ) = P              Q                 .                   (7)
+                           u∈Θ πf,0 (u)   j∈Cf (t) Lj (u)
+
+            P
+用 θbf,t =       u∈Θ uπf,t (u) 修正联合模型中 Y       的均值，协方差保持不变，再抽取后续时长情景。先
+验限制少量异常反馈造成的过度调整，反馈增多后似然逐渐发挥作用。实现重算可见历史的对数
+权重，避免重复计入同一任务。
+      该更新对 Ft 可测；只要后续模拟和动作选择依赖这些量，策略便保持非预见性。获得免费反
+馈的最优策略类包含忽略反馈的原策略，最优信息价值非负。但后验均值代入、有限粒子和启发
+式续接仍是近似，具体收益由实验检验。场景终点截断的执行不产生下一决策，没有将其隐藏完
+整时长输入更新。
+6   问题三：自然反馈驱动的随机滚动调度                                                  3
+
+
+6.5   共同情景下的自适应动作比较
+
+      对每个候选动作 a，用共同情景计算其首动作及完整因果续接的归一化准时回报 r(a, ωm ) ∈
+[0, 1]。首批使用 16 个情景，在存活候选中确定领先者 a∗ ；若
+                                            sa,a∗
+                         r(a) − r(a∗ ) + 1.5 √ < 0,                   (8)
+                                               n
+
+则不再为 a 分配后续评价，其余候选增加至 32、64。达到上限后在存活集合中选择；主目标相同
+时依次比较完成、拖期和费用。每次生成 64 条共同路径，实际节省来自减少动作–情景续接评价。
+      该 1.5 倍标准误门槛是经验计算规则。另实现三次预定观察、全部动作对联合覆盖的
+Hoeffding–经验 Bernstein 候选 [4]，与时间一致置信序列作概念区分 [2]。它在 64 粒子内经常无
+法认证，故保留为统计对照，不将其保证附加到最终经验算法上。
+
+
+6.6   环境隔离与冻结实验设计
+
+      训练集含 16 个环境、246 个源区间。时长模型采用环境留一诊断；仿射校正采用嵌套环境留
+一；终端价值由环境隔离的教师轨迹构建 632 条标签。反馈先验仅用训练折外误差。调度迁移评
+价将 16 环境分成两组各 8 个，分别用另一组拟合全部参数；每个持出组包含 P/A/L 源池。
+      55 个方案在 3 个任务集、5 组时长映射、30 个共同种子上完成 24750 次验证；18 个方案完
+成 3240 次环境隔离评价。先要求迁移汇总均值相对原方案不下降，再在验证主指标距最高值 0.2
+个百分点内选择动作–情景评价量最小者，冻结自然反馈自适应方案。
+      随后对 10 个预定对照完成 30 个新种子、4500 次确认。首批区间包含零后，固定模型和参
+数，再登记 120 个新种子及 4 个必要对照，完成固定 7200 次精度追加后结束。两批确认使用已
+有 4 个测试环境的新分配，不代表新环境盲测。差值区间采用 10000 次配对种子块 Bootstrap[1]，
+保留同种子下的全部任务集和映射。
+
+
+6.7   结果、消融与模型选择
+
+      表1给出主要对照，单位为加权准时率百分数。不同列使用不同源池与分配，列间绝对水平不
+直接比较。冻结方案在 120 种子中的准时率为 83.984%，上一版为 83.565%，提升 0.419 个百分
+
+                  表 1: 主要模型比较；横线表示未安排该层评价。
+             方案             验证      环境迁移      新 30 种子     新 120 种子
+
+             上一版自适应        87.759    73.819      83.935      83.565
+             无反馈干净消融       87.766    73.819      83.917      83.598
+             固定 64 情景      87.690    73.796      83.829         —
+             固定 128 情景     88.072        —       83.525         —
+             自然反馈＋固定 64    88.083    74.537      84.387      84.001
+             自然反馈＋自适应      88.248    74.769      84.442      83.984
+             仿射时长校正        88.412    71.753      85.081         —
+
+
+点，95% 区间为 [0.040, 0.742] 个百分点。相对无反馈干净实现提升 0.385 个百分点，区间 [0.008,
+0.709]。这支持自然反馈学习对平均准时收益的贡献。
+6     问题三：自然反馈驱动的随机滚动调度                                                                                                                                  4
+
+
+       同反馈固定 64 情景方案的准时率为 84.001%，与自适应结果接近；后者评价量减少 51.5%。
+顺序匹配计时中，上一版、最终方案、同反馈固定 64 分别为 59.54、72.13、99.48 ms/次试验。更
+新分布增加现实运行成本，不能由评价量减少直接推出相对上一版更快。
+
+                           Fixed 120-seed supplemental sample                                                    Computational ablation
+    Feedback + adaptive                                                                                   5000
+
+
+
+
+                                                                    Action-scenario evaluations / trial
+                                                                                                                                              4,374
+
+                                                                                                          4000
+
+
+                                                                                                          3000
+    Feedback + fixed M64
+                                                                                                                    2,307
+                                                                                                                                 2,123
+                                                                                                          2000
+
+
+                                                                                                          1000
+
+
+    No-feedback ablation
+                                                                                                            0
+                            0.0      0.2          0.4         0.6                                                  Previous    Feedback +   Feedback +
+                                  Gain vs previous adaptive (pp)                                                   adaptive     adaptive     fixed M64
+
+
+
+
+                图 2: 固定 120 种子的增益区间及计算消融。区间针对固定源池的新分配。
+
+       终端残差模型的训练折外均方误差从 0.017416 降至 0.014299，调度收益却未同步提升，说
+明预测残差拟合与动作价值改进之间仍有距离。额外第二动作优化、CVaR 混合和不同启发式组
+合亦未通过最终选择。仿射校正在首批新分配上分数更高，但环境迁移均值下降 2.066 个百分点，
+嵌套 Brier 从 0.178178 恶化至 0.195611，故未按单一源池高分改选。
+
+
+6.8       灵敏度、失效情形与衔接
+
+       五组 (α, β) 与三任务集构成 15 格灵敏度评价；另比较先验尺度 0.5、1、2，无收缩更新、后
+验方差加噪和不同粒子预算。先验过宽或直接追随少量残差会放大局部异常；把参数方差全部转
+成独立时长噪声，也可能过度改变排序。
+       120 种子中，最终方案最差 20% 回报均值为 51.351%，上一版为 51.875%，尾部指标未改善。
+因此，本文贡献限定于当前源池下平均准时收益及情景计算量的取舍。两组迁移评价中均值均不
+下降，但其区间仍宽，不能推断任意新环境的保证。
+       最终方案采用位置偏移、有限网格和后验均值代入；多峰变化、时长尺度改变及族内异质性
+仍可能造成失配。模拟续接不继续学习假想反馈，因而并非完整的贝叶斯自适应动态规划。所有
+实验保留未支持的扩展，最终创新落在合法反馈驱动的分布学习与滚动决策闭环。
+A      配对比较与映射灵敏度                                                                                                                                                                                                        5
+
+
+                                                                     A 配对比较与映射灵敏度
+
+        未追加某层评价的候选在图中留空。统计区间均针对固定源池的任务分配波动。
+
+                                    Validation: 30 seeds                                 Environment transfer: 2 pools                                      Frozen confirmation: 30 seeds
+
+       Feedback + adaptive
+
+
+      Feedback + fixed M64
+
+
+Variance-inflated feedback
+
+
+         Unshrunk feedback
+
+
+                  Fixed M128
+
+
+        Affine duration shift
+
+
+      Learned frontier value
+
+
+       Nested second action
+
+
+           CVaR blend 0.10
+
+                                    −2.0 −1.5 −1.0 −0.5 0.0        0.5  1.0                     −2         0          2                         4             −1.0 −0.5      0.0    0.5    1.0     1.5
+                                         Gain vs previous adaptive (pp)                         Gain vs previous adaptive (pp)                                    Gain vs previous adaptive (pp)
+
+
+
+
+           图 3: 相对上一版的配对增益区间；验证、固定环境迁移与首批冻结确认分别展示。
+
+
+                  Validation                                                                                 Confirmation                                                                      3
+
+
+
+
+                                                                                                                                                                                                    Weighted on-time gain (pp)
+    S1: 8 jobs      +0.21           +0.00              -0.62        +0.00        +0.21         S1: 8 jobs        +0.21          +1.04               +1.88        -0.21       +0.00             2
+
+                                                                                                                                                                                               1
+
+
+S2: 12 jobs         +0.97           +1.25              +0.69        +1.53        +2.36     S2: 12 jobs           +0.28          +0.83               +0.28        +1.53       +0.83             0
+
+                                                                                                                                                                                               −1
+
+S3: 16 jobs         -1.04           +1.35              +1.25        +0.31        -1.15     S3: 16 jobs           +0.00           -0.10              -0.31        +0.21       +1.15             −2
+
+                                                                                                                                                                                               −3
+                    0.5            b=
+                                     .5
+                                                      b=
+                                                        .5           =0           =1
+                                                                                                              =0
+                                                                                                                 .5
+                                                                                                                               b=
+                                                                                                                                  .5
+                                                                                                                                                b=
+                                                                                                                                                   . 5           =0           =1
+                  b=           ,                  ,            1  ,b        1  ,b                            b             ,                ,                1,b         1 ,b
+             1,             .75             1.5              a=           a=                            1,              .75              1.5             a=           a=
+           a=             a=              a=                                                          a=              a=               a=
+
+
+
+
+                           图 4: 最终方案相对上一版的 15 格时长映射灵敏度，单位为百分点。
+
+
+                                          Validation                                                                                            Transfer
+
+      Feedback: narrow prior                                                                          Feedback: narrow prior
+
+
+       Feedback + fixed M64                                                                            Feedback + fixed M64
+
+
+        Feedback: wide prior                                                                                Feedback: wide prior
+
+
+          Unshrunk feedback                                                                                  Unshrunk feedback
+
+
+Variance-inflated feedback                                                                         Variance-inflated feedback
+
+
+        Feedback + adaptive                                                                                Feedback + adaptive
+
+
+                                               −1.0      −0.5        0.0                 0.5                                                0.00 0.25 0.50 0.75 1.00 1.25 1.50 1.75
+                                                Gain vs previous adaptive (pp)                                                                     Gain vs previous adaptive (pp)
+
+
+
+
+                                                                          图 5: 反馈先验与近似方式消融。
+B                            有限轮置信比较的适用范围                                                                                                                                             6
+
+
+                                                                            B 有限轮置信比较的适用范围
+
+                              设动作数为 A，三次预定观察数为 16、32、64，K = 3A(A − 1)/2，α0 = 0.05。对配对回报
+差 Dm ∈ [−1, 1] 使用
+                                                                                        (r
+                                                                                                2 log(4K/α0 )
+                                                                  hn = min                                    ,
+                                                                                                      n
+                                                                                            r                                   )
+                                                                                                2s2D log(8K/α0 ) 14 log(8K/α0 )
+                                                                                                                +                 .
+                                                                                                        n            3(n − 1)
+
+对动作对、观察次数、两个尾部及两种界分配失败概率，得到一次决策内的同时覆盖。领先动作
+对全部存活动作的下界达到 −δ 时可报告近优认证，δ = 0.005；仅在其对某动作的下界超过 δ 时
+淘汰该动作。预算用尽但未满足认证条件时报告预算终止。经验 1.5SE 主方案不使用这项保证。
+                              这一覆盖要求拟合模型内情景独立，并以同一情景配对比较动作；不保证未知环境时长分布
+正确，不是全场景所有决策联合 95% 保证，也不证明全局调度最优。加入截断终端残差时，归一
+化动作差范围扩大为 [−3, 3]，范围项乘 3。时间一致置信序列提供另一类序贯构造 [2]，本实验未
+实现其完整算法。
+
+
+                                                                                            C       计算与固定实例
+
+                                   All 55 validation candidates                                                                     Sequential matched timing
+                                                           Affine duration shift
+                            88.5     Feedback + adaptive
+                                                                                   Fixed M128                   Previous adaptive                            59.5
+                            88.0
+Weighted on-time rate (%)
+
+
+
+
+                                       Previous adaptive Fixed M64                                 base256
+                            87.5                                                                                                                                66.6
+                                                                                                             No-feedback ablation
+                                                                            Nested second action
+                            87.0
+
+                                                                                                                       Fixed M64                                             94.9
+                            86.5
+
+                            86.0
+                                                                                                             Feedback + adaptive                                    72.1
+
+                            85.5
+
+                                                                                                             Feedback + fixed M64                                              99.5
+                            85.0
+
+                                                                      104                                                           0    20       40       60       80        100
+                                           Action-scenario evaluations per trial                                                          End-to-end policy time per trial (ms)
+
+
+
+
+                                                  图 6: 55 方案验证与顺序完整计时，贝叶斯更新纳入运行时间。
+C   计算与固定实例                                                                                                                                                                                                                  7
+
+
+                                            Fixed illustrative trace: S3, nominal mapping, first new seed
+                                                                                                                                                  Family P                  Family A                      Family L
+                                      0.5
+
+
+
+
+                Log-duration shift
+                                      0.0
+
+
+
+                                     −0.5
+
+                                                Band = posterior mean +/- 1 SD; illustrative, not a confidence interval
+
+                                                    0                         20                     40                          60                       80                            100                            120
+
+
+
+
+       Previous adaptive
+
+
+
+
+                                                                                                          J08
+                                                   J03        J05       J01        J09         J07              J11             J04         J13           J12         J14         J16         J06         J15      J02
+
+
+
+
+                                            0                          20                     40                      60                          80                          100                               120
+
+
+
+
+    Feedback + adaptive                            J03           J01        J05    J09         J07        J11   J08       J04         J13           J12         J14         J06         J15         J16          J10
+
+
+
+
+                                            0                          20                     40                    60                            80                          100                               120
+                                                                                                                Scenario time (s)
+
+
+
+
+图 7: 固定采用 S3、名义映射及首个新增种子 2026112200 展示反馈后验与执行轨迹，未按增益
+筛选实例。色带表示后验均值加减一个标准差。
+参考文献                                                                                                   8
+
+
+                                             参考文献
+[1] Bradley Efron. Bootstrap Methods: Another Look at the Jackknife. The Annals of Statistics, 7(1):1–26,
+   1979.
+
+[2] Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, and Jasjeet Sekhon. Time-uniform, nonparametric,
+   nonasymptotic confidence sequences. The Annals of Statistics, 49(2):1055–1080, 2021.
+
+[3] Anton J. Kleywegt, Alexander Shapiro, and Tito Homem-de Mello. The Sample Average Approximation
+   Method for Stochastic Discrete Optimization. SIAM Journal on Optimization, 12(2):479–502, 2002.
+
+[4] Andreas Maurer and Massimiliano Pontil. Empirical bernstein bounds and sample variance penaliza-
+   tion, 2009. COLT 2009; verified 2026-11-22.
+
+[5] Djamila Ouelhadj and Sanja Petrovic. A survey of dynamic scheduling in manufacturing systems.
+   Journal of Scheduling, 12(4):417–431, 2009.
+

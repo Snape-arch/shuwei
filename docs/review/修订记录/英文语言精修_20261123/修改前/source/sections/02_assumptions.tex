@@ -1,0 +1,14 @@
+\needspace{11\baselineskip}\section{Model Assumptions and Experimental Conventions}
+\textbf{Observation quality.} Eligible records are noisy references, not independent physical truth. Coordinate error is scored only when alignment, fields and reference eligibility are valid. Other observations support quality and recovery analysis; a finite coordinate returned on time may still update the main filter.
+
+\textbf{Coordinate scale.} Within-record geometry supports local motion modeling. Because physical units and anatomical correspondence across sources are not fully established, fixed source scales normalize coordinates. Errors are not interpreted as physical product-location accuracy.
+
+\textbf{Information availability.} Online decisions use disclosed or returned information only. Future training records may define offline targets and groups. Held-out future information is used for evaluation, and undisclosed information never enters a policy. Complete environments remain within one split.
+
+\textbf{Replay.} A request changes when a recorded observation becomes available, without changing the operator's subsequent motion. The same trajectory can therefore compare observation arrangements, but does not establish real robot closed-loop performance.
+
+\textbf{State simplification.} The hands are estimated separately, with source-specific noise parameters. This reduces complexity without asserting physical independence between hands or environments.
+
+\textbf{Scheduling trials.} We follow the prescribed tasks, independent sampling with replacement, and time and cost rules. Family shifts represent uncertain duration parameters. Their posteriors use completed tasks' returned service times and reset at the start of every trial.
+
+Linear transitions, Gaussian working noise, finite motion memory and moment approximations are justified in the corresponding sections. We do not assume that real movements exactly follow exponential damping, that new environments attain nominal coverage, or that approximate rolling decisions are globally optimal.

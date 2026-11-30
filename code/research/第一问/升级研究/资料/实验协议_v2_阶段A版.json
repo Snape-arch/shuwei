@@ -1,0 +1,98 @@
+{
+  "version": "q1-upgrade-v2.0",
+  "date": "2026-11-20",
+  "previous_test_already_seen": true,
+  "test_role": "exploratory_re_evaluation_only_not_fresh_confirmation",
+  "seed": 20261121,
+  "data_roles": {
+    "official_train_environments": 16,
+    "model_fit_environments": 12,
+    "calibration_environments": 4,
+    "calibration_selection": "seeded metadata-only choice of four environments covering all sources, leaving at least two EgoPro environments for fitting; 8..18 records in calibration",
+    "inner_folds": 3,
+    "fold_constraint": "every fold training portion has each source; entire environments stay together",
+    "official_validation": "development comparison and final probability-candidate selection, not calibration fitting",
+    "official_test": "read only after v2 development freeze; explicitly reused",
+    "calibration_never_used_for_mean_fit": true
+  },
+  "unchanged": {
+    "position_target": "original_keypoint_0_per_hand",
+    "metric_normalization": "locked_v1_training_scales_used_only_as_metric_units",
+    "horizons_s": [0.2, 0.5, 1.0, 2.0],
+    "primary_horizons_s": [0.2, 0.5, 1.0],
+    "window_rules": "v1 exact same target/origin rules; no interpolation; all methods same reference targets"
+  },
+  "stages": ["A baseline integrity and reproduction", "B training-only diagnostics", "C state and persistence candidates with environment CV", "D gated mixture and stop-variance candidates", "E independent calibration, validation and reused-test report"],
+  "models": {
+    "core": ["Hold", "CV_KF6", "CV_qualityR", "Damped6_gamma4", "RandomWalk3", "CA9"],
+    "fixed_gamma_grid": [0.5, 1.0, 2.0, 4.0, 8.0],
+    "conditional_head": {
+      "base_posterior": "Damped6_gamma4",
+      "forms": ["intercept_only", "history_features"],
+      "gamma_bounds": [0.05, 16.0],
+      "features": ["log1p_speed", "log1p_acceleration_EMA", "past_0.2s_direction_cosine", "log1p_moving_age"],
+      "feature_scaling": "fit subset only, median/IQR, clip standardized features to [-4,4]",
+      "moving_threshold": "source fit subset 20th percentile posterior speed",
+      "ridge_grid": [0.01, 0.1, 1.0],
+      "objective": "environment-macro multihorizon MDE on training windows",
+      "interpretation": "conditional open-loop prediction head on shared posterior, not falsely a full conditional-gamma filter",
+      "hidden_period": "freeze origin history and its gamma; retain origin for subsequent no-observation propagation"
+    },
+    "AR": {
+      "orders": [1, 2],
+      "grid_s": 0.04,
+      "velocity_estimator": "causal 0.12s local linear slope at grid points, existing samples only",
+      "grid_sampling": "past samples at or before each grid time; no forward fill from future",
+      "intercept": false,
+      "stability": "AR1 phi in [0,0.9999]; AR2 reflection coefficients bounded in [-0.99,0.99]",
+      "ridge": 0.01,
+      "probability": "point-only; no invented native predictive covariance"
+    },
+    "mixture": {
+      "components": ["CV_KF6", "Damped6_gamma4"],
+      "gates": ["constant", "historical_logistic"],
+      "ridge_grid": [0.01, 0.1],
+      "objective": "training multihorizon true mixture NLL",
+      "not_IMM": true,
+      "region": "moment covariance empirical ellipsoid; true mixture density for NLL",
+      "full_IMM_gate": "defer unless the minimal mixture beats calibrated simple models across development environments"
+    },
+    "random_stop_variance": {
+      "base": "Damped6_gamma4",
+      "mean": "same as Damped6_gamma4",
+      "additional_covariance": "Var[min(h,T)] * (v*v^T + P_vv), T exponential gamma=4",
+      "density": "moment Gaussian working approximation, explicitly not exact stopping-process density",
+      "claim": "variance mechanism hypothesis, not evidence human stopping times are exponential"
+    },
+    "Singer_and_HSMM": "only if diagnostics and simpler controls establish additional need; otherwise record deferral with reason"
+  },
+  "calibration": {
+    "split": "four reserved official-training environments only",
+    "models": "all probabilistic finalists; means unchanged",
+    "density_temperature": "fit scalar affine variance temperature by proper NLL, each source/horizon, shrink log temperature toward pooled-horizon value by n_source_env/(n_source_env+3)",
+    "temperature_bounds": [0.05, 100.0],
+    "mixture_temperature": "affine rescale about total mixture mean; rescale component offsets and component covariances; score resulting true mixture",
+    "region": "environment-record-hand weighted quantiles of original Mahalanobis distance for 90/95; not chi-square after empirical calibration",
+    "region_shrinkage": "same 3-environment log shrinkage to pooled quantile",
+    "density_and_region_distinct": true,
+    "arbitrary_h": "log-linear interpolation between calibrated horizon knots; outside range flag unsupported extrapolation",
+    "exchangeability_guarantee_claimed": false,
+    "new_tail_variant": "Damped6-cal-Student4 uses fixed df=4, calibrated scatter temperature; distinct scatter and covariance"
+  },
+  "diagnostics": {
+    "velocity_memory_leads_s": [0.1, 0.2, 0.5, 1.0, 2.0],
+    "proxy_turn_angle_deg": 60,
+    "proxy_low_speed_dwell_s": 0.1,
+    "age_groups_s": [0.0, 0.2, 0.5, 2.0],
+    "QR_profile_multipliers": [0.25, 0.5, 1.0, 2.0, 4.0],
+    "noise_and_mode_claims": "proxy diagnostics only; pooled mixture fits do not establish physical modes"
+  },
+  "selection": {
+    "point": "inner environment-CV J; within 1% choose simpler; official validation reports development consistency",
+    "probability": "report proper NLL + empirical region coverage + size; prefer lowest validation NLL among models with 95-region coverage >=0.90 at each primary h, if any; no guarantee if none",
+    "calibration_outcomes_not_for_refitting_mean": true,
+    "test_not_for_selection": true
+  },
+  "statistics": {"environment_bootstrap": 1000, "seed": 20261121},
+  "AI_assistance": "OpenAI Codex code, design refinement and analysis assistance; actual app model identifier to be recorded by team"
+}

@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "q1_and_manuscript_manifests": [
+    {
+      "manifest": "第一问/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true,
+      "mismatches": []
+    },
+    {
+      "manifest": "第一问/升级研究/results/v2_frozen_manifest.json",
+      "files": 14,
+      "unchanged": true,
+      "mismatches": []
+    },
+    {
+      "manifest": "第一问/第三轮/results/frozen_manifest.json",
+      "files": 12,
+      "unchanged": true,
+      "mismatches": []
+    },
+    {
+      "manifest": "论文写作准备/结构重写_v2_交付清单.json",
+      "files": 38,
+      "unchanged": true,
+      "mismatches": []
+    }
+  ],
+  "policy_freeze_unchanged": true,
+  "common_roster_groups": 42,
+  "no_query_resource_invariance": true,
+  "budget_violations": 0,
+  "html_external_scripts": [],
+  "html_javascript_syntax_checked": true,
+  "html_browser_runtime_checked": false,
+  "static_figures_visually_inspected": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+  ],
+  "figure_QA": "Chinese glyphs, panel layout, axes, legends and source consistency checked against PNGs",
+  "versions": {
+    "numpy": "2.4.1",
+    "pandas": "3.0.0",
+    "scipy": "1.17.0",
+    "pyarrow": "25.0.0",
+    "matplotlib": "3.10.8",
+    "plotly": "7.1.0"
+  }
+}

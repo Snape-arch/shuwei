@@ -1,0 +1,538 @@
+[
+  {
+    "id": "L001",
+    "file": "main.tex",
+    "original": "Using human operation records from EgoDemo, EgoPro and EgoStandard, we develop a framework progressing from state estimation to active observation and feedback scheduling, evaluated through baseline comparisons, ablations and replay experiments.",
+    "final": "Using human operation records from EgoDemo, EgoPro and EgoStandard, we build a three-part modeling framework for state estimation, active observation and feedback scheduling. We evaluate the framework through baseline comparisons, ablation studies and replay experiments.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "保留三个来源、三问先后关系及三种评价方式，不把框架顺序扩写为第三问直接调用第二问。"
+  },
+  {
+    "id": "L002",
+    "file": "main.tex",
+    "original": "Relative to a random-walk baseline, validation mean distance error, normalized by source scale and macro-averaged across environments, decreases from 3.9223 to 3.3040.",
+    "final": "Validation mean distance error is normalized by source scale and macro-averaged across environments. It decreases from 3.9223 for the random-walk baseline to 3.3040 for the damped filter.",
+    "decision": "采用原建议",
+    "rationale": "归一化、环境宏平均、验证集及两项数值全部保留；damped filter指前句已定义的速度衰减KF。"
+  },
+  {
+    "id": "L003",
+    "file": "main.tex",
+    "original": "Service durations returned after task completion update task-family shifts through a truncated-likelihood posterior.",
+    "final": "After each task completes, we use its returned service duration to update the posterior of the task-family shift under the truncated likelihood.",
+    "decision": "采用原建议",
+    "rationale": "保留完成后才能使用反馈、任务族偏移与截断似然三个条件。"
+  },
+  {
+    "id": "L004",
+    "file": "main.tex",
+    "original": "Under the studied data and scenarios, the framework improves state estimation and active observation decisions, while natural completion feedback improves scheduling returns.",
+    "final": "On the available datasets, the framework improves state estimation and active-observation decisions. In the studied scheduling scenarios, naturally returned service-duration feedback improves average on-time performance.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "三类收益与现有数据/场景限定保留；不改变摘要末段逻辑层次。"
+  },
+  {
+    "id": "L005",
+    "file": "main.tex",
+    "original": "Prediction errors and generalization across environments delimit its applicability.",
+    "final": "Prediction errors and limited generalization across environments restrict these conclusions.",
+    "decision": "采用原建议",
+    "rationale": "对照中文“预测误差与跨环境适用性的局限”；保留两种限制，不将结果推广到任意环境。"
+  },
+  {
+    "id": "L006",
+    "file": "sections/01_introduction.tex",
+    "original": "Reaching, picking, placing and arranging generate changing hand motion, while shelf edges, limbs and moving carts can obscure observations.",
+    "final": "Hand motion changes during reaching, picking, placing and arranging. Shelf edges, limbs and moving carts can also obscure observations.",
+    "decision": "采用原建议",
+    "rationale": "保留四类动作和三类遮挡来源，不新增因果解释。"
+  },
+  {
+    "id": "L007",
+    "file": "sections/01_introduction.tex",
+    "original": "We use these human records for state inference and observation replay, and transfer duration uncertainty to the prescribed scheduling scenarios\\cite{problem}.",
+    "final": "We use these human records for state inference and observation replay. The recorded operation durations and their uncertainty also inform the prescribed scheduling scenarios\\cite{problem}.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "对照中文“将操作时长及其不确定性表征引入既定场景”；原引用仍附在调度场景句，信息接口不变。"
+  },
+  {
+    "id": "L008",
+    "file": "sections/01_introduction.tex",
+    "original": "We assess point error, predictive density and coverage separately; then assess request value and resource use; and finally assess completion, punctuality, tardiness, cost and occupancy.",
+    "final": "For state prediction, we assess point error, predictive density and coverage separately. Observation policies are compared by request value and resource use. Scheduling is assessed by completion, punctuality, tardiness, cost and occupancy.",
+    "decision": "采用原建议",
+    "rationale": "所有指标及分别评价的含义完整保留；三个问题的划分与顺序不变。"
+  },
+  {
+    "id": "L009",
+    "file": "sections/04_problem_one.tex",
+    "original": "CRC checks and acquisition-identifier deduplication yield 69 records in 24 environments, containing 66,070 source timestamps and 132,140 single-hand observations.",
+    "final": "After CRC checks and deduplication by acquisition identifier, the dataset contains 69 records in 24 environments. These records contain 66,070 source timestamps and 132,140 single-hand observations.",
+    "decision": "采用原建议",
+    "rationale": "CRC、去重依据和四项数字全部保留。"
+  },
+  {
+    "id": "L010",
+    "file": "sections/04_problem_one.tex",
+    "original": "We check monotonicity, paired hand channels and quality correspondence, retaining irregular intervals.",
+    "final": "We check timestamp monotonicity, left- and right-hand channel pairing, and the correspondence of quality flags. The actual intervals between successive observations are retained in the recursive updates.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "对照中文时间单调性、双手配对、质量标记对应和保留实际间隔；不新增筛选条件。"
+  },
+  {
+    "id": "L011",
+    "file": "sections/04_problem_one.tex",
+    "original": "Natural degradation without an independent reference supports missingness and recovery analysis, not true-position error.",
+    "final": "When natural degradation has no independent reference, we analyze missingness and recovery but do not calculate true-position error.",
+    "decision": "采用原建议",
+    "rationale": "缺少独立参考这一限定及误差不可评分的边界保持不变。"
+  },
+  {
+    "id": "L012",
+    "file": "sections/04_problem_one.tex",
+    "original": "Fitting scales use the corresponding fitting subset; common evaluation scales retain the earlier convention locked on official training data.",
+    "final": "We estimate fitting scales from the corresponding fitting subset. Common evaluation scales follow the earlier convention locked on official training data.",
+    "decision": "采用原建议",
+    "rationale": "两个尺度来源及评价约定锁定状态不变，未改为用验证或测试数据估计。"
+  },
+  {
+    "id": "L013",
+    "file": "sections/04_problem_one.tex",
+    "original": "In an ideal differentiable, continuously and noiselessly observed path, velocity is the time derivative of position.",
+    "final": "For an ideal differentiable path observed continuously without noise, velocity is the time derivative of position.",
+    "decision": "采用原建议",
+    "rationale": "可微、连续观测和无噪声三个条件全部保留。"
+  },
+  {
+    "id": "L014",
+    "file": "sections/04_problem_one.tex",
+    "original": "This motivates finite predictive memory, while remaining conditional on the velocity estimate used in the diagnostic.",
+    "final": "This diagnostic motivates finite predictive memory, but its interpretation depends on the velocity estimate used.",
+    "decision": "采用原建议",
+    "rationale": "保留经验动机及其对所用速度估计的依赖，不将诊断升级为独立物理测量。"
+  },
+  {
+    "id": "L015",
+    "file": "sections/04_problem_one.tex",
+    "original": "Under the stated second-moment and unbiasedness conditions, the Kalman gain minimizes covariance within linear fusion; with a correct linear Gaussian model it also gives the conditional mean\\cite{kalman}.",
+    "final": "Under the stated second-moment and unbiasedness conditions, the Kalman gain minimizes the error covariance within the class of linear fusion estimators. Under a correct linear Gaussian model, the resulting filtered state estimate is also the conditional mean\\cite{kalman}.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "保留二阶矩、无偏性、估计类限制、正确高斯模型条件及kalman引用。"
+  },
+  {
+    "id": "L016",
+    "file": "sections/04_problem_one.tex",
+    "original": "The source/lead temperature $T_{d,h}$ minimizes weighted calibration NLL, with shrinkage toward the pooled value at that lead.",
+    "final": "We fit the source/lead temperature $T_{d,h}$ by minimizing weighted calibration NLL, then shrink it toward the pooled value at that lead.",
+    "decision": "采用原建议",
+    "rationale": "对照中文校准估计与同一时距汇总值收缩；符号、目标、来源/时距及收缩目标均保留，与附录一致。"
+  },
+  {
+    "id": "L017",
+    "file": "sections/04_problem_one.tex",
+    "original": "Conditional parameter intervals use 100 whole-environment resamples per source, given the selected model, damping and scales; they omit model-selection uncertainty.",
+    "final": "For each source, we calculate conditional parameter intervals from 100 whole-environment resamples. These intervals condition on the selected model, damping and scales, and exclude model-selection uncertainty.",
+    "decision": "采用原建议",
+    "rationale": "每来源100次整环境重采样及未计入选择不确定性的限制均保留。"
+  },
+  {
+    "id": "L018",
+    "file": "sections/04_problem_one.tex",
+    "original": "The interface to Problem 2 therefore supplies the six-dimensional posterior, capture time and forecast functions from returned history only; observation budgets and delays must determine when that information should be refreshed.",
+    "final": "The interface to Problem 2 supplies the six-dimensional posterior, capture time and forecast functions using returned history only. The observation policy determines when to refresh this information under observation budgets and delays.",
+    "decision": "采用原建议",
+    "rationale": "六维后验、采集时刻、预测函数、仅已返回历史及预算/延迟约束全部保留。"
+  },
+  {
+    "id": "L019",
+    "file": "sections/05_problem_two.tex",
+    "original": "A motion-informed risk proxy estimates missing-period losses, a finite-horizon planner values requesting versus waiting, and paired replay corrects the planner's action-value bias.",
+    "final": "We estimate losses during missing observations with a motion-informed risk proxy. A finite-horizon planner then compares the values of requesting and waiting, and paired replay corrects its action-value bias.",
+    "decision": "采用原建议",
+    "rationale": "损失代理、有限时域比较和配对校正三步不变。"
+  },
+  {
+    "id": "L020",
+    "file": "sections/05_problem_two.tex",
+    "original": "Calibration, validation and reused test contain 841, 413 and 772 eligible single-hand windows, respectively, with hierarchical equal weighting over environment, record, hand and window.",
+    "final": "The calibration, validation and reused test sets contain 841, 413 and 772 eligible single-hand windows, respectively. Evaluation uses hierarchical equal weighting over environment, record, hand and window.",
+    "decision": "采用原建议",
+    "rationale": "三组数量与环境—记录—手—窗口层次完整保留。"
+  },
+  {
+    "id": "L021",
+    "file": "sections/05_problem_two.tex",
+    "original": "From the most recent available posterior at $\\ell$, update at its capture time and then propagate to the current $t\\ge a$:",
+    "final": "Starting from the most recent available posterior at $\\ell$, we propagate to the capture time and update with the measurement. We then propagate to the current time $t\\ge a$:",
+    "decision": "采用原建议",
+    "rationale": "原公式与中文同节均包含该顺序；两个数学片段保持原样，未新增更新或使用提前返回信息。"
+  },
+  {
+    "id": "L022",
+    "file": "sections/05_problem_two.tex",
+    "original": "At illustrative tolerances 1.7163, 3.4326 and 6.8653, the largest initial sequence of checkpoints with at least 95\\% empirical marginal coverage lasts 0.1/0.2/0.4 seconds on validation and 0.1/0.3/0.5 seconds on reused test.",
+    "final": "We use illustrative tolerances of 1.7163, 3.4326 and 6.8653. For each tolerance, we find the longest initial sequence of checkpoints with at least 95\\% empirical marginal coverage. In that order, these sequences last 0.1/0.2/0.4 seconds on validation and 0.1/0.3/0.5 seconds on reused test.",
+    "decision": "采用原建议",
+    "rationale": "每项数值及“从起点连续满足边际覆盖”而非任意可接受检查点的含义不变；后文非联合路径保证仍保留。"
+  },
+  {
+    "id": "L023",
+    "file": "sections/05_problem_two.tex",
+    "original": "Future unreturned measurements are replaced in planning by zero-mean innovations and their second moments, giving deterministic summary transition $\\widetilde{\\mathcal T}_k$.",
+    "final": "The planner represents future unreturned measurements by zero-mean innovations and their second moments. This approximation defines the deterministic summary transition $\\widetilde{\\mathcal T}_k$.",
+    "decision": "采用原建议",
+    "rationale": "零均值创新、二阶矩和确定性摘要转移不变，不暗示未来实际观测已知。"
+  },
+  {
+    "id": "L024",
+    "file": "sections/05_problem_two.tex",
+    "original": "With $\\lambda_{\\rm int}=0$, force each first action from the same legal state and follow a fixed empirical-risk DP rule $\\pi_0$ thereafter, replanning separately from each branch's returned information.",
+    "final": "With $\\lambda_{\\rm int}=0$, we force each first action from the same admissible decision state. Each branch then follows the fixed empirical-risk DP rule $\\pi_0$ and replans using its own returned information.",
+    "decision": "采用原建议",
+    "rationale": "零请求惩罚、同合法状态、固定pi0以及各分支自己的已返回信息均保留。"
+  },
+  {
+    "id": "L025",
+    "file": "sections/05_problem_two.tex",
+    "original": "Ridge, additive splines and small trees use online covariance, velocity, age and resource features.",
+    "final": "We compare ridge regression, additive splines and small trees using online covariance, velocity, age and resource features.",
+    "decision": "采用原建议",
+    "rationale": "仅还原中文“修正器比较”，模型集合与特征不变，ridge regression与Ridge是同一方法。"
+  },
+  {
+    "id": "L026",
+    "file": "sections/05_problem_two.tex",
+    "original": "Grid search, random search\\cite{randomsearch} and fixed-kernel GP-EI Bayesian optimization\\cite{bo} each use three seeds and 12 candidate evaluations, sharing the first four points for each seed.",
+    "final": "Grid search, random search\\cite{randomsearch} and fixed-kernel GP-EI Bayesian optimization\\cite{bo} each use three seeds and 12 candidate evaluations. For each seed, the methods share the first four points.",
+    "decision": "采用原建议",
+    "rationale": "两处引用顺序、每方法三个种子/12次评价/每种子前四点共享均不变。"
+  },
+  {
+    "id": "L027",
+    "file": "sections/05_problem_two.tex",
+    "original": "Within 1\\% of the minimum training MSE, prefer smaller correction strength, yielding additive splines with $\\rho=0.6704$, $\\kappa=0.5124$.",
+    "final": "Among candidates within 1\\% of the minimum training MSE, we prefer smaller correction strength. This selects additive splines with $\\rho=0.6704$ and $\\kappa=0.5124$.",
+    "decision": "采用原建议",
+    "rationale": "1%近优规则、较小修正强度偏好、样条及两个参数值不变。"
+  },
+  {
+    "id": "L028",
+    "file": "sections/05_problem_two.tex",
+    "original": "Paired intervals based on four environments are wide, including zero on validation.",
+    "final": "Paired intervals based on four environments are wide; the validation interval includes zero.",
+    "decision": "采用原建议",
+    "rationale": "四个环境、区间较宽和验证集含零均保留，不附加显著性结论。"
+  },
+  {
+    "id": "L029",
+    "file": "sections/05_problem_two.tex",
+    "original": "MSE and MDE expose sensitivity to environment and error measure.",
+    "final": "The MSE and MDE results show that policy comparisons depend on the environment and the error measure.",
+    "decision": "采用原建议",
+    "rationale": "仅澄清原有环境和指标敏感性，不声称新的机制或因果关系。"
+  },
+  {
+    "id": "L030",
+    "file": "sections/05_problem_two.tex",
+    "original": "Reused-test sign accuracy increases from 81.03\\% to 82.96\\%, yet validation single-step paired loss rises slightly while full-window MSE falls.",
+    "final": "On reused test data, sign accuracy increases from 81.03\\% to 82.96\\%. On validation data, single-step paired loss rises slightly, whereas full-window MSE falls.",
+    "decision": "采用原建议",
+    "rationale": "81.03%、82.96%、验证集单步损失上升和整窗MSE下降全部保留。"
+  },
+  {
+    "id": "L031",
+    "file": "sections/05_problem_two.tex",
+    "original": "Always enabling correction degrades training MSE versus covariance DP by about 5.1\\%, 9.2\\%, 11.4\\% and 5.9\\% under short windows, long windows, one request and zero delay.",
+    "final": "When correction is always enabled, training MSE is about 5.1\\%, 9.2\\%, 11.4\\% and 5.9\\% higher than for covariance DP under short windows, long windows, one request and zero delay, respectively.",
+    "decision": "采用原建议",
+    "rationale": "所有百分比、顺序、training与协方差DP对照均不变。"
+  },
+  {
+    "id": "L032",
+    "file": "sections/05_problem_two.tex",
+    "original": "For error--cost tradeoffs, take tolerances 0.25/0.5/1 times the training no-request RMS. Among five request-fee candidates, minimize mean requests subject to at most 5\\% training exceedance.",
+    "final": "To examine error--cost tradeoffs, we set tolerances to 0.25/0.5/1 times the training no-request RMS. Among five request-fee candidates, we select the one with the lowest mean number of requests subject to a training exceedance rate of at most 5\\%.",
+    "decision": "采用原建议",
+    "rationale": "三个容忍度、五个费用候选、平均请求最少及训练超限不超过5%均保留。"
+  },
+  {
+    "id": "L033",
+    "file": "sections/05_problem_two.tex",
+    "original": "Budget/delay planning allocates request opportunities; paired replay corrects their value; resource switching and action gating limit different forms of mismatch.",
+    "final": "The budget- and delay-constrained planner allocates request opportunities. Paired replay corrects action values, while resource switching and action gating address different forms of mismatch.",
+    "decision": "采用原建议",
+    "rationale": "保留预算/延迟、配对校正、两种门控对应不同失配的原有分工。"
+  },
+  {
+    "id": "L034",
+    "file": "sections/06_problem_three.tex",
+    "original": "We model conditional duration from legal prefixes, compare feasible first actions at events, and simulate complete heuristic continuations\\cite{saa,dynamic}.",
+    "final": "We model conditional duration from permitted prefixes. At each event time, we compare feasible first actions by simulating complete heuristic continuations\\cite{saa,dynamic}.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "合法前缀、可行首动作、完整启发式续行及两条引用保持不变。"
+  },
+  {
+    "id": "L035",
+    "file": "sections/06_problem_three.tex",
+    "original": "Let $\\mathcal F_t$ contain current time, cost, equipment zone, completed/attempted jobs, public task attributes, disclosed numerical prefixes and returned service durations, including the posterior derived from them.",
+    "final": "Let $\\mathcal F_t$ contain current time, cost, equipment zone, completed/attempted jobs, public task attributes, disclosed numerical prefixes and returned service durations. It also contains the posterior derived from this information.",
+    "decision": "采用原建议",
+    "rationale": "信息集符号与所有可用项不变，后验仍来自这些已披露信息。"
+  },
+  {
+    "id": "L036",
+    "file": "sections/06_problem_three.tex",
+    "original": "Extract six principal components for each allowed prefix level and combine them with $Y_i=\\log D_i$ in one shrinkage Gaussian joint model.",
+    "final": "We extract six principal components for each allowed prefix level and combine them with $Y_i=\\log D_i$ in one shrinkage Gaussian joint model.",
+    "decision": "采用原建议",
+    "rationale": "每级六个主成分、同一个收缩高斯联合模型及Y的定义不变。"
+  },
+  {
+    "id": "L037",
+    "file": "sections/06_problem_three.tex",
+    "original": "For a punctuality objective, reducing reservation leaves completion unchanged, relaxes admission and cost, and releases equipment no later.",
+    "final": "For a punctuality objective, reducing the reservation leaves completion unchanged and relaxes the admission and cost constraints. It also makes the equipment available no later than under the original reservation.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "准时率目标、完成时刻不变、准入与费用放宽和设备不晚可用均保留；后句动作预算条件完整保留。"
+  },
+  {
+    "id": "L038",
+    "file": "sections/06_problem_three.tex",
+    "original": "Leave-one-training-environment-out group-mean residuals estimate prior scales after subtracting within-group noise and shrinking toward pooled variance:",
+    "final": "We estimate prior scales from group-mean residuals obtained by leaving out one training environment at a time. We subtract the within-group noise contribution to the variance of the group means and shrink the resulting variance estimates toward the pooled variance:",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "训练留一、组均值残差、扣除组内噪声、向汇总方差收缩及后续公式不变。"
+  },
+  {
+    "id": "L039",
+    "file": "sections/06_problem_three.tex",
+    "original": "Use $\\widehat\\theta_{f,t}=\\sum_{u\\in\\Theta}u\\pi_{f,t}(u)$ to shift the joint model's $Y$ mean, leaving covariance unchanged, then draw future duration scenarios.",
+    "final": "We use $\\widehat\\theta_{f,t}=\\sum_{u\\in\\Theta}u\\pi_{f,t}(u)$ to shift the joint model's $Y$ mean while keeping covariance unchanged. We then draw future duration scenarios.",
+    "decision": "采用原建议",
+    "rationale": "后验均值完整公式、仅改Y均值、不改协方差及后续抽样都保留。"
+  },
+  {
+    "id": "L040",
+    "file": "sections/06_problem_three.tex",
+    "original": "Horizon-censored service has no subsequent decision and its hidden complete duration is not used for updating.",
+    "final": "When service is censored at the horizon, no further decision follows. We do not use its hidden complete duration to update the posterior.",
+    "decision": "采用原建议",
+    "rationale": "场景终点截断、无后续决策、不用隐藏完整时长的限定不变。"
+  },
+  {
+    "id": "L041",
+    "file": "sections/06_problem_three.tex",
+    "original": "A separate three-look, all-action-pair Hoeffding--empirical-Bernstein rule\\cite{maurer2009} is distinguished from time-uniform confidence sequences\\cite{howard2021}.",
+    "final": "A separate Hoeffding--empirical-Bernstein rule\\cite{maurer2009} uses three scheduled looks and constructs simultaneous bounds for all action pairs. This rule differs from time-uniform confidence sequences\\cite{howard2021}.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "三次预定观察、全部动作对、两种统计工具及对应引用关系均保留；后句不继承最终规则保证的限定不变。"
+  },
+  {
+    "id": "L042",
+    "file": "sections/06_problem_three.tex",
+    "original": "Among those within 0.2 percentage points of the best validation score, select the smallest action--scenario evaluation count, freezing feedback-adaptive scheduling.",
+    "final": "Among candidates within 0.2 percentage points of the best validation score, we select the one with the fewest action--scenario evaluations. The selected method is feedback-adaptive scheduling, which is then frozen.",
+    "decision": "采用原建议",
+    "rationale": "0.2个百分点近优规则与最少评价量标准不变；前句迁移表现不能下降的筛选条件继续保留。"
+  },
+  {
+    "id": "L043",
+    "file": "sections/06_problem_three.tex",
+    "original": "After the initial difference interval includes zero, models and parameters remain fixed; 120 further seeds and four necessary comparisons are registered before a fixed 7,200-trial precision extension.",
+    "final": "The difference interval from the first confirmation batch includes zero. We therefore keep the models and parameters fixed and register 120 further seeds and four necessary comparisons before a fixed 7,200-trial precision extension.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "含零、模型参数不变、120新种子、四对照、追加前登记及固定7200次均保留。"
+  },
+  {
+    "id": "L044",
+    "file": "sections/06_problem_three.tex",
+    "original": "Difference intervals use 10,000 paired seed-block bootstrap resamples, retaining all cases and mappings within each seed\\cite{bootstrap}.",
+    "final": "We calculate difference intervals from 10,000 paired seed-block bootstrap resamples. Each resample retains all cases and mappings within each seed\\cite{bootstrap}.",
+    "decision": "采用原建议",
+    "rationale": "10000次、种子块配对、全部任务集与映射及bootstrap引用不变。"
+  },
+  {
+    "id": "L045",
+    "file": "sections/06_problem_three.tex",
+    "original": "Matched-order timing is 59.54/72.13/99.48 ms per trial for previous adaptive, final adaptive and feedback-fixed-64.",
+    "final": "With matched evaluation order, mean runtime is 59.54, 72.13 and 99.48 ms per trial for the previous adaptive policy, the final adaptive policy and the feedback-fixed-64 policy, respectively.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "三项耗时、单位、相同计时顺序及对照方法名称不变。"
+  },
+  {
+    "id": "L046",
+    "file": "sections/06_problem_three.tex",
+    "original": "Affine duration calibration scores highly on the first new assignments but reduces mean transfer performance by 2.066 points and worsens nested Brier from 0.178178 to 0.195611; it is not adopted on a single-pool score.",
+    "final": "Affine duration calibration performs well on the first batch of new assignments. However, its mean score on the environment-transfer evaluation is 2.066 percentage points below that of the previous adaptive policy, and the nested Brier score worsens from 0.178178 to 0.195611. We therefore do not adopt it based on its score on a single source pool.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "下降2.066个百分点、两项Brier、首批源池范围和不据单一源池采用的判断全部保留。"
+  },
+  {
+    "id": "L047",
+    "file": "sections/06_problem_three.tex",
+    "original": "Its supported contribution is the observed tradeoff between average punctuality and scenario work on the studied pools.",
+    "final": "On the studied source pools, natural feedback improves average on-time performance, while adaptive scenario allocation reduces the number of action--scenario evaluations.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "保留平均准时率—情景工作量权衡及现有源池限定；不改为任意环境普遍改善。"
+  },
+  {
+    "id": "L048",
+    "file": "sections/07_discussion.tex",
+    "original": "The three problems progress from recognizing state, through acquiring information, to acting under uncertainty.",
+    "final": "The three problems address state estimation, information acquisition and task scheduling, in that order.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "只统一状态估计术语，保留三问依次展开的关系。"
+  },
+  {
+    "id": "L049",
+    "file": "sections/07_discussion.tex",
+    "original": "Problem 1 combines difference-noise analysis and finite-memory diagnostics to select a position--velocity state with fixed-damping KF, while separating density from empirical coverage.",
+    "final": "Difference-noise analysis and finite-memory diagnostics support the position--velocity state and fixed-damping KF in Problem 1. We calibrate the predictive distribution and empirical coverage separately.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "两种分析、位置—速度状态、固定衰减KF和密度/覆盖分开评价均保留。"
+  },
+  {
+    "id": "L050",
+    "file": "sections/07_discussion.tex",
+    "original": "Problem 2 translates loss proxies into request values under budget and delay, corrects action rankings through fixed-continuation paired replay, and limits mismatch through resource transfer tests and online gates.",
+    "final": "In Problem 2, loss proxies determine request values under budget and delay constraints. Fixed-continuation paired replay corrects action rankings; resource transfer tests and online gates limit mismatch.",
+    "decision": "采用原建议",
+    "rationale": "损失代理、固定续行配对回放、资源迁移检验和在线门控的分工均保持不变。"
+  },
+  {
+    "id": "L051",
+    "file": "sections/07_discussion.tex",
+    "original": "Problem 3 updates duration distributions with returned service feedback, improving average punctuality without additional reviews; adaptive common-scenario comparison reduces continuation work.",
+    "final": "Returned service durations update the task-family duration distribution in Problem 3. On the studied source pools, this feedback improves average on-time completion without additional paid reviews. Adaptive scenario allocation reduces the number of action--scenario evaluations.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "平均收益、无额外复核及减少续行工作均保留；不声称所有样本或尾部均改善。"
+  },
+  {
+    "id": "L052",
+    "file": "sections/07_discussion.tex",
+    "original": "The useful transferable object is the framework linking legal information, probability calibration, resource decisions and feedback learning, not its current parameters or score values.",
+    "final": "The framework organizes information access, probability calibration, resource decisions and feedback learning. These modeling principles may transfer to other settings; the current parameters and score values do not establish performance there.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "四个模块及不外推当前参数和性能值的边界完整保留；may保留审慎语气。"
+  },
+  {
+    "id": "L053",
+    "file": "sections/09_q1_proofs.tex",
+    "original": "Model or parameter mismatch can defeat empirical optimality.",
+    "final": "The optimality result need not hold empirically when the model or parameters are mismatched.",
+    "decision": "采用原建议",
+    "rationale": "仍保留模型或参数失配这一条件，不否定前述假设下的线性最优性。"
+  },
+  {
+    "id": "L054",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "A request issued at checkpoint $k$ is first usable at $\\min\\{j>k:t_j\\ge a\\}$; even zero delay obeys scoring before the new request.",
+    "final": "A request issued at checkpoint $k$ first becomes usable at $\\min\\{j>k:t_j\\ge a\\}$. Because the current checkpoint is scored before a new request is issued, even a zero-delay request can first be used at a later checkpoint.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "检查点公式保持不变，保留j>k而非当前评分点即可使用。"
+  },
+  {
+    "id": "L055",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "This supports directly learning action differences, not a global improvement theorem for the final replanning policy.",
+    "final": "The bound supports learning action differences directly. It does not establish global improvement for the final replanning policy.",
+    "decision": "采用原建议",
+    "rationale": "仅改论述，不改误选损失不等式及相同续行条件；仍不提供全局改进保证。"
+  },
+  {
+    "id": "L056",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "The gate uses environment-omission disagreement $\\hat\\sigma_g(s)=\\operatorname{sd}_e[g_\\phi^{(-e)}(s)]$; proposed flips require support and $|\\widehat G|>\\kappa\\rho\\hat\\sigma_g$.",
+    "final": "The gate uses disagreement among leave-one-environment-out models, $\\hat\\sigma_g(s)=\\operatorname{sd}_e[g_\\phi^{(-e)}(s)]$. A proposed action flip is accepted only when the current state lies within the training support domain and satisfies $|\\widehat G|>\\kappa\\rho\\hat\\sigma_g$.",
+    "decision": "按用户审阅修正后采用",
+    "rationale": "两个数学片段、留一环境模型分歧和门控双条件均保持不变。"
+  },
+  {
+    "id": "L057",
+    "file": "sections/10_q2_proofs.tex",
+    "original": "This measures environmental fit agreement, not a strict confidence interval.",
+    "final": "This disagreement measures how consistently models trained on different environment subsets predict at the same state. It is not a strict confidence interval.",
+    "decision": "采用原建议",
+    "rationale": "仍仅描述不同环境拟合的一致性，不赋予统计置信保证。"
+  },
+  {
+    "id": "L063",
+    "file": "sections/13_common_evidence.tex",
+    "original": "These expose heterogeneity, not a common stage taxonomy or grounds for held-out-model reselection.",
+    "final": "These results show heterogeneity. They neither define a common stage taxonomy nor justify model reselection using held-out results.",
+    "decision": "采用原建议",
+    "rationale": "操作片段异质性、不是统一阶段标签、不能据保留集重新选模型的边界均保留。"
+  },
+  {
+    "id": "L064",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Split them into contiguous single-hand flagged runs; a run's recorded span is last minus first flagged timestamp, zero for a singleton, not the true occlusion duration.",
+    "final": "We group these observations into contiguous flagged runs for each hand. A run's recorded span is the last flagged timestamp minus the first; it is zero for a singleton and is not the true occlusion duration.",
+    "decision": "采用原建议",
+    "rationale": "按手连续段、末时刻减首时刻、单帧为零和不等于真实遮挡时长全部保留。"
+  },
+  {
+    "id": "L065",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Jobs are sorted by ID and draw independently with replacement from source-family rows in official index order, using Python \\texttt{random.Random(seed).choice}.",
+    "final": "We sort jobs by ID and draw a source-family row independently with replacement for each job. The rows follow official index order, and sampling uses Python \\texttt{random.Random(seed).choice}.",
+    "decision": "采用原建议",
+    "rationale": "任务ID排序、独立有放回、来源族行、官方索引顺序及Python函数原样保留。"
+  },
+  {
+    "id": "L066",
+    "file": "sections/13_common_evidence.tex",
+    "original": "Paid reviews occupy one scenario second and cost one unit, exposing cumulative source prefixes 0.6 then 1.0 seconds; waiting alone does not reveal additional samples.",
+    "final": "Each paid review occupies one scenario second and costs one unit. Reviews expose cumulative source prefixes of 0.6 and then 1.0 seconds. Waiting alone does not reveal additional samples.",
+    "decision": "采用原建议",
+    "rationale": "一场景秒、一费用单位、累计0.6再1.0源秒和等待不披露的规则全部保留。"
+  },
+  {
+    "id": "L058",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "If $P\\succeq0,Q\\succeq0,R\\succ0$, prediction and Joseph update are sums of positive-semidefinite congruences and remain positive semidefinite, independently of Gaussian empirical errors.",
+    "final": "If $P\\succeq0,Q\\succeq0,R\\succ0$, prediction and Joseph update are sums of positive-semidefinite congruences and remain positive semidefinite. This property does not require empirical errors to be Gaussian.",
+    "decision": "采用原建议",
+    "rationale": "P/Q/R的矩阵条件、半正定性质和不要求经验高斯均保留；不增加独立性假设。"
+  },
+  {
+    "id": "L059",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "For fixed realized task durations, reducing each reservation to 0.2 seconds can nonanticipatively mimic a feasible policy with unchanged on-time completion and no greater cost, provided enough action budget remains for waits until the original equipment-availability times.",
+    "final": "Fix the realized task durations. If enough action budget remains for waits until the original equipment-availability times, reducing each reservation to 0.2 seconds allows a nonanticipative policy to mimic the original feasible policy. On-time completion is unchanged and cost is no greater.",
+    "decision": "采用原建议",
+    "rationale": "0.2秒、相同时长实现、合法额外等待、原可行策略、非预见性和费用不增全部保留；未删去200动作条件所在上下文。"
+  },
+  {
+    "id": "L060",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "Fixed priors, conditional parameters from disclosed prefixes and already-returned complete feedback make multiplication, summation and normalization measurable functions of legal history.",
+    "final": "The priors are fixed, the conditional parameters come from disclosed prefixes, and complete feedback has already returned. Under these conditions, multiplication, summation and normalization are measurable functions of admissible history.",
+    "decision": "采用原建议",
+    "rationale": "固定先验、合法前缀参数、已完整返回反馈及三种运算的可测性均保留。"
+  },
+  {
+    "id": "L061",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "Bayes-optimal feasible policies allowed free feedback include every policy that ignores it, so optimal expected return cannot decrease.",
+    "final": "The feasible policy class that permits free feedback includes every policy that ignores it. Allowing free feedback therefore cannot decrease Bayes-optimal expected return.",
+    "decision": "采用原建议",
+    "rationale": "对照中文“允许获取免费反馈的贝叶斯最优策略类包含全部忽略反馈的策略”；此项需要特别检查不引入具体启发式收益保证。"
+  },
+  {
+    "id": "L062",
+    "file": "sections/11_additional_proofs.tex",
+    "original": "The bound addresses finite-candidate estimation under the assumed simulator, not globally optimal continuation or unknown environments; empirical adaptive elimination cannot directly use this fixed-$M$ result.",
+    "final": "The bound concerns finite-candidate estimation under the assumed simulator. It does not establish globally optimal continuation or performance in unknown environments. The empirical adaptive elimination rule cannot directly use this fixed-$M$ result.",
+    "decision": "采用原建议",
+    "rationale": "假定模拟器、有限候选、非全局最优、未知环境与固定M不能直接套用于自适应淘汰的限制全部保留。"
+  },
+  {
+    "id": "L067",
+    "file": "tables/sensitivity.tex",
+    "original": "Local frozen-model perturbations: relative J change; negative values improve error.",
+    "final": "Local perturbations of the frozen model: relative change in J; negative values indicate lower error.",
+    "decision": "采用原建议",
+    "rationale": "仍为冻结模型局部J相对变化；表内所有扰动和数值不变。"
+  }
+]

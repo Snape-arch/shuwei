@@ -1,0 +1,1794 @@
+
+===== A20201007807.pdf.txt =====
+
+PDF p14
+Team # 20201007807                                                                Page 14 of 30
+
+
+
+
+                          Figure 5.2 Scatter plot of various variables
+5.2.4 Model verification and prediction
+                   Table 5.6 Multiple linear regression model parameters
+                              Estimated regression
+ Regression coefficient                               Regression coefficient confidence interval
+                                  coefficient
+          β0                     -373.090689            -670.6245759         -75.55680218
+          β1                    0.349584666              0.309379487          0.389789845
+          β2                    0.000126369                1.11E-05           0.000241639
+          β3                    439.3917091              166.3023334          712.4810849
+          β4                      6.71E-05                -4.75E-05           0.00018159
+          β5                      -9.00E-05             -0.000184965            5.01E-06
+          β6                          0                       0                     0
+          β7                    0.000672343             -0.000754729          0.002099415
+          β8                    0.000384695             -0.000942795          0.001712185
+          β9                    -0.113261745             -0.18865571         -0.037867781
+          β10                   2.182036516              0.944510141          3.419562891
+
+
+
+
+                            Figure 5.3 Results of residual analysis
+
+
+PDF p15
+Team # 20201007807                                                                   Page 15 of 30
+
+
+     According to the analysis of the results in Figure 5.3, the 18th and 40th points
+are abnormal points, so these two abnormal points can be deleted, and linear
+regression is performed again to obtain the coefficients, coefficient confidence
+intervals and statistics of the improved regression model. After removing the
+abnormal data, see Table 5.7 and Figure 5.4.
+            Table 5.7 Parameter optimization of multiple linear regression model
+                                Estimated regression
+ Regression coefficient                                 Regression coefficient confidence interval
+                                    coefficient
+          β0                      -171.4007366            -386.2574491           43.45597589
+          β1                      0.327537806             0.299294865            0.355780747
+          β2                      0.000118862               3.90E-05             0.000198702
+          β3                      104.1373206             -157.2434502           365.5180913
+          β4                      0.000153119               6.28E-05             0.000243455
+          β5                      -0.000101732            -0.000165308            -3.82E-05
+          β6                            0                       0                     0
+          β7                      0.000313141             -0.000624109           0.001250392
+          β8                      0.001143465             0.000254408            0.002032521
+          β9                      -0.10962026             -0.157723579          -0.061516941
+          β10                     1.364138211             0.439436475            2.288839946
+R2=0.990597884160960, F=316.077115338568, P=5.58648384590134e-25, s2=1203.96602524114.
+
+
+
+
+                          Figure 5.4 Residual analysis optimization results
+     The multiple linear regression equation can be drawn from the table as:
+     y=-171.401+0.328x1+0.0001x2+104.137x3+0.00015x4-0.0001x5+0.0003x7+0.001
+1x8-0.110x9+1.364x10                                                      (formula*)
+
+
+
+
+                     Figure 5.5 Comparison of model prediction results
+
+
+PDF p16
+Team # 20201007807                                                         Page 16 of 30
+
+
+5.3 Question 3: model optimization adjustment
+5.3.1 Introduction
+      In linear regression analysis, the processing of time series data is different from
+cross-sectional data. Starting from past experience, select one of the variables as the
+analytic variable, and then directly regress the variable, usually using ordinary least
+squares method to estimate the parameter, the estimated parameter is called the OLS
+parameter estimator, and then a series of statistics test and metrology test, finally
+establish the functional relationship between variables, so as to get meaningful
+conclusions.
+      For time series data, if all variables are stable, it could directly perform
+regression, but if the series is not stable, then it need to pass the cointegration
+verification. After the verification is passed, the regression could be performed,
+otherwise there would be "false regression". Linearity means that the OLS parameter
+estimator no longer obeys a certain established distribution (such as a normal
+distribution), which results in the statistical verification based on the distribution
+being no longer reliable, thus affecting the final conclusion.
+5.3.2 Import experimental raw data
+      This question first imports the data into the Matlab software and runs it to get
+figures 5.6, which provides a basis for the establishment and optimization of the
+following model, and then performs a stationarity test on the original data.
+
+
+
+
+                      Figure 5.6 Import raw data into analysis chart
+5.3.3 Statistical model ARMA modeling process
+      The full name of the ARMA model is the autoregressive moving average model.
+It is an important method for studying time series. It is composed of an autoregressive
+model (referred to as AR model) and a moving average model (referred to as MA
+model) based on "hybrid". Its basic idea is: some time series are a group of random
+variables that depend on time (t). Although the individual sequence values
+constituting the time series are uncertain, the changes in the entire series have certain
+regularity, and it can use the corresponding mathematical model to make approximate
+description. Through the analysis and research of this mathematical model,
+understand the structure and characteristics of the time series, and achieve the optimal
+prediction in the sense of minimum variance could be more fundamentally. The
+specific modeling process is shown in Figure 5.7.
+      Since the ARMA model is a model in the field of statistics, it must first meet the
+precondition of sequence stationarity. This is because the same distribution of samples
+is required in the theorem of large numbers and the central theorem (here the same
+distribution is equivalent to the stationarity in the time series), and many models in
+the field of statistics are based on the theorem of large numbers and the central limit
+theorem Under the preconditions, if it is not met, many conclusions are unreliable.
+      (1) MA model
+      If a stationary time series X t , t  0,1,2,... is satisfied for any t:
+
+
+PDF p17
+Team # 20201007807                                                                                          Page 17 of 30
+
+
+                                     X t  Z  1Z t 1   2 Z t  2  ...   q Z t  q
+       Z t  ~ WN (0,  ), j , j  1,2,..., q is constant, X t , t  0,1,2,... is called the
+                             2
+
+
+moving average process of order q.
+    (2) AR model
+    If a stationary time series X t , t  0,1,2,... is satisfied for any t:
+                         X t  1 X t 1  2 X t  2  ...   p X t  p  Z t
+       Zt  ~ WN(0, 2 ),i , i  1,2,..., p             is constant,        Xt , t  0,1,2,... is called the
+autoregressive process of order p.
+     (3) ARMA model
+     If a stationary time series X t , t  0,1,2,... is satisfied for any t:
+            X t  1 X t 1  2 X t  2  ...   p X t  p  Z t  1Z t 1   2 Z t  2  ...   q Z t  q
+       Z t  ~ WN (0,  2 ), i , j , i  1,2,..., p, j  1,2,..., q is constant, X t , t  0,1,2,... is
+the autoregressive moving average process of order ( p, q) .
+
+
+
+
+                                 Figure 5.7 ARMA model modeling flowchart
+5.3.4 Stationarity of time series
+       The purpose of studying time series is to find the law of its development.
+Naturally, the characteristics of time series would not change with the shift of time,
+that is to say, it must have a certain degree of stability. Stationary time series could be
+divided into strictly stationary time series and wide stationary time series. In practical
+problems, it is difficult to determine the probability distribution of a strictly stationary
+time series. Here only consider its numerical characteristics, that is, wide stability.
+       (1) Autocovariance function and autocorrelation function
+       Suppose X t , t  T  is the second moment process, and make any r , s  T in
+  (r , s )  Cov ( X  , X s )  E ( X   EX  )( X s  EX s ) ,   (,) is called autocovariance
+function for Xt .
+     The autocorrelation function of two random variables X and Y is defined as
+follows:
+                                        Cov ( X , Y )
+                               x, y 
+                                       Var ( X )Var (Y )
+
+
+PDF p18
+Team # 20201007807                                                                                        Page 18 of 30
+
+     (2) Partial autocorrelation function
+              (1)  Corr ( X 2 , X 1 )
+              (k )  Corr ( X k 1  Psp1, X ,..., X  X k 1 , X 1  Psp1, X ,..., X  X 1 ), k  2
+                                                  2     k                        2    k
+
+
+     Psp1, X 2,..., X k  represents he projection mapping from H to sp1, X 2 ,..., X k . Hilbert
+space is called the partial autocorrelation function (PACF) of the stationary process
+for  () .
+      (3) Stationarity test
+      Stationarity testing mainly has the following two methods: one is a graphical
+testing method that makes judgments based on the characteristics of the ACF and
+PACF charts of the data. The other is a method of constructing test statistics and
+conducting hypothesis testing. Use a combination of ACF diagram, PACF diagram
+and time series diagram to determine the stationarity of the sequence.
+5.3.5 Determine the order of the ARMA model
+      The randomness of the time series refers to the feature that there is no correlation
+between the items in the time series. Using autocorrelation analysis chart to judge the
+randomness of time series, generally give the following criteria:
+      (1) If the autocorrelation function of the time series basically falls within the
+confidence interval, the time series has randomness.
+      (2) If more autocorrelation functions fall outside the confidence interval, it is
+considered that the time series is not random.
+
+
+
+
+Figure 5.8 ACF diagram of autocorrelation function. Figure 5.9 PACF diagram of partial
+autocorrelation function
+      According to figure 5.8 and figure 5.9, it could be seen that after taking the
+natural logarithm of the original time series and making the first-order difference, the
+series basically reached a plateau, so the ARMA model was ordered to find the final
+time series. The model is used to fit the rebar demand. According to this standard, the
+p and q values are a bit too large. Therefore, running Matlab software to calculate the
+AIC value of the ARMA time series analysis model, we can get p=2 and q=3 for the
+model.
+5.3.6 Residual error test
+      In order to ensure that the determined order is appropriate, a residual test is also
+required. The residual is the residual signal after subtracting the signal fitted by the
+model from the original signal. If the residuals are randomly distributed and not
+autocorrelated, it means that the residuals are a white noise signal, which means that
+all useful signals have been extracted into the ARMA model.
+
+
+
+
+                              Figure 5.10 Series of residual test results
+
+
+PDF p19
+Team # 20201007807                                                           Page 19 of 30
+
+
+
+
+                              Figure 5.11 Residual QQ graph
+     The figure above is the result of the residual test. Standardized Residuals is to
+check whether the residuals are close to the normal distribution, the ideal residuals
+should be close to the normal distribution; ACF and PACF test the autocorrelation and
+partial autocorrelation of the residuals, and the ideal result should not be beyond the
+blue line in the figure. The last QQ graph is to test whether the residuals are close to
+the normal distribution. The blue dot should be close to the red line in the ideal result.
+The above test could prove that the residuals are close to the normal distribution and
+independent of each other, and the ARMA modeling can be considered to meet the
+requirements.
+5.3.7 Model prediction
+     The gray line in the above figure is the data used for training, the black line is the
+prediction of future values, and the red line is the upper and lower limits of the 95%
+confidence interval. In other words, there is 95% probability that the true value of the
+future would fall within this range. It could be seen that the results of long-term
+forecasting using the ARIMA method are trending.
+
+
+
+
+                             Figure 5.12 Forecast result graph
+
+6 The assessment and promotion of model
+6.1 Advantages
+     (1) Compared with the traditional analysis method of influencing factors for the
+forecast of rebar demand, the modeling ideas and process in this paper have the
+characteristics of comprehensive consideration, simple and convenient operation,
+accurate prediction results and strong model interpretation ability, which have certain
+
+
+PDF p20
+Team # 20201007807                                                          Page 20 of 30
+
+
+theoretical significance and practical effects.
+     (2) For other methods of screening and processing data, since it is difficult to
+eliminate the relevant influences between the variables, it takes a lot of time and
+energy to screen the main modeling variables. Principal component analysis could
+eliminate this relevant influence, making it relatively easy to select the main modeling
+variables.
+     (3) Regression analysis could accurately measure the degree of correlation
+between various factors and the degree of regression fitting, and improve the effect of
+the prediction equation. The multiple regression analysis method is more suitable for
+using when actual economic problems are affected by multiple factors.
+     (4) The time series model only needs endogenous variables and does not need to
+rely on other exogenous variables. It has memory and the past trend of futures prices
+more or less affects the futures prices of the current trading. Therefore, the time series
+model could have an accurate prediction of the futures closing price.
+
+6.2 Disadvantages
+      (1) This article mainly screened the influencing factors of rebar demand by
+dimensionality reduction, and then established a rebar demand forecast model based
+on the selected main modeling variables, and carried out relevant verification and
+analysis. Due to the limited research time, it is inevitable to have some shortcoming in
+the innovation and improvement of the model, which need to be further improved.
+      (2) There are many factors that affect the demand for rebar. By the preliminary
+observation and principal component analysis, the main influencing factors selected in
+this paper are not comprehensive enough, and there are human subjective factors,
+therefor, the plan needs to be further improved.
+      (3) The time series forecasting method does not consider the influence of
+external factors for the time series, so there is the defect of forecast error. When
+encountering large changes in the outside world, there would often be large deviations.
+The time series forecasting method is more effective for short and medium term than
+long-term forecasting.
+
+6.3 Promotion
+      In this paper, establishing a multiple linear regression model and a time series
+analysis model through the problem analysis and assumptions, to forecast the demand
+of rebar, and realize the corresponding forecasting function. At the same time, in order
+to complete the forecast of China steel demand in the future, it is necessary to conduct
+an in-depth analysis for the related variables of possible future trend, and use this
+model as a basis to predict the steel demand. The future value of the variable could be
+estimating based on the growth of variables and the actual situation in China. At the
+same time, based on the demand forecasting model established in this article,
+combined with the development of computer software, the corresponding demand
+forecasting APP could be developed, which would promote the development of the
+steel market in the future and have practical significance.
+
+
+===== A202011252167.pdf.txt =====
+
+PDF p16
+Team#202011252167                                                                                                     Page 15 of 32
+
+
+Finally, according to the normalized results of different conditions that affect and
+restrict the same factor, the "mean filtering" method in engineering is used to synthesize
+a final result. The details are as follows:
+                                             Q               = (Q + Q + Q + ... + Q ) / n
+                                                  final             1               2              3   n
+
+
+
+According to the above normalization method, the corresponding digitization of the
+mathematical model is performed.
+Bulid Model
+The first layer (input layer): the input is introduced into the neural network.
+                                                  （1）               （1）
+                                       Out = In = x, i = 1,2,..., m
+                                                  i                 i
+
+
+The second layer (hidden layer):
+                                                       n
+
+                                      In =  w • Out , j = 1,2,...,l
+                                        （2）                    （1）                      (1)
+                                         i                     ij                       i
+                                                      i =1
+
+
+                                      Out = f ( In ), j = 1,2,...,l
+                                             ( 2)                       ( 2)
+                                              j                         j
+
+
+
+
+Among them is the transfer function, the tangent function Sigmoid function is used here
+                                                             f ( x) = tanh( x)
+The third layer (output layer):
+                                                                                l
+
+                              y = Out = In =  w • Out , k = 1,2,..., n
+                                  k
+                                             ( 3)
+                                             k
+                                                                ( 3)
+                                                                k
+                                                                                              ( 2)
+                                                                                              jk
+                                                                                                       ( 2)
+                                                                                                       j
+                                                                               j =1
+
+
+
+
+Among them, m, n, l respectively represent the number of input layer nodes, the
+number of output layer nodes, According to this question, m=8 and n=1 can be directly
+
+determined. As for l ,it cannot be determined directly, but the empirical formula is used
+here:
+                                             l = m + n +  ,  [1,10]
+To determine its initial value l=10
+Solve model
+For the demand model based on the BP neural network established above, we use the
+convenient and practical MATLAB neural network toolbox to solve it.
+Data Classification:
+
+          Training                                              70%                                           166 samples
+         Validation                                             15%                                            35 samples
+          Testing                                               15%                                            35 samples
+
+The structure diagram of BP neural network is shown in Figure 1.
+
+
+
+
+                      Figure 1 Neural network structure diagram
+
+The training results are shown in Figure 2.
+
+
+PDF p17
+Team#202011252167                                                            Page 16 of 32
+
+
+
+
+                             Figure 2 Training result graph
+
+It can be seen from Figure 2 that the algorithm has reached 10^-5 through 8 trainings
+of mse, and 11 times it has reached a lower mse of 10^-19.
+
+The test and verification results are shown in Figure 3
+
+
+
+
+                            Fa                            Fb
+
+
+
+
+                            Fc                            Fd
+Figure a shows the fit between the training data and the Output data; Figure b shows
+the fit between the verification data and the Output data; Figure c shows the fit between
+the test data and the Output data; Figure d shows the fit between the total data and the
+
+
+PDF p18
+Team#202011252167                                                         Page 17 of 32
+
+
+Out data field Degree situation
+                         Figure 3 Test and verification results
+
+It can be seen from Figure 3 that our BP neural network model has better realized the
+function of China's rebar demand forecasting, and the total fit R=0.95688.
+4.2.4ARIMA- Grey neural network Model
+The key to the key construction process of the combined forecasting problem is to
+determine the weight of the single inch model used. After the construction of the
+ARIMA time series model and the gray neural network model is completed, the error
+minimization is used as the goal, the final model weight is determined, and the
+construction of the combined forecasting model is completed. The average absolute
+percentage error (MAPE) is selected as the weighted average of the inverse error The
+error index in the law. The average absolute percentage error of a single prediction
+model is as
+
+                                       ARIMA                  Grey neural network
+
+           MAPE                  0.502658105668319          0.357962103933918
+
+
+According to the weighted average method of reciprocal error, we get their we
+ights respectively,
+                              3.57: 5.03 ≈ 1: 1.40
+Get the following result graph：
+
+
+
+
+5. Strengths and Weakness
+
+5.1 Strengths
+
+
+PDF p19
+Team#202011252167                                                              Page 18 of 32
+
+
+For question one: when choosing the demand of rebar indexes, we use the gray
+correlation analysis to verify the correlation between indicators and rebar needs through
+hot trying to eliminate the influence of the poor correlation between variables, so that
+the selected index is more normative and accuracy, more in line with the actual
+operation situation, is conducive to the establishment of the model.
+For question two: by ARIMA time series model and grey neural network model to
+predict the demand for rebar and analysis, the theory of ARIMA time series model is
+complete, has good interpretability, gray neural network model is combined with the
+grey forecasting model and neural network model, this model has high forecast
+accuracy of the data.
+For question three: By correcting the data so that the data is the real data of data update
+time, the model is optimized and the prediction is made again, which can make the
+prediction result more consistent with the actual operation situation.
+
+5.2 Weakness
+
+For question one： The data we initially filtered may not be the best data or may have
+
+missed some of the more important data. And we can make use of the data is limited,
+to some extent is not entirely an accurate reflection of the demand for rebar, in addition
+to this, we obtain some data is missing, we use mathematical method to fill, but there
+were some error with the actual situation, so we can only use the model to more
+accurately predict the demand of the rebar.
+For question two: we choose ARIMA time series model for data has the certain
+requirement, need us to do a lot of data preprocessing, which to some extent, increased
+the complexity and difficulty of forecasting, spent more time, gray neural network
+model of black box modeling process makes it interpretability of the poor, and we just
+use our chosen index, did not take advantage of all the indicators, however, in fact, there
+are a lot of the demand of rebar indicators. In addition, practical factors will also have
+an impact on the demand for rebar. For example, the outbreak of the epidemic this year
+will inevitably have an impact on the demand for rebar to a certain extent. We ignored
+these factors in the process of building the model, but these factors actually exist.
+For question 3: We used mathematical methods to correct the data so that the data could
+be updated to the real data of the time. This could only make the data closer to the real
+data, but it was not the real data. There was still a certain degree of error, which would
+also lead to some errors in our prediction results.
+
+6. Conclusion
+
+                                  Recommendation
+With the rapid development of economy, all aspects of Our country are rapidly
+improving, including the increase in the demand for steel, and rebar is one of the most
+important steel.
+Through the selection, analysis and prediction of various indicators affecting Rebar
+Steel from 2016 to 2020, we found that the eight indicators with the greatest impact on
+
+
+PDF p20
+Team#202011252167                                                             Page 19 of 32
+
+
+Rebar Price, Steel Production, Fin Revenue, Construction Area, Steel Volume, Cement
+Rate, PPP and PMI respectively. In addition, it is concluded that the demand for rebar
+shows a relatively stable growth trend in the future. Therefore, our suggestion for the
+steel market is to timely adjust the price of steel and appropriately increase the
+production of steel. The government's income is an external uncontrollable factor. If the
+government's income is high, it can increase the subsidy for the steel market. If the
+government's income is lower than before, it will correspondingly reduce the subsidy
+for the steel market, so the expansion mode of steel production can be appropriately
+reduced.
+Market supply of rebar industry refers to a certain amount of goods or services that
+producers are willing and able to provide at each price level in a certain period of time.
+Market demand of rebar industry refers to the desire of the downstream to be able to
+buy and willing to buy a specific commodity. It shows the quantity of a certain
+commodity that an individual is willing to buy in a certain period of time as the price
+rises and falls with other factors remaining unchanged.
+But in fact, because this year appeared COVID - 19 outbreak, during the outbreak of
+all basic construction to cease, and during that time, the demand for steel is decreased,
+but after the outbreak to return to work and production, the demand for steel will greatly
+enhance, so from the perspective of national macroeconomic regulation and control
+should be leaning to steel production, we will deepen reform of the structural steel
+industry supply side and prevent shortage situation from the point of view of
+commodities trading, can be appropriate to increase investment of rebar futures. The
+epidemic has also had an impact on minerals and finance, which will adversely affect
+the steel market to a certain extent. Therefore, the price of rebar should be controlled
+within a certain range and should not increase or decrease too much.
+In addition, due to the impact of the Trade war between China and the United States
+and the global market downturn, China's steel export volume has decreased, which has
+also had a significant impact on the production of steel market, and experts predict that
+the demand for rebar will also be slightly reduced.
+However, the steel market will still develop in a relatively stable form, just as we
+predicted in the model, with a relatively stable growth trend. Although there will be
+some unexpected factors leading to large fluctuations, it will recover to a stable state
+within a certain period of time.
+To sum up, proper regulation of the production and pricing of rebar is a very important
+means to cope with the changing demands of rebar market. After the comprehensive
+influence of all aspects, we come to the conclusion that the production of rebar should
+be expanded appropriately and the price of rebar should be raised to a small extent, but
+the income of enterprises in the steel market will decrease to a certain extent.
+
+References
+[1] CHAI Zhi-jun. An improved grey BP neural network prediction model.2020(10).
+[2] MA Xiong-wei. Application of Grey neural network model in pork Price Forecasting.
+2008(8).
+[3] YANG Guo-hua. Improvement and application of GM_1_1 grey forecasting
+
+
+===== B20201008820.pdf.txt =====
+
+PDF p12
+Team # 20201008820                                                           Page 12 of 25
+
+
+interval through a certain linear transformation. The standardized data eliminates the
+order of magnitude difference between the input quantities. For example, there is a
+large order of magnitude difference between stock price and trading volume. If it is
+not standardized, when the neural network calculates the weights and thresholds, the
+weights and thresholds related to trading volume may become very small.
+
+4.2.2 MSEs in BP neural network
+    The MSE is the average of the sum of squares of the distances that each data
+deviates from the true value. The formula of MSR can be described as follows:
+                                      1     𝑁𝑠
+                             𝑀𝑆𝐸 =       ∑ (𝑂𝑡 − 𝑇𝑡 )2
+                                      𝑁𝑠    𝑡=1
+                                        Formula 2 MSE
+     The 𝑁𝑠 , 𝑂𝑡 , 𝑇𝑡 are the Total number of samples, Neural network prediction output
+value and the True value of data. In this paper took the last 20 days of transaction data of
+the three stocks as the true value, the BP neural network prediction data is used as the
+prediction output value to get MSE results.
+     Obviously, the smaller the value, the more accurate the prediction is.
+     To show the prediction effect of the BP neural network more clearly, this paper
+introduced a prediction accuracy P_BP of the BP network:
+                                             ∑𝑡 |𝑂𝑡 − 𝑇𝑡 |
+                               𝑃_𝐵𝑃 = 1 −
+                                               ∑𝑡 |𝑇𝑡 |
+                            Formula 3 BP network prediction accuracy
+    The value of P_BP is between 0-1, the closer to 1, the higher the accuracy of the
+BP network is, the closer to 0, the lower the accuracy of the BP network is.
+
+4.2.3 Training the BP neural network
+     According to the algorithm, we used the neural network toolbox within MATLAB
+to set data from day 1 to day 1154 as the training set to train the neural network.
+     During training, we used 6 variables: open, high, low, close, volume, and turn as
+the input vector of the network, and the closing price predicted by BP as the output
+value. Its neural network structure is shown in the figure below:
+
+
+PDF p13
+Team # 20201008820                                                               Page 13 of 25
+
+
+
+
+                              Figure 10 BP neural network structure
+
+
+     After setting hidden layers from 5 to 15 to obtain 10 BP neural networks with
+different structures, we now have 10 MSE results:
+
+                     Hidden
+                               000400(SZ)       002281(SZ)       600519(SH)
+                     layers
+                       5       1.0791e-04          0.0014            4.5212
+                       6       1.0195e-04          0.0012            0.6403
+                       7       1.0619e-04          0.0074           14.8985
+                       8       1.9262e-04          0.0020           13.9506
+                       9       1.1088e-04          0.0021           10.0021
+                      10       6.7878e-05          0.0061           11.0084
+                       11      1.0279e-04          0.0056           30.2759
+                      12       3.1877e-05          0.0031            2.7188
+                      13       1.4911e-04          0.0042           13.3483
+                      14       2.0274e-04          0.0015           11.5916
+                      15       1.2799e-04          0.0028           13.1531
+                      Table 1 Different MSE results of different hidden layers
+
+
+     Through the data in this table, we can know the optimal number of hidden layers
+of the BP neural network required to predict the closing price of each stock. For
+002281.SZ, the number of layers is 6 and the BP neural network has the best
+prediction currently. Similarly, we can find that for 600519.SH, the number of layers
+is 6 and for 000400.SZ, the number of layers is 12.
+
+
+PDF p14
+Team # 20201008820                                                         Page 14 of 25
+
+4.2.4 Predictions of BP neural network
+     According to the above results, we have obtained the best BP neural network
+structure for the three stocks with stocks.
+     Thus, we use the last 20 data as the test set samples and input the trained BP
+neural network to obtain the predicted values, and then we compare this value with
+the stock original data set, and comparisons as follows:
+
+
+
+
+                       Figure 11 BP network prediction output(000400.SZ)
+
+
+
+
+                       Figure 12 BP network prediction output(600519.SH)
+
+
+PDF p15
+Team # 20201008820                                                          Page 15 of 25
+
+
+
+
+                        Figure 13 BP network prediction output(002281.SZ)
+    From the comparison of Figure 10 to Figure 12, we can see that the predicted
+value of the BP neural network is very close to the true value, indicating that our
+model is fitting very well. To show the accuracy of the BP model in this article more
+clearly, we use the accuracy rate P_BP to express it more intuitively:
+                          000400(SZ)       002281(SZ)       600519(SH)
+                P_BP        96.11%          95.85%           97.90%
+                           Table 2 BP network prediction accuracy rate
+
+4.3 Stock Price Reverse Model
+4.3.1 Definitions of the model
+     (1) Continuous rise and continuous fall: Rising or falling for 𝑎 consecutive days
+does not require that the daily K-line for 𝑎 days are both positive or negative. In fact,
+this situation is rare in the stock market (especially when 𝑎 >=5). In most cases,
+most stocks will undergo minor adjustments on a certain day or a few days, even in a
+market that has risen or fallen sharply. Therefore, considering the actual situation, we
+changed the definition of continuous rise and continuous fall. Within 𝑎 days, the
+stock's rise or fall reaches the set value and then it is defined as continuous rise or
+continuous fall.
+    (2) Stock price rise reversal point: Decline for 𝑏 consecutive days and then rise
+for 𝑏 consecutive days.
+
+
+PDF p16
+Team # 20201008820                                                              Page 16 of 25
+
+
+
+
+                                 t3-a                t3          t3+b
+
+
+                        Figure 14 Stock price rise reversal schematic diagram
+    That is, when the following two conditions are met at the same time:
+                               𝑐𝑙𝑜𝑠𝑒𝑡3−𝑎 − 𝑐𝑙𝑜𝑠𝑒𝑡3
+                                                   × 100 ≥ 𝐴
+                                    𝑐𝑙𝑜𝑠𝑒𝑡3−𝑎
+                               𝑐𝑙𝑜𝑠𝑒𝑡3+𝑏 − 𝑐𝑙𝑜𝑠𝑒𝑡3
+                                                   × 100 ≥ 𝐵
+                                    𝑐𝑙𝑜𝑠𝑒𝑡3−𝑎
+                          Formula 4,5 Price rise reversal point conditions
+     Then it is considered that the stock price has reversed at time t3, and this point is
+the rise reversal point of the stock price.
+     (3) Stock price fall reversal point: Rising for 𝑎 consecutive days and then
+          falling for 𝑏 consecutive days.
+
+
+
+
+                        Figure 15 Stock price fall reversal schematic diagram
+    That is, when the following two conditions are met at the same time:
+                               𝑐𝑙𝑜𝑠𝑒𝑡3 − 𝑐𝑙𝑜𝑠𝑒𝑡3−𝑎
+                                                   × 100 ≥ 𝐴
+                                    𝑐𝑙𝑜𝑠𝑒𝑡3−𝑎
+                               𝑐𝑙𝑜𝑠𝑒𝑡3 − 𝑐𝑙𝑜𝑠𝑒𝑡3+𝑏
+                                                   × 100 ≥ 𝐵
+                                    𝑐𝑙𝑜𝑠𝑒𝑡3−𝑎
+                           Formula 6,7 Price fall reversal point conditions
+     Then it is considered that the stock price has reversed at time 𝑡3, and this point is
+the fall reversal point of the stock price.
+
+4.3.2 Solving the models
+   The following begins to test the performance of the stock reversal judgment
+model. The method of testing is to manually mark the rise reversal point of the stock
+
+
+PDF p19
+Team # 20201008820                                                         Page 19 of 25
+
+
+5. Sensitivity Analysis
+     (1) In the moving average model, we can see that when the period value n is set
+to be relatively small, the drawn moving average line is very unsmooth and cannot
+clearly represent the changing trend in the selected period.
+     (2) In the BP neural network model, first, we debugged the maximum number of
+iterations (net.trainParam.epoch) for 500, 1000, 2000, 3000, and at the same time we
+kept the training goal(net.trainParam.goal) at 0.01%, and found that the result is
+almost the same, the number of times to reach the training goal is far less than the
+maximum iterations. Then, we kept the maximum number of iterations at 1000
+unchanged, at the same time we adjusted the training target. We found that if the
+training goal(net.trainParam.goal) is greater than 0.01%, the predictions will have a
+relatively large deviation. When it is less or equal to 0.001%, the predictions will be
+relatively accurate. Therefore, we only need to set the training
+goal(net.trainParam.goal) to 0.01%-0.001%, so that the model can generate a
+satisfying result.
+
+
+6. Strengths and Weakness
+6.1 Strengths
+     (1) Moving averages can easily and quickly show the general trend of exchange
+rate fluctuations.
+     (2) In BP neural network, its outstanding strengths is that it has a strong nonlinear
+mapping ability and a flexible network structure. The number of middle layers of the
+network and the number of neurons in each layer can be set arbitrarily according to
+the specific situation.
+     (3) By comparing our BP neural network with traditional Time Series analyze
+prediction model in the stock market forecast. The traditional regression analysis
+method is obviously difficult to produce useful information. It is not only difficult to
+predict the overall volatility trend, but also has big problems in the accuracy of data
+prediction.
+
+6.2 Weakness
+    (1) Moving average changes slowly, and it is difficult for investors to easily and
+conveniently grasp the trough or peak of the exchange rate. As far as the long-term
+moving average is concerned, this weakness is more conspicuous.
+    (2) For BP neural network we can clearly see that the learning speed is very
+
+
+===== B202010231013.pdf.txt =====
+
+PDF p17
+    Team B 202010231013                                                                   Page 15 of 29
+
+
+
+
+                        Figure 13. LSTM network structure diagram
+      According to the structure of the LSTM network, the calculation of each LSTM
+unit is as follows:
+
+                        𝑋𝑋𝑇𝑇 = �𝑥𝑥1 , 𝑥𝑥2 , … , 𝑥𝑥𝑇𝑇+𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡 �𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡𝑡
+
+                         𝑓𝑓𝑡𝑡 = 𝜎𝜎 �𝑊𝑊𝑓𝑓 ⋅ �ℎ𝑡𝑡−1 , 𝑥𝑥𝑡𝑡 � + 𝑏𝑏𝑓𝑓 �
+
+                         𝑖𝑖𝑡𝑡 = 𝜎𝜎 �𝑊𝑊𝑖𝑖 ⋅ �ℎ𝑡𝑡−1 , 𝑥𝑥𝑡𝑡 � + 𝑏𝑏𝑖𝑖 �
+
+                         𝐶𝐶�𝑡𝑡 = 𝑡𝑡𝑡𝑡𝑡𝑡ℎ( 𝑊𝑊𝐶𝐶 ⋅ �ℎ𝑡𝑡−1 , 𝑥𝑥𝑡𝑡 � + 𝑏𝑏𝐶𝐶 )
+
+                         𝐶𝐶𝑡𝑡 = 𝑓𝑓𝑡𝑡 × 𝐶𝐶𝑡𝑡−1 + 𝑖𝑖𝑡𝑡 × 𝐶𝐶�𝑡𝑡
+                          𝑜𝑜𝑡𝑡 = 𝜎𝜎 �𝑊𝑊𝑜𝑜 ⋅ �ℎ𝑡𝑡−1 , 𝑥𝑥𝑡𝑡 � + 𝑏𝑏𝑜𝑜 �
+
+                          ℎ𝑡𝑡 = 𝑜𝑜𝑡𝑡 × 𝑡𝑡𝑡𝑡𝑡𝑡ℎ( 𝐶𝐶𝑡𝑡 )
+
+     Where 𝒇𝒇𝒕𝒕 represents the forget gate, 𝒊𝒊𝒕𝒕 represents the input gate, 𝑶𝑶𝒕𝒕 represents
+the output gate, 𝒙𝒙𝒕𝒕 represents the input at this moment, t represents the information to
+be input, 𝑪𝑪𝒕𝒕−𝟏𝟏 represents the cell state at the previous moment, and 𝑪𝑪𝒕𝒕 represents the
+cell state at this moment. 𝒉𝒉𝒕𝒕 represents the output of the current unit, and 𝒉𝒉𝒕𝒕−𝟏𝟏
+represents the output of the previous unit.
+     So far, this article has completed the establishment of a stock trend prediction
+model based on LSTM.
+
+  5.4 Model solving
+     This research constructs features based on the preprocessed data set, divides the
+processed data set into training set and test set, selects relevant input features, and
+establishes model training. Finally, the model prediction results are compared with the
+real measurement results, and the prediction accuracy and MSE are used to evaluate.
+
+
+PDF p18
+    Team B 202010231013                                                 Page 16 of 29
+
+
+Continuous adjustments are made according to the evaluation results to improve the
+generalization ability of the model. The processing flow is shown in Figure 14.
+
+
+
+
+                             Figure 14. Training process flow chart
+      In the training process, in order to obtain better model performance, the parameters
+of the LSTM model are set and optimized as follows:
+      (1) Perform Z-score standardization on the attribute values in the original data to
+make the processed data conform to the standard normal distribution to accelerate the
+model convergence and ensure the validity of the training data;
+      (2) In order to reduce the memory burden and speed up the training speed, this
+study will set the value to 60, calculate the loss function of one batch at a time, and
+combine the back propagation algorithm to optimize the parameters;
+      (3) According to the size of the input and output vectors, set the number of hidden
+nodes to 20, the length of the LSTM loop body to 20 according to the length of the time
+series, and the number of hidden layers to 2;
+      (4) Use dropout between the loop bodies of different layers of LSTM, and
+randomly let some hidden layer nodes not work during the model training phase to
+improve the generalization ability of the neural network;
+      (5) The activation function adopts the Relu function, which has a smaller amount
+of calculation, faster calculation speed, and avoids the phenomenon of gradient
+disappearance.
+      This study uses Matlab software to implement the above LSTM model, and the
+iteration results are shown in Figure 15.
+
+
+PDF p19
+    Team B 202010231013                                                 Page 17 of 29
+
+
+
+
+                               Figure 15. LSTM iteration results
+     As can be seen from the above figure, as the number of iterations continues to
+increase, the accuracy of the model continues to improve, and finally stabilizes between
+90-100%; the model loss continues to decrease, and finally stabilizes below 0.5. This
+shows that the LSTM model training and prediction results are excellent.
+     In addition, the prediction comparison results of different output features on the
+LSTM model are obtained, as shown in Table 6.
+     Table 6. Comparison of prediction results of different input features on LSTM
+model
+
+     Different category characteristics                       Forecast accuracy
+
+                 Basic index                                       66.78%
+    Basic indicators + technical indicators                        67.13%
+
+  5.5 Model checking
+     This study uses the LSTM model established in 6.3 to predict the price trend of
+the 000400 stock in the past 20 days, and uses the historical data of the past 20 days for
+evaluation. The result is shown in Figure 16.
+
+
+PDF p20
+    Team B 202010231013                                                    Page 18 of 29
+
+
+
+
+                                  Figure 16. Test results
+     It can be seen from the figure above that in most cases, the prediction result of the
+stock price trend of the LSTM model is close to the actual situation, which shows that
+the model established in this research is effective and reliable.
+
+6. Question 3
+  6.1 Selection and introduction of key turning points
+     This question requires the establishment of a stock price reversal judgment model
+based on the research results of Question 2. In order to better reflect the cyclical trend
+of stock price reversals, this research introduces key turning point indicators that
+measure the important turning points of stock prices. The results are shown in Table 7.
+              Table 7. List of key turning point indicators(Continued table 5)
+
+    Feature type                                    Feature name
+
+                               20: The golden fork of the 5-day EMA line and the 10-day
+                          EMA line
+  Key turning point            21: The golden cross between the 10-day EMA line and
+                          the 30-day EMA line
+                                    22: K-line and D-line in KDJ's golden cross
+
+  6.2 Establishment of the judgment model of stock price reversal
+     Enter the key turning point indicators in 7.1 into the LSTM model in Question 2,
+and define as follows:
+     Ⅰ. If a golden cross appears on the EMA line, it is marked as 1, and a dead cross
+is marked as -1;
+     Ⅱ. If there is a golden cross on the KDJ line, it is marked as 1, and if a dead cross
+occurs, it is marked as -1;
+     Ⅲ. If either the EMA line or the KDJ line has a golden cross or a dead cross, it is
+
+
+PDF p21
+    Team B 202010231013                                                    Page 19 of 29
+
+
+marked as 0.
+     Similarly, use Matlab to implement the model, and get the prediction comparison
+results of different output features on the LSTM model. The results are shown in Table
+8.
+    Table 8. Comparison of prediction results of different input features on LSTM model
+                                    (Continued table 6)
+
+   Different category characteristics                      Forecast accuracy
+
+  Basic indicators + Ttechnical indicators +
+                                                                  68.26%
+             Key turning points
+
+     It can be seen from the above table that when the key turning point is introduced,
+the accuracy of model prediction has been further improved, indicating that the methods
+and ideas adopted in this study are feasible.
+     So far, this research is based on the problem 2 stock price trend prediction model,
+and establishes a price reversal judgment model that can reflect the periodicity of stock
+price changes.
+
+  6.3 Result analysis
+     Similarly, predict the price reversal position of the 000400 stock in the past 20
+days, and use the historical data of the past 20 days for evaluation. The result is shown
+in Figure 17.
+
+
+
+
+                     Figure 17. Forecast results of stock price reversal
+
+     It can be seen from the above figure that in most cases, the stock price reversal
+prediction model based on LSTM, the prediction result of the stock price reversal
+position is close to the actual situation, which shows that the model established in this
+research is effective and reliable.
+
+
+PDF p22
+    Team B 202010231013                                           Page 20 of 29
+
+
+
+7.Strengths and Weakness
+     Strengths：
+     LSTM model has certain advantages in sequence modeling and has long-term
+memory function. Simple to implement. Solve the problem of gradient disappearance
+and gradient explosion in the process of long sequence training.
+
+    Weakness：
+    The LSTM model has disadvantages in parallel processing.
+
+References
+[1]Zhuoxi Yu et al. "Stock price forecasting based on LLE-BP neural network model".
+     553(2020)
+[2]Sanjiban Sekhar Roy et al. "Random forest, gradient boosted machines and deep
+     neural network for stock price forecasting: a comparative analysis on South
+     Korean companies". 33.1(2020)
+[3]Kun Zhou et al. "Comparison of Time Series Forecasting Based on Statistical
+     ARIMA Model and LSTM with Attention Mechanism". 1631.1(2020):012141-.
+[4]Yanwen Xue and Jun Jiang and Ling Hong. "A LSTM based prediction model for
+     nonlinear dynamical systems with chaotic itinerancy". 8.prepublish(2020):1-12.
+[5]Hongli Niu and Kunliang Xu and Weiqing Wang. "A hybrid stock price index
+     forecasting model based on variational mode decomposition and LSTM network".
+     (2020):1-14.
+
+Appendix
+    1. Matlab code for solving technical indicatorsclear;clc
+    %%
+    d_000400=xlsread('D:\000400.SZ.xlsx','Sheet1');
+    %%
+    %EMA5
+    Ema5=[];EMA5=[];
+    EMA_0=d_000400(1,:);
+    for i=2:length(d_000400)
+         for j=1:length(EMA_0)
+              if i == 2
+                   ema5=(2*d_000400(i,j)+4*EMA_0(1,j))/6;
+              else
+                   ema5=(2*d_000400(i,j)+4*ema5)/6;
+
+
+===== C202011211782.pdf.txt =====
+
+PDF p12
+Team # 202011211782                                                    Page 12 of 35
+
+
+                                         f (0, Vi )
+                                                      j Si, j
+                                    i =            +
+                                           vroad       vclean
+          b. Constraints on task allocation
+                Since each cleaning point needs to be allocated resources, so
+                                   i ,  allocationi , j  m
+                                        j
+
+          c. Other constraints
+               Since the value of the elements of matrix Allocation can only be 0 or
+         1, so
+                                    allocationi , j  0,1
+    ③ The establishment of a complete model
+         Synthesize the objective function and constraints, establish the following
+    multi-objective 0-1 programming model:
+                                    min max  i
+                                        min max starti
+                                 
+                                        f (0,Vi )
+                                                        j Si, j
+                                  i = v             +
+                                                         vclean
+                                          road
+
+                            s.t. i ,  allocationi , j  m
+                                       j
+                                  allocation  0,1
+                                                i, j
+
+                                  
+5.1.10 Solving the multi-objective 0-1 programming model
+1) Convert multiple goals to single goals
+                           min[  max  i + (1 −  ) max starti ]
+     Among it 0    1
+2) Depth first method to solve the model
+Step1: Set the total amount of resources to M unit and set the value of  .
+Step2： Use the Q value method to allocate resources to each group
+Step3： Use the depth-first method to search for different task assignment
+         combinations in each group. For each determined combination, use the
+         method in 5.1.7② to arrange the cleaning route.
+Step4：Find the combination that minimizes the objective function in Step 3 as the
+         final cleaning plan
+3) The solution situation under different total resources:
+     According to the third table in Annex 1, the numbers and snow area of the
+cleaning points responsible for each group are as shown in Table 3.
+                 Table 3. the cleaning points responsible for each group
+ group id             Number of potential snow area                Total snow area
+     1               5，9，12，15，22，24，25，30                               4860
+     2                  1，2，7，11，13，14，29                                4680
+     3                        4，17，18，28                                 3780
+     4        3，6，8，10，16，19，20，21，23，26，27                              7450
+
+
+PDF p13
+Team # 202011211782                                                       Page 13 of 35
+
+When N = 20
+                        Table 4. The result of Deployment
+  id    Get resources                    route                   end time        latest
+                         Resources can be distributed to all
+                         locations at the same time, the
+  1              47                                                370
+                         amount of resources is as follows
+                         5,7,4,10,4,8,4,5
+                         Resources can be distributed to all
+                         locations at the same time, the
+  2              45                                                374
+                         amount of resources is as follows
+                         7,6,4,9,5,6,8
+                                                                                  374
+                         Resources can be distributed to all
+                         locations at the same time, the
+  3              36                                                362
+                         amount of resources is as follows
+                         7,9,12,8
+                         Resources can be distributed to all
+                         locations at the same time, the
+  4              72                                                365
+                         amount of resources is as follows
+                         9,5,6,6,7,6,8,6,7,6,6
+
+When N = 200
+                          Table 5. The result of Deployment
+            Get
+  id                                   route                     end time        latest
+         resources
+                      5，12，15，24，30 Allocate resources
+  1          6        at the same time                             216
+                      departure ->22->9->25
+                      2，7，13，14 Allocate resources at the
+  2          5        same time                                    222
+                      departure ->1->29->11                                       222
+  3          4        Allocate resources at the same time          208
+                      3，6， 10，16，19，20，21，23，
+                      26 Allocate resources at the same
+  4         10                                                     195
+                      time，
+                      departure ->10->27
+4) Result analysis
+     It can be seen from Table 5 that when the total amount of resources is 200 units,
+the total amount of resources is sufficient, and all cleaning points can exclusively
+share one or more units of resources. When the total amount of resources is 20 units,
+only One group can satisfy the situation that all cleaning points share one resource,
+and other groups need to reuse resources.
+     The objective function not only requires all cleaning work to be completed as
+soon as possible, but also requires all the points to be cleaned to be allocated to
+resources as early as possible. From the solution results, it can be seen that there is no
+cleaning point when other cleaning points obtain multiple units of resources.
+Circumstances where one has not obtained resources.
+     In order to better reflect the impact of total resources, we make the following
+image.
+
+
+PDF p14
+Team # 202011211782                                                      Page 14 of 35
+
+
+
+
+                    Figure 5. The changes of the relevant Variable value
+     It can be seen from the figure that at first, as the total amount of resources
+increased, all the three kind of value decreased significantly, but the rate of decrease
+became slower and slower, eventually tending to 0.
+5) Sensitivity analysis of the model:
+     In actual work, the vehicle will be affected by various factors during the driving
+process, and it is difficult to guarantee the speed constant or small-range fluctuations.
+In order to test the robustness of the model to speed changes, a random increase in the
+driving speed on each road is adopted. Error resolving the model.
+    Add random error to the driving speed on each road  , Suppose the random
+variable satisfies:
+                                          N ( , 2 )
+    For different  and  2 , respectively calculate the value of the objective
+function at the current speed, and make a three-dimensional graph of the absolute
+value of the marginalization rate of the objective function value under different 
+and  2
+
+
+
+
+                             Figure 6. The result of testing
+    It can be seen from Figure 6 that when the speed has a small random error, the
+error of the objective function value is small, and the maximum does not exceed 15%.
+It can be seen that the small range error of the speed has little effect on the objective
+function.
+5.2 Model establishment and solution of problem two
+5.2.1 Analysis of the model
+      For the scheduling of snow trucks, we adopt the strategy of "separating snow
+trucks from cleaning resources, and go to the corresponding locations to transport
+
+
+PDF p15
+Team # 202011211782                                                     Page 15 of 35
+
+snow when necessary". This strategy involves in-depth maps including the complete
+matching of the bipartite maps. On knowledge, it is necessary to use the Hungarian
+algorithm to solve.
+      For the multi-objective 0-1 programming model corresponding to the task
+distribution in the group, it takes time to wait for the snow truck and snow loading, so
+the relevant expressions in the model need to be modified, and the solution idea
+remains unchanged.
+            Exact match
+            of bipartite
+               graph
+                                     Scheduling
+                                    plan of snow
+                                        truck
+              Hungary                                      Determine
+             algorithm                                    the cleaning
+                                  Problem 1:                  plan
+                                 Modification of
+                                  the existing
+                                    model
+                          Figure 7. Flowchart for Problem Two
+5.2.2 The establishment of the dynamic allocation model of snow trucks
+       (bipartite graph matching model)
+      Due to the uncertainty of the time required to transport the snow at each cleaning
+point, the time required for the snow transport vehicle is uncertain, and because the
+time when the snow transport vehicle is full and the snow fall is uncertain, there are
+many uncertain factors in the entire snow removal process, which can be used The
+following scheme: Set up open spaces in the city and outside the city. The number of
+open areas in the city is 1 in the open area near the station point. There are four open
+spaces outside the city, which are located at the east, west, and south. The far north.
+When snow is required to be transported at a certain cleaning point, set the proportion
+of snow transport vehicle i to the maximum snow transport capacity as Ri , and all
+snow transport vehicles with Ri less than a certain threshold R can be arranged to
+transport the snow vehicles in the nearest vicinity. In order to facilitate dispatching
+and improve efficiency, it is stipulated that snow trucks shall be allocated uniformly
+only when snow is required to be transported at multiple cleaning points.
+      Suppose set V1 (t ) represents the collection of snow removal points that meet
+the snow removal conditions at time t after the snow removal work starts, and
+represents the collection of all cleaning points that can be reached by all snow
+transport vehicles at time A after the snow removal work starts. In time interval t ,
+If a certain cleaning point v satisfies v V2 (t − t ) , it can be approximately
+considered that a snow truck has arrived at the cleaning point at time t , and if the
+point satisfies v V1 (t − t ) , it is considered that v can transport snow at time t .
+      In order to prevent the situation where there are free snow trucks but cannot be
+allocated the required cleaning points, the snow trucks currently assigned to the task
+will drive to the open field to clean their loaded snow, and then send to someone who
+is waiting When driving at snow-carrying locations, the selection criteria for locations
+is to select the cleaning point with the longest waiting time.
+
+
+PDF p16
+Team # 202011211782                                                        Page 16 of 35
+
+       Take A(t )  V2 (t ) , let the points in A(t − t ) and the edges formed by points in
+V1 (t ) (correspondence between cleaning points and snow trucks) constitute E , and
+assign snow trucks at time t0 , then the problem can be transformed into the shortest
+To find the complete matching problem of bipartite graph G = ( A(t − t )  V1 (t ), E )
+in time, the mathematical model is as follows:
+                                                   min t
+                                           t  t0
+                                           R  R
+                                            j
+                                           d  (t − t0 )  v
+                                      s.t.  i , j
+                                            | A(t − t ) |=| V1 (t ) |
+                                            v V (t )
+                                             i 1
+                                            vi  A(t )  V2 (t )
+5.2.3 Hungarian Algorithm[2]
+       The pseudo code of the Hungarian algorithm is as follows:
+Algorithm 2. Hungarian Algorithm
+Input: Bipartite graph
+Output：Match result
+       function Hungarian (G)
+            Initial maximum match is empty
+            for Each point on the left half of the bipartite graphi
+                  do Starting from i, looking for an augmentation path
+                       if find
+                              The current match is successful
+                       end if
+            end for
+       end function
+
+     The algorithm for finding the augmentation path in the Hungary algorithm is as
+follows
+Algorithm 3. Find an augmentation path
+Input: Bipartite graph G, vertex number k
+Output：Is there a Zengguang Road
+     function fun(G, k)
+          while List the vertices j that k can be related to from the adjacency list of G
+               if j is not on the way
+                    Add j to Zengguang Road
+                    if j is an uncovered point or there is no way to expand from the
+                         corresponding item of j
+                          Modify the corresponding item of j to k
+                          return True
+                    end if
+               end if
+          end while
+          return False
+     end function
+
+
+PDF p19
+Team # 202011211782                                                                                Page 19 of 35
+
+
+                                                                      wj
+                                                                −
+                                                                     j (t )
+                                                  j (t ) = e
+
+    ②modify the clean-up speed
+    The modified cleaning speed should be positive and less than the original speed,
+                                                '
+and it is advisable to take the modified speed vclean to
+
+                                            '
+                                           vclean = vclean (1 − n j (t )) .
+
+     ③Example analysis
+         Suppose  j (t ) = | 20sin(5 j + 10) | ,where  x  represents                             downward
+
+    consolidation of x
+                    Table 8. gives some relevant data at intersections
+                     Number                  Number of
+                                  Barrier
+      id    width       of                   resources        Area                                         time
+                                coefficient
+                     vehicles                 obtained
+       1       2       13         0.8574         9             870                                          134
+       2       4       18         0.8007         8             420                                          126
+       3       4        2         0.1353         1             560                                          115
+       4       6       19         0.7292         8             540                                          142
+       5       6        8         0.4724         4             920                                          132
+
+     It can be seen from table 8 that vehicle obstruction will seriously affect the
+cleaning speed. In order to overcome the impact caused by vehicles, more resources
+will be tilted to places with many vehicles. For the five locations in the table, the time
+difference in cleaning is not large. In terms of resource allocation, the impact of the
+obstruction coefficient is greater, and the impact on snow cover area is small.
+
+5.4 Model Establishment and Solution of Question Four
+5.4.1 Analysis of the model
+     To consider the importance of different sections of the road, we introduced the
+completion time ratio and added a new goal based on the previously established 0-1
+planning model: the average completion time ratio is the smallest. In the newly
+established multi-objective 0-1 programming model, the idea of hierarchical solution
+is used for new targets, and for the two previously existing targets, the multi-objective
+transfer single target method is used to solve the problem.
+                                           New goal:
+            Define Finish ratio         minimum average
+                                        completion time
+                                                                            New multi-
+                                                                           objective 0-1   Hierarchical
+                                                                             planning        solution
+                                                                              model
+                                        The first 3
+                                     questions about
+                                     existing models
+
+
+                                  Figure 9. Flowchart for Problem Four
+
+
+PDF p20
+Team # 202011211782                                                             Page 20 of 35
+
+
+
+5.4.2 Definition of Finish ratio
+     For the i to be cleared intersection, the unit of time required to clear the snow in
+the area is tn (i) , the priority pr (i ) is the average priority of the section with it as the
+
+breakpoint, and the time it waits from the cleaning to the completion is tw (i ) , define
+
+finish ratio as:
+                                               pr (i )  tw (i) + tn (i)
+                                  R p (i ) =
+                                                         tn (i )
+
+5.4.3 Establishment of a multi-objective planning model
+    Add the goal based on the objectives of the previous problem: the average
+completion ratio is the smallest, that is:
+                                                1 N
+                                         min       Rp (i)
+                                                N i =1
+The multi-objective programming model can be organized into:
+                                            min max  i
+                                            min max starti
+                                                    1 N
+                                            min        Rp (i)
+                                                    N i =1
+
+                               
+                                      f (0,Vi )
+                                                      j Si, j
+                                i = v             +          +  Tw (i, j )
+                                                       vclean
+                                        road                   j
+
+                          s.t. i ,  allocationi , j  m
+                                     j
+                                allocation  0,1
+                                              i, j
+
+                                
+5.4.4 Solution of Multi-objective Planning Model
+1) solve ideas
+                                        1 N
+    Set a threshold  , take min           Rp (i) as the primary optimization goal, find
+                                        N i =1
+
+                               1 N
+out all solutions that meet       Rp (i)   , complete the goal, take the optimization
+                               N i =1
+
+results as the constraint condition, and then use min[  max  i + (1 −  ) max starti ] as
+
+the optimization goal, and solve the results through MATLAB to obtain the results.
+
+2) solution steps
+
+
+PDF p21
+Team # 202011211782                                                     Page 21 of 35
+
+
+                                                             1 N
+Step1: ignore other goals, consider only the goal of min        Rp (i) , and use depth
+                                                             N i =1
+
+                                         1 N
+       first to search to solve min         Rp (i) = 0 .
+                                         N i =1
+
+Step2: set threshold  = 1.20 .
+
+                                                                       1 N
+Step3: use depth-first search to untie all combinations that make         Rp (i)  0 ,
+                                                                       N i =1
+       forming a set  .
+Step4: traverse all the elements in  to find the ultimate solution that minimizes
+          max  i + (1 −  ) max starti .
+3) Results presentation and analysis
+    Take N = 200 as an example, we calculate and consider the relevant index
+values before and after the new objective function, as shown in Table 9:
+                                     Table 9. effect
+                              Before
+                                               After considering
+        name             considering new                             Rate of change
+                                                 the new goal
+                              goals
+   Latest end time             222                    245                10.36%
+ Latest get resource
+                               185                    201                 8.65%
+        time
+ average finish ratio         17.67                   8.4                52.46%
+
+     It can be seen from table 9 that after adding the objective function, although the
+late end time and the latest resource acquisition time have increased, the increase is
+not significant, and the average completion time ratio is greatly reduced, which shows
+the rationality of the model.
+
+
+
+
+6. Model evaluation, improvement and promotion
+
+6.1 Advantages and disadvantages of the model
+6.1.1 Advantages of the Model
+     This paper abstracts the problem based on graph theory knowledge, and also
+establishes a mathematical model based on 0-1 programming. The connection and
+difference between each question are considered in modeling. The following
+questions are always extended from the basis of previous problem modeling. The
+methods adopted in this modeling are in line with the reality.
+     For problem one, in order to determine the allocation scheme of tasks in the
+
+
+PDF p22
+Team # 202011211782                                                      Page 22 of 35
+
+
+group, we established a 0-1 matrix and abstracted a layer of planning model. In order
+to optimize the distribution of tasks within the group, we extracted the traveling
+Salesman Problem.
+     For problem two, we note that the difference between it and problem one is that
+increasing the snow cover requires transportation restrictions, so we built a model that
+perfectly matches the bipartite graph, and then modified the existing model of
+problem one to solve the problem.
+     For problem three, we note that a clear difference between it and the previous two
+questions is that the presence of roadside vehicles affects cleaning, and we equate the
+vehicle's impact on cleaning to the vehicle's impact on cleaning speed.
+     For problem four, in order to consider the priorities of each path in the
+formulation of the strategy, a response ratio has been introduced, and a new objective
+function has been added, that is, priority is considered, and the overall cleaning effect
+is taken into account.
+     In a word, our model will skillfully use the knowledge of graph theory and
+operations research to solve complex problems in a simple way, and we will flexibly
+adopt new strategies for new demands in the problem.
+
+6.1.2 Disadvantages of the model
+     The model algorithm used in this paper is highly complex, and the solution
+results cannot be obtained in the short term when the data volume is too large.
+     This paper ignores the possibility of influencing various unexpected
+circumstances and environmental factors in modeling, and the model is a little ideal.
+
+6.2 Model Improvement and Extension
+6.2.1 Model Improvement
+    In order to reduce the complexity of the algorithm, you can take multiple data
+simulations to determine which steps have little impact on the objective function. You
+can consider canceling these steps to reduce the complexity of the algorithm.
+    For the occurrence of accidents, a probability model can be established, and the
+response strategy of the accident can be given according to the probability model.
+
+6.2.2 Extension of the Model
+    The model of "Best Snow removal Plan for Urban Roads" established in this
+paper is universal and can be extended to scheduling problems in other fields, such as
+courier scheduling problems, bus route arrangement, etc. The model can make
+reasonable use of known relevant data and give a reasonable scheme.
+
+
+
+
+References
+
+[1] Shoukui Si，Zhaolaing Sun，Mathematical Modeling Algorithms and Applications，
+
+
+PDF p23
+Team # 202011211782                                              Page 23 of 35
+
+
+    Beijing：national defence industrial press,2019
+[2] J.Munkres，Algorithms for the Assignment and Transportation Problems,Journal
+    of the Society for Industrial and Applied Mathematics,5(1):32-38,1957
+
+
+===== D202011252151.pdf.txt =====
+
+PDF p5
+Team#202011252151                                                                     Page 5 of 26
+
+
+average number of people exposed, infection rate, isolation rate, conversion rate and other factors
+are consistent with the statistical and epidemiological characteristics. Therefore, mathematical
+models can be used to analyze and predict the development of the over all epidemic situation in
+this area.
+
+
+2.2     COVID-19 and people’s medical level has not mutated during the pe-
+        riod
+      During the prediction period of the model, there was no mutation in covid-19, and people’s
+medical level was almost unchanged. Although the above factors will affect the spread and
+development of the epidemic, but this is not the research direction of this paper. In order to
+better reflect the impact of living material security, return to work and production, as well as
+the control of transportation and catering industry on the epidemic situation, we should control
+the variables, keep the virus mutation and medical level unchanged, so as to obtain meaningful
+research results
+
+
+2.3     The statistics used in this article are accurate
+      The statistical data used in this paper are all accurate. The statistical data used in this paper
+are all from government agencies and academic journals, with strong authority. We assume that
+the statistical data used in the modeling are accurate, so that we can conduct modeling and do
+in-depth analysis on this basis
+
+
+2.4     The parameters used in this model are in line with the actual situation
+      In order to select the appropriate model parameters, we consulted a large number of refer-
+ences, and according to the actual policy, epidemiological characteristics of new coronavirus and
+other kinds of actual situation, combined with references and statistical data, comprehensively
+selected the model parameter values. At the same time, all parameters in this paper are consis-
+tent with people’s conventional cognition. Therefore, it is assumed that the parameters used in
+the model are in accordance with the actual situation within the allowable error range.
+
+
+3     Module Establishment and Solution
+3.1     Model Overview
+      We selected a representative example, Hubei Province as our research object for three rea-
+sons. First of all, there is a lot of research on the province, which can be a good reference and we
+can learn from the results of others. Secondly, the amount of official data in Hubei Province is
+large enough to effectively reduce accidental errors. Thirdly, the existing data in Hubei Province
+is comprehensive and can basically summarize the different prevalence levels of the epidemic.
+After accessing some data, our group improve the SEIR model. We divide the population into
+
+
+PDF p6
+Team#202011252151                                                               Page 6 of 26
+
+
+7 categories: susceptible population S, exposed population E, symptomatic population I, re-
+covered population R, quarantined susceptible population Sq, quarantined exposed population
+Eq, quarantined infected population H=I+Eq (symptomatic population + quarantined exposed
+population). Initial values are as follows.
+
+                         Tab.1 Initial value of seven categories of people
+
+ Initial Values               Definitions             Estimated Mean Value      Data Source
+                                                                          7
+        S           Initial susceptible population            5.917 × 10              [3]
+        E             Initial exposed population                   4007               [3]
+                     Initial symptomatic infected
+        I                                                          786                [3]
+                     population
+                    Initial asymptomatic infected
+        A                                                           30                [3]
+                    population
+                    Initial quarantined susceptible
+        Sq                                                         2776               [3]
+                    population
+                     Initial quanrantined exposed
+        Eq                                                         400                [3]
+                     population
+                     Initial quarantined infected
+        H                                                       I + Eq                [3]
+                     population
+        R            Initial recovered population                   31                [3]
+
+    All the dynamics are governed by the following system of equation:
+
+                            dS/dt = −[ρcβ + ρcq(1 − β)]S(1 + θE) + λSq                      (3.1.1)
+
+                                 dE/dt = ρcβ(1 − q)S(I + θE) − σE                           (3.1.2)
+
+                                    dI/dt = σE − (δI + α + γI )I                            (3.1.3)
+
+                               dSq /dt = ρcq(1 − β)S(I + θE) − λSq                          (3.1.4)
+
+                                  dEq /dt = ρcβqS(I + θE) − δq Eq                           (3.1.5)
+
+                                  dH/dt = δI I + δq Eq − (α + γH )H                         (3.1.6)
+
+                                        dR/dt = γI I + γH H
+
+    We can establish a model to generate a graph which shows the number of people in 7
+categories over time. All the following mathematics modules are based on this. Our improved
+SEIR model uses the data of Hubei Province before January 23 as the initial parameters, which
+well fits the time when the number of infected people reach the peak and the trend of actual
+infected data afterwards.
+    Also, we drew a picture to describe the relationship between various groups of people.
+
+
+PDF p7
+Team#202011252151                                                         Page 7 of 26
+
+
+
+
+                                        Tab.2 Parameters
+
+
+   Parameter             Definition             Estimated Mean Value    Data Source
+        c                Contact rate                        13.04          [1]
+                       solation rate of
+       δI                                                     0.13       Estimated
+                       infected persons
+               Transmission rate of
+       δq      quarantined individuals to                     0.13       Estimated
+               quarantined infected class
+                       Recovery rate of
+       γI       sympotmimatic infected                       0.007       Estimated
+                          individuals
+                     Recovery rate of
+       γH            quarantined infected                    0.014       Estimated
+                     individuals
+                Probanility of
+       β                                                   2 × 10−9      Estimated
+                transmission per contact
+                     Quarantined rate of
+        q                                                    10−6        Estimated
+                     exposed individuals
+       α       Disease-induced death rate                  2.7 × 10−4    Estimated
+               Symptoms among infected
+       ρ                                                       1         Estimated
+               individuals
+                    Ratio of transmission
+       θ            capacity of the contact                    1         Estimated
+                    to infected person
+               Rate at which uninfected
+       λ       contacts were released                        1/14           [2]
+               into the wider community
+
+
+PDF p8
+Team#202011252151                                                                   Page 8 of 26
+
+
+
+
+                               Fig.1 seven categories of population
+
+
+3.2     Question One
+3.2.1    Supply of Daily Necessities
+
+      Communities with infected persons: If there is one infected man in a community, all
+the neighbors in this area should be quarantined at home. Each household reports the number of
+people at home, and the government determines the amount of daily necessities to be distributed
+to each household on the base of the reported number and the number of registered populations.
+Then government sends special person to deliver the daily necessities such as grain, oil, vegetables,
+meat, poultry and egg to the community and place the necessities outside the community. This
+is the first process of delivery. Then the neighborhood committee or the residents voluntarily
+organize the second process of delivery, sending the materials to the door of each house, and each
+family will transport the materials back to their house after the delivery personnel leave. In this
+way, we can achieve zero-contact distribution and reduce the contact between people, which will
+control the spread of COVID-19.
+      Communities without infected persons: Communities without infected persons can
+moderately open dime stores in or nearby the community. Goods is provided by both government
+and purchasers. As the government needs to take many aspects into account at the same time,
+especially the needs of living supplies in quarantined communities and medical institutions, dim
+stores should be mainly sourced by purchasers. If the purchasers cannot deliver goods in time
+due to road closures and other reasons, government assists to supply the necessities needed in
+this area. Residents in nearby communities should go out for shopping with protective measures.
+Each household is issued a pass, and when entering and leaving the community, the card is swiped
+to record your travel time. One pass can only allow one person to travel at a time. Through
+these methods, we can limit the travel time of residents and the number of people who goes out
+in each household.
+
+
+PDF p17
+Team#202011252151                                                                 Page 17 of 26
+
+
+
+
+                        pw : blue-1 red-0.8 orange-0.5 purple-0.3 green-0.1
+                                              Fig.11
+
+    It can be seen from the figure that by reducing the effective contact coefficient, the outbreak
+of the epidemic can be avoided to a great extent.
+    From the perspective of government management, the government should strengthen man-
+agement and control for the resumption of work and production under the epidemic situation,
+compulsory people wearing masks, mandatory work station isolation, etc.. They should reduce
+the effective contact coefficient as much as possible, and take strict precautions while maintaining
+a high resumption rate in case of epidemic broke out again.
+
+3.4.2   Order of 42 Industries to Resume Work and Production
+
+    After consulting to information, we learned that there are 42 major industries at present.
+How to determine the order of resumption of work and production among these 42 industries is
+the problem we need to solve. We use two parameters, influence coefficient ϕ and inductance
+coefficient θc to describe the influence these industries have on the national economy and other
+industries. The influence coefficient reflects the extent to which an industry affects other indus-
+tries, and industrial sector with a larger influence coefficient has a larger radiation capacity for
+social production. The sensitivity coefficient is the degree of demand sensitivity that a certain
+department receives when each department of the national economy increases by one unit for final
+use, that is, the amount of output that the department needs to provide for the production of
+other departments. It reflects the extent to which an industry is affected by other industries, and
+a larger induction coefficient an industry has, a greater effect it has on economic development.
+Using these parameters to calculate, we can determine a reasonable sequence for resuming work
+and production. From the data, the values and rankings of ϕ and θc of 42 industries are are
+already known.
+    According to the importance of resuming work and production, we divide the industries into
+five levels: very urgent, relatively urgent, urgent, general, and not urgent. Using fuzzy math-
+ematics, the membership degree of each industry to the five levels is calculated. The figure of
+membership functions of the five levels are as follows.
+
+
+PDF p18
+Team#202011252151                                                                   Page 18 of 26
+
+
+
+
+                      Fig.12 figures of membership functions of the five levels
+
+      Bring the ranking of influence coefficient and sensitivity coefficient of each industry into the
+five-level membership function to obtain a membership matrix R for each industry.
+                                                             !
+                                       r11 r12 r13 r14 r15
+                               R=
+                                       r21 r22 r23 r24 r25
+
+      In the matrix, r11 ∼ r15 are the membership degrees of the industry’s influence coefficient to
+the five levels, and r21 ∼ r25 are the membership degrees of the industry’s sensitivity coefficient
+to the five levels. Next, we need to calculate the five-level membership matrix of each industry
+with comprehensively considering the influence coefficient and the sensitivity coefficient, that is,
+the normalized membership degree. We believe that the importance of θc and ϕ to an industry
+is equal, so the weights of θc equals with ϕ, both 1. Therefore, the membership matrix of each
+industry is                                                       
+                                       B=       b1 b2 b3 b4 b5
+
+                                                bj = r1j + r2j                                 (3.4.1)
+
+      After getting the normalized membership degree, we use the formula below to calculate the
+evaluation score of each industry.
+                                5
+                                X
+                           c=         (6 − i) bi = 5b1 + 4b2 + 3b3 + 2b4 + 1b5                 (3.4.2)
+                                i=1
+
+      The evaluation score of each industry now has been calculated. The higher the score is,
+the more urgent to resume work as soon as possible. Finally, we conclude that computer, com-
+munications and other electronic equipment manufacturing, chemical industry, metal smelting
+and rolling, electrical machinery and equipment manufacturing, and transportation equipment
+manufacturing have higher scores, respectively 10.4214, 10.0361, 9.6410, 9.6410, 8.8633, These
+industries are relatively urgent and need to resume work as soon as possible. Education, pub-
+lic management, waste resource utilization industry, tobacco processing industry, entertainment
+industry scores are lower, respectively 1.4037, 2.2115, 2.2289, 2.8762, 3.2165, these industries do
+not have to resume work in a hurry.
+
+
+3.5     Question Four
+3.5.1    Public Transportation Industry
+
+      Public transportation can provide guarantee for the resumption of work and production,
+and the resumption of work and production can provide support for economic development. This
+section uses modeling to see how to maximize the control of the spread of the epidemic and ensure
+the maximum normal operation of public transport.
+
+
+PDF p25
+Team#202011252151                                                                 Page 25 of 26
+
+
+
+
+                                        Fig.21 Martial Law
+                                           kr : blue-0.5
+
+
+4       Analysis of the Advantages and Disadvantages of the
+        Model
+4.1     Model Evaluation
+4.1.1    Advantages of the Model
+
+      (1)With the deepening of research, our improved SEIR model proved to be the more realistic
+one. Refer to the classic SEIR model, Based on the current complex reality,we add three new
+categories and several parameter to it. Taking the epidemic data in Hubei as an initial value in
+January 23rd. The number of infected population in the next 30 days predicted by our model is
+basically the same as the actual value in Wuhan
+      (2)Our model has stronger universality. For the public transport industry, catering industry
+and the country’s long-term development strategy, We designed different parameters. By adjust-
+ing these parameters, We can intuitively understand the impact of different policy plans on the
+development of the epidemic, so that we can customize the optimal strategy for it.
+
+4.1.2    Shortcomings of the Model
+
+      Our model is established under specific control conditions, so it can achieve good prediction
+fitting effect in a short time (within 60 days), but it may lead to large deviation when used
+in long-term prediction. Moreover, due to the accurate parameter setting, complex parameter
+estimation is needed in policy making under epidemic situation in other fields, otherwise over
+fitting may occur.
+
+
+4.2     Promotion of the Model
+      In order to simulate the actual epidemic situation more truly, we can add conditional state-
+ments to the iterative function to simulate the policy changes with the change of epidemic level,

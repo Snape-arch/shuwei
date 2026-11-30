@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "files": 658,
+  "all_original_hashes_equal": true,
+  "final_interfaces_smoke_checked": true,
+  "dependencies": "Pinned Python packages; OR-Tools import dependency tested via existing local vendor; vendor binaries installed externally"
+}

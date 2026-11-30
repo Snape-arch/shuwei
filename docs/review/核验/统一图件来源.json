@@ -1,0 +1,69 @@
+[
+  {
+    "figure": "overall_framework",
+    "sources": [
+      "official Problem C",
+      "final interfaces and configurations"
+    ],
+    "meaning": "Conceptual progression distinguished from direct program dependency",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "figure": "q2_decision_logic",
+    "sources": [
+      "第二问/完成研究/results/final_policy.json"
+    ],
+    "meaning": "Actual finite-horizon surrogate and the two distinct fallback mechanisms",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "figure": "q1_evidence_integrated",
+    "sources": [
+      "第一问/定稿包/表格/状态与均值模型_第二轮同预算.csv",
+      "第一问/定稿包/表格/validation_逐时距.csv",
+      "第一问/升级研究/results/diagnostics_velocity_memory_common_origins.csv"
+    ],
+    "meaning": "Fixed source results; environment memory is descriptive, not physical autocorrelation",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "figure": "q2_results_integrated",
+    "sources": [
+      "第二问/完成研究/results/evaluation_summary.csv",
+      "第二问/完成研究/results/environment_summary.csv",
+      "第二问/完成研究/results/robust_cv_summary.csv",
+      "第二问/完成研究/results/path_recalibration_summary.csv"
+    ],
+    "meaning": "Within-condition errors; training-CV resource gate; empirical path reliability and size tradeoff",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  },
+  {
+    "figure": "q2_search_integrated",
+    "sources": [
+      "第二问/完成研究/results/parameter_search.csv",
+      "第二问/收尾定稿/results/完整时域_强度门控网格.csv"
+    ],
+    "meaning": "Actual discrete parameter grid; no invented surrogate surface or global optimum claim",
+    "formats": [
+      "pdf",
+      "svg",
+      "png"
+    ]
+  }
+]

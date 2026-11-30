@@ -1,0 +1,22 @@
+\begin{tikzpicture}[
+  box/.style={draw=black!65,rounded corners=2pt,align=center,
+    minimum height=8mm,text width=5.1cm,inner sep=4pt,font=\normalsize},
+  flow/.style={-{Latex[length=2mm]},semithick,draw=black!70}
+]
+\node[box,text width=12cm] (data) at (0,0) {原始记录核验、样本用途与因果信息边界};
+\node[box] (state) at (-3.1,-1.25) {编号0位置与速度\\六维工作状态};
+\node[box] (flags) at (3.1,-1.25) {来源质量标记：低质量事件};
+\node[box] (kf) at (-3.1,-2.5) {有限速度记忆与KF递推};
+\node[box] (quality) at (3.1,-2.5) {来源条件质量转移};
+\node[box] (prediction) at (-3.1,-3.75) {未来均值与记录协方差};
+\node[box] (cal) at (-3.1,-5) {Student预测密度\\经验区域校准};
+\node[box,text width=12cm] (results) at (0,-6.4) {环境分组比较、消融、稳健性与失效分析};
+\draw[flow] (data.south) -- ++(0,-.2) -| (state.north);
+\draw[flow] (data.south) -- ++(0,-.2) -| (flags.north);
+\draw[flow] (state) -- (kf);
+\draw[flow] (flags) -- (quality);
+\draw[flow] (kf) -- (prediction);
+\draw[flow] (prediction) -- (cal);
+\draw[flow] (cal.south) -- ++(0,-.3) -| (results.north);
+\draw[flow] (quality.south) -- (3.1,-5.7) -- (results.north -| 3.1,0);
+\end{tikzpicture}

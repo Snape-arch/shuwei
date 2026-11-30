@@ -1,0 +1,118 @@
+\FloatBarrier\clearpage
+\section{第二问数学论证与搜索边界}\label{app:q2math}
+下述结论限于指定工作模型；它们不证明真实人手严格服从模型，也不证明新环境上校正一定改善。
+\subsection{离散化与未来记录方差}
+速度衰减SDE的精确离散化、过程协方差半正定性已在附录\ref{app:discretization}推导，不重复正文。
+写$E_h=e^{-\gamma h}$、$a_h=(1-E_h)/\gamma$，单轴后验块为
+$P_\ell=\left[\begin{smallmatrix}P_{pp}&P_{pv}\\P_{pv}&P_{vv}\end{smallmatrix}\right]$，则
+\begin{equation}
+P_{pp}(h)=P_{pp}+2a_hP_{pv}+a_h^2P_{vv}+Q_{pp}(h),\qquad
+v^{\rm ref}(h)=P_{pp}(h)+r_d.
+\end{equation}
+后式要求未来测量噪声独立于状态误差。若目标是潜在无噪声位置，不再加$r_d$。
+工作方差与第四章Student散布$T_{d,h}V_{t,h}$、密度协方差$2T_{d,h}V_{t,h}$及经验区域形状$2V_{t,h}$各有含义，不能互换。
+
+\subsection{迟到观测按采集时刻更新}
+在$\ell$已有后验、$c$采集、$a=c+\delta_{\rm obs}$到达且无中途插入观测时，
+\begin{align}
+\hat x_c^-&=F_{c-\ell}\hat x_\ell^+, &P_c^-&=F_{c-\ell}P_\ell^+F_{c-\ell}^{\top}+Q_{c-\ell},\\
+\nu_c&=z_c-H_{\rm obs}\hat x_c^-, &S_c&=H_{\rm obs}P_c^-H_{\rm obs}^{\top}+R_d,\\
+K_c&=P_c^-H_{\rm obs}^{\top}S_c^{-1},&\hat x_c^+&=\hat x_c^-+K_c\nu_c.
+\end{align}
+Joseph更新与传播给出
+\begin{align}
+P_c^+&=(I-K_cH_{\rm obs})P_c^-(I-K_cH_{\rm obs})^{\top}+K_cR_dK_c^{\top},\\
+\hat x_t&=F_{t-c}\hat x_c^+,\qquad P_t=F_{t-c}P_c^+F_{t-c}^{\top}+Q_{t-c},\quad t\ge a.
+\end{align}
+这些式子正是对已返回历史顺序滤波，再传播至$t$。把$z_c$当作$z_a$会将创新改为$z_c-H\hat x_a^-$，
+对应不同观测模型。多在途乱序情形须历史重放或平滑，本轮简化不能直接覆盖它。
+
+\subsection{协方差的时序依赖与风险恒等式}
+固定$F,Q,H,R$和观测时序，
+\begin{equation}
+P_k^-=F_kP_{k-1}^+F_k^{\top}+Q_k,\qquad
+P_k^+=P_k^--P_k^-H^{\top}(HP_k^-H^{\top}+R_k)^{-1}HP_k^-
+\end{equation}
+不含$z_k$，故由归纳法其数值轨迹与观测坐标无关。
+但自适应请求时序本身可依赖历史；这不表示真实误差与速度无关，也不适用于任意随数据调整$Q,R$的模型。
+对任意二阶矩有限的条件误差$e$，令$\mu_e=\mathbb E[e\mid\mathcal I]$，展开平方得
+\begin{equation}\label{eq:q2biasvariance}
+\mathbb E[\|e\|^2\mid\mathcal I]
+=\operatorname{tr}\operatorname{Cov}(e\mid\mathcal I)+\|\mu_e\|^2.
+\end{equation}
+交叉项期望为零。只有$\mu_e=0$且工作方差正确时，风险才等于$3v^{\rm ref}$。
+速度—信息年龄项尺度为位置平方，但不能由式\eqref{eq:q2biasvariance}推导出真实偏差一定具有该形式。
+非负系数和正则化属于建模限制，其必要性仍靠环境外决策回放判断。
+
+\subsection{有限行动树的最优性与净行动差}
+令$\widetilde{\mathcal T}_k(s,u)$为本轮期望矩工作转移。它替代未来随机观测分支，因此正文$\widetilde{\mathbb E}$可理解为在该确定摘要上的评价，
+并非真实过程的完整条件期望；一般也不能令$\mathbb E[U(s')]=U(\mathbb E[s'])$。
+终点代价为零。固定第一个合法动作后，剩余最小代理代价按定义为$U_{k+1}$，故
+\begin{equation}
+U_k(s)=\widehat L(s)/N+min_{u\in\mathcal A_k(s)}
+\{\lambda_{\rm int}u+U_{k+1}(\widetilde{\mathcal T}_k(s,u))\}.
+\end{equation}
+从终点逆向归纳，即得给定当前状态和代理模型下的最优有限行动序列。
+真实到达后重规划及额外行动校正不构成真实POMDP的同一最优性定理。
+日志分支$Q$省略了两动作共享的当期损失，因而
+\begin{equation}
+G^0=Q^0(s,0)-Q^0(s,1)
+=U_{k+1}(\widetilde{\mathcal T}(s,0))-\lambda_{\rm int}-U_{k+1}(\widetilde{\mathcal T}(s,1)).
+\end{equation}
+费用已计一次。来不及影响窗内评分的包仍收费；它不是额外的非法动作。
+在非负费用的基础代理中此请求不优于等待，平局优先等待，而不是事后删除违规结果。
+
+\subsection{未来速度均值的二阶矩}
+工作创新满足$\widetilde{\mathbb E}\nu_c=0$、$\widetilde{\mathbb E}\nu_c\nu_c^{\top}=S_c$时，
+\begin{align}
+\widetilde{\mathbb E}\|\hat v_c^+\|^2
+&=\widetilde{\mathbb E}\|\hat v_c^-+K_{v,c}\nu_c\|^2\\
+&=\|\hat v_c^-\|^2+\operatorname{tr}(K_{v,c}S_cK_{v,c}^{\top}).
+\end{align}
+零均值使交叉项消失，二次型期望给出迹项；各轴相同时为$3K_{v,c}^2S_c$。
+它只服务于未来损失代理，不建立多时距Student误差的联合生成模型。
+
+\subsection{固定续行标签与两层回退}
+对固定算法$\pi_0$，定义$Q^{\pi_0}(s,u)=\mathbb E[C^{\pi_0}(s,u;\Omega)\mid s]$。
+本轮两分支共用同一记录，延迟和通道固定；无须另外虚构随机观测轨迹。
+请求不改变人的运动，才允许将记录用于两种信息安排的配对。
+这种设计不自动给出真实机器人反事实的无偏估计；续行规则改变，标签含义也改变。
+
+加性修正器以训练分位结点构造分段线性基，拟合$G^{\rm replay}-G^0$，并用训练1\%／99\%分位截尾和固定正则化。
+环境留一模型的分歧定义为$\hat\sigma_g(s)=\operatorname{sd}_e[g_\phi^{(-e)}(s)]$。
+候选动作不同于原风险DP时，只有支持域和$|\widehat G|>\kappa\rho\hat\sigma_g$同时满足才翻转，
+否则保留原风险DP。资源条件未验收则直接走协方差DP，两种退回不可混写。
+
+若另有已知误差界$|\widehat G-G^{\pi_0}|\le\varepsilon$，则$\widehat G>\varepsilon$蕴含$G^{\pi_0}>0$。
+此外，符号选择错误时有
+\begin{equation}
+|G^{\pi_0}|\,\mathbf1\{\operatorname{sign}\widehat G\ne\operatorname{sign}G^{\pi_0}\}
+\le |\widehat G-G^{\pi_0}|.
+\end{equation}
+证明仅需分两种异号情形。它解释为何应检验行动差，但本轮$\hat\sigma_g$没有被证明是$\varepsilon$上界，
+也不能由单步固定续行误差界推出执行新策略后的全窗保证。
+
+\subsection{路径区域的经验膨胀}
+第一问经验球半径为$r_{ik}^{(0)}=\sqrt{2c_{.95,d,h}v_{ik}^{\rm ref}}$，不以密度温度替代。
+固定策略后，定义$m_i=\max_{k\in\mathcal K_i}\|z_{ik}^{\rm ref}-\hat p_{ik}\|^2/(r_{ik}^{(0)})^2$，
+按环境—记录—手—窗口等权取经验95\%分位数$c\ge1$，再令$r_{ik}^{\rm path}=\sqrt c\,r_{ik}^{(0)}$。
+$m_i\le c$恰等价于该窗所有被评分检查点都落入区域，不包括检查点之间的轨迹。
+对覆盖事件$A_k$，不依赖独立性有
+\begin{equation}
+\max\{0,1-\textstyle\sum_k[1-P(A_k)]\}\le P(\cap_k A_k)\le\min_kP(A_k).
+\end{equation}
+单点95\%不能推出整窗95\%。相关窗口、四个校准环境及主动策略诱导的分布变化，也不满足普通独立同分布共形保证的直接使用条件。
+
+\subsection{搜索评估及未实施的改进方向}
+对于固定外部最小化目标$f$，GP给出均值$\mu_\theta$、标准差$\sigma_\theta$，令$f_*$为已见最小值，
+$z=(f_*-\xi-\mu_\theta)/\sigma_\theta$，则从正部改进的积分得到
+\begin{equation}
+\operatorname{EI}(\theta)=(f_*-\xi-\mu_\theta)\Phi(z)+\sigma_\theta\varphi(z),\quad\sigma_\theta>0.
+\end{equation}
+本轮固定核GP-EI使用$\xi=0.005$，三个种子各12次逻辑候选、共享前四点；
+缓存影响墙钟，故只比较等候选次数，不声称计算时间公平优势。
+这一结果只限定当前搜索域和预算，不证明BO普遍无效或参数全局最优。
+
+剩余步数$m\le9$时，对任意比例$r>8/9$均有$\lceil rm\rceil=m$，说明这一段搜索参数存在行为等价。
+新增搜索次数不一定改变策略。若后续研究，应先去重实际规划长度，再检查决策边界附近的误判、
+固定续行到最终续行的标签漂移及简单符号／排序损失；本次不重新训练排名器，也不将这些方向写成新成果。

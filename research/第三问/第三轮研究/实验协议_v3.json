@@ -1,0 +1,733 @@
+{
+  "registered_at": "2026-11-21T16:15:01.534304+00:00",
+  "version": "q3-v3-20261122",
+  "mappings": [
+    {
+      "alpha": 1.0,
+      "beta": 0.5
+    },
+    {
+      "alpha": 0.75,
+      "beta": 0.5
+    },
+    {
+      "alpha": 1.5,
+      "beta": 0.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "beta": 1.0
+    }
+  ],
+  "validation_seeds": [
+    2026111700,
+    2026111701,
+    2026111702,
+    2026111703,
+    2026111704,
+    2026111705,
+    2026111706,
+    2026111707,
+    2026111708,
+    2026111709,
+    2026111710,
+    2026111711,
+    2026111712,
+    2026111713,
+    2026111714,
+    2026111715,
+    2026111716,
+    2026111717,
+    2026111718,
+    2026111719,
+    2026111720,
+    2026111721,
+    2026111722,
+    2026111723,
+    2026111724,
+    2026111725,
+    2026111726,
+    2026111727,
+    2026111728,
+    2026111729
+  ],
+  "specs": [
+    {
+      "label": "v2_adaptive",
+      "M": 64,
+      "legacy": true
+    },
+    {
+      "label": "base64",
+      "M": 64,
+      "policies": [
+        0
+      ]
+    },
+    {
+      "label": "certified64",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "confidence": true
+    },
+    {
+      "label": "continuation1_64",
+      "M": 64,
+      "policies": [
+        1
+      ]
+    },
+    {
+      "label": "continuation2_64",
+      "M": 64,
+      "policies": [
+        2
+      ]
+    },
+    {
+      "label": "continuation3_64",
+      "M": 64,
+      "policies": [
+        3
+      ]
+    },
+    {
+      "label": "continuation4_64",
+      "M": 64,
+      "policies": [
+        4
+      ]
+    },
+    {
+      "label": "continuation5_64",
+      "M": 64,
+      "policies": [
+        5
+      ]
+    },
+    {
+      "label": "portfolio01",
+      "M": 32,
+      "policies": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "portfolio02",
+      "M": 32,
+      "policies": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "portfolio03",
+      "M": 32,
+      "policies": [
+        0,
+        3
+      ]
+    },
+    {
+      "label": "portfolio04",
+      "M": 32,
+      "policies": [
+        0,
+        4
+      ]
+    },
+    {
+      "label": "portfolio05",
+      "M": 32,
+      "policies": [
+        0,
+        5
+      ]
+    },
+    {
+      "label": "portfolio0123",
+      "M": 16,
+      "policies": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "label": "portfolio0135",
+      "M": 16,
+      "policies": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "label": "portfolio_high_budget",
+      "M": 64,
+      "policies": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "label": "V_L1_s0.25",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 1,
+      "value_scale": 0.25
+    },
+    {
+      "label": "V_L1_s0.5",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 1,
+      "value_scale": 0.5
+    },
+    {
+      "label": "V_L1_s1",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 1,
+      "value_scale": 1.0
+    },
+    {
+      "label": "V_L2_s0.25",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 2,
+      "value_scale": 0.25
+    },
+    {
+      "label": "V_L2_s0.5",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 2,
+      "value_scale": 0.5
+    },
+    {
+      "label": "V_L2_s1",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 2,
+      "value_scale": 1.0
+    },
+    {
+      "label": "V_L3_s0.25",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 3,
+      "value_scale": 0.25
+    },
+    {
+      "label": "V_L3_s0.5",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 3,
+      "value_scale": 0.5
+    },
+    {
+      "label": "V_L3_s1",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "depth": 3,
+      "value_scale": 1.0
+    },
+    {
+      "label": "adaptiveL_V_s0.5",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "adaptive_depth": true,
+      "value_scale": 0.5
+    },
+    {
+      "label": "dual_empirical_s0.5",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "adaptive_depth": true,
+      "value_scale": 0.5,
+      "empirical": true
+    },
+    {
+      "label": "adaptiveL_V_s1",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "adaptive_depth": true,
+      "value_scale": 1.0
+    },
+    {
+      "label": "dual_empirical_s1",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "adaptive_depth": true,
+      "value_scale": 1.0,
+      "empirical": true
+    },
+    {
+      "label": "dual_certified",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "value": true,
+      "adaptive_depth": true,
+      "value_scale": 0.5,
+      "confidence": true
+    },
+    {
+      "label": "rule5_adaptive",
+      "M": 64,
+      "policies": [
+        5
+      ],
+      "empirical": true
+    },
+    {
+      "label": "affine_calibrated",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "calibrated": true
+    },
+    {
+      "label": "cvar10",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "cvar": 0.1
+    },
+    {
+      "label": "cvar25",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "cvar": 0.25
+    },
+    {
+      "label": "info0.25_rule0",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "eta": 0.25
+    },
+    {
+      "label": "info0.25_rule5",
+      "M": 64,
+      "policies": [
+        5
+      ],
+      "eta": 0.25
+    },
+    {
+      "label": "info0.5_rule0",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "eta": 0.5
+    },
+    {
+      "label": "info0.5_rule5",
+      "M": 64,
+      "policies": [
+        5
+      ],
+      "eta": 0.5
+    },
+    {
+      "label": "info0.75_rule0",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "eta": 0.75
+    },
+    {
+      "label": "info0.75_rule5",
+      "M": 64,
+      "policies": [
+        5
+      ],
+      "eta": 0.75
+    },
+    {
+      "label": "family_shrink64",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "family_shrink": true
+    },
+    {
+      "label": "family_shrink_rule5",
+      "M": 64,
+      "policies": [
+        5
+      ],
+      "family_shrink": true
+    },
+    {
+      "label": "family_shrink_adaptive",
+      "M": 64,
+      "policies": [
+        5
+      ],
+      "family_shrink": true,
+      "empirical": true
+    },
+    {
+      "label": "deep32_half",
+      "M": 32,
+      "policies": [
+        0
+      ],
+      "deep": true,
+      "outer": 8,
+      "inner": 8,
+      "beam": 2,
+      "deep_scale": 0.5
+    },
+    {
+      "label": "deep32",
+      "M": 32,
+      "policies": [
+        0
+      ],
+      "deep": true,
+      "outer": 8,
+      "inner": 8,
+      "beam": 2
+    },
+    {
+      "label": "deep64",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "deep": true,
+      "outer": 8,
+      "inner": 8,
+      "beam": 2
+    },
+    {
+      "label": "base128",
+      "M": 128,
+      "policies": [
+        0
+      ]
+    },
+    {
+      "label": "base256",
+      "M": 256,
+      "policies": [
+        0
+      ]
+    },
+    {
+      "label": "feedback_point_s0.5",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "feedback": "point",
+      "tau_scale": 0.5
+    },
+    {
+      "label": "feedback_point_s1",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "feedback": "point",
+      "tau_scale": 1.0
+    },
+    {
+      "label": "feedback_point_s2",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "feedback": "point",
+      "tau_scale": 2.0
+    },
+    {
+      "label": "feedback_adaptive",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "feedback": "point",
+      "empirical": true
+    },
+    {
+      "label": "feedback_moments",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "feedback": "moments"
+    },
+    {
+      "label": "feedback_naive",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "feedback": "naive"
+    },
+    {
+      "label": "adaptive_clean",
+      "M": 64,
+      "policies": [
+        0
+      ],
+      "empirical": true
+    }
+  ],
+  "screen_seeds": [
+    2026111700,
+    2026111701,
+    2026111702,
+    2026111703,
+    2026111704,
+    2026111705
+  ],
+  "new_assignment_seeds": [
+    2026112200,
+    2026112201,
+    2026112202,
+    2026112203,
+    2026112204,
+    2026112205,
+    2026112206,
+    2026112207,
+    2026112208,
+    2026112209,
+    2026112210,
+    2026112211,
+    2026112212,
+    2026112213,
+    2026112214,
+    2026112215,
+    2026112216,
+    2026112217,
+    2026112218,
+    2026112219,
+    2026112220,
+    2026112221,
+    2026112222,
+    2026112223,
+    2026112224,
+    2026112225,
+    2026112226,
+    2026112227,
+    2026112228,
+    2026112229
+  ],
+  "new_assignment_status": "Same previously inspected four test environments; new assignments only, not new environmental blind test",
+  "primary": "mean normalized weighted on-time rate",
+  "improvement_gate": "positive paired mean validation gain; confirm on prespecified new assignment comparisons, report CIs and environment transfer separately",
+  "selection": "highest validation primary among compliant registered settings, absolute 0.002 near-tie favors smaller measured work; high-budget comparator not eligible without explicit budget tradeoff",
+  "environment_validation": "16 duration LOEO folds plus two scheduling environment folds each containing one L-family environment; not fabricated complete single-environment pools",
+  "risk": "CVaR is an explicitly separate candidate objective, not an official fee",
+  "previous_files": {
+    "第三问\\第二轮研究\\scripts\\analyze_final.py": "f1bbd53e86cdd4d33c8d537424504fb6d86a8798b77eca914ba293122ebeecc3",
+    "第三问\\第二轮研究\\scripts\\analyze_round.py": "262d8c89569daf9893bc6de55e8b7d6525d76b3577a2a7961d538a96ead2d068",
+    "第三问\\第二轮研究\\scripts\\audit_final.py": "cc3d2ead0eb66a31d2cdc86d609ac0b4f56bc49fdc2265801dc2a1893bd59c7e",
+    "第三问\\第二轮研究\\scripts\\audit_v2.py": "17639db7396d4d43195bcc5612f4f1054244b0ad6ba0759b25fbaf6149cb5aa8",
+    "第三问\\第二轮研究\\scripts\\calibration.py": "50ff73aaf70a49849a4f381c096864692043f74ed523a8669e009b4104d785a2",
+    "第三问\\第二轮研究\\scripts\\check_pdf.py": "a5c9e7b87a87f4f236a8d6f14150f91dfea98455616e11b37c4884dfcf19ce79",
+    "第三问\\第二轮研究\\scripts\\cp_benchmark.py": "e0729f7cfb5c28c80045a00089b60ed565a49271c1e23d95ac13715d444878fd",
+    "第三问\\第二轮研究\\scripts\\mechanisms.py": "23e0ad1754a95bf7773e572f91b8a3956bc598f989e6dd2b902ca8edfe35dd5c",
+    "第三问\\第二轮研究\\scripts\\plot_final.py": "fd27285d28a10bb1d853c865a8ec44d2ef82ea309d009b7af04bb7f9a171b3b8",
+    "第三问\\第二轮研究\\scripts\\plot_round.py": "bd0c50fd67e6e573f42644b0ece989b5c238b89228fe5fdb1e2f3e3bd2bd984a",
+    "第三问\\第二轮研究\\scripts\\policy_v2.py": "2fe5c9f096f494f2e33c2ed21b0a2b90700e1c41e06fcebb699bf8c7ffd05924",
+    "第三问\\第二轮研究\\scripts\\prepare_analysis_final.py": "84ca15deb665943ae90c4f07255301671797d301c50198433460ad88abc7c68f",
+    "第三问\\第二轮研究\\scripts\\prepare_freeze.py": "2b18c4283dba4b9a12dc23e634ca7651ed75015ec9c6334ff503faa4fc908fc6",
+    "第三问\\第二轮研究\\scripts\\prepare_plot_final.py": "6202ff8e8680f22ae9a98d043d806e43fdae700c5e02f9051a30025138e03d70",
+    "第三问\\第二轮研究\\scripts\\run_round.py": "5537d0aaaf8af8b97394d7e20348e730a54e6c466fa2cdb9a3f6aae8744cc791",
+    "第三问\\第二轮研究\\scripts\\seal_final.py": "618041896d3056e72bbbd4342a1fcf9450d5665898702fff0fb63dcc1d23ce66",
+    "第三问\\第二轮研究\\scripts\\setup_round.py": "2bf04f6bcae6c437b42505cf1b464ca953cf8c07109d517feb9a04fd8201fdee",
+    "第三问\\第二轮研究\\scripts\\timing_benchmark.py": "a829648521f116a1770619ee55617c92ae818cbd752105a4722edb17874d843b",
+    "第三问\\第二轮研究\\scripts\\verify_round.py": "6a4c0b855998a072d54df0700940021acce7fbae40c945d28ca2e378813cbf06",
+    "第三问\\第二轮研究\\scripts\\write_chapter.py": "151d4cf419e42cfb07c2887852290d154d3a8ba3dcef0a69a6adcf41137f9073",
+    "第三问\\第二轮研究\\scripts\\write_final.py": "f626781a7a2df45f22be4d2414658f3aa465c8a9629d47f0ce2514c96c269556",
+    "第三问\\第二轮研究\\results\\policy_freeze_v2.json": "4774d999bfabaa25df7c1d18161f066e79b9b138a272ce020261724b057fdce8",
+    "第三问\\第二轮研究\\results\\final_policy_v2.json": "e2630640f4122737365134c20e99b48c8045b8b104ce8773be491c1d13020032"
+  },
+  "component_registration": {
+    "at": "2026-11-21T16:22:10.145726+00:00",
+    "before_full_validation": true,
+    "duration_model_admission": false,
+    "terminal_admission": true,
+    "terminal_scales": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "lookahead_depths": [
+      1,
+      2,
+      3
+    ],
+    "same_root_draw_pool": "64 generated common scenarios; only M evaluated per continuation; work equals actual continuation-action-scenario triples",
+    "high_budget_excluded": true,
+    "confidence_scope": "finite 3 looks and all action pairs at one decision, 95% under fitted simulator; at budget limit may remain uncertified"
+  },
+  "information_shrink_registration": {
+    "at": "2026-11-21T16:25:17.247877+00:00",
+    "before_any_new_assignment_results": true,
+    "reason": "Reduce weakly transferable prefix influence while preserving a single coherent Gaussian joint law",
+    "etas": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "rule_ids": [
+      0,
+      5
+    ],
+    "not_fitted_on_validation_labels": true
+  },
+  "family_information_registration": {
+    "at": "2026-11-21T16:28:31.671139+00:00",
+    "strengths": {
+      "P": 1.0,
+      "A": 0.0,
+      "L": 1.0
+    },
+    "reason": "Family A threshold calibration favors prior while P/L favor conditional information; a coherent family-specific crosscovariance shrink, not task dependence",
+    "before_confirmation": true
+  },
+  "deep_registration": {
+    "at": "2026-11-21T16:32:50.135012+00:00",
+    "before_confirmation": true,
+    "mechanism": "Independent-task conditional second-action SAA, only within unchanged disclosure epoch; opposite-half inner sample, paired correction on same outer outcomes",
+    "beam": 2,
+    "outer": 8,
+    "inner": 8,
+    "no_clairvoyant_second_action": true,
+    "budget": "Explicitly report actual added work and compare M128/M256; not presented as free equal-budget improvement"
+  },
+  "transfer_methods": [
+    "v2_adaptive",
+    "base64",
+    "continuation5_64",
+    "affine_calibrated",
+    "family_shrink64",
+    "family_shrink_rule5",
+    "V_L3_s0.5",
+    "deep32_half",
+    "deep64",
+    "cvar10",
+    "cvar25"
+  ],
+  "transfer_registration": {
+    "before_transfer_results": true,
+    "complete_fit_environment_isolation": true,
+    "training_value_labels": "Causal teacher trajectories within outer-training pool only; no held-out records or labels in either duration, calibration or terminal value fit",
+    "six_seeds_per_case_mapping_per_fold": true,
+    "admission": "prefer positive validation gain and nonnegative pooled environment-transfer gain; report both folds and uncertainty rather than calling this a new blind environment test"
+  },
+  "feedback_registration": {
+    "at": "2026-11-21T16:45:31.015685+00:00",
+    "before_confirmation": true,
+    "prior": {
+      "P": 0.8169379678246161,
+      "A": 0.7091218499051437,
+      "L": 0.7995638299669034
+    },
+    "update": "Only uncensored returned completion feedback within each trial; likelihood includes minimum-duration truncation; all trial state reset",
+    "not_task_shocks": "Independent source draws remain the physical generation mechanism; adaptation represents uncertainty about unknown family duration distribution",
+    "motivation": "Large environment transfer loss despite similar validation; improve distribution adaptation rather than deeper fixed-model planning"
+  },
+  "feedback_transfer_registration": {
+    "training_only_prior": true,
+    "methods": [
+      "feedback_point_s0.5",
+      "feedback_point_s1",
+      "feedback_point_s2",
+      "feedback_adaptive",
+      "feedback_moments",
+      "feedback_naive"
+    ],
+    "before_confirmation": true
+  },
+  "clean_ablation_registration": {
+    "before_confirmation": true,
+    "purpose": "Isolate natural-feedback adaptation from surviving-candidate implementation correction",
+    "method": "adaptive_clean"
+  },
+  "confirmation_methods": [
+    "v2_adaptive",
+    "base64",
+    "adaptive_clean",
+    "feedback_adaptive",
+    "feedback_point_s1",
+    "feedback_moments",
+    "feedback_naive",
+    "affine_calibrated",
+    "base128",
+    "certified64"
+  ],
+  "selection_applied": {
+    "environment_transfer_gate": "Both folds completed; nonnegative pooled transfer gain vs frozen v2",
+    "validation_gate": "Within .002 of highest primary among transfer-admitted methods, then minimum action-scenario work",
+    "selected": "feedback_adaptive",
+    "new_assignment_results_seen": false
+  }
+}

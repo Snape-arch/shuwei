@@ -1,0 +1,44 @@
+# Local environments and temporary execution products
+.venv/
+venv/
+.deps/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+node_modules/
+generated/
+.mplconfig/
+
+# External datasets and regenerated observation/prefix caches
+C_Problem_Data/
+**/C题数据处理/source/
+**/C题数据处理/processed/joints/
+**/C题数据处理/processed/poses/
+**/C题数据处理/processed/camera/
+**/C题数据处理/processed/offline_labels/
+**/C题数据处理/processed/splits/*.parquet
+**/prefix_units_*.parquet
+**/*_banks.pkl
+**/runs_*/
+**/matched_*/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out
+*.log
+!docs/**/*.log
+
+# Never publish private commitment forms
+*cns.pdf
+*承诺书*.pdf
+*承诺书*.docx

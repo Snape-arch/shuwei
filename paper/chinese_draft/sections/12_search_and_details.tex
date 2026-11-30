@@ -1,0 +1,11 @@
+\FloatBarrier\section{第二问搜索与参数诊断}\label{app:q2extras}
+网格、随机与GP-EI BO各使用三个种子、12次逻辑候选评价，前四点共享，
+终点MSE中位数为2.136534、2.147376、2.134465。BO相对网格改善0.0969\%，未达到1\%采用门槛。
+另以固定完整时域评价55点修正强度--门控网格，最小MSE为2.131743，
+当前参数对应2.147376，相对差0.7333\%。两类预算分开统计，不将55点诊断混入12次搜索对照。
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/q2_search_integrated.pdf}
+\caption{真实搜索记录与离散参数网格。阴影为三个种子的最小--最大范围，星号为冻结参数；没有将插值或代理外推当成已评价结果。}\end{figure}
+
+\input{tables/parameters}
+\input{tables/sensitivity}
+\FloatBarrier

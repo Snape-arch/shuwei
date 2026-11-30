@@ -1,0 +1,152 @@
+{
+  "selected": "adaptive_base",
+  "specification": {
+    "label": "adaptive_base",
+    "M": 64,
+    "adaptive": true
+  },
+  "validation": [
+    {
+      "method": "adaptive_base",
+      "rate": 0.8775925925925926,
+      "cost": 24.70605079034151,
+      "reviews": 0.0,
+      "ms": 78.60212355477012
+    },
+    {
+      "method": "rolling64",
+      "rate": 0.8768981481481481,
+      "cost": 24.680337680965486,
+      "reviews": 0.0,
+      "ms": 80.12608778016228
+    },
+    {
+      "method": "old_screen64",
+      "rate": 0.8755092592592593,
+      "cost": 24.896574936901832,
+      "reviews": 0.23333333333333334,
+      "ms": 129.37758999669717
+    },
+    {
+      "method": "adaptive2",
+      "rate": 0.8744675925925927,
+      "cost": 25.269460404071115,
+      "reviews": 0.8355555555555556,
+      "ms": 12619.409757783094
+    },
+    {
+      "method": "all_voi64",
+      "rate": 0.8736342592592593,
+      "cost": 24.98329258962439,
+      "reviews": 0.3888888888888889,
+      "ms": 177.15726933532602
+    },
+    {
+      "method": "conservative2",
+      "rate": 0.8731481481481482,
+      "cost": 25.282941202028876,
+      "reviews": 0.9044444444444445,
+      "ms": 5400.136041780545
+    },
+    {
+      "method": "residual2",
+      "rate": 0.8696296296296296,
+      "cost": 26.15449530760854,
+      "reviews": 1.9466666666666668,
+      "ms": 2283.30669933141
+    },
+    {
+      "method": "direct2",
+      "rate": 0.8693518518518518,
+      "cost": 26.178866643118653,
+      "reviews": 1.9777777777777779,
+      "ms": 2272.3303015609013
+    },
+    {
+      "method": "prior64",
+      "rate": 0.8693287037037037,
+      "cost": 24.44023337611932,
+      "reviews": 0.0,
+      "ms": 79.34572333418247
+    },
+    {
+      "method": "rolling32",
+      "rate": 0.8692592592592593,
+      "cost": 24.624089718517908,
+      "reviews": 0.0,
+      "ms": 45.78723622110879
+    },
+    {
+      "method": "random_review64",
+      "rate": 0.8632407407407408,
+      "cost": 28.09819540352399,
+      "reviews": 4.022222222222222,
+      "ms": 83.28152955406242
+    },
+    {
+      "method": "option2",
+      "rate": 0.8623148148148149,
+      "cost": 27.299879416184826,
+      "reviews": 3.18,
+      "ms": 1941.0057462204713
+    },
+    {
+      "method": "boundary1",
+      "rate": 0.8601851851851852,
+      "cost": 27.523341996779155,
+      "reviews": 3.3355555555555556,
+      "ms": 497.55899777053855
+    },
+    {
+      "method": "rolling16",
+      "rate": 0.85625,
+      "cost": 24.57174658018257,
+      "reviews": 0.0,
+      "ms": 27.84126200622672
+    },
+    {
+      "method": "mean64",
+      "rate": 0.8530324074074074,
+      "cost": 23.593474975242327,
+      "reviews": 0.0,
+      "ms": 79.52553311311122
+    },
+    {
+      "method": "fixed_review64",
+      "rate": 0.8430092592592593,
+      "cost": 29.575660142424233,
+      "reviews": 6.0,
+      "ms": 84.25276199795513
+    },
+    {
+      "method": "variance_review64",
+      "rate": 0.8359027777777778,
+      "cost": 29.56942874249411,
+      "reviews": 6.0,
+      "ms": 82.93225777413075
+    },
+    {
+      "method": "CP_mean64",
+      "rate": 0.8176157407407407,
+      "cost": 23.327884805177582,
+      "reviews": 0.0,
+      "ms": 1153.0504655524985
+    },
+    {
+      "method": "static_compute",
+      "rate": 0.7219212962962962,
+      "cost": 20.10447424039947,
+      "reviews": 0.0,
+      "ms": 335.8599413287205
+    },
+    {
+      "method": "static64",
+      "rate": 0.7176388888888889,
+      "cost": 20.10712268063758,
+      "reviews": 0.0,
+      "ms": 88.46176688636963
+    }
+  ],
+  "tolerance_absolute": 0.005,
+  "new_seed_status": "New randomized assignments on the SAME four already inspected test environments; not new unseen environments and not organizer final seeds"
+}

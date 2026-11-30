@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "all_methods_same_reference_windows": true,
+  "finite_point_errors": true,
+  "calibration_mean_fit_environments_disjoint": true,
+  "Gaussian_Student_same_mean_and_empirical_regions": true,
+  "frozen_files_unchanged": true,
+  "old_test_reused_explicitly": true
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "EgoDemo",
+    "episode_uuid": "968e0745-70d1-45f4-b43b-120e1a4cbbf6",
+    "sample": "E007",
+    "split": "train"
+  },
+  {
+    "dataset": "EgoPro",
+    "episode_uuid": "df5c4c1f-545a-4efe-9fcf-1ce4ae3a4ee5",
+    "sample": "e1b42dfc-841c-400e-9beb-10bd19f17a22",
+    "split": "train"
+  },
+  {
+    "dataset": "EgoStandard",
+    "episode_uuid": "550f7ffa-f7cd-4d6a-ab0a-81610ead2dc7",
+    "sample": "443485f0-29be-4389-a40d-3f50d1ed38d2",
+    "split": "train"
+  }
+]

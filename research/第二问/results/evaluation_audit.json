@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "scored_windows": 117496,
+  "trace_checkpoints": 168160,
+  "request_events": 29428,
+  "timing_and_budget_violations": 0,
+  "seconds": 24.2202787399292,
+  "all_policy_freeze_hashes_unchanged": true
+}

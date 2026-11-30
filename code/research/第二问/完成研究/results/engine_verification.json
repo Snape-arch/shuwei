@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "v1_uniform_equivalence_max": 0.0,
+  "DP_enumeration_cases": 18,
+  "DP_enumeration_max": 0.0,
+  "independent_pair_cases": 9,
+  "independent_pair_max": 1.5543122344752192e-15,
+  "hidden_future_cases": 36
+}

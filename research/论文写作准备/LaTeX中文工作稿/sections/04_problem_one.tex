@@ -1,0 +1,493 @@
+\section{问题一：作业状态与观测可靠性建模}
+\label{sec:q1}
+\subsection{问题分析与求解思路}
+补货记录同时受两种变化影响：手部真实运动可能加速、转向或停顿，
+遮挡与视野边缘又可能改变记录质量。
+前者要求估计随时间演化的运动状态，后者要求预测观测条件；
+若将二者混为同一误差，就无法判断偏差来自运动趋势延拓，还是观测本身不可靠。
+因此，本问建立运动状态模型与质量事件模型，分别回答“手部如何变化”与“观测何时可能降质”。
+
+运动模型的输入是截至$t$的已返回位置序列及来源信息，输出六维状态后验，
+以及未来记录的均值和不确定性。质量模型使用已知来源标记，输出短时低质量事件概率。
+两个模型在实验评价处共同回答第一问，但质量概率不直接作为最终KF的时变观测噪声。
+在均值模型之外，本文进一步区分未来误差的密度形状和经验覆盖区域，
+使“点预测准确”“密度评分合理”和“区域覆盖充分”分别接受检验。
+
+\begin{figure}[htbp]
+\centering
+\input{figures/q1_route.tex}
+\caption{问题一的建模路线。质量事件模型与运动模型并行；质量概率不接入最终固定$R_d$的KF。}
+\label{fig:route}
+\end{figure}
+\FloatBarrier
+
+这一框架首先需要明确数据能提供什么参考，然后确定状态变量及转移规律；
+模型公式集中在4.3--4.6，求解与共同实验条件在4.7说明，数值验证和取舍集中在4.8--4.9。
+
+\subsection{数据预处理与有效样本构建}
+\subsubsection{原始数据结构与统一处理}
+三套原始包的全部成员通过CRC读取核对。
+按源序列标识去重并核验后，共保留69条记录、24个环境、66,070个源时间戳，
+按左右手展开为132,140条观测；全部21个关键点、旋转及相关原始字段均保留。
+CSV整数纳秒先减时间原点再换算为秒，核验单调性及与质量、帧索引的对应。
+实际记录包含约25/30 Hz等采样条件，因此保留真实时间差，不使用未来插值强制统一帧率。
+
+每条记录仅平移自身原点，按来源尺度归一化，不拼接跨记录场地。
+拟合用尺度$\ell_d^{\mathrm{fit}}$由相应拟合部分估计；共同评分用尺度
+$\ell_d^{\mathrm{ev}}$沿用早期在官方训练部分锁定的约定，后续不因评分改变。
+模型输出在评分前作已知线性变换：均值乘$\ell_d^{\mathrm{fit}}/\ell_d^{\mathrm{ev}}$，
+协方差乘其平方；以下方程均在一致坐标中使用。
+原始长度单位和CSV关键点跨来源解剖映射未确认，误差不擅自标为米。
+
+\subsubsection{质量判定与数据用途划分}
+所有读取的手部位置均为有限数值，但其中1,000条单手观测带低质量标记，占0.7568\%。
+因此“数值完整”和“质量合格”需要分开判定。
+来源质量标记全部保留；主滤波模型仍可接收其中有限、按时返回的坐标，
+不将低质量自动等同缺失，也不使用未来标记调整当前预测。
+质量降权与跳过低质量更新另作为对照。
+
+坐标误差评价只对满足预设资格的未来记录计算。
+主队列允许历史或中间出现低质量，要求目标参考合格；全程合格队列另行汇总。
+可靠性模型则保留低质量目标，否则无法评价降质事件。
+无法满足字段、时间配对或参考条件的窗口留存排除原因，不按某个模型的误差大小删样本。
+这里的合格参考仍是含噪记录，不是独立物理真值；自然遮挡中没有独立参考的部分不计算真实位置误差。
+
+\subsubsection{环境划分与因果信息约束}
+\input{tables/data_roles}
+官方训练、验证、测试分别含16、4、4个环境。
+训练内的12个拟合环境和4个校准环境不改变官方集合：
+前者拟合状态与候选参数，后者估计密度温度和区域阈值。
+同一环境的相邻帧不随机拆到不同角色。
+训练与测试间存在人员重叠，因此不称作完全未见人员验证。
+
+任一起点的信息集合为
+$\mathcal I_t=\{(z_k,B_k,t_k):t_k\le t,\ t_k^{\mathrm{return}}\le t\}$及允许使用的元数据。
+后续坐标、派生特征、未返回载荷与片段终点均不得进入预测。
+原始任务和语义区间只供离线分组，不作为在线输入。
+明确这些边界后，才能选择既可由现有字段支持、又能服务无观测外推的状态。
+
+\subsection{操作状态变量的构建与选择}
+\subsubsection{候选状态定义}
+对左右手分别以编号0关键点定义位置目标，不跨来源强称同一解剖点。
+比较候选
+\begin{equation}
+x_t^{(3)}=p_t,\qquad
+x_t^{(6)}=\begin{bmatrix}p_t\\v_t\end{bmatrix},\qquad
+x_t^{(9)}=\begin{bmatrix}p_t\\v_t\\a_t\end{bmatrix},
+\label{eq:states}
+\end{equation}
+其中位置与未来记录可直接比较，速度、加速度是潜在运动变量。
+六维方案的观测关系为
+\begin{equation}
+z_t=H_{\mathrm{obs}}x_t+\varepsilon_t,\qquad H_{\mathrm{obs}}=[I_3\ 0].
+\label{eq:observation}
+\end{equation}
+完整骨架和旋转虽已保留，但当前目标是短时位置外推，
+增加字段会引入更多参数与对应关系问题，故先检验最小的运动状态。
+
+\subsubsection{从简单预测器到递推状态估计}
+最直接的方法是保持最近坐标，$\hat p_{t+h}^{\mathrm{hold}}=z_t$；
+它不引入速度估计噪声，却忽略持续运动。
+另一方法用历史斜率外推，$\hat p_{t+h}^{\mathrm{CV}}=z_t+h\hat v_t$；
+它能利用方向信息，却可能把观测抖动当成速度。
+例如，局部真实匀速、两次观测噪声独立且每轴方差为$r$时，
+用间隔$\Delta$的一阶差分估计速度有
+\begin{equation}
+\operatorname{Cov}\!\left(\frac{\varepsilon_t-\varepsilon_{t-\Delta}}{\Delta}\right)
+=\frac{2r}{\Delta^2}I_3.
+\label{eq:diffnoise}
+\end{equation}
+采样间隔越小，直接差分越可能放大测量噪声；增加加速度差分还会进一步放大。
+这一计算是解释噪声传播的简例，并非所有局部回归预测器的误差公式。
+
+因此，需要同时保留位置与短时运动信息，又通过观测模型递推控制噪声传播。
+六维位置--速度状态给出这一折中：位置对应目标，速度支持外推，协方差记录二者的不确定性与相关。
+三维随机游走、六维模型和九维常加速度将在4.8以相同目标比较，
+而不是从状态维数直接推断性能。六维仅为简约工作表示，不是全局最优或充分状态的证明；
+若扩展头使用运动变化EMA，这些统计量还需作为额外因果信息保存。
+
+\subsection{基于有限运动记忆的状态演化模型}
+\subsubsection{匀速外推的失配与速度记忆诊断}
+即使速度估计已经平滑，CV仍有另一项结构假设：
+它把当前速度的条件贡献一直维持到未来，即
+$\mathbb E[p_{t+h}\mid\mathcal I_t]=\hat p_t+h\hat v_t$。
+由运动学关系，实际需要描述的是
+$\hat p_t+\int_0^h\mathbb E[v_{t+s}\mid\mathcal I_t]\,\mathrm ds$；
+因而“估计当前速度”与“当前速度能记忆多久”是两个问题。
+
+为检查线性延拓，在各记录相同的合格起点集合$\mathcal O$上计算
+\begin{equation}
+\hat a_{\mathcal O}(h)=
+\frac{\sum_{t\in\mathcal O}(z_{t+h}-z_t)^\top\hat v_t}
+{\sum_{t\in\mathcal O}\|\hat v_t\|^2}.
+\label{eq:memory}
+\end{equation}
+分母非零时它是位移对当前估计速度的最小二乘投影系数，单位为秒。
+按手、记录和环境汇总后，环境中位数在0.1、0.2、0.5、1、2秒约为
+0.0940、0.1563、0.2648、0.2642、0.1536，8/12环境的2秒值低于0.5秒。
+它提示速度贡献不宜无限线性延拓。
+不过，此处速度由既定因果滤波器估计，诊断依赖工作模型，
+不是独立物理自相关或已识别的停止规律；模型优劣仍由4.8的同条件比较判断。
+
+\subsubsection{从有限记忆假设到连续随机动力学}
+以尽量少的参数限制速度记忆，先假定局部条件均值沿当前估计方向，
+$m(s)=c(s)\hat v_t$，$c(0)=1$。
+进一步要求记忆衰减连续、按时长一致，即$c(s+u)=c(s)c(u)$，
+并采用一阶可微的线性记忆近似。
+对$u$在零点求导得$c'(s)=c'(0)c(s)$。
+记$c'(0)=-\gamma\le0$，于是$c(s)=e^{-\gamma s}$。
+这些是为构造简约模型提出的假设，不是数据已经证明的运动定律。
+
+$\gamma=0$对应CV，以下衰减模型取$\gamma>0$。
+在此均值规律上加入未解释的随机运动变化，得到
+\begin{equation}
+\mathrm dp_t=v_t\,\mathrm dt,\qquad
+\mathrm dv_t=-\gamma v_t\,\mathrm dt+\sqrt{q_d}\,\mathrm dW_t,\qquad
+\varepsilon_t\sim N(0,r_dI_3).
+\label{eq:sde}
+\end{equation}
+模型暂取三个轴相同的过程强度与观测尺度，驱动增量、观测噪声与既往状态条件不相关；
+在线性高斯工作假设下可进行递推推断。
+来源$q_d,r_d$为有效统计参数，$\gamma$控制记忆而非已知物理停止时长。
+
+对速度方程使用积分因子，再积分位置，有
+\begin{equation}
+\mathbb E[v_{t+h}\mid x_t]=e^{-\gamma h}v_t,\qquad
+\mathbb E[p_{t+h}\mid x_t]=p_t+a_hv_t,\quad
+a_h=\frac{1-e^{-\gamma h}}{\gamma}.
+\label{eq:dampedmean}
+\end{equation}
+因为$a_h'=e^{-\gamma h}>0$、$a_h''=-\gamma e^{-\gamma h}<0$，
+且$0\le a_h\le\min(h,1/\gamma)$，当前速度对位移的贡献由线性增长改为逐渐饱和。
+这解释了有限记忆的含义，也暴露其限制：它不能单独解释净位移投影回落；
+若真实运动持续匀速，衰减反而会低估位移。
+故不从公式推断它必然优于CV。
+
+\subsubsection{不规则时间下的精确离散化}
+令$E_h=e^{-\gamma h}$、$b_h=(1-E_h^2)/(2\gamma)$。
+同一随机驱动对位置与速度产生相关增量，精确积分得到
+\begin{align}
+F(h)&=\begin{bmatrix}I_3&a_hI_3\\0&E_hI_3\end{bmatrix},\label{eq:F}\\
+Q_d(h)&=q_d\begin{bmatrix}
+(h-2a_h+b_h)/\gamma^2&(a_h-b_h)/\gamma\\
+(a_h-b_h)/\gamma&b_h
+\end{bmatrix}\otimes I_3.
+\label{eq:Q}
+\end{align}
+两矩阵由式\eqref{eq:sde}积分产生，不是任意设定的离散参数；
+附录\ref{app:discretization}给出随机积分、协方差和半正定性推导。
+当$\gamma\to0$时，$a_h\to h$，且$Q_d(h)$趋于
+$q_d\bigl[\begin{smallmatrix}h^3/3&h^2/2\\h^2/2&h\end{smallmatrix}\bigr]\otimes I_3$，
+恢复随机速度驱动的CV模型。
+每次递推代入真实$\Delta_k$，无需统一采样间隔。
+位移均值贡献饱和不表示不确定性有界：长时$Q_{pp}$仍约按$q_dh/\gamma^2$增长。
+
+\subsubsection{卡尔曼递推：预测与当前观测如何融合}
+仅外推动力学会累积模型误差，仅依赖当前坐标又无法稳定估计潜在速度。
+KF将前述状态转移与观测关系结合，按二者的不确定性分配权重。
+一维无偏且误差不相关的预测$\hat p^-$与观测$z$，
+若方差分别为$P^-,r$，线性融合$(1-k)\hat p^-+kz$的均方误差为
+$(1-k)^2P^-+k^2r$，其唯一最小点是$k=P^-/(P^-+r)$。
+因此观测更不确定时，当前观测的权重降低；这一原理推广到多维即为卡尔曼增益\cite{kalman,sarkka}。
+
+在$t_k$的预测与更新写为
+\begin{align}
+\hat x_k^-&=F(\Delta_k)\hat x_{k-1|k-1},&
+P_k^-&=F(\Delta_k)P_{k-1|k-1}F(\Delta_k)^\top+Q_d(\Delta_k),\label{eq:kfpredict}\\
+e_k&=z_k-H_{\mathrm{obs}}\hat x_k^-,&
+S_k&=H_{\mathrm{obs}}P_k^-H_{\mathrm{obs}}^\top+R_d,\notag\\
+K_k&=P_k^-H_{\mathrm{obs}}^\top S_k^{-1},&
+\hat x_{k|k}&=\hat x_k^-+K_ke_k,\quad R_d=r_dI_3.
+\label{eq:kfupdate}
+\end{align}
+协方差可等价写成Joseph形式
+\begin{equation}
+P_{k|k}=(I-K_kH_{\mathrm{obs}})P_k^-(I-K_kH_{\mathrm{obs}})^\top+K_kR_dK_k^\top.
+\label{eq:joseph}
+\end{equation}
+线性高斯且参数正确时，它给出条件均值；仅满足二阶矩条件时，增益是对应线性最小均方融合。
+这不保证模型失配下仍全局最优。
+未返回观测时只传播、不伪造零值；低质量但有限的已返回记录不自动跳过。
+主版本来源Q、R固定，质量降权等变体另行消融。
+状态推断由此确定后，观测条件本身的时间变化仍需单独建模。
+
+\subsection{观测可靠性的时序建模}
+\subsubsection{质量标记的定义与意义}
+定义$B_t=1$表示来源标记为低质量，$B_t=0$表示未被如此标记。
+遮挡和接近视野边缘可能持续多个时刻，因此当前质量可能包含短时预测信息；
+但标记并未提供坐标真实误差，不能将其等同位置置信度。
+事件比例较低，也不宜仅凭总体准确率选择复杂分类器。
+
+\subsubsection{来源条件下的质量转移模型}
+在名义0.2秒、按真实目标时刻配对的窗口上，比较来源频率
+$\Pr(B_{t+h}=1\mid d)$与$\theta_{d,b}=\Pr(B_{t+h}=1\mid B_t=b,d)$。
+设训练配对计数为$N_{d,b}$，其中未来低质量次数为$N_{d,b,1}$，
+采用加一平滑
+\begin{equation}
+\hat\theta_{d,b}=\frac{N_{d,b,1}+1}{N_{d,b}+2}.
+\label{eq:quality}
+\end{equation}
+这是只保留当前二元质量的一步统计近似，不假定真实质量严格满足普遍马尔可夫规律。
+其必要性由4.8.2与频率、持续性基线比较。
+该模型输出质量事件概率；主KF的$R_d$保持来源固定。
+即使质量事件可预测，未来位置密度是否合理仍是另一个需要检验的问题。
+
+\subsection{多时距预测分布与不确定性校准}
+\subsubsection{未来记录参考的均值与协方差}
+冻结起点$t$的后验后，令
+\begin{align}
+\mu_{t,h}&=H_{\mathrm{obs}}F(h)\hat x_{t|t}=\hat p_t+a_h\hat v_t,\label{eq:mu}\\
+V_{t,h}^{\mathrm{latent}}&=
+H_{\mathrm{obs}}\{F(h)P_{t|t}F(h)^\top+Q_d(h)\}H_{\mathrm{obs}}^\top,\notag\\
+V_{t,h}&=V_{t,h}^{\mathrm{latent}}+R_d.
+\label{eq:recordvar}
+\end{align}
+第一项描述潜在位置，第二个协方差才匹配未来记录$z_{t+h}$。
+加入一次$R_d$是由于未来参考还含新观测噪声，而非重复计算后验噪声。
+以下概率评分针对记录，不能解释成商品真实位置的不确定性。
+
+\subsubsection{从高斯参考到Student4重尾密度}
+式\eqref{eq:recordvar}给出模型内的高斯尺度，
+但实际残差还可能含有未解释的运动转换和环境差异。
+若仅错在共同尺度，温度高斯$N(\mu_{t,h},\kappa_{d,h}V_{t,h})$应足以改善；
+若极端误差得到的概率权重仍偏小，还需单独检验尾部形状。
+因此，保持均值不变，先作尺度校准，再以低参数的Student4作为重尾候选：
+\begin{equation}
+f(z_{t+h}\mid\mathcal I_t)=
+t_4(\mu_{t,h},\Sigma_{t,h}),\qquad
+\Sigma_{t,h}=T_{d,h}V_{t,h},\quad T_{d,h}>0.
+\label{eq:student}
+\end{equation}
+固定散布时，高斯负对数密度中的径向项与平方Mahalanobis距离成正比；
+Student4对应$\tfrac72\log(1+D/4)$，对较大$D$的惩罚增长更慢。
+这提供容纳厚尾残差的统计动机，并不证明真实误差属于某个Student分布。
+固定$\nu=4$也避免额外搜索自由度。
+
+Student的第二参数是散布矩阵：
+\begin{equation}
+\operatorname{Cov}(Z)=\frac{\nu}{\nu-2}\Sigma\quad(\nu>2),
+\qquad
+\operatorname{Cov}(z_{t+h}\mid\mathcal I_t)=2T_{d,h}V_{t,h}\quad(\nu=4).
+\label{eq:tcov}
+\end{equation}
+附录\ref{app:student}由尺度混合表示推导此式。
+Student是基于KF输出另外建立的预测误差密度，
+不声称它仍是高斯SDE生成模型的精确预测分布；
+式\eqref{eq:kfupdate}的更新没有改成Student-t滤波。
+
+\subsubsection{经验预测区域及其与密度的区别}
+密度NLL评价整体概率权重，经验覆盖则问区域能否包含参考。
+二者分开估计：以未温度缩放的$C_{0,t,h}=2V_{t,h}$计算
+\begin{equation}
+u_{t,h}=(z_{t+h}-\mu_{t,h})^\top C_{0,t,h}^{-1}(z_{t+h}-\mu_{t,h}),\qquad
+\mathcal R_{\tau,t,h}=\{y:(y-\mu_{t,h})^\top C_{0,t,h}^{-1}(y-\mu_{t,h})
+\le c_{\tau,d,h}\}.
+\label{eq:region}
+\end{equation}
+$c_{\tau,d,h}$来自校准参考分位数，$\tau$为90\%或95\%目标水平。
+密度温度$T_{d,h}$与区域阈值$c_{\tau,d,h}$各自估计，
+因而该经验区域不必包含式\eqref{eq:student}下恰为$\tau$的理论概率质量。
+时间相关与新环境偏移也使经验分位数不能自动产生跨环境覆盖保证。
+至此，状态、质量、密度及区域都有明确输入输出，下面说明参数如何得到以及怎样公平检验。
+
+\subsection{模型参数求解与实验设计}
+\subsubsection{参数拟合、校准与冻结}
+对每来源在拟合环境内最小化预热后一步创新的层级加权负对数似然
+\begin{equation}
+\mathcal L_d(q_d,r_d)=
+\frac12\sum_k w_k\{e_k^\top S_k^{-1}e_k+\log|S_k|+3\log(2\pi)\},
+\qquad \sum_k w_k=1,
+\label{eq:fitloss}
+\end{equation}
+其中权重先使环境等权，再使记录和双手等权；每段剔除最初0.5秒预热的拟合评分。
+通过对数参数确保$q_d,r_d>0$并用有界优化与多初值求解。
+主值$\gamma=4\,\mathrm{s}^{-1}$来自已记录的候选网格及验证简化规则，不是理论最优常数；
+重新估计$\gamma$和条件读出作为对照。
+
+密度温度仅由四校准环境的规范NLL拟合，边界为$[0.05,100]$；
+高斯单组温度有解析解，Student温度由单变量求根／有界优化取得，推导见附录\ref{app:temperature}。
+区域采用相同环境的加权分位数，来源参数按$n_d/(n_d+3)$向同一时距全体参数作对数收缩，
+$n_d$为该来源的校准环境数。
+0.1、0.2、0.5、1、2秒为校准结点，其间作对数时距插值；任意时距表现仍需回放检验。
+质量概率由拟合环境计数得到，来源固定参数不使用校准目标重新训练。
+
+候选比较按环境分折；学习残差协方差时在外层拟合部分再做内层交叉拟合，
+保证残差头的基座也未见外层留出环境。来源缺失的内折只用其余训练来源池化回退。
+候选冻结后才生成本轮测试再评价。
+但验证已参与多轮开发、测试此前也已查看，因此这些数据不构成新独立确认。
+
+\subsubsection{基线、消融与模型验收}
+\begin{table}[htbp]
+\centering
+\caption{按研究问题设置对照；完整网格与候选见支撑材料。}
+\begin{tabularx}{\linewidth}{p{.22\linewidth}X}
+\toprule 研究问题 & 共同条件下的对照\\ \midrule
+速度与状态维数 & 保持位置／RW3、局部CV、CV6、CA9、AR2、固定及条件衰减\\
+观测质量的价值 & 频率、持续性、质量转移；跳过低质量／质量R作为辅助消融\\
+密度形状与尺度 & 未校准高斯、校准高斯、校准Student4，保持均值一致\\
+额外复杂度必要性 & 历史Q、创新鲁棒、混合、方向／历史协方差及残差均值头\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+所有方法共享实际时间、起点、可用历史、目标与资格规则。
+历史或中间降质的窗口不为某个方法单独删除。
+早期16训练环境实验与当前12拟合加4校准预算分开报告。
+复杂概率候选在CV须有至少0.05 nats收益、至少8/12环境改善，
+三主时距平均半径比不超过1.10且任一时距覆盖下降不超过2个百分点；
+近似并列时偏向少参数。
+验证只验收CV预选候选；不满足同一评分、覆盖和半径条件则退回简约P0，
+不另从验证或已见测试中追选。
+
+\subsubsection{评价指标与汇总规则}
+对单窗口计算$\|\mu_{t,h}-z_{t+h}^{\mathrm{ref}}\|$及其平方，
+在每手记录内先平均，再依次对手、记录和环境平均，记为$\mathcal A_h$。
+定义
+\begin{equation}
+\operatorname{MDE}(h)=\mathcal A_h[\|\mu-z^{\mathrm{ref}}\|],\qquad
+J=\frac13\sum_{h\in\{0.2,0.5,1\}}\operatorname{MDE}(h).
+\label{eq:J}
+\end{equation}
+RMSE由同层级平方误差平均后开方；误差在锁定来源尺度下归一化，不叫米制准确率。
+起点预热0.5秒，名义间隔0.2秒；目标为不早于名义时距的首个实际样本，
+配对容差为1.5个记录中位采样周期，评分使用真实时距。
+
+密度和区域分别评价为
+\begin{align}
+\operatorname{NLL}(h)&=\mathcal A_h[-\log f(z^{\mathrm{ref}}\mid\mathcal I_t)],\notag\\
+\operatorname{Coverage}_\tau(h)&=
+\mathcal A_h[\mathbf1\{z^{\mathrm{ref}}\in\mathcal R_\tau\}],\qquad
+r_{\mathrm{eq}}=\sqrt{c_{\tau,d,h}}\det(C_{0,t,h})^{1/6}.
+\label{eq:probmetrics}
+\end{align}
+该半径反映椭球体积，不是最长半轴或安全距离。
+质量模型用Brier、AP和正例数；无正例时AP记NA。
+来源、环境和原始任务分组用于检查差异，但不把有共变因素的分组当作因果效应。
+2秒为探索性时距，不能因候选在该处有优势临时改变主目标。
+
+\subsection{实验结果分析与模型取舍}
+\subsubsection{状态表示与动力学比较}
+\input{tables/mean_models}
+\FloatBarrier
+表\ref{tab:means}检验4.3--4.4的选择。
+CV6在验证中反而差于RW3，说明增加速度状态本身不保证收益；
+CA9误差进一步扩大，也不支持在当前估计方式下直接持续外推加速度。
+固定衰减6D在同目标、同预算验证中取得较低$J$，支持“保留短时运动信息，同时限制其长时影响”的组合。
+这一证据不能扩大成所有六维模型优于三维，或所有加速度模型都无用。
+
+条件衰减在内部CV改善约4.47\%，验证却变差约0.60\%，
+仅5/12个CV留出环境改善；AR2亦未稳定替代固定衰减。
+因此保留$\gamma=4$的简约主模型，而不依据已见测试的较好列反向改变选择。
+该取舍与4.4的偏差风险一致：有限记忆需要实证选择，公式本身不保证最优。
+
+\FloatBarrier
+\Needspace{13\baselineskip}
+\subsubsection{观测可靠性的预测结果}
+\input{tables/quality}
+\FloatBarrier
+表\ref{tab:quality}中Pro和Standard的转移模型验证Brier均略低于频率基线，
+支持当前质量包含部分短时信息。Pro的AP从0.01128提高至0.15813，
+Standard由0.04651提高至0.10631，但分别只有18和8个正例，结论须考虑事件稀疏。
+Demo无正例，不评价其事件识别能力；平滑预测仍产生非零Brier。
+原测试再评价中Pro改善，Standard略变差，说明质量规律有来源和环境限制。
+
+早期质量R的总体旧测试$J$收益仅约0.085\%，历史Q与鲁棒候选按简化规则关闭。
+这些与当前预算分开保留，不冒充严格同预算排名。
+可靠性变化仍是题意所需的独立结果，却不足以支撑将其作为主滤波性能突破。
+
+\FloatBarrier
+\Needspace{18\baselineskip}
+\subsubsection{多时距概率密度与经验区域}
+\input{tables/probability}
+\FloatBarrier
+表\ref{tab:probability}对应4.6提出的两层修正。
+高斯尺度校准降低NLL并缓解原区域欠覆盖；
+在相同均值和相同经验区域下，Student4又使三个主时距平均NLL降低0.7694 nats/目标。
+因区域没有随这一步扩大，该收益支持尾部密度表达，而不是更低MDE或更大区域的功劳。
+
+然而95\%目标区域验证覆盖仍约91.99\%、91.65\%、92.29\%，
+旧测试再评价1秒约85.49\%。因此，密度评分收益与覆盖不足同时成立：
+重尾描述改善了概率权重，尚未消除跨环境尺度和长时运动失配。
+
+\subsubsection{复杂候选的必要性检验}
+固定均值的方向与历史协方差P3在嵌套CV使NLL下降0.4842 nats，
+12/12环境改善，平均等体积半径缩小8.16\%。
+但预选候选在验证上虽仍改善0.2785 nats，半径增大12.23\%，
+且1秒覆盖下降2.0109个百分点，未满足4.7的联合验收。
+按规则回退P0，不改阈值，也不从其他验证候选中二次挑选。
+方向、历史信号并非不存在，而是当前参数化下没有形成稳定的覆盖--效率改进。
+
+单独残差均值修正的CV、验证和旧测试$J$收益仅约0.342\%、0.174\%、0.589\%，
+同样不足以增加主结构。混合、停止方差和回返对照未建立必须性，
+完整结果与P3合法性推导放入支撑材料及附录，不与最终方法并列宣传。
+最终模型为固定衰减KF均值、Student4未来密度及分时距经验区域。
+
+\subsection{模型稳健性、失效分析与本问小结}
+\subsubsection{参数灵敏性与估计不确定性}
+\input{tables/sensitivity}
+\FloatBarrier
+冻结后仅改变$\gamma=3,4,5$以及Q或R的0.5/2倍尺度，其余均值参数不重新拟合；
+每个扰动的概率输出都使用相同四校准环境重新校准。
+表\ref{tab:sensitivity}中验证$J$变化不足0.8\%，Q/R扰动不足0.5\%，
+说明考察邻域内点预测没有明显性能断崖，不代表全局参数稳定性。
+相似的Q增加与R减小效应也提示，不能仅用点误差唯一识别两种噪声。
+
+\input{tables/parameters}
+\FloatBarrier
+参数区间来自每来源100次整环境重采样，固定$\gamma$和来源拟合尺度后重新估计$q_d,r_d$。
+它们条件于选定模型和尺度，不计入模型选择、单位解释和真值误差。
+Pro仅有两个拟合环境，重采样分布离散且区间宽；优化成功不等于环境证据充分。
+改变区域分位数至90/95/97.5\%时覆盖增加而半径也增大，完整结果留支撑材料，
+不事后将97.5\%改称最终95\%区域。
+
+\FloatBarrier
+\Needspace{16\baselineskip}
+\subsubsection{失败案例与整段窗口可靠性}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.93\linewidth]{05_failure_example.pdf}
+\caption{验证中最大标准化失配路径。冻结起点预测与未来记录分离；
+右图标准化分数大于1表示越出经验点区域。该极端实例不代表一般发生率或物理安全事件。}
+\label{fig:failure}
+\end{figure}
+\FloatBarrier
+图\ref{fig:failure}展示固定有限记忆路径不能适配某段后续运动。
+它不证明抓取失败、商品碰撞或某个具体阶段机制。
+另一个限制是，单点区域的经验可靠性并不等于整段窗口可靠性。
+令$A_j=\{z_{t+h_j}\in\mathcal R_{.95,t,h_j}\}$，则
+\begin{equation}
+\Pr\!\left(\bigcap_{j=1}^{m}A_j\right)\le\min_j\Pr(A_j),\qquad
+\Pr\!\left(\bigcap_{j=1}^{m}A_j\right)
+\ge \max\!\left(0,1-\sum_{j=1}^{m}\Pr(A_j^c)\right).
+\label{eq:pathbound}
+\end{equation}
+前式由集合包含，后式由并集界得到；不需要独立性假设。
+即使每点均为95\%，也不能据此断言整段为95\%。
+
+在完整合格参考窗口内冻结起点后验，检查0.1--1秒十个点，计算
+\begin{equation}
+M_t=\max_{j=1,\ldots,10}\frac{u_{t,h_j}}{c_{.95,d,h_j}}.
+\label{eq:maxscore}
+\end{equation}
+以四校准环境95\%分位数得$k_{\mathrm{path}}\ge1$，
+将各点阈值乘$k_{\mathrm{path}}$，即半径乘$\sqrt{k_{\mathrm{path}}}$。
+P0取$k_{\mathrm{path}}=1.56569$，半径增大25.13\%。
+\input{tables/path}
+\FloatBarrier
+表\ref{tab:path}显示验证联合覆盖85.33\%升至93.67\%，旧测试81.12\%升至90.39\%。
+点与路径共用校准环境，校准角色约95\%有在样本乐观性；
+评价仅针对十个检查点，仍无连续时间或新环境95\%保证。
+
+\subsubsection{第一问结论与第二问接口}
+本问将运动估计与观测质量分开建模，
+以可追溯的编号0位置和潜在速度构造六维工作状态，
+由简单预测器的噪声问题引出KF，再用有限速度记忆修正长期匀速假设。
+同目标实验支持固定衰减组合，质量转移揭示部分来源的短时依赖，
+校准Student4改善未来记录概率评分，却未解决全部覆盖失配。
+复杂候选、局部扰动与失败分析据此限定了最终方法的适用范围。
+
+向第二问传递的对象是只依赖已返回历史的六维后验、
+未来位置均值、Student密度及经验区域，而不是物理安全保证。
+有效外推时距包含距离最后可用采集时刻的间隔；
+后续仍需在共同遮蔽窗口、请求预算和返回延迟下检验请求与等待策略。
+\FloatBarrier

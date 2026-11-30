@@ -1,0 +1,136 @@
+\section{衰减状态方程的精确离散化}
+\label{app:discretization}
+先在一维推导；三个轴采用独立同强度驱动时以$I_3$扩展。
+对$\mathrm dv=-\gamma v\,\mathrm dt+\sqrt q\,\mathrm dW$使用积分因子，
+再将速度积分代回$\mathrm dp=v\,\mathrm dt$，得到
+\begin{align}
+v_{t+h}&=e^{-\gamma h}v_t+\sqrt q\int_0^h e^{-\gamma(h-s)}\,\mathrm dW_{t+s},\\
+p_{t+h}&=p_t+a_hv_t+
+\frac{\sqrt q}{\gamma}\int_0^h(1-e^{-\gamma(h-s)})\,\mathrm dW_{t+s}.
+\end{align}
+零均值随机积分给出正文条件均值。令
+$g(u)=((1-e^{-\gamma u})/\gamma,e^{-\gamma u})^\top$，
+由Itô等距及交叉等距有
+\begin{align}
+Q_{vv}&=q\int_0^h e^{-2\gamma u}\,\mathrm du=qb_h,\\
+Q_{pv}&=\frac q\gamma\int_0^h(1-e^{-\gamma u})e^{-\gamma u}\,\mathrm du
+=\frac q\gamma(a_h-b_h),\\
+Q_{pp}&=\frac q{\gamma^2}\int_0^h(1-e^{-\gamma u})^2\,\mathrm du
+=\frac q{\gamma^2}(h-2a_h+b_h).
+\end{align}
+这给出式\eqref{eq:Q}，包括不能忽略的位置--速度噪声相关项。
+对任意向量$y$，
+$y^\top Q(h)y=q\int_0^h(y^\top g(u))^2\,\mathrm du\ge0$，
+故过程协方差半正定。有限$h$上$\gamma\to0$时$g(u)\to(u,1)^\top$，
+由积分极限得到CV的$h^3/3,h^2/2,h$协方差结构。
+这些计算证明离散化与模型一致，不证明真实动作必服从该SDE。
+
+\section{线性观测融合与差分噪声}
+\label{app:kf}
+预测误差与观测噪声不相关时，任意线性更新
+$\hat x=\hat x^-+K(z-H_{\mathrm{obs}}\hat x^-)$的误差协方差为Joseph形式。
+记$S=H_{\mathrm{obs}}P^-H_{\mathrm{obs}}^\top+R\succ0$、
+$K_*=P^-H_{\mathrm{obs}}^\top S^{-1}$，配方可得
+\begin{equation}
+P(K)=P^- -P^-H_{\mathrm{obs}}^\top S^{-1}H_{\mathrm{obs}}P^-
+ +(K-K_*)S(K-K_*)^\top.
+\end{equation}
+末项半正定，因此$K_*$在该类无偏线性融合中最小化误差协方差及其迹。
+高斯条件下此线性均值也是条件均值；模型、参数失配时不能据此保证经验最优。
+
+再看正文的两帧简例。真实位置局部匀速，噪声独立、每轴方差$r$时，
+保持最近观测的误差均方为$h^2\|v\|^2+3r$；
+两帧CV的噪声为$(1+h/\Delta)\varepsilon_t-(h/\Delta)\varepsilon_{t-\Delta}$，
+故其均方为
+$3r\{(1+h/\Delta)^2+(h/\Delta)^2\}$。
+前者有运动偏差，后者可能放大噪声，二者没有无条件的优劣顺序。
+此简例用于说明为什么需要带噪状态估计，并非实现中局部回归CV或KF的完整风险公式。
+
+\section{Student散布、密度温度与经验区域}
+\label{app:student}
+\subsection{散布矩阵与协方差}
+取$G\sim N(0,\Sigma)$、$U\sim\chi^2_\nu$相互独立，
+$Z=\mu+G/\sqrt{U/\nu}$即多元$t_\nu(\mu,\Sigma)$。
+由$U$的Gamma密度，
+$\mathbb E(U^{-1})=\Gamma(\nu/2-1)/(2\Gamma(\nu/2))=1/(\nu-2)$，要求$\nu>2$。
+因此
+\begin{equation}
+\operatorname{Cov}(Z)
+=\mathbb E\{\operatorname{Cov}(Z\mid U)\}
+=\frac{\nu}{\nu-2}\Sigma.
+\end{equation}
+当$\nu=4$时为$2\Sigma$，故本文密度协方差为$2T_{d,h}V_{t,h}$。
+这一恒等式不推出真实记录覆盖率。
+
+\subsection{单组密度温度的求解}
+\label{app:temperature}
+固定$\mu_i,V_i\succ0$，设$D_i=(y_i-\mu_i)^\top V_i^{-1}(y_i-\mu_i)$，
+加权$w_i\ge0$、$\sum_iw_i=1$。
+高斯协方差$\kappa V_i$的NLL在与$\kappa$无关常数外为
+\begin{equation}
+L_G(\kappa)=\tfrac32\log\kappa+\frac{m}{2\kappa},
+\qquad m=\sum_iw_iD_i.
+\end{equation}
+若$m>0$，对$\eta=\log\kappa$有$L_G''(\eta)=m e^{-\eta}/2>0$，
+故无约束唯一最优为$\kappa_*=m/3$；有边界时截到$[0.05,100]$。
+若$m=0$，取下界。
+
+Student4散布为$TV_i$时，
+\begin{equation}
+\frac{\mathrm dL_t}{\mathrm d\log T}
+=\frac32-\frac72\sum_iw_i\frac{D_i}{4T+D_i},\qquad
+\frac{\mathrm d^2L_t}{\mathrm d(\log T)^2}
+=\frac72\sum_iw_i\frac{4TD_i}{(4T+D_i)^2}.
+\end{equation}
+存在非零加权残差时二阶导数为正，可求唯一内点根；根在边界外则选相应端点。
+这是收缩前的单组解。
+实际来源参数还向同一时距全体参数作对数收缩，
+不能将收缩后的每来源值称为独立NLL的精确最优。
+
+\subsection{经验区域与理论概率区域不同}
+对三维$t_\nu$，相对实际协方差的理论$\tau$概率阈值为
+$3(\nu-2)F_{3,\nu}^{-1}(\tau)/\nu$。
+本文区域另用校准分位阈值$c_{\tau,d,h}$，并不以此理论阈值替代。
+椭球体积为$\tfrac{4\pi}{3}c^{3/2}\det(C_0)^{1/2}$，
+故等体积球半径为$\sqrt c\det(C_0)^{1/6}$；
+阈值乘$k_{\mathrm{path}}$时半径乘$\sqrt{k_{\mathrm{path}}}$。
+正文的联合覆盖界不假定各检查点独立。
+
+\section{条件协方差候选的合法性与结果索引}
+P3候选只在附录交代参数化。令
+$U=vv^\top/(\|v\|^2+v_0^2)$、
+$A=a_\perp I+(a_\parallel-a_\perp)U$，
+$C=A C_0 A^\top+\epsilon I$，其中缩放与$\epsilon$均正。
+$U$的特征值为$0,0,\rho$，$0\le\rho<1$；
+$A$的纵向特征值为$(1-\rho)a_\perp+\rho a_\parallel>0$，
+横向为$a_\perp>0$。若$C_0\succeq0$，
+对非零$y$有$y^\top Cy=(A^\top y)^\top C_0(A^\top y)+\epsilon\|y\|^2>0$。
+这只保证矩阵合法，不保证跨环境收益；P3未通过正文验收。
+
+完整同预算状态表、所有协方差及正则候选、每来源／环境／任务结果、
+参数重采样、窗口与冻结哈希保留在第一问定稿包和原始三轮结果中。
+第一问的结构重写不重新训练、不改其评分窗口，不根据论文叙事调整结果。
+后续统一英文合稿时，再按篇幅将细节与实际源程序放入附录或允许的支撑材料。
+
+\section{AI辅助与队伍核验记录}
+OpenAI Codex参与讨论整理、候选与实验代码实现及执行、数值与因果检查、
+表图生成、中文文本起草、此次结构与数学论证重写，以及LaTeX排版。
+实际模型标识和时段需按界面补录。
+本轮第二问新增行动价值校正、资源保护、BO对照及可选模块实验，
+决策规则在本轮保留划分回放前冻结。数学核对、排版及旧划分再评价不构成新的独立泛化证据。
+队员仍须理解、核验并据实记录采用部分，不能将实际辅助范围缩写为仅语言润色。
+
+\FloatBarrier
+\clearpage
+\section{第二问可选模块与可靠性补充}
+完整可选模块均按预定训练准则取舍，不因既有测试的局部改善而回选。
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/q2_04_搜索效率与可选模块.pdf}
+\caption{等预算搜索与修正器、一次策略迭代、直接距离损失的消融。未达到验收标准的增强不进入核心。}
+\end{figure}
+\FloatBarrier
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{figures/q2_05_可靠性容忍度与开销.pdf}
+\caption{覆盖与区域大小、容忍度迁移、自然降质恢复和本机耗时。源质量标记不等于独立物理遮挡真值。}
+\end{figure}
+\FloatBarrier

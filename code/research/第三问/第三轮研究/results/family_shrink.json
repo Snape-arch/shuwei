@@ -1,0 +1,86 @@
+{
+  "strengths": {
+    "P": 1.0,
+    "A": 0.0,
+    "L": 1.0
+  },
+  "selection": "training-only leave-one-environment-out Brier at eight fixed duration thresholds; environment macro within each public family",
+  "scores": [
+    {
+      "family": "A",
+      "eta": 0.0,
+      "brier": 0.14251497338175745
+    },
+    {
+      "family": "A",
+      "eta": 0.25,
+      "brier": 0.1425317481440282
+    },
+    {
+      "family": "A",
+      "eta": 0.5,
+      "brier": 0.14277381027892108
+    },
+    {
+      "family": "A",
+      "eta": 0.75,
+      "brier": 0.14323249864630683
+    },
+    {
+      "family": "A",
+      "eta": 1.0,
+      "brier": 0.1438991512586594
+    },
+    {
+      "family": "L",
+      "eta": 0.0,
+      "brier": 0.24598443764456351
+    },
+    {
+      "family": "L",
+      "eta": 0.25,
+      "brier": 0.23681591268807325
+    },
+    {
+      "family": "L",
+      "eta": 0.5,
+      "brier": 0.22818207531621099
+    },
+    {
+      "family": "L",
+      "eta": 0.75,
+      "brier": 0.22007263288430656
+    },
+    {
+      "family": "L",
+      "eta": 1.0,
+      "brier": 0.21247567033365228
+    },
+    {
+      "family": "P",
+      "eta": 0.0,
+      "brier": 0.18126956110984677
+    },
+    {
+      "family": "P",
+      "eta": 0.25,
+      "brier": 0.1796510506988494
+    },
+    {
+      "family": "P",
+      "eta": 0.5,
+      "brier": 0.17824260843695663
+    },
+    {
+      "family": "P",
+      "eta": 0.75,
+      "brier": 0.17704727749088597
+    },
+    {
+      "family": "P",
+      "eta": 1.0,
+      "brier": 0.1760703902020679
+    }
+  ],
+  "uses_hidden_source_identity_online": false
+}

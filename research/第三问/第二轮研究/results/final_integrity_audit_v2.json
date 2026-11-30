@@ -1,0 +1,211 @@
+{
+  "passed": true,
+  "trials": 14400,
+  "events": 183708,
+  "validation_policies": 20,
+  "supplemental_policies": 12,
+  "trials_per_policy_per_role": 450,
+  "all_common_metrics_reconstructed": true,
+  "all_visible_prefix_summaries_checked_against_legal_level": true,
+  "source_rng_reconstructed_from_official_pool_order": true,
+  "invalid_actions": 0,
+  "training_only_calibration": true,
+  "calibration_pairs": 668,
+  "first_round_files_unchanged": true,
+  "second_round_freeze_unchanged": true,
+  "new_seed_status": "New randomized assignments on the SAME four already inspected test environments; not new unseen environments and not organizer final seeds",
+  "details": [
+    {
+      "role": "validation",
+      "method": "adaptive2",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "adaptive_base",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "all_voi64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "boundary1",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "conservative2",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "CP_mean64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "direct2",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "fixed_review64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "mean64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "old_screen64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "option2",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "prior64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "random_review64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "residual2",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "rolling16",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "rolling32",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "rolling64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "static64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "static_compute",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "validation",
+      "method": "variance_review64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "adaptive_base",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "all_voi64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "CP_mean64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "mean64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "old_screen64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "option2",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "prior64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "rolling16",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "rolling32",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "rolling64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "static64",
+      "trials": 450,
+      "passed": true
+    },
+    {
+      "role": "new_seed_audit",
+      "method": "static_compute",
+      "trials": 450,
+      "passed": true
+    }
+  ]
+}

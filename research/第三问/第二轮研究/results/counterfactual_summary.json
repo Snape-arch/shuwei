@@ -1,0 +1,13 @@
+{
+  "pairs": 531,
+  "states": 90,
+  "role": "validation diagnostic only; never calibrator fitting",
+  "continuation_particles": 64,
+  "raw_one_mse": 0.005571772848170381,
+  "raw_two_mse": 0.0055555402297159445,
+  "actual_positive_fraction": 0.15819209039548024,
+  "optimistic_one_fraction": 0.3352165725047081,
+  "optimistic_two_fraction": 0.3258003766478343,
+  "screen_miss_positive_states": 7,
+  "not_a_safe_upper_bound": true
+}

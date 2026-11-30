@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "conditional_draws": 40000,
+  "visible_latent_coordinates_unchanged": true,
+  "minimum_duration": 1.2005700185318884,
+  "analytical_mean": 6.85848599717026,
+  "sample_mean": 6.822458558429101,
+  "mean_error_in_MC_standard_errors": 1.130187392547836,
+  "quantile_cdf_inversion": true,
+  "simulation_is_parametric_no_source_lookup": true
+}

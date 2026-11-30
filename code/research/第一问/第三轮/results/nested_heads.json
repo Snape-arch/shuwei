@@ -1,0 +1,650 @@
+{
+  "0_P0": {
+    "family": "P0",
+    "ridge": 0.1,
+    "history": false,
+    "direction": false,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [],
+    "parameters": 0,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true
+  },
+  "0_P_time": {
+    "family": "P_time",
+    "ridge": 0.1,
+    "history": false,
+    "direction": false,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      -0.2714815425858472,
+      -0.1389330842709281,
+      0.00810643877286493
+    ],
+    "parameters": 3,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 5.075886497346728,
+    "iterations": 3
+  },
+  "0_P1": {
+    "family": "P1",
+    "ridge": 0.1,
+    "history": false,
+    "direction": true,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      -0.5972240969375711,
+      -0.4487796073849706,
+      -0.23031238923557462,
+      0.26324511844480664,
+      0.3908910560024834,
+      0.4868199472568658
+    ],
+    "parameters": 6,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.766400184529568,
+    "iterations": 8
+  },
+  "0_P2_r0.1": {
+    "family": "P2",
+    "ridge": 0.1,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      -0.26109218892314023,
+      -0.14164617213089084,
+      0.026743794149012994,
+      0.796407741834673,
+      0.09325788239602974
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.737092368736173,
+    "iterations": 7
+  },
+  "0_P2_r1.0": {
+    "family": "P2",
+    "ridge": 1.0,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      -0.2810005510764757,
+      -0.1508311951584186,
+      0.008640906015278763,
+      0.40288338520090944,
+      0.1350629693814016
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.887785622394322,
+    "iterations": 7
+  },
+  "0_P3_r0.1": {
+    "family": "P3",
+    "ridge": 0.1,
+    "history": true,
+    "direction": true,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      -0.5728558908398,
+      -0.4357170818965336,
+      -0.20186410225167256,
+      0.5000061531528943,
+      0.17652341045416975,
+      0.18683432964637253,
+      0.2891108147878434,
+      0.38624241662018893,
+      0.6860104112869725,
+      0.034406106533383315
+    ],
+    "parameters": 10,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.552761807804442,
+    "iterations": 10
+  },
+  "0_P3_r1.0": {
+    "family": "P3",
+    "ridge": 1.0,
+    "history": true,
+    "direction": true,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      -0.6012448023563506,
+      -0.4514527411624359,
+      -0.22343800617161844,
+      0.2232460998834071,
+      0.14622230643527245,
+      0.2546930659482274,
+      0.374952594818179,
+      0.4740697564199765,
+      0.1843970929333712,
+      0.03803092110863034
+    ],
+    "parameters": 10,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.672438674796394,
+    "iterations": 13
+  },
+  "0_M1_mean": {
+    "family": "M1_mean",
+    "ridge": 1.0,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.8734238918886605,
+      3.8145582479220237
+    ],
+    "spread": [
+      1.2583023204052592,
+      0.6631974618411052
+    ],
+    "v0": 1.779343263610522,
+    "beta": [
+      0.04752782350279601,
+      0.035502904918572824,
+      0.02365623918894847,
+      0.11913503779482813,
+      -0.012424297187477675
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_regularized_MDE": 2.569063649935097
+  },
+  "1_P0": {
+    "family": "P0",
+    "ridge": 0.1,
+    "history": false,
+    "direction": false,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [],
+    "parameters": 0,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true
+  },
+  "1_P_time": {
+    "family": "P_time",
+    "ridge": 0.1,
+    "history": false,
+    "direction": false,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      -0.39748449094458577,
+      -0.35510167359780204,
+      -0.2704270118331603
+    ],
+    "parameters": 3,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.716627498825829,
+    "iterations": 4
+  },
+  "1_P1": {
+    "family": "P1",
+    "ridge": 0.1,
+    "history": false,
+    "direction": true,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      -0.6193194118246017,
+      -0.5396494234125029,
+      -0.4032403476511714,
+      0.025941944803239435,
+      0.018720245251299752,
+      0.030408728748362902
+    ],
+    "parameters": 6,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.579930715026422,
+    "iterations": 7
+  },
+  "1_P2_r0.1": {
+    "family": "P2",
+    "ridge": 0.1,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      -0.4609534211194074,
+      -0.4277568760001851,
+      -0.3366537082995176,
+      0.6648351833924198,
+      0.27491138815610805
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.374727922201318,
+    "iterations": 8
+  },
+  "1_P2_r1.0": {
+    "family": "P2",
+    "ridge": 1.0,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      -0.44593591657257853,
+      -0.40662706256057085,
+      -0.31647467211901614,
+      0.3363644295204448,
+      0.25139537854230376
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.506879025501804,
+    "iterations": 7
+  },
+  "1_P3_r0.1": {
+    "family": "P3",
+    "ridge": 0.1,
+    "history": true,
+    "direction": true,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      -0.6577985719474903,
+      -0.587574709787168,
+      -0.4420119245020454,
+      0.4705323862691379,
+      0.3363792509312771,
+      -0.08896467018602819,
+      -0.10835902955176964,
+      -0.10987094207827368,
+      0.6112041949637715,
+      0.21429515260722495
+    ],
+    "parameters": 10,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.301874355454,
+    "iterations": 11
+  },
+  "1_P3_r1.0": {
+    "family": "P3",
+    "ridge": 1.0,
+    "history": true,
+    "direction": true,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      -0.6525374530423733,
+      -0.5740349076901018,
+      -0.43013340869127836,
+      0.21916368951744344,
+      0.22873977562157283,
+      0.004262915337093889,
+      -0.007774691768710774,
+      0.0016878714390430726,
+      0.17460949986997207,
+      0.12392715126438224
+    ],
+    "parameters": 10,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.4436994123433955,
+    "iterations": 13
+  },
+  "1_M1_mean": {
+    "family": "M1_mean",
+    "ridge": 1.0,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.638432624411154,
+      3.8783000838050157
+    ],
+    "spread": [
+      1.2718213162613283,
+      0.8779058602113285
+    ],
+    "v0": 1.4341179062778138,
+    "beta": [
+      0.01243423622825928,
+      -0.0040990624183636975,
+      -0.014237715435178109,
+      0.0627062352322655,
+      -0.012495520011307451
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_regularized_MDE": 2.249029750847254
+  },
+  "2_P0": {
+    "family": "P0",
+    "ridge": 0.1,
+    "history": false,
+    "direction": false,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [],
+    "parameters": 0,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true
+  },
+  "2_P_time": {
+    "family": "P_time",
+    "ridge": 0.1,
+    "history": false,
+    "direction": false,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      -0.20831561398064874,
+      -0.09439546779396843,
+      0.04375105247447835
+    ],
+    "parameters": 3,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 5.015476666935201,
+    "iterations": 3
+  },
+  "2_P1": {
+    "family": "P1",
+    "ridge": 0.1,
+    "history": false,
+    "direction": true,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      -0.4607625237034788,
+      -0.33868650972090036,
+      -0.12893973584217364,
+      0.23859261491580921,
+      0.3328934125241706,
+      0.395645183695299
+    ],
+    "parameters": 6,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.835637817316913,
+    "iterations": 7
+  },
+  "2_P2_r0.1": {
+    "family": "P2",
+    "ridge": 0.1,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      -0.1734191918516275,
+      -0.07390629894502848,
+      0.07234007731292318,
+      0.576383154316331,
+      0.19855897605434814
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.794188963204371,
+    "iterations": 7
+  },
+  "2_P2_r1.0": {
+    "family": "P2",
+    "ridge": 1.0,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      -0.20171064255807036,
+      -0.09433167727130295,
+      0.049556140704340036,
+      0.30640353262261427,
+      0.16130822614752025
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.888378514286184,
+    "iterations": 8
+  },
+  "2_P3_r0.1": {
+    "family": "P3",
+    "ridge": 0.1,
+    "history": true,
+    "direction": true,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      -0.44826119034943906,
+      -0.3347087831053451,
+      -0.11937310730050103,
+      0.3474816757838182,
+      0.2891568192883967,
+      0.21074187846859993,
+      0.28572790491471384,
+      0.3359031221874553,
+      0.522259586813091,
+      0.13775314465590555
+    ],
+    "parameters": 10,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.677330025988986,
+    "iterations": 10
+  },
+  "2_P3_r1.0": {
+    "family": "P3",
+    "ridge": 1.0,
+    "history": true,
+    "direction": true,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      -0.46568256941166297,
+      -0.3448384373260413,
+      -0.13025020024982661,
+      0.17055013247748546,
+      0.16618121683035614,
+      0.24299044383666457,
+      0.32938771022595376,
+      0.3893130944563354,
+      0.1462915136652573,
+      0.06503332079287637
+    ],
+    "parameters": 10,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_NLL_regularized": 4.764376882778869,
+    "iterations": 13
+  },
+  "2_M1_mean": {
+    "family": "M1_mean",
+    "ridge": 1.0,
+    "history": true,
+    "direction": false,
+    "center": [
+      1.9865727838866727,
+      3.9189083392201316
+    ],
+    "spread": [
+      1.2266217668213246,
+      0.835849814059491
+    ],
+    "v0": 1.9913557121503638,
+    "beta": [
+      0.040344298899995336,
+      0.028588360216040564,
+      0.017588295373371525,
+      0.08747503914077132,
+      -0.020764825842793724
+    ],
+    "parameters": 5,
+    "covariance_definition": "actual covariance; Student4 scatter = covariance/2",
+    "optimizer_success": true,
+    "training_regularized_MDE": 2.5962089045343912
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "key": "zemzami",
+  "requested_doi": "10.3934/jimo.2026169",
+  "url": "https://api.crossref.org/works/10.3934%2Fjimo.2026169",
+  "checked_at_utc": "2026-11-21T11:26:16.209350+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            12
+          ]
+        ],
+        "date-time": "2026-09-12T08:05:24Z",
+        "timestamp": 1789200324202,
+        "version": "build-2803163510"
+      },
+      "reference-count": 31,
+      "publisher": "American Institute of Mathematical Sciences (AIMS)",
+      "issue": "10",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "jimo"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "DOI": "10.3934/jimo.2026169",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            12
+          ]
+        ],
+        "date-time": "2026-09-12T05:42:16Z",
+        "timestamp": 1789191736000
+      },
+      "page": "4901-4925",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "A preference-based framework for the value of information in online scheduling: the single-machine now-or-later decision"
+      ],
+      "prefix": "10.3934",
+      "volume": "22",
+      "author": [
+        {
+          "given": "Maria",
+          "family": "Zemzami",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "name": "National Graduate School of Arts and Crafts, Mohamed V University, Avenue des Nations Unies, Rabat, Morocco",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nhan-Quy",
+          "family": "Nguyen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Farouk",
+          "family": "Yalaoui",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yassine",
+          "family": "Ouazene",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "name": "Computer Sciences and Digital Society Laboratory (LIST3N), Chaire Connected Innovation, Université de Technologie de Troyes, 12 rue Marie Curie, CS 42060, Troyes 10004, France",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "2321",
+      "reference": [
+        {
+          "key": "key-10.3934/jimo.2026169-1",
+          "unstructured": "M. Pinedo, <i>Scheduling: Theory, Algorithms, and Systems</i>, 5th edition, Springer, Cham, 2016. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1007/978-3-319-26580-3\">https://doi.org/10.1007/978-3-319-26580-3</ext-link>"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-2",
+          "unstructured": "A. Borodin, R. El-Yaniv, <i>Online Computation and Competitive Analysis</i>, Cambridge University Press, Cambridge, 1998."
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-3",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. Albers, Better bounds for online scheduling, <i>SIAM J. Comput.</i>, <b>29</b> (1999), 459–473. https://doi.org/10.1137/S0097539797324874",
+          "DOI": "10.1137/S0097539797324874"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-4",
+          "unstructured": "Z. Tan, A. Zhang, Online and semi-online scheduling, in <i>Handbook of Combinatorial Optimization</i>, 2nd edition, Springer, New York, 2013, 2191–2252. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1007/978-1-4419-7997-1_2\">https://doi.org/10.1007/978-1-4419-7997-1_2</ext-link>"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-5",
+          "doi-asserted-by": "publisher",
+          "unstructured": "L. Epstein, A survey on makespan minimization in semi-online environments, <i>J. Sched.</i>, <b>21</b> (2018), 269–284. https://doi.org/10.1007/s10951-018-0567-z",
+          "DOI": "10.1007/s10951-018-0567-z"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-6",
+          "doi-asserted-by": "publisher",
+          "unstructured": "R. L. Graham, E. L. Lawler, J. K. Lenstra, A. H. G. Rinnooy Kan, Optimization and approximation in deterministic sequencing and scheduling: a survey, <i>Ann. Discrete Math.</i>, <b>5</b> (1979), 287–326. https://doi.org/10.1016/S0167-5060(08)70356-X",
+          "DOI": "10.1016/S0167-5060(08)70356-X"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-7",
+          "doi-asserted-by": "crossref",
+          "unstructured": "U. Schwiegelshohn, Job scheduling, in <i>Introduction to Scheduling</i> (eds. Y. Robert and F. Vivien), Chapman &amp; Hall/CRC, Boca Raton, 2009, 79–102. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1201/9781420072747-c4\">https://doi.org/10.1201/9781420072747-c4</ext-link>",
+          "DOI": "10.1201/9781420072747-c4"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-8",
+          "doi-asserted-by": "publisher",
+          "unstructured": "J. R. Correa, M. R. Wagner, LP-based online scheduling: from single to parallel machines, <i>Math. Program.</i>, <b>119</b> (2009), 109–136. https://doi.org/10.1007/s10107-007-0204-7",
+          "DOI": "10.1007/s10107-007-0204-7"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-9",
+          "doi-asserted-by": "publisher",
+          "unstructured": "J. Carlier, E. Pinson, An algorithm for solving the job-shop problem, <i>Manag. Sci.</i>, <b>35</b> (1989), 164–176. https://doi.org/10.1287/mnsc.35.2.164",
+          "DOI": "10.1287/mnsc.35.2.164"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-10",
+          "doi-asserted-by": "crossref",
+          "unstructured": "S. Albers, On randomized online scheduling, in <i>Proceedings of the 34th Annual ACM Symposium on Theory of Computing (STOC '02)</i>, ACM, New York, 2002,134–143. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1145/509907.509930\">https://doi.org/10.1145/509907.509930</ext-link>",
+          "DOI": "10.1145/509907.509930"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-11",
+          "doi-asserted-by": "publisher",
+          "unstructured": "C. A. Phillips, C. Stein, E. Torng, J. Wein, Optimal time-critical scheduling via resource augmentation, <i>Algorithmica</i>, <b>32</b> (2002), 163–200. https://doi.org/10.1007/s00453-001-0068-9",
+          "DOI": "10.1007/s00453-001-0068-9"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-12",
+          "unstructured": "C. Chekuri, S. Im, B. Moseley, Minimizing maximum response time and delay factor in broadcast scheduling, in <i>Algorithms - ESA 2009</i>, Lecture Notes in Comput. Sci., 5757, Springer, Berlin, 2009,444–455. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1007/978-3-642-04128-0_40\">https://doi.org/10.1007/978-3-642-04128-0_40</ext-link>"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-13",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. Im, B. Moseley, An online scalable algorithm for average flow time in broadcast scheduling, <i>ACM Trans. Algorithms</i>, <b>8</b> (2012), 39. https://doi.org/10.1145/2344422.2344429",
+          "DOI": "10.1145/2344422.2344429"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-14",
+          "doi-asserted-by": "publisher",
+          "unstructured": "D. Dwibedy, R. Mohanty, Semi-online scheduling: a survey, <i>Comput. Oper. Res.</i>, <b>139</b> (2022), 105646. https://doi.org/10.1016/j.cor.2021.105646",
+          "DOI": "10.1016/j.cor.2021.105646"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-15",
+          "unstructured": "S. Dobrev, R. Královič, D. Pardubská, How much information about the future is needed?, in <i>SOFSEM 2008: Theory and Practice of Computer Science</i>, Lecture Notes in Comput. Sci., 4910, Springer, Berlin, 2008,247–258. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1007/978-3-540-77566-9_21\">https://doi.org/10.1007/978-3-540-77566-9_21</ext-link>"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-16",
+          "doi-asserted-by": "publisher",
+          "unstructured": "H. J. Böckenhauer, D. Komm, R. Královič, R. Královič, T. Mömke, Online algorithms with advice: the tape model, <i>Inf. Comput.</i>, <b>254</b> (2017), 59–83. https://doi.org/10.1016/j.ic.2017.03.001",
+          "DOI": "10.1016/j.ic.2017.03.001"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-17",
+          "doi-asserted-by": "publisher",
+          "unstructured": "T. Lykouris, S. Vassilvitskii, Competitive caching with machine learned advice, <i>J. ACM</i>, <b>68</b> (2021), 1–25. https://doi.org/10.1145/3447579",
+          "DOI": "10.1145/3447579"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-18",
+          "unstructured": "M. Purohit, Z. Svitkina, R. Kumar, Improving online algorithms via ML predictions, in <i>Advances in Neural Information Processing Systems 31 (NeurIPS 2018)</i>, Curran Associates, Red Hook, 2018, 9661–9670."
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-19",
+          "doi-asserted-by": "crossref",
+          "unstructured": "M. Mitzenmacher, S. Vassilvitskii, Algorithms with predictions, <i>Commun. ACM</i>, <b>65</b> (2022), 33–35. <ext-link ext-link-type=\"uri\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1145/3528087\">https://doi.org/10.1145/3528087</ext-link>",
+          "DOI": "10.1145/3528087"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-20",
+          "doi-asserted-by": "publisher",
+          "unstructured": "J. K. Lenstra, A. H. G. Rinnooy Kan, P. Brucker, Complexity of machine scheduling problems, <i>Ann. Discrete Math.</i>, <b>1</b> (1977), 343–362. https://doi.org/10.1016/S0167-5060(08)70743-X",
+          "DOI": "10.1016/S0167-5060(08)70743-X"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-21",
+          "doi-asserted-by": "publisher",
+          "unstructured": "W. E. Smith, Various optimizers for single-stage production, <i>Nav. Res. Logist. Q.</i>, <b>3</b> (1956), 59–66. https://doi.org/10.1002/nav.3800030106",
+          "DOI": "10.1002/nav.3800030106"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-22",
+          "doi-asserted-by": "publisher",
+          "unstructured": "M. Harchol-Balter, A. B. Downey, Exploiting process lifetime distributions for dynamic load balancing, <i>ACM Trans. Comput. Syst.</i>, <b>15</b> (1997), 253–285. https://doi.org/10.1145/263326.263344",
+          "DOI": "10.1145/263326.263344"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-23",
+          "doi-asserted-by": "publisher",
+          "unstructured": "M. E. Crovella, A. Bestavros, Self-similarity in World Wide Web traffic: evidence and possible causes, <i>IEEE/ACM Trans. Netw.</i>, <b>5</b> (1997), 835–846. https://doi.org/10.1109/90.650143",
+          "DOI": "10.1109/90.650143"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-24",
+          "doi-asserted-by": "publisher",
+          "unstructured": "A. Göppert, L. Kaven, J. Baum, O. Melnychuk, R. Schmitt, Machine learning for online scheduling in manufacturing: a systematic literature review, <i>Procedia CIRP</i>, <b>130</b> (2024), 154–160. https://doi.org/10.1016/j.procir.2024.10.070",
+          "DOI": "10.1016/j.procir.2024.10.070"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-25",
+          "doi-asserted-by": "publisher",
+          "unstructured": "A. H. Mohsenian-Rad, V. W. S. Wong, J. Jatskevich, R. Schober, A. Leon-Garcia, Autonomous demand-side management based on game-theoretic energy consumption scheduling for the future smart grid, <i>IEEE Trans. Smart Grid</i>, <b>1</b> (2010), 320–331. https://doi.org/10.1109/TSG.2010.2089069",
+          "DOI": "10.1109/TSG.2010.2089069"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-26",
+          "doi-asserted-by": "publisher",
+          "unstructured": "E. Sortomme, M. A. El-Sharkawi, Optimal scheduling of vehicle-to-grid energy and ancillary services, <i>IEEE Trans. Smart Grid</i>, <b>3</b> (2012), 351–359. https://doi.org/10.1109/TSG.2011.2164099",
+          "DOI": "10.1109/TSG.2011.2164099"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-27",
+          "doi-asserted-by": "publisher",
+          "unstructured": "D. Duma, R. Aringhieri, An online optimization approach for the real time management of operating rooms, <i>Oper. Res. Health Care</i>, <b>7</b> (2015), 40–51. https://doi.org/10.1016/j.orhc.2015.08.006",
+          "DOI": "10.1016/j.orhc.2015.08.006"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-28",
+          "doi-asserted-by": "publisher",
+          "unstructured": "A. Legrain, M. A. Fortin, N. Lahrichi, L. M. Rousseau, Online stochastic optimization of radiotherapy patient scheduling, <i>Health Care Manag. Sci.</i>, <b>18</b> (2015), 110–123. https://doi.org/10.1007/s10729-014-9270-6",
+          "DOI": "10.1007/s10729-014-9270-6"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-29",
+          "doi-asserted-by": "publisher",
+          "unstructured": "T. Zhou, D. Tang, H. Zhu, Z. Zhang, Multi-agent reinforcement learning for online scheduling in smart factories, <i>Robot. Comput. Integr. Manuf.</i>, <b>72</b> (2021), 102202. https://doi.org/10.1016/j.rcim.2021.102202",
+          "DOI": "10.1016/j.rcim.2021.102202"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-30",
+          "doi-asserted-by": "publisher",
+          "unstructured": "K. Lee, F. Zheng, M. L. Pinedo, Online scheduling of ordered flow shops, <i>Eur. J. Oper. Res.</i>, <b>272</b> (2019), 50–60. https://doi.org/10.1016/j.ejor.2018.06.008",
+          "DOI": "10.1016/j.ejor.2018.06.008"
+        },
+        {
+          "key": "key-10.3934/jimo.2026169-31",
+          "doi-asserted-by": "publisher",
+          "unstructured": "R. H. Möhring, F. J. Radermacher, G. Weiss, Stochastic scheduling problems I: general strategies, <i>Z. Oper. Res.</i>, <b>28</b> (1984), 193–260. https://doi.org/10.1007/BF01919323",
+          "DOI": "10.1007/BF01919323"
+        }
+      ],
+      "container-title": [
+        "Journal of Industrial and Management Optimization"
+      ],
+      "original-title": [],
+      "link": [
+        {
+          "URL": "http://www.aimspress.com/article/doi/10.3934/jimo.2026169?viewType=html",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            12
+          ]
+        ],
+        "date-time": "2026-09-12T07:06:14Z",
+        "timestamp": 1789196774000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "http://www.aimspress.com/article/doi/10.3934/jimo.2026169"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "references-count": 31,
+      "journal-issue": {
+        "issue": "10",
+        "published-print": {
+          "date-parts": [
+            [
+              2026
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.3934/jimo.2026169",
+      "relation": {},
+      "ISSN": [
+        "1553-166X"
+      ],
+      "issn-type": [
+        {
+          "value": "1553-166X",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      }
+    }
+  }
+}

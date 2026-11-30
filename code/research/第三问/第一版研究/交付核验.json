@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "trials": 27000,
+  "events": 332976,
+  "official_validation_seeds": 30,
+  "self_defined_test_seeds": 30,
+  "original_questions_preserved": true,
+  "frozen_policy_preserved": true,
+  "seven_figure_groups_visually_reviewed": true,
+  "source_results": {
+    "scheduling_trials_validation.csv": "aeb957965b714607e221d5456facc2bc6d95e83204bb066b97cc2d0c785c5371",
+    "scheduling_trials_test.csv": "8d09dd196861ab5f3abb6e64985f8f30998454a2060c57ab0b87a5d247728e89",
+    "matched_trials_validation.csv": "01e433779be02766266ece007040ad605a6d38ba93fdad0ad9ff98fa8558bd87",
+    "matched_trials_test.csv": "1522335cb00089ff045eae93473922c4d5bc4255dd1b4d078206d47be04ca1c8",
+    "duration_summary_all.csv": "ef7ef59ad81ab1311f1d35e9844bbc3509ad33ffc9761ded9b05c373a0ce609f",
+    "final_policy.json": "5b34ae9ab691841d73d779f8e71ba6d5fbec6468618957d5fa47da80c26bc586",
+    "policy_freeze.json": "58e6e76630fa974aad245573c50c1a019baae38b8aa47cc551a96826b25e8dea",
+    "budget_aligned_recommendation.json": "f4ed32a13696154a4923c9b38e387518bb0394f5bca7723d59d3620a27299437",
+    "actual_review_counterfactuals.csv": "f851c86d38ec524061c3469d643623cf472ea49a65c34f40c3124de6f8c1ed82",
+    "reservation_coupling_validation.csv": "8222e3e4016c100ed326605de8830fe33b6a9aaedf9935ca928805a0d068d0ea",
+    "reservation_coupling_test.csv": "ad69a138c1c8e05c1bd62bbc1ed0a852f05a6c2089d66dd4ada6db59de42cd05",
+    "final_integrity_audit.json": "644fb32d17e2577ce6c71f926c2ef60ae87ed4e12c3463aaa18830bb770606ab"
+  },
+  "models_unchanged_after_test": true,
+  "readme": "a7a82500bd9028a23173413f09bb3d65ff44854b6fd08da98b0babd581ba62d4"
+}

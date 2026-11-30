@@ -1,0 +1,138 @@
+{
+  "passed": true,
+  "q2_environment_bootstrap_recomputed": true,
+  "q2": [
+    {
+      "role": "calibration",
+      "method": "final",
+      "base": "uniform",
+      "gain_percent": 5.6395198753160125,
+      "wins": 3,
+      "environments": 4,
+      "lo": -5.834979787830363,
+      "hi": 17.20574283095243
+    },
+    {
+      "role": "calibration",
+      "method": "final",
+      "base": "cov_dp",
+      "gain_percent": 0.2393807084085875,
+      "wins": 1,
+      "environments": 4,
+      "lo": -13.802555253720783,
+      "hi": 13.169393305112987
+    },
+    {
+      "role": "calibration",
+      "method": "final",
+      "base": "risk_dp",
+      "gain_percent": 3.2059549934633336,
+      "wins": 3,
+      "environments": 4,
+      "lo": 0.791346954314831,
+      "hi": 4.205410161283374
+    },
+    {
+      "role": "validation",
+      "method": "final",
+      "base": "uniform",
+      "gain_percent": 18.528682090251046,
+      "wins": 4,
+      "environments": 4,
+      "lo": 14.2387859049099,
+      "hi": 26.618771550890774
+    },
+    {
+      "role": "validation",
+      "method": "final",
+      "base": "cov_dp",
+      "gain_percent": 22.435326474341,
+      "wins": 4,
+      "environments": 4,
+      "lo": 9.202284839352915,
+      "hi": 28.386049500099098
+    },
+    {
+      "role": "validation",
+      "method": "final",
+      "base": "risk_dp",
+      "gain_percent": 14.902904046304478,
+      "wins": 3,
+      "environments": 4,
+      "lo": -0.7889994248849286,
+      "hi": 23.923321894150128
+    },
+    {
+      "role": "test",
+      "method": "final",
+      "base": "uniform",
+      "gain_percent": 9.239549095592903,
+      "wins": 3,
+      "environments": 4,
+      "lo": 1.4382292595745638,
+      "hi": 16.232324092396144
+    },
+    {
+      "role": "test",
+      "method": "final",
+      "base": "cov_dp",
+      "gain_percent": -0.4541951091861174,
+      "wins": 1,
+      "environments": 4,
+      "lo": -11.82148524382538,
+      "hi": 5.576248567635722
+    },
+    {
+      "role": "test",
+      "method": "final",
+      "base": "risk_dp",
+      "gain_percent": 6.7491736810488145,
+      "wins": 3,
+      "environments": 4,
+      "lo": 0.5860162810469416,
+      "hi": 12.64469480331062
+    }
+  ],
+  "q3": {
+    "feedback_gain_pp": 0.38541666666666674,
+    "feedback_ci_pp": [
+      0.008087384259259244,
+      0.7089265046296296
+    ],
+    "adaptive_rate": 83.9837962962963,
+    "fixed64_rate": 84.00057870370371,
+    "action_scenario_savings_percent": 51.45627911135677,
+    "matched_runtime_ms": {
+      "adaptive_clean": 66.59879442951124,
+      "base64": 94.93937221284594,
+      "feedback_adaptive": 72.13099722543524,
+      "feedback_point_s1": 99.48206110210675,
+      "v2_adaptive": 59.54348056143822
+    },
+    "runtime_scope": "3 cases x 4 confirmation seeds x 3 repetitions, nominal mapping; sequential rotated method order; policy time excluding simulator stepping"
+  },
+  "historical_scope": "Retained manifests establish recorded within-round freezes; they do not establish a complete history of human inspection or restore unseen-test status.",
+  "source_hashes": {
+    "第一问/results/frozen_manifest.json": "c3ac7c837a9b2c363106f2f8a3221dcbb313339d9985676d0403d40b8b31dce2",
+    "第一问/results/test_evaluation_manifest.json": "75a73b03d8f6e9d5d2599f950448f834dfb4702299a01b4452f769bb61ff4dc7",
+    "第一问/升级研究/results/v2_frozen_manifest.json": "aa1a23bb4489a7a19ae13b9c9a5d7c217224de437a06c3f539dcce07cfb16618",
+    "第一问/升级研究/results/reused_test_manifest.json": "51c7fbc5bc97dce8750ab6f8c32b27ebb61755452de2e914c7515f5cc521f5a1",
+    "第一问/第三轮/results/frozen_manifest.json": "eea491b8855fb12d1500338615e97f6098f06e3b42982c4573d80eb285178160",
+    "第一问/第三轮/results/reused_test_manifest.json": "919aa477ab36e94ada369b0ca40d509ec04c19926863b16d637594ff5735307a",
+    "第一问/第三轮/results/final_decision.json": "e41c23e909c48648aeeb94783deb05bde68143c3565d78317a271e2e12365d14",
+    "第二问/results/policy_freeze.json": "8dd6df12ed60719ba3b724bd242a311ed7f79c4764de7cb93cbc7f70f13882d9",
+    "第二问/完成研究/results/final_freeze.json": "7233f1052e80821d2ca24c7273867620236b2b2ab19a2fd5ff888df65a89fff2",
+    "第二问/完成研究/results/paired_effects.csv": "64a478b89b19b118a478f9fdb4229c4f90c3b9fe28dade4ac1cc2782cfdf8582",
+    "第二问/完成研究/results/environment_summary.csv": "d6b8e84deed7151592dfe4848eb42a8c6c5b3eb2dc37f5ef4144e654a76aab82",
+    "第三问/第一版研究/results/policy_freeze.json": "ba16056913a12643546582135227007cac845f80a62087b9f520acb50c8f68a0",
+    "第三问/第二轮研究/results/policy_freeze_v2.json": "4774d999bfabaa25df7c1d18161f066e79b9b138a272ce020261724b057fdce8",
+    "第三问/第三轮研究/results/freeze_v3.json": "64fe8544e9d36b61abc194f247992af40aba6795d0a35f7b025191f77b2a8781",
+    "第三问/第三轮研究/results/precision_registration.json": "3d873099c37c41d8f980a60c8eb5bd02f305142b84bd50156c37c8b9c2dcc817",
+    "第三问/第三轮研究/results/summary_precision.csv": "769944a0ff840360d9f764608944b006155160ae6948befeec58c866d9b5c638",
+    "第三问/第三轮研究/results/effects_vs_clean.csv": "97dca3d20d1b31077d83f1e2f90cea8ea8e9eee383d9bebb56efaa248949b18e",
+    "第三问/第三轮研究/results/matched_timing_summary.csv": "d2c7238353389afa2855dfebd7951e8cd4eb71c4e602c060b83f7ed3e7c0b5db",
+    "第三问/第三轮研究/scripts/timing_v3.py": "41b8284d4f7a0fc0801b9dfc56a9b3eff60fd2aa3956f6bb1d02e21e8cb4c925",
+    "第一问/升级研究/阶段记录与AI辅助说明.md": "f2f66df383b5a018aa0fbc17986bfc5c350327c38a16bb7f37eb10d8d8d136e8",
+    "第一问/第三轮/第三轮实验_结果与最终取舍.md": "75ba4d114b63ffd61f2d81e6c0bab3934c11c7ff157df9a0469e786f419e1761"
+  }
+}

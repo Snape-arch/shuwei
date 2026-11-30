@@ -1,0 +1,47 @@
+[
+  {
+    "stem": "01_前缀时长预测与分布诊断",
+    "sources": [
+      "duration_summary_all.csv",
+      "duration_predictions_test.parquet"
+    ]
+  },
+  {
+    "stem": "02_三场景同条件完成表现",
+    "sources": [
+      "nominal_case_summary.csv"
+    ]
+  },
+  {
+    "stem": "03_净信息价值与同预算反事实",
+    "sources": [
+      "overall_method_summary.csv",
+      "actual_review_counterfactuals.csv"
+    ]
+  },
+  {
+    "stem": "04_结构消融与数值敏感性",
+    "sources": [
+      "overall_method_summary.csv"
+    ]
+  },
+  {
+    "stem": "05_五映射与任务规模敏感性",
+    "sources": [
+      "all_mapping_summary.csv"
+    ]
+  },
+  {
+    "stem": "06_预留成本风险与支配核验",
+    "sources": [
+      "overall_method_summary.csv",
+      "reservation_coupling_test.csv"
+    ]
+  },
+  {
+    "stem": "07_冻结策略的三场景甘特图",
+    "sources": [
+      "runs_test/*/*_events.parquet"
+    ]
+  }
+]

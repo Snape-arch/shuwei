@@ -1,0 +1,50 @@
+{
+  "scales": {
+    "EgoDemo": 0.021934655482803513,
+    "EgoPro": 0.019899139566929812,
+    "EgoStandard": 0.04203365135529824
+  },
+  "parameters": {
+    "EgoDemo": {
+      "q": 232.82844815502705,
+      "r": 0.0008788977662942809,
+      "vvar": 9.087780251516161,
+      "avar": 968.9991949401503,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -2.7271876824663766,
+      "optimizer_success": true
+    },
+    "EgoPro": {
+      "q": 490.8282436053977,
+      "r": 0.00130497320748272,
+      "vvar": 6.6237284322731895,
+      "avar": 880.9441984965139,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -1.8330655969597511,
+      "optimizer_success": true
+    },
+    "EgoStandard": {
+      "q": 109.77631148756625,
+      "r": 0.0003990238998797746,
+      "vvar": 6.906840396200788,
+      "avar": 644.4342431543953,
+      "lambda": 1.0,
+      "model": 2,
+      "gamma": 4,
+      "NLL": -3.882992574863352,
+      "optimizer_success": true
+    }
+  },
+  "fallback_sources": [],
+  "trained_environments": [
+    "logistics_x_courier_station_0021",
+    "office_x_corporate_office_0086",
+    "retail_x_convenience_0014",
+    "retail_x_supermarket_0054",
+    "retail_x_supermarket_0058"
+  ]
+}

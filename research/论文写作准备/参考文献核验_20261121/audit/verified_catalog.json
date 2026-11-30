@@ -1,0 +1,1615 @@
+[
+  {
+    "key": "problem",
+    "type": "misc",
+    "corporate_author": "2026 ShuWei Cup",
+    "title": "2026 ShuWei Cup: Problem C",
+    "year": "2026",
+    "howpublished": "Competition problem statement and supplied official supplementary evaluation protocols",
+    "note": "Original English statement and official supplementary files supplied with the competition",
+    "evidence": [
+      {
+        "kind": "Local original competition PDF",
+        "path": "C:\\Users\\34712\\Desktop\\数维杯\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）赛题\\C题\\2026_“ShuWei Cup”C_Problem.pdf",
+        "sha256": "a1f3e2dcb37bb875ac8084e26e741a2a90a7ebd03f4019c9f2395284ce7e6e0a"
+      }
+    ],
+    "id": "R01",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "三问：题目、数据与实验协议",
+    "support": "赛题和正式补充文件是任务约束的直接依据；中文译稿仅作阅读辅助。",
+    "boundary": "不把本队自行补充的留出种子写成组委会测试种子。"
+  },
+  {
+    "key": "kalman",
+    "type": "article",
+    "authors": [
+      [
+        "Kalman",
+        "R. E."
+      ]
+    ],
+    "title": "A New Approach to Linear Filtering and Prediction Problems",
+    "year": "1960",
+    "doi": "10.1115/1.3662552",
+    "url": "https://doi.org/10.1115/1.3662552",
+    "publisher": "ASME International",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1115%2F1.3662552",
+        "snapshot": "audit/crossref/kalman.json"
+      }
+    ],
+    "volume": "82",
+    "number": "1",
+    "pages": "35-45",
+    "journal": "Journal of Basic Engineering",
+    "id": "R02",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问：预测与观测融合",
+    "support": "线性递推滤波与均方误差意义下的估计基础。",
+    "boundary": "最优性需要相应模型假设；不能据此宣布本题固定参数方案普遍最优。"
+  },
+  {
+    "key": "sde",
+    "type": "book",
+    "authors": [
+      [
+        "Särkkä",
+        "Simo"
+      ],
+      [
+        "Solin",
+        "Arno"
+      ]
+    ],
+    "title": "Applied Stochastic Differential Equations",
+    "year": "2019",
+    "doi": "10.1017/9781108186735",
+    "url": "https://doi.org/10.1017/9781108186735",
+    "publisher": "Cambridge University Press",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1017%2F9781108186735",
+        "snapshot": "audit/crossref/sde.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://www.cambridge.org/core/books/applied-stochastic-differential-equations/6BB1B8B0819F8C12616E4A0C78C29EAA"
+      }
+    ],
+    "edition": "1",
+    "id": "R03",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问：速度衰减与精确离散化",
+    "support": "第6章线性随机微分方程统计量可支撑矩阵指数转移及过程噪声积分。",
+    "boundary": "速度衰减结构与gamma=4是否合适仍由本题比较和灵敏度实验决定。"
+  },
+  {
+    "key": "sarkka",
+    "type": "book",
+    "authors": [
+      [
+        "Särkkä",
+        "Simo"
+      ],
+      [
+        "Svensson",
+        "Lennart"
+      ]
+    ],
+    "title": "Bayesian Filtering and Smoothing",
+    "year": "2023",
+    "doi": "10.1017/9781108917407",
+    "url": "https://doi.org/10.1017/9781108917407",
+    "publisher": "Cambridge University Press",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1017%2F9781108917407",
+        "snapshot": "audit/crossref/sarkka.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://www.cambridge.org/core/books/bayesian-filtering-and-smoothing/F88740E8D25010CF3119A5CA379FA37A"
+      }
+    ],
+    "edition": "2",
+    "id": "R04",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问：状态空间与贝叶斯滤波",
+    "support": "支撑状态转移、预测—更新、协方差传播及滤波理论背景。",
+    "boundary": "不能把固定六维线性KF写成已实现的非线性或Student-t滤波。"
+  },
+  {
+    "key": "student",
+    "type": "article",
+    "authors": [
+      [
+        "Lange",
+        "Kenneth L."
+      ],
+      [
+        "Little",
+        "Roderick J. A."
+      ],
+      [
+        "Taylor",
+        "Jeremy M. G."
+      ]
+    ],
+    "title": "Robust Statistical Modeling Using the t Distribution",
+    "year": "1989",
+    "doi": "10.1080/01621459.1989.10478852",
+    "url": "https://doi.org/10.1080/01621459.1989.10478852",
+    "publisher": "Informa UK Limited",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1080%2F01621459.1989.10478852",
+        "snapshot": "audit/crossref/student.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://escholarship.org/uc/item/27s1d3h7"
+      }
+    ],
+    "volume": "84",
+    "number": "408",
+    "pages": "881-896",
+    "journal": "Journal of the American Statistical Association",
+    "id": "R05",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问：重尾未来记录密度",
+    "support": "说明t分布处理重尾误差的统计动机。",
+    "boundary": "本文只在KF均值之外拟合预测误差密度；自由度4来自实验选择，不来自该文定理。"
+  },
+  {
+    "key": "scoring",
+    "type": "article",
+    "authors": [
+      [
+        "Gneiting",
+        "Tilmann"
+      ],
+      [
+        "Raftery",
+        "Adrian E"
+      ]
+    ],
+    "title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+    "year": "2007",
+    "doi": "10.1198/016214506000001437",
+    "url": "https://doi.org/10.1198/016214506000001437",
+    "publisher": "Informa UK Limited",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1198%2F016214506000001437",
+        "snapshot": "audit/crossref/scoring.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf"
+      }
+    ],
+    "volume": "102",
+    "number": "477",
+    "pages": "359-378",
+    "journal": "Journal of the American Statistical Association",
+    "id": "R06",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问及第三问：概率预测评价",
+    "support": "用适当评分规则解释为何同时检查NLL、覆盖和区域大小。",
+    "boundary": "评分改善不等于潜在物理位置真值更准确，也不自动推出覆盖保证。"
+  },
+  {
+    "key": "forecast",
+    "type": "article",
+    "authors": [
+      [
+        "Hewamalage",
+        "Hansika"
+      ],
+      [
+        "Ackermann",
+        "Klaus"
+      ],
+      [
+        "Bergmeir",
+        "Christoph"
+      ]
+    ],
+    "title": "Forecast evaluation for data scientists: common pitfalls and best practices",
+    "year": "2023",
+    "doi": "10.1007/s10618-022-00894-5",
+    "url": "https://doi.org/10.1007/s10618-022-00894-5",
+    "publisher": "Springer Science and Business Media LLC",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1007%2Fs10618-022-00894-5",
+        "snapshot": "audit/crossref/forecast.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9718476/"
+      }
+    ],
+    "volume": "37",
+    "number": "2",
+    "pages": "788-832",
+    "journal": "Data Mining and Knowledge Discovery",
+    "id": "R07",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "三问：因果评价与数据划分",
+    "support": "预测评估、基线公平性及信息泄漏的研究依据。",
+    "boundary": "跨环境划分和在线信息限制需以本题协议和代码核算落实。"
+  },
+  {
+    "key": "trajectory",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "Zhou",
+        "Yanfei"
+      ],
+      [
+        "Lindemann",
+        "Lars"
+      ],
+      [
+        "Sesia",
+        "Matteo"
+      ]
+    ],
+    "title": "Conformalized Adaptive Forecasting of Heterogeneous Trajectories",
+    "year": "2024",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://proceedings.mlr.press/v235/zhou24l.html",
+        "snapshot": "audit/primary_pages/trajectory.html"
+      }
+    ],
+    "booktitle": "Proceedings of the 41st International Conference on Machine Learning",
+    "volume": "235",
+    "series": "Proceedings of Machine Learning Research",
+    "pages": "62002-62056",
+    "publisher": "PMLR",
+    "url": "https://proceedings.mlr.press/v235/zhou24l.html",
+    "id": "R08",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一、二问：路径覆盖",
+    "support": "区分逐时刻覆盖和整个离散预测路径的同时覆盖。",
+    "boundary": "本项目经验区域未复现该文完整算法及条件，不宣称具有其有限样本保证。"
+  },
+  {
+    "key": "pomdp",
+    "type": "article",
+    "authors": [
+      [
+        "Kaelbling",
+        "Leslie Pack"
+      ],
+      [
+        "Littman",
+        "Michael L."
+      ],
+      [
+        "Cassandra",
+        "Anthony R."
+      ]
+    ],
+    "title": "Planning and acting in partially observable stochastic domains",
+    "year": "1998",
+    "doi": "10.1016/s0004-3702(98)00023-x",
+    "url": "https://doi.org/10.1016/s0004-3702(98)00023-x",
+    "publisher": "Elsevier BV",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1016%2FS0004-3702%2898%2900023-X",
+        "snapshot": "audit/crossref/pomdp.json"
+      }
+    ],
+    "volume": "101",
+    "number": "1-2",
+    "pages": "99-134",
+    "journal": "Artificial Intelligence",
+    "id": "R09",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问：部分可观测与决策状态",
+    "support": "支持基于可用历史信息进行信念状态决策的理论框架。",
+    "boundary": "当前求解的是期望矩摘要下的有限时域代理DP，不是连续信念空间精确POMDP。"
+  },
+  {
+    "key": "howard",
+    "type": "article",
+    "authors": [
+      [
+        "Howard",
+        "Ronald A."
+      ]
+    ],
+    "title": "Information Value Theory",
+    "year": "1966",
+    "doi": "10.1109/tssc.1966.300074",
+    "url": "https://doi.org/10.1109/tssc.1966.300074",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1109%2FTSSC.1966.300074",
+        "snapshot": "audit/crossref/howard.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://ieeexplore.ieee.org/abstract/document/4082064/authors"
+      }
+    ],
+    "volume": "2",
+    "number": "1",
+    "pages": "22-26",
+    "journal": "IEEE Transactions on Systems Science and Cybernetics",
+    "id": "R10",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二、三问：信息价值",
+    "support": "以信息能改变的行动后果衡量价值；免费可忽略信息和付费信息应区别处理。",
+    "boundary": "复核占用时间和预算，净收益可为负；文献不保证本题复核有效。"
+  },
+  {
+    "key": "mandi",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "Mandi",
+        "Jayanta"
+      ],
+      [
+        "Bucarey",
+        "Víctor"
+      ],
+      [
+        "Tchomba",
+        "Maxime Mulamba Ke"
+      ],
+      [
+        "Guns",
+        "Tias"
+      ]
+    ],
+    "title": "Decision-Focused Learning: Through the Lens of Learning to Rank",
+    "year": "2022",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://proceedings.mlr.press/v162/mandi22a.html",
+        "snapshot": "audit/primary_pages/mandi.html"
+      }
+    ],
+    "booktitle": "Proceedings of the 39th International Conference on Machine Learning",
+    "volume": "162",
+    "series": "Proceedings of Machine Learning Research",
+    "pages": "14935-14947",
+    "publisher": "PMLR",
+    "url": "https://proceedings.mlr.press/v162/mandi22a.html",
+    "id": "R11",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问：行动价值修正动机",
+    "support": "说明预测目标和下游行动排序之间可能有差别。",
+    "boundary": "本项目使用配对行动差回归，并未实现该文的端到端排序损失训练。"
+  },
+  {
+    "key": "randomsearch",
+    "type": "article",
+    "authors": [
+      [
+        "Bergstra",
+        "James"
+      ],
+      [
+        "Bengio",
+        "Yoshua"
+      ]
+    ],
+    "title": "Random Search for Hyper-Parameter Optimization",
+    "year": "2012",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://jmlr.org/papers/v13/bergstra12a.html",
+        "snapshot": "audit/primary_pages/randomsearch.html"
+      }
+    ],
+    "journal": "Journal of Machine Learning Research",
+    "volume": "13",
+    "number": "10",
+    "pages": "281-305",
+    "url": "https://jmlr.org/papers/v13/bergstra12a.html",
+    "id": "R12",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问：同预算搜索对照",
+    "support": "随机搜索作为超参数优化比较基线。",
+    "boundary": "只支撑实验方法来源，不支撑本题随机搜索必胜或搜索得到全局最优。"
+  },
+  {
+    "key": "bo",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "Snoek",
+        "Jasper"
+      ],
+      [
+        "Larochelle",
+        "Hugo"
+      ],
+      [
+        "Adams",
+        "Ryan P."
+      ]
+    ],
+    "title": "Practical Bayesian Optimization of Machine Learning Algorithms",
+    "year": "2012",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://papers.neurips.cc/paper_files/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html",
+        "snapshot": "audit/primary_pages/bo.html"
+      }
+    ],
+    "booktitle": "Advances in Neural Information Processing Systems",
+    "volume": "25",
+    "publisher": "Curran Associates, Inc.",
+    "url": "https://papers.neurips.cc/paper_files/paper/2012/hash/05311655a15b75fab86956663e1819cd-Abstract.html",
+    "id": "R13",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问：GP-EI搜索对照",
+    "support": "高斯过程贝叶斯优化的经典方法依据。",
+    "boundary": "本项目只用固定核GP-EI，不声称实现该文全部采样、并行和成本感知方法。"
+  },
+  {
+    "key": "pinedo",
+    "type": "book",
+    "authors": [
+      [
+        "Pinedo",
+        "Michael L."
+      ]
+    ],
+    "title": "Scheduling: Theory, Algorithms, and Systems",
+    "year": "2022",
+    "doi": "10.1007/978-3-031-05921-6",
+    "url": "https://doi.org/10.1007/978-3-031-05921-6",
+    "publisher": "Springer",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1007%2F978-3-031-05921-6",
+        "snapshot": "audit/crossref/pinedo.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://link.springer.com/book/10.1007/978-3-031-05921-6"
+      }
+    ],
+    "edition": "6",
+    "id": "R14",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问：单机调度约束与规则",
+    "support": "支撑释放时刻、交期、单机排序和随机加工时间的通用调度背景。",
+    "boundary": "含移动、复核和分级前缀的信息结构是本题具体设定，不能直接套用标准单机最优性。"
+  },
+  {
+    "key": "dynamic",
+    "type": "article",
+    "authors": [
+      [
+        "Ouelhadj",
+        "Djamila"
+      ],
+      [
+        "Petrovic",
+        "Sanja"
+      ]
+    ],
+    "title": "A survey of dynamic scheduling in manufacturing systems",
+    "year": "2009",
+    "doi": "10.1007/s10951-008-0090-8",
+    "url": "https://doi.org/10.1007/s10951-008-0090-8",
+    "publisher": "Springer Science and Business Media LLC",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1007%2Fs10951-008-0090-8",
+        "snapshot": "audit/crossref/dynamic.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://link.springer.com/article/10.1007/s10951-008-0090-8"
+      }
+    ],
+    "volume": "12",
+    "number": "4",
+    "pages": "417-431",
+    "journal": "Journal of Scheduling",
+    "id": "R15",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问：事件驱动重规划",
+    "support": "说明随机完成反馈下静态计划需要持续修订的动机。",
+    "boundary": "在线提前获知未披露信息不属于合法重规划。"
+  },
+  {
+    "key": "saa",
+    "type": "article",
+    "authors": [
+      [
+        "Kleywegt",
+        "Anton J."
+      ],
+      [
+        "Shapiro",
+        "Alexander"
+      ],
+      [
+        "Homem-de-Mello",
+        "Tito"
+      ]
+    ],
+    "title": "The Sample Average Approximation Method for Stochastic Discrete Optimization",
+    "year": "2002",
+    "doi": "10.1137/s1052623499363220",
+    "url": "https://doi.org/10.1137/s1052623499363220",
+    "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1137%2FS1052623499363220",
+        "snapshot": "audit/crossref/saa.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://epubs.siam.org/doi/10.1137/S1052623499363220"
+      }
+    ],
+    "volume": "12",
+    "number": "2",
+    "pages": "479-502",
+    "journal": "SIAM Journal on Optimization",
+    "id": "R16",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问：情景样本平均行动评价",
+    "support": "以共同随机情景的样本均值近似期望目标。",
+    "boundary": "本项目用启发式续策比较首行动；不满足原文全局求解结论的全部前提，不能直接移植其收敛或最优性保证。"
+  },
+  {
+    "key": "cpsat",
+    "type": "misc",
+    "authors": [
+      [
+        "Perron",
+        "Laurent"
+      ],
+      [
+        "Didier",
+        "Frédéric"
+      ]
+    ],
+    "title": "OR-Tools CP-SAT",
+    "year": "2026",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://developers.google.com/optimization/support/cite",
+        "snapshot": "audit/primary_pages/cpsat_citation.html"
+      }
+    ],
+    "version": "9.15.6755",
+    "howpublished": "Google software, version 9.15.6755",
+    "url": "https://github.com/google/or-tools/releases/tag/v9.15",
+    "note": "Released 2026-01-12; accessed 2026-11-21",
+    "id": "R17",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问：CP-SAT实现及版本",
+    "support": "按Google官方CP-SAT引用说明列作者，并锁定本地实际版本9.15.6755。",
+    "boundary": "软件求解状态仅针对当前确定性整数代理；不证明完整随机调度全局最优。"
+  },
+  {
+    "key": "bootstrap",
+    "type": "article",
+    "authors": [
+      [
+        "Efron",
+        "Bradley"
+      ]
+    ],
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "year": "1979",
+    "doi": "10.1214/aos/1176344552",
+    "url": "https://doi.org/10.1214/aos/1176344552",
+    "publisher": "Institute of Mathematical Statistics",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1214%2Faos%2F1176344552",
+        "snapshot": "audit/crossref/bootstrap.json"
+      }
+    ],
+    "volume": "7",
+    "number": "1",
+    "pages": "1-26",
+    "journal": "The Annals of Statistics",
+    "id": "R18",
+    "tier": "建议正文或附录引用",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问：配对比较的不确定性",
+    "support": "Bootstrap重抽样的原始方法出处。",
+    "boundary": "实际按同一种子整组保留五种映射相关性；这不是把所有trial视作独立样本，也不是一般时间序列块Bootstrap定理。"
+  },
+  {
+    "key": "active",
+    "type": "article",
+    "authors": [
+      [
+        "Veiga",
+        "Tiago"
+      ],
+      [
+        "Renoux",
+        "Jennifer"
+      ]
+    ],
+    "title": "From Reactive to Active Sensing: A Survey on Information Gathering in Decision-theoretic Planning",
+    "year": "2023",
+    "doi": "10.1145/3583068",
+    "url": "https://doi.org/10.1145/3583068",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1145%2F3583068",
+        "snapshot": "audit/crossref/active.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://jrenoux.github.io/publication/veiga-2023-from/veiga-2023-from.pdf"
+      },
+      {
+        "kind": "Author university institutional publication index (indexed record confirms article 280)",
+        "url": "https://oru.diva-portal.org/smash/person.jsf?faces-redirect=true&language=no&pid=authority-person%3A38927&searchType=SIMPLE"
+      }
+    ],
+    "volume": "55",
+    "number": "13s",
+    "journal": "ACM Computing Surveys",
+    "eid": "280",
+    "id": "R19",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问备选：主动感知综述",
+    "support": "主动信息采集与决策论规划的研究脉络。",
+    "boundary": "本文没有实现通用主动感知规划器；应和Kaelbling综述按论述需要选引。"
+  },
+  {
+    "key": "adaptive",
+    "type": "article",
+    "authors": [
+      [
+        "Brown",
+        "Steven D."
+      ],
+      [
+        "Rutan",
+        "Sarah C."
+      ]
+    ],
+    "title": "Adaptive Kalman Filtering",
+    "year": "1985",
+    "doi": "10.6028/jres.090.032",
+    "url": "https://doi.org/10.6028/jres.090.032",
+    "publisher": "National Institute of Standards and Technology (NIST)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.6028%2Fjres.090.032",
+        "snapshot": "audit/crossref/adaptive.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://nvlpubs.nist.gov/nistpubs/jres/090/jresv90n6p403_a1b.pdf"
+      }
+    ],
+    "volume": "90",
+    "number": "6",
+    "pages": "403-407",
+    "journal": "Journal of Research of the National Bureau of Standards",
+    "id": "R20",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问备选：创新协方差匹配",
+    "support": "1985年化学分析领域的自适应KF原始论文。",
+    "boundary": "不将化学案例的效果推定到本题；此文只说明候选改造动机。"
+  },
+  {
+    "key": "conformalrisk",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "Angelopoulos",
+        "Anastasios"
+      ],
+      [
+        "Bates",
+        "Stephen"
+      ],
+      [
+        "Fisch",
+        "Adam"
+      ],
+      [
+        "Lei",
+        "Lihua"
+      ],
+      [
+        "Schuster",
+        "Tal"
+      ]
+    ],
+    "title": "Conformal Risk Control",
+    "year": "2024",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+        "snapshot": "audit/primary_pages/conformalrisk.html"
+      }
+    ],
+    "booktitle": "International Conference on Learning Representations",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+    "id": "R21",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问备选：共形风险研究",
+    "support": "单调损失的期望风险校准研究。",
+    "boundary": "本项目没有实现该文风险控制算法，不能借引用声称达到理论风险界。"
+  },
+  {
+    "key": "consistency",
+    "type": "article",
+    "authors": [
+      [
+        "Piché",
+        "Robert"
+      ]
+    ],
+    "title": "Online tests of Kalman filter consistency",
+    "year": "2016",
+    "doi": "10.1002/acs.2571",
+    "url": "https://doi.org/10.1002/acs.2571",
+    "publisher": "Wiley",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1002%2Facs.2571",
+        "snapshot": "audit/crossref/consistency.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/acs.2571"
+      }
+    ],
+    "volume": "30",
+    "number": "1",
+    "pages": "115-124",
+    "journal": "International Journal of Adaptive Control and Signal Processing",
+    "id": "R22",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问备选：滤波一致性诊断",
+    "support": "NIS等创新统计及在线一致性诊断背景。",
+    "boundary": "保留创新分布检验的假设，不能用NIS通过代替真实预测误差检验。"
+  },
+  {
+    "key": "cpsatpaper",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "Perron",
+        "Laurent"
+      ],
+      [
+        "Didier",
+        "Frédéric"
+      ],
+      [
+        "Gay",
+        "Steven"
+      ]
+    ],
+    "title": "The CP-SAT-LP Solver (Invited Talk)",
+    "year": "2023",
+    "evidence": [
+      {
+        "kind": "DataCite registration + official proceedings",
+        "url": "https://api.datacite.org/dois/10.4230/LIPIcs.CP.2023.3",
+        "snapshot": "audit/primary_pages/cpsat_datacite.html"
+      }
+    ],
+    "booktitle": "29th International Conference on Principles and Practice of Constraint Programming (CP 2023)",
+    "series": "Leibniz International Proceedings in Informatics",
+    "volume": "280",
+    "pages": "3:1-3:2",
+    "publisher": "Schloss Dagstuhl -- Leibniz-Zentrum für Informatik",
+    "doi": "10.4230/LIPIcs.CP.2023.3",
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2023.3",
+    "id": "R23",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问备选：CP-SAT求解器说明",
+    "support": "官方推荐的CP-SAT-LP求解器会议邀请报告。",
+    "boundary": "是两页邀请报告摘要；DOI由DataCite登记，不能因Crossref返回404就认定不存在。"
+  },
+  {
+    "key": "decision50",
+    "type": "article",
+    "authors": [
+      [
+        "Borgonovo",
+        "Emanuele"
+      ],
+      [
+        "Jose",
+        "Victor Richmond R."
+      ],
+      [
+        "Knowlton",
+        "Morgan"
+      ],
+      [
+        "Shachter",
+        "Ross"
+      ],
+      [
+        "Siebert",
+        "Johannes Ulrich"
+      ],
+      [
+        "Ulu",
+        "Canan"
+      ]
+    ],
+    "title": "Fifty years of decision analysis in operational research: A review",
+    "year": "2026",
+    "doi": "10.1016/j.ejor.2025.05.023",
+    "url": "https://doi.org/10.1016/j.ejor.2025.05.023",
+    "publisher": "Elsevier BV",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2025.05.023",
+        "snapshot": "audit/crossref/decision50.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://iris.unibocconi.it/handle/11565/4078653"
+      }
+    ],
+    "volume": "329",
+    "number": "2",
+    "pages": "355-377",
+    "journal": "European Journal of Operational Research",
+    "id": "R24",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "三问备选：决策分析综述",
+    "support": "可支撑不确定性评估、敏感性和信息获取的背景综述。",
+    "boundary": "正式卷期为2026；若篇幅紧张，可由Howard原始文献替代。"
+  },
+  {
+    "key": "durbin",
+    "type": "book",
+    "authors": [
+      [
+        "Durbin",
+        "James"
+      ],
+      [
+        "Koopman",
+        "Siem Jan"
+      ]
+    ],
+    "title": "Time Series Analysis by State Space Methods: Second Edition",
+    "year": "2012",
+    "doi": "10.1093/acprof:oso/9780199641178.001.0001",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199641178.001.0001",
+    "publisher": "Oxford University Press",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1093%2Facprof%3Aoso%2F9780199641178.001.0001",
+        "snapshot": "audit/crossref/durbin.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://academic.oup.com/book/16563"
+      }
+    ],
+    "edition": "2",
+    "id": "R25",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问备选：状态空间专著",
+    "support": "与Särkkä专著可择一补充，适合深入说明状态空间建模。",
+    "boundary": "若正文没有新增相关论述，不必与多本同类专著重复堆引。"
+  },
+  {
+    "key": "fpp",
+    "type": "misc",
+    "authors": [
+      [
+        "Hyndman",
+        "Rob J."
+      ],
+      [
+        "Athanasopoulos",
+        "George"
+      ]
+    ],
+    "title": "Forecasting: Principles and Practice, 3rd ed.: Time series cross-validation",
+    "year": "2026",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://otexts.com/fpp3/tscv.html",
+        "snapshot": "audit/primary_pages/fpp.html"
+      }
+    ],
+    "howpublished": "OTexts, online textbook, Section 5.10",
+    "url": "https://otexts.com/fpp3/tscv.html",
+    "note": "Online edition accessed 2026-11-21; year denotes consulted online version",
+    "id": "R26",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "三问备选：滚动起点评价",
+    "support": "作者在线教材第5.10节说明预测只使用当时已有信息。",
+    "boundary": "不能把跨环境留出与滚动起点评价混为同一种划分。"
+  },
+  {
+    "key": "herroelen",
+    "type": "article",
+    "authors": [
+      [
+        "Herroelen",
+        "Willy"
+      ],
+      [
+        "Leus",
+        "Roel"
+      ]
+    ],
+    "title": "Project scheduling under uncertainty: Survey and research potentials",
+    "year": "2005",
+    "doi": "10.1016/j.ejor.2004.04.002",
+    "url": "https://doi.org/10.1016/j.ejor.2004.04.002",
+    "publisher": "Elsevier BV",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2004.04.002",
+        "snapshot": "audit/crossref/herroelen.json"
+      }
+    ],
+    "volume": "165",
+    "number": "2",
+    "pages": "289-306",
+    "journal": "European Journal of Operational Research",
+    "id": "R27",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问备选：不确定项目调度背景",
+    "support": "项目不确定性与反应式、稳健式调度研究脉络。",
+    "boundary": "第三问是单设备任务调度，不能将其无条件等同于完整RCPSP。"
+  },
+  {
+    "key": "imperfect",
+    "type": "article",
+    "authors": [
+      [
+        "Wang",
+        "Chang-Jun"
+      ],
+      [
+        "Gao",
+        "Zi-Jian"
+      ]
+    ],
+    "title": "Two-stage stochastic programming with imperfect information update: Value evaluation and information acquisition game",
+    "year": "2023",
+    "doi": "10.3934/math.2023224",
+    "url": "https://doi.org/10.3934/math.2023224",
+    "publisher": "American Institute of Mathematical Sciences (AIMS)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.3934%2Fmath.2023224",
+        "snapshot": "audit/crossref/imperfect.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://www.aimspress.com/article/doi/10.3934/math.2023224"
+      }
+    ],
+    "volume": "8",
+    "number": "2",
+    "pages": "4524-4550",
+    "journal": "AIMS Mathematics",
+    "id": "R28",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二、三问备选：付费不完美信息",
+    "support": "信息评价与获取的相关研究。",
+    "boundary": "本项目未使用该文的最坏概率关系和max-min-min稳健双层模型。"
+  },
+  {
+    "key": "little",
+    "type": "book",
+    "authors": [
+      [
+        "Little",
+        "Roderick J. A."
+      ],
+      [
+        "Rubin",
+        "Donald B."
+      ]
+    ],
+    "title": "Statistical Analysis with Missing Data",
+    "year": "2019",
+    "doi": "10.1002/9781119482260",
+    "url": "https://doi.org/10.1002/9781119482260",
+    "publisher": "Wiley",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1002%2F9781119482260",
+        "snapshot": "audit/crossref/little.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119482260"
+      }
+    ],
+    "edition": "3",
+    "id": "R29",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问备选：缺失机制",
+    "support": "用于说明人工缺失与自然缺失不可不加区分。",
+    "boundary": "未实施多重插补，不写成采用了书中的插补方法。"
+  },
+  {
+    "key": "outliers",
+    "type": "article",
+    "authors": [
+      [
+        "Zou",
+        "Lei"
+      ],
+      [
+        "Song",
+        "Baoye"
+      ],
+      [
+        "Suo",
+        "Jinghui"
+      ],
+      [
+        "Li",
+        "Na"
+      ],
+      [
+        "Wang",
+        "Chenxi"
+      ]
+    ],
+    "title": "A survey on outlier-resistant state estimation and its applications",
+    "year": "2025",
+    "doi": "10.1080/21642583.2025.2474471",
+    "url": "https://doi.org/10.1080/21642583.2025.2474471",
+    "publisher": "Informa UK Limited",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1080%2F21642583.2025.2474471",
+        "snapshot": "audit/crossref/outliers.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/21642583.2025.2474471"
+      }
+    ],
+    "volume": "13",
+    "number": "1",
+    "eid": "2474471",
+    "journal": "Systems Science & Control Engineering",
+    "id": "R30",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问备选：抗离群估计综述",
+    "support": "自适应和鲁棒候选的研究背景。",
+    "boundary": "固定KF是最终基座，不写成已采用该综述所有鲁棒技术。"
+  },
+  {
+    "key": "primer",
+    "type": "article",
+    "authors": [
+      [
+        "Chadès",
+        "Iadine"
+      ],
+      [
+        "Pascal",
+        "Luz V."
+      ],
+      [
+        "Nicol",
+        "Sam"
+      ],
+      [
+        "Fletcher",
+        "Cameron S."
+      ],
+      [
+        "Ferrer‐Mestres",
+        "Jonathan"
+      ]
+    ],
+    "title": "A primer on partially observable Markov decision processes (POMDPs)",
+    "year": "2021",
+    "doi": "10.1111/2041-210x.13692",
+    "url": "https://doi.org/10.1111/2041-210x.13692",
+    "publisher": "Wiley",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1111%2F2041-210X.13692",
+        "snapshot": "audit/crossref/primer.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13692"
+      }
+    ],
+    "volume": "12",
+    "number": "11",
+    "pages": "2058-2072",
+    "journal": "Methods in Ecology and Evolution",
+    "id": "R31",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问备选：POMDP入门",
+    "support": "信念状态和部分观测决策的入门参考。",
+    "boundary": "不是本项目代理DP的严格等价性证明。"
+  },
+  {
+    "key": "rcpsp50",
+    "type": "article",
+    "authors": [
+      [
+        "Artigues",
+        "Christian"
+      ],
+      [
+        "Hartmann",
+        "Sönke"
+      ],
+      [
+        "Vanhoucke",
+        "Mario"
+      ]
+    ],
+    "title": "Fifty years of research on resource-constrained project scheduling explored from different perspectives",
+    "year": "2026",
+    "doi": "10.1016/j.ejor.2025.03.024",
+    "url": "https://doi.org/10.1016/j.ejor.2025.03.024",
+    "publisher": "Elsevier BV",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2025.03.024",
+        "snapshot": "audit/crossref/rcpsp50.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://biblio.ugent.be/publication/01KGFBXBA8Y76KTRCX9AAESNQD"
+      }
+    ],
+    "volume": "328",
+    "number": "2",
+    "pages": "367-389",
+    "journal": "European Journal of Operational Research",
+    "id": "R32",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问备选：调度研究综述",
+    "support": "广义资源受限项目调度研究背景。",
+    "boundary": "正式卷期为2026，非DOI字符串中出现的2025；与本题单机模型的差异要写清。"
+  },
+  {
+    "key": "repairable",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "van den Houten",
+        "Kim"
+      ],
+      [
+        "Tax",
+        "David M. J."
+      ],
+      [
+        "Freydell",
+        "Esteban"
+      ],
+      [
+        "de Weerdt",
+        "Mathijs"
+      ]
+    ],
+    "title": "Learning from Scenarios for Repairable Stochastic Scheduling",
+    "year": "2024",
+    "doi": "10.1007/978-3-031-60599-4_15",
+    "url": "https://doi.org/10.1007/978-3-031-60599-4_15",
+    "publisher": "Springer",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1007%2F978-3-031-60599-4_15",
+        "snapshot": "audit/crossref/repairable.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-60599-4_15"
+      }
+    ],
+    "pages": "234-242",
+    "booktitle": "Integration of Constraint Programming, Artificial Intelligence, and Operations Research (CPAIOR 2024)",
+    "volume": "14743",
+    "series": "Lecture Notes in Computer Science",
+    "id": "R33",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问备选：预测与调度研究比较",
+    "support": "对加工时间不确定、排程修复及决策导向学习提供相关研究。",
+    "boundary": "本项目没有实现该文的可微随机平滑学习。"
+  },
+  {
+    "key": "ridge",
+    "type": "article",
+    "authors": [
+      [
+        "Hoerl",
+        "Arthur E."
+      ],
+      [
+        "Kennard",
+        "Robert W."
+      ]
+    ],
+    "title": "Ridge Regression: Biased Estimation for Nonorthogonal Problems",
+    "year": "1970",
+    "doi": "10.1080/00401706.1970.10488634",
+    "url": "https://doi.org/10.1080/00401706.1970.10488634",
+    "publisher": "Informa UK Limited",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1080%2F00401706.1970.10488634",
+        "snapshot": "audit/crossref/ridge.json"
+      }
+    ],
+    "volume": "12",
+    "number": "1",
+    "pages": "55-67",
+    "journal": "Technometrics",
+    "id": "R34",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二问备选：岭惩罚",
+    "support": "对样条基系数使用二次惩罚的标准回归方法依据。",
+    "boundary": "岭惩罚不自动保证跨环境稳健，也不是Ledoit–Wolf协方差估计。"
+  },
+  {
+    "key": "rubin",
+    "type": "article",
+    "authors": [
+      [
+        "RUBIN",
+        "DONALD B."
+      ]
+    ],
+    "title": "Inference and missing data",
+    "year": "1976",
+    "doi": "10.1093/biomet/63.3.581",
+    "url": "https://doi.org/10.1093/biomet/63.3.581",
+    "publisher": "Oxford University Press (OUP)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1093%2Fbiomet%2F63.3.581",
+        "snapshot": "audit/crossref/rubin.json"
+      }
+    ],
+    "volume": "63",
+    "number": "3",
+    "pages": "581-592",
+    "journal": "Biometrika",
+    "id": "R35",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问备选：缺失可忽略性",
+    "support": "缺失机制与推断关系的原始文献。",
+    "boundary": "质量标记本身不能证明MAR或MCAR成立。"
+  },
+  {
+    "key": "sequentialvoi",
+    "type": "article",
+    "authors": [
+      [
+        "Memarzadeh",
+        "Milad"
+      ],
+      [
+        "Pozzi",
+        "Matteo"
+      ]
+    ],
+    "title": "Value of information in sequential decision making: Component inspection, permanent monitoring and system-level scheduling",
+    "year": "2016",
+    "doi": "10.1016/j.ress.2016.05.014",
+    "url": "https://doi.org/10.1016/j.ress.2016.05.014",
+    "publisher": "Elsevier BV",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.ress.2016.05.014",
+        "snapshot": "audit/crossref/sequentialvoi.json"
+      }
+    ],
+    "volume": "154",
+    "pages": "137-151",
+    "journal": "Reliability Engineering & System Safety",
+    "id": "R36",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第二、三问备选：序贯信息价值",
+    "support": "维护管理中检查、持续监测与系统调度的VOI建模。",
+    "boundary": "其维护管理目标与本题不同，不能直接沿用最优策略结论。"
+  },
+  {
+    "key": "stanfordthesis",
+    "type": "phdthesis",
+    "authors": [
+      [
+        "Chen",
+        "Xing"
+      ]
+    ],
+    "title": "Design of Many-Camera Tracking Systems for Scalability and Efficient Resource Allocation",
+    "year": "2002",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://graphics.stanford.edu/papers/xcchen_thesis/",
+        "snapshot": "audit/primary_pages/stanfordthesis.html"
+      }
+    ],
+    "school": "Stanford University",
+    "url": "https://graphics.stanford.edu/papers/xcchen_thesis/",
+    "id": "R37",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一问旧链接纠正",
+    "support": "斯坦福官方目录证实该博士论文及其相机跟踪研究存在。",
+    "boundary": "旧稿将一段附录名称当作独立论文名。此次只核实整篇论文元数据，没有逐页核验26MB全文中的附录标题；优先用专著替代。"
+  },
+  {
+    "key": "windows",
+    "type": "article",
+    "authors": [
+      [
+        "Lamas",
+        "Patricio"
+      ],
+      [
+        "Goycoolea",
+        "Marcos"
+      ],
+      [
+        "Pagnoncelli",
+        "Bernardo"
+      ],
+      [
+        "Newman",
+        "Alexandra"
+      ]
+    ],
+    "title": "A target-time-windows technique for project scheduling under uncertainty",
+    "year": "2024",
+    "doi": "10.1016/j.ejor.2023.10.027",
+    "url": "https://doi.org/10.1016/j.ejor.2023.10.027",
+    "publisher": "Elsevier BV",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.1016%2Fj.ejor.2023.10.027",
+        "snapshot": "audit/crossref/windows.json"
+      }
+    ],
+    "volume": "314",
+    "number": "2",
+    "pages": "792-806",
+    "journal": "European Journal of Operational Research",
+    "id": "R38",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问备选：不确定排程比较",
+    "support": "目标时间窗与多阶段情景计划的相关研究。",
+    "boundary": "未实现目标时间窗算法，不将该文实验结果归入本项目。"
+  },
+  {
+    "key": "zaffran",
+    "type": "inproceedings",
+    "authors": [
+      [
+        "Zaffran",
+        "Margaux"
+      ],
+      [
+        "Feron",
+        "Olivier"
+      ],
+      [
+        "Goude",
+        "Yannig"
+      ],
+      [
+        "Josse",
+        "Julie"
+      ],
+      [
+        "Dieuleveut",
+        "Aymeric"
+      ]
+    ],
+    "title": "Adaptive Conformal Predictions for Time Series",
+    "year": "2022",
+    "evidence": [
+      {
+        "kind": "Official proceedings/software/author page",
+        "url": "https://proceedings.mlr.press/v162/zaffran22a.html",
+        "snapshot": "audit/primary_pages/zaffran.html"
+      }
+    ],
+    "booktitle": "Proceedings of the 39th International Conference on Machine Learning",
+    "volume": "162",
+    "series": "Proceedings of Machine Learning Research",
+    "pages": "25834-25866",
+    "publisher": "PMLR",
+    "url": "https://proceedings.mlr.press/v162/zaffran22a.html",
+    "id": "R39",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第一、二问备选：时间序列共形",
+    "support": "时序依赖下自适应区间研究背景。",
+    "boundary": "未实现AgACI，不声称本项目经验区域继承其结论。"
+  },
+  {
+    "key": "zemzami",
+    "type": "article",
+    "authors": [
+      [
+        "Zemzami",
+        "Maria"
+      ],
+      [
+        "Nguyen",
+        "Nhan-Quy"
+      ],
+      [
+        "Yalaoui",
+        "Farouk"
+      ],
+      [
+        "Ouazene",
+        "Yassine"
+      ]
+    ],
+    "title": "A preference-based framework for the value of information in online scheduling: the single-machine now-or-later decision",
+    "year": "2026",
+    "doi": "10.3934/jimo.2026169",
+    "url": "https://doi.org/10.3934/jimo.2026169",
+    "publisher": "American Institute of Mathematical Sciences (AIMS)",
+    "evidence": [
+      {
+        "kind": "Crossref registration",
+        "url": "https://api.crossref.org/works/10.3934%2Fjimo.2026169",
+        "snapshot": "audit/crossref/zemzami.json"
+      },
+      {
+        "kind": "Publisher/author official source",
+        "url": "https://www.aimspress.com/article/doi/10.3934/jimo.2026169"
+      }
+    ],
+    "volume": "22",
+    "number": "10",
+    "pages": "4901-4925",
+    "journal": "Journal of Industrial and Management Optimization",
+    "id": "R40",
+    "tier": "备选／旧建议核查",
+    "checked_date": "2026-11-21",
+    "existence": "已核实",
+    "placement": "第三问备选：信息价值研究边界",
+    "support": "单机局部执行/等待决策中的信息价值；可用于讨论行动相关的信息收益。",
+    "boundary": "仅局部二元决策，目标也不同，不能直接当作本题多级复核完整策略的证明或性能上界。"
+  }
+]

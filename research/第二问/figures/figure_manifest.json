@@ -1,0 +1,84 @@
+{
+  "figures": [
+    {
+      "stem": "01_主要证据",
+      "title": "策略主要证据",
+      "source": [
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\evaluation_summary.csv",
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\cost_frontier_summary.csv",
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\recalibration_summary.csv"
+      ],
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ]
+    },
+    {
+      "stem": "02_因果回放实例",
+      "title": "因果时序实例",
+      "source": [
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\primary_traces.parquet"
+      ],
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ]
+    },
+    {
+      "stem": "03_单因素敏感性",
+      "title": "预算延迟窗口敏感性",
+      "source": [
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\evaluation_summary.csv"
+      ],
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ]
+    },
+    {
+      "stem": "04_校准与自然质量",
+      "title": "区域可靠性和自然质量",
+      "source": [
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\recalibration_summary.csv",
+        "C:\\Users\\34712\\Desktop\\数维杯\\C题数据处理\\processed\\quality_intervals.csv"
+      ],
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ]
+    },
+    {
+      "stem": "05_机理与计算诊断",
+      "title": "误差代理与计算诊断",
+      "source": [
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\missing_duration_growth.parquet",
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\primary_traces.parquet",
+        "C:\\Users\\34712\\Desktop\\数维杯\\第二问\\results\\runtime_samples.csv"
+      ],
+      "formats": [
+        "png",
+        "pdf",
+        "svg"
+      ]
+    }
+  ],
+  "matplotlib": "3.10.8",
+  "plotly": "7.1.0",
+  "style": "vector-first; restrained palette; no smoothing or generated data; paired environments",
+  "code_sha256": "b991e2c846c0cd9d24c2079883bb87f770401d1240504f9cfebf9541d6eacd4c",
+  "data_files": [
+    "第二问\\figures\\data\\environment_metrics.csv",
+    "第二问\\figures\\data\\error_growth.csv",
+    "第二问\\figures\\data\\example_trace.csv",
+    "第二问\\figures\\data\\low_quality_runs.csv",
+    "第二问\\figures\\data\\main_metrics.csv",
+    "第二问\\figures\\data\\paired_effects_plot.csv",
+    "第二问\\figures\\data\\risk_proxy_bins.csv",
+    "第二问\\figures\\data\\sensitivity.csv"
+  ],
+  "html_self_contained": true
+}

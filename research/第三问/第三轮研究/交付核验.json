@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "path": "C:\\Users\\34712\\Desktop\\数维杯\\项目交接\\第三问_最终完整交付_v3.zip",
+  "bytes": 133721952,
+  "sha256": "f8503110cd76542badce78e9692d0f97a2d08c8bc26851653318357d5a2806f4",
+  "files": 6462,
+  "third_round_trials": 39690,
+  "third_round_events": 467903,
+  "feedback_posteriors_reconstructed": 107814,
+  "invalid_actions": 0,
+  "pdf_pages": 8,
+  "previous_rounds_unchanged": true,
+  "third_round_freeze_unchanged": true,
+  "original_v2_archive_sha256": "689a9c75e431b991d4a713f513e10858486d89f98b0329c3c0eb617a931eee0e",
+  "archive_crc_and_all_added_hashes_verified": true
+}

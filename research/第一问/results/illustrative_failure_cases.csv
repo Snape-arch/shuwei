@@ -1,0 +1,3 @@
+﻿case,dataset,episode_uuid,hand,origin_frame_index,target_frame_index,origin_time_s,fixed_KF_distance_normalized,damped_KF_distance_normalized,selection
+damping_helps,EgoPro,3cd0ae33-561c-491a-b903-24cfffcb59e4,left,580,611,19.328823064,90.13324604944823,19.14882758104894,posthoc_validation_illustration_not_independent_evidence
+damping_fails,EgoPro,3cd0ae33-561c-491a-b903-24cfffcb59e4,right,16,47,0.533209064,2.4286922682132617,12.429820483816359,posthoc_validation_illustration_not_independent_evidence

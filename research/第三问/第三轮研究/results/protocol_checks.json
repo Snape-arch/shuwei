@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "native_baseline_equivalence": true,
+  "current_features_do_not_read_unexecuted_durations": true,
+  "previous_rounds_unchanged": true
+}

@@ -1,0 +1,292 @@
+{
+  "key": "sarkka",
+  "requested_doi": "10.1017/9781108917407",
+  "url": "https://api.crossref.org/works/10.1017%2F9781108917407",
+  "checked_at_utc": "2026-11-21T11:26:09.582585+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T17:44:48Z",
+        "timestamp": 1795196688933,
+        "version": "4.10.3"
+      },
+      "edition-number": "2",
+      "reference-count": 0,
+      "publisher": "Cambridge University Press",
+      "isbn-type": [
+        {
+          "value": "9781108917407",
+          "type": "electronic"
+        },
+        {
+          "value": "9781108926645",
+          "type": "print"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                6,
+                1
+              ]
+            ],
+            "date-time": "2023-06-01T00:00:00Z",
+            "timestamp": 1685577600000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 1,
+          "URL": "https://www.cambridge.org/core/terms"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [],
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            31
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Now in its second edition, this accessible text presents a unified Bayesian treatment of state-of-the-art filtering, smoothing, and parameter estimation algorithms for non-linear state space models. The book focuses on discrete-time state space models and carefully introduces fundamental aspects related to optimal filtering and smoothing. In particular, it covers a range of efficient non-linear Gaussian filtering and smoothing algorithms, as well as Monte Carlo-based algorithms. This updated edition features new chapters on constructing state space models of practical systems, the discretization of continuous-time state space models, Gaussian filtering by enabling approximations, posterior linearization filtering, and the corresponding smoothers. Coverage of key topics is expanded, including extended Kalman filtering and smoothing, and parameter estimation. The book's practical, algorithmic approach assumes only modest mathematical prerequisites, suitable for graduate and advanced undergraduate students. Many examples are included, with Matlab and Python code available online, enabling readers to implement algorithms in their own projects.</jats:p>",
+      "DOI": "10.1017/9781108917407",
+      "type": "monograph",
+      "created": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            4
+          ]
+        ],
+        "date-time": "2023-07-04T10:44:28Z",
+        "timestamp": 1688467468000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 276,
+      "title": [
+        "Bayesian Filtering and Smoothing"
+      ],
+      "prefix": "10.1017",
+      "author": [
+        {
+          "given": "Simo",
+          "family": "Särkkä",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lennart",
+          "family": "Svensson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "56",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            1
+          ]
+        ]
+      },
+      "container-title": [],
+      "original-title": [],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            7,
+            4
+          ]
+        ],
+        "date-time": "2023-07-04T10:44:39Z",
+        "timestamp": 1688467479000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.cambridge.org/core/product/identifier/9781108917407/type/book"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            31
+          ]
+        ]
+      },
+      "ISBN": [
+        "9781108917407",
+        "9781108926645"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1017/9781108917407",
+      "relation": {
+        "has-part": [
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.020",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.010",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.019",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.021",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.001",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.016",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.005",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.008",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.006",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.015",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.013",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.017",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.023",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.003",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.002",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.009",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.011",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.014",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.018",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.007",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.004",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.022",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "https://doi.org/10.1017/9781108917407.012",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            31
+          ]
+        ]
+      }
+    }
+  }
+}

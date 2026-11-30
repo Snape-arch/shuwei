@@ -1,0 +1,8 @@
+{
+  "evaluated_at": "2026-11-20T12:10:02.669627+00:00",
+  "v2_freeze_sha256": "90a1480eac91298e2f2b533a31ea88eee707e12d769f83c6281fbfeaee22b389",
+  "new_independent_confirmation": false,
+  "test_was_seen_in_v1": true,
+  "calibration_refit_using_test": false,
+  "parameters_changed_using_test": false
+}

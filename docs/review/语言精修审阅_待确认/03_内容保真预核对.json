@@ -1,0 +1,510 @@
+{
+  "date": "2026-11-23",
+  "stage": "用户流程第1、2步；逐句方案预核对；第3、4步等待确认",
+  "manuscript_changed": false,
+  "revised_paragraphs_written": false,
+  "files_reviewed": 16,
+  "review_units": 285,
+  "proposals": 67,
+  "minor_alternatives_retained": 22,
+  "category_counts": {
+    "长句与修饰堆叠": 35,
+    "模板化表达": 8,
+    "翻译腔": 43,
+    "抽象名词堆叠": 6,
+    "句式过度对称": 6
+  },
+  "phrase_screen": {
+    "progressing from": 1,
+    "evaluated through": 1,
+    "yield": 6,
+    "delimit its applicability": 1,
+    "commonly used": 0,
+    "in this regard": 0,
+    "on this basis": 0,
+    "it is worth noting that": 0,
+    "under the studied settings": 0,
+    "provide a comprehensive framework": 0,
+    "Firstly": 0,
+    "Furthermore": 0,
+    "Moreover": 0,
+    "Finally": 2
+  },
+  "checks": [
+    {
+      "id": "L001",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L002",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L003",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L004",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L005",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L006",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L007",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L008",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L009",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L010",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L011",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L012",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L013",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L014",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L015",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L016",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L017",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L018",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L019",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L020",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L021",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L022",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L023",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L024",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L025",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L026",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L027",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L028",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L029",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L030",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L031",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L032",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L033",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L034",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L035",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L036",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L037",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L038",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L039",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L040",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L041",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L042",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L043",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L044",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L045",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L046",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L047",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L048",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L049",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L050",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L051",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L052",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L053",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L054",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L055",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L056",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L057",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L058",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L059",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L060",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L061",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L062",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L063",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L064",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L065",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L066",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    },
+    {
+      "id": "L067",
+      "exact_original_match": true,
+      "inline_math_identical": true,
+      "numeric_tokens_identical": true,
+      "citation_and_reference_order_identical": true
+    }
+  ],
+  "whole_source_dry_run_passed": true,
+  "source_snapshot_passed": true,
+  "immutable_files": 100,
+  "semantic_limits_reviewed": true,
+  "next_requires_user_confirmation": true,
+  "note": "数字/数学/引用机械检查是保真辅助手段；句义和限定关系由逐条人工校对说明承担。"
+}

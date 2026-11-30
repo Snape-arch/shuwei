@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "identity_checks_only": true,
+  "new_performance_experiment": false,
+  "transition_max_absolute_error": 9.478529072737274e-15,
+  "process_covariance_max_absolute_error": 2.9695690351161375e-13,
+  "CV_kernel_limit_checked": true,
+  "KF_covariance_completion_max_error": 8.526512829121202e-14,
+  "Gaussian_temperature_max_relative_error": 2.287133066801715e-08,
+  "Student_temperature_gradient_max_error": 5.034328509623265e-11,
+  "frozen_experiment_inputs": {
+    "第一问/results/frozen_manifest.json": {
+      "files": 12,
+      "unchanged": true
+    },
+    "第一问/升级研究/results/v2_frozen_manifest.json": {
+      "files": 14,
+      "unchanged": true
+    },
+    "第一问/第三轮/results/frozen_manifest.json": {
+      "files": 12,
+      "unchanged": true
+    }
+  },
+  "not_proven": [
+    "6D globally optimal",
+    "true motion follows OU",
+    "real residual distribution is Student4",
+    "new-environment 95% coverage"
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "key": "imperfect",
+  "requested_doi": "10.3934/math.2023224",
+  "url": "https://api.crossref.org/works/10.3934%2Fmath.2023224",
+  "checked_at_utc": "2026-11-21T11:26:16.880656+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            11
+          ]
+        ],
+        "date-time": "2026-06-11T15:30:49Z",
+        "timestamp": 1781191849617,
+        "version": "3.54.1"
+      },
+      "reference-count": 44,
+      "publisher": "American Institute of Mathematical Sciences (AIMS)",
+      "issue": "2",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "MATH"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "abstract": "<jats:p xml:lang=\"fr\">&lt;abstract&gt;\n\t\t\t&lt;p&gt;We focus on the two-stage stochastic programming (SP) with information update, and study how to evaluate and acquire information, especially when the information is imperfect. The scarce-data setting in which the probabilistic interdependent relationship within the updating process is unavailable, and thus, the classic Bayes' theorem is inapplicable. To address this issue, a robust approach is proposed to identify the worst probabilistic relationship of information update within the two-stage SP, and the robust Expected Value of Imperfect Information (EVII) is evaluated by developing a scenario-based max-min-min model with the bi-level structure. Three ways are developed to find the optimal solution for different settings. Furthermore, we study a costly information acquisition game between a two-stage SP decision-maker and an exogenous information provider. A linear compensation contract is designed to realize the global optimum. Finally, the proposed approach is applied to address a two-stage production and shipment problem to validate the effectiveness of our work. This paper enriches the interactions between uncertain optimization and information management and enables decision-makers to evaluate and manage imperfect information in a scarce-data setting.&lt;/p&gt;\n\t\t&lt;/abstract&gt;</jats:p>",
+      "DOI": "10.3934/math.2023224",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            7
+          ]
+        ],
+        "date-time": "2022-12-07T12:10:41Z",
+        "timestamp": 1670415041000
+      },
+      "page": "4524-4550",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "Two-stage stochastic programming with imperfect information update: Value evaluation and information acquisition game"
+      ],
+      "prefix": "10.3934",
+      "volume": "8",
+      "author": [
+        {
+          "given": "Chang-Jun",
+          "family": "Wang",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zi-Jian",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "2321",
+      "reference": [
+        {
+          "key": "key-10.3934/math.2023224-1",
+          "doi-asserted-by": "publisher",
+          "unstructured": "M. Brito, E. Laan, Inventory control with product returns: the impact of imperfect information, <i>Eur. J. Oper. Res.</i>, <b>194</b> (2009), 85–101. https://doi.org/10.1016/j.ejor.2007.11.063",
+          "DOI": "10.1016/j.ejor.2007.11.063"
+        },
+        {
+          "key": "key-10.3934/math.2023224-2",
+          "doi-asserted-by": "publisher",
+          "unstructured": "A. Heath, I. Manolopoulou, G. Baio, A review of methods for the analysis of the expected value of information, <i>Med. Decis. Making</i>, <b>37</b> (2017), 747–758. https://doi.org/10.1177/0272989X17697692",
+          "DOI": "10.1177/0272989X17697692"
+        },
+        {
+          "key": "key-10.3934/math.2023224-3",
+          "doi-asserted-by": "publisher",
+          "unstructured": "R. A. Howard, Information value theory, <i>IEEE T. Syst. Man Cy</i>., <b>2</b> (1966), 22–26. https://doi.org/10.1109/TSSC.1966.300074",
+          "DOI": "10.1109/TSSC.1966.300074"
+        },
+        {
+          "key": "key-10.3934/math.2023224-4",
+          "doi-asserted-by": "crossref",
+          "unstructured": "H. Raiffa, <i>Decision analysis: Introductory lectures on choices under uncertainty</i>, Reading, MA: Addison-Wesley, 1968.",
+          "DOI": "10.2307/2987280"
+        },
+        {
+          "key": "key-10.3934/math.2023224-5",
+          "unstructured": "R. L. Winkler, <i>An introduction to Bayesian inference and decision</i>, Gainesville, FL: Probabilistic Publishing, 2003."
+        },
+        {
+          "key": "key-10.3934/math.2023224-6",
+          "doi-asserted-by": "publisher",
+          "unstructured": "R. B. Bratvold, J. E. Bickel, H. P. Lohne, Value of information in the oil and gas industry: Past, present, and future, <i>SPE Reserv. Eval. Eng.</i>, <b>12</b> (2007), 630–638. https://doi.org/10.2118/110378-MS",
+          "DOI": "10.2118/110378-MS"
+        },
+        {
+          "key": "key-10.3934/math.2023224-7",
+          "unstructured": "D. Koller, N. Friedman, <i>Probabilistic graphical models: Principles and techniques</i>, Cambridge University Press, 2009."
+        },
+        {
+          "key": "key-10.3934/math.2023224-8",
+          "doi-asserted-by": "publisher",
+          "unstructured": "E. K. Hussain, P. R. Thies, J. Hardwick, P. M. Connor, M. Abusara, Grid Island energy transition scenarios assessment through network reliability and power flow analysis, <i>Front. Energy Res</i>., <b>8</b> (2021), 584440. https://doi.org/10.3389/fenrg.2020.584440",
+          "DOI": "10.3389/fenrg.2020.584440"
+        },
+        {
+          "key": "key-10.3934/math.2023224-9",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Q. Wang, A. Farahat, C. Gupta, S. Zheng, Deep time series models for scarce data, <i>Neurocomputing</i>, <b>456</b> (2021), 504–518. https://doi.org/10.1016/j.neucom.2020.12.132",
+          "DOI": "10.1016/j.neucom.2020.12.132"
+        },
+        {
+          "key": "key-10.3934/math.2023224-10",
+          "doi-asserted-by": "publisher",
+          "unstructured": "A. Maxhuni, P. Hernandez-Leal, L. E. Sucar, V. Osmani, E. F. Morales, O. Mayora, Stress modelling and prediction in presence of scarce data, <i>J. Bio. Info</i>., <b>63</b> (2016), 344–356. https://doi.org/10.1016/j.jbi.2016.08.023",
+          "DOI": "10.1016/j.jbi.2016.08.023"
+        },
+        {
+          "key": "key-10.3934/math.2023224-11",
+          "doi-asserted-by": "publisher",
+          "unstructured": "C. J. Wang, S. T. Chen, A distributionally robust optimization for blood supply network considering disasters, <i>Transport Res. E-Log</i>., <b>134</b> (2020), 1–30. https://doi.org/10.1016/j.tre.2020.101840",
+          "DOI": "10.1016/j.tre.2020.101840"
+        },
+        {
+          "key": "key-10.3934/math.2023224-12",
+          "unstructured": "R. A. Howard, A. E. Abbas, <i>Foundations of decision analysis</i>, Boston, MA: Pearson Education Limited, 2016."
+        },
+        {
+          "key": "key-10.3934/math.2023224-13",
+          "doi-asserted-by": "crossref",
+          "unstructured": "K. Szaniawski, The value of perfect information, <i>Synthese</i>, <b>17</b> (1967), 408–424.",
+          "DOI": "10.1007/BF00485042"
+        },
+        {
+          "key": "key-10.3934/math.2023224-14",
+          "doi-asserted-by": "publisher",
+          "unstructured": "D. Samson, A. Wirth, J. Rickard, The value of information from multiple sources of uncertainty in decision analysis, <i>Eur. J. Oper. Res</i>., <b>39</b> (1989), 254–260. https://doi.org/10.1016/0377-2217(89)90163-X",
+          "DOI": "10.1016/0377-2217(89)90163-X"
+        },
+        {
+          "key": "key-10.3934/math.2023224-15",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. H. Azondékon, J. M. Martel, \"Value\" of additional information in multicriterion analysis under uncertainty, <i>Eur. J. Oper. Res</i>., <b>117</b> (1999), 45–62. https://doi.org/10.1016/S0377-2217(98)00102-7",
+          "DOI": "10.1016/S0377-2217(98)00102-7"
+        },
+        {
+          "key": "key-10.3934/math.2023224-16",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. Ben Amor, K. Zaras, E. A. Aguayo, The value of additional information in multicriteria decision making choice problems with information imperfections, <i>Ann. Oper. Res</i>., <b>253</b> (2017), 61–76. https://doi.org/10.1007/s10479-016-2318-x",
+          "DOI": "10.1007/s10479-016-2318-x"
+        },
+        {
+          "key": "key-10.3934/math.2023224-17",
+          "doi-asserted-by": "publisher",
+          "unstructured": "M. E. Dakins, The value of the value of information, <i>Hum. Ecol. Risk. Assess.</i>, <b>5</b>(1999), 281–289. https://doi.org/10.1080/10807039991289437",
+          "DOI": "10.1080/10807039991289437"
+        },
+        {
+          "key": "key-10.3934/math.2023224-18",
+          "doi-asserted-by": "publisher",
+          "unstructured": "I. Yanikoglu, B. L. Gorissen, D. den Hertog, A survey of adjustable robust optimization, <i>Eur. J. Oper. Res</i>., <b>277</b> (2019), 799–813. https://doi.org/10.1016/j.ejor.2018.08.031",
+          "DOI": "10.1016/j.ejor.2018.08.031"
+        },
+        {
+          "key": "key-10.3934/math.2023224-19",
+          "doi-asserted-by": "publisher",
+          "unstructured": "G. Dutta, N. Gupta, J. Mandal, M. K. Tiwari, New decision support system for strategic planning in process industries: computational results, <i>Comput. Ind. Eng</i>., <b>124</b> (2018), 36–47. https://doi.org/10.1016/j.cie.2018.07.016",
+          "DOI": "10.1016/j.cie.2018.07.016"
+        },
+        {
+          "key": "key-10.3934/math.2023224-20",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. Khalilabadi, S. H. Zegordi, E. Nikbakhsh, A multi-stage stochastic programming approach for supply chain risk mitigation via product substitution, <i>Comput. Ind. Eng</i>., <b>149</b> (2020), 106786. https://doi.org/10.1016/j.cie.2020.106786",
+          "DOI": "10.1016/j.cie.2020.106786"
+        },
+        {
+          "key": "key-10.3934/math.2023224-21",
+          "doi-asserted-by": "publisher",
+          "unstructured": "J. C. López, J. Contreras, J. I. Munoz, J. Mantovani, A multi-stage stochastic non-linear model for reactive power planning under contingencies, <i>IEEE T. Power Syst.</i>, <b>28</b> (2013), 1503–1514. https://doi.org/10.1109/TPWRS.2012.2226250",
+          "DOI": "10.1109/TPWRS.2012.2226250"
+        },
+        {
+          "key": "key-10.3934/math.2023224-22",
+          "doi-asserted-by": "publisher",
+          "unstructured": "D. Bhattacharjya, J. Eidsvik, T. Mukerji, The value of information in portfolio problems with dependent projects, <i>Decis. Anal</i>., <b>10</b> (2013), 341–351. https://doi.org/10.1287/deca.2013.0277",
+          "DOI": "10.1287/deca.2013.0277"
+        },
+        {
+          "key": "key-10.3934/math.2023224-23",
+          "doi-asserted-by": "publisher",
+          "unstructured": "C. M. Lee, A Bayesian approach to determine the value of information in the newsboy problem, <i>Int. J. Prod. Econ.</i>, <b>112</b> (2008), 391–402. https://doi.org/10.1016/j.ijpe.2007.04.005",
+          "DOI": "10.1016/j.ijpe.2007.04.005"
+        },
+        {
+          "key": "key-10.3934/math.2023224-24",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. Santos, A. Gaspar, D. J. Schiozer, Value of information in reservoir development projects: Technical indicators to prioritize uncertainties and information sources, <i>J. Petrol. Sci. Eng.</i>, <b>157</b>(2017), 1179–1191. https://doi.org/10.1016/j.petrol.2017.08.028",
+          "DOI": "10.1016/j.petrol.2017.08.028"
+        },
+        {
+          "key": "key-10.3934/math.2023224-25",
+          "doi-asserted-by": "publisher",
+          "unstructured": "S. Ben Amor, J. M. Martel, Multiple criteria analysis in the context of information imperfections: Processing of additional information, <i>Oper. Res.</i>, <b>5</b> (2005), 395–417. https://doi.org/10.1007/BF02941128",
+          "DOI": "10.1007/BF02941128"
+        },
+        {
+          "key": "key-10.3934/math.2023224-26",
+          "unstructured": "J. Bernardo, A. Smith, <i>Bayesian theory</i>, 2 Eds., Wiley &amp; Sons, New York, 2000."
+        },
+        {
+          "key": "key-10.3934/math.2023224-27",
+          "doi-asserted-by": "crossref",
+          "unstructured": "S. J. Armstrong, <i>Combining forecasts principles of forecasting: A handbook for researchers and practitioners</i>, Kluwer Academic Publishers, Norwell, MA, 2001,417–439.",
+          "DOI": "10.1007/978-0-306-47630-3_19"
+        },
+        {
+          "key": "key-10.3934/math.2023224-28",
+          "doi-asserted-by": "publisher",
+          "unstructured": "R. L. Winkler, Y. Grushka-Cockayne, K. C. Lichtendahl, V. Jose, Probability forecasts and their combination: A research perspective, <i>Decis. Anal.</i>, <b>16</b> (2019), 239–260. https://doi.org/10.1287/deca.2019.0391",
+          "DOI": "10.1287/deca.2019.0391"
+        },
+        {
+          "key": "key-10.3934/math.2023224-29",
+          "doi-asserted-by": "publisher",
+          "unstructured": "D. P. Morton, E. Popova, A Bayesian stochastic programming approach to an employee scheduling problem, <i>IIE Trans</i>., <b>36</b> (2004), 155–167. https://doi.org/10.1080/07408170490245450",
+          "DOI": "10.1080/07408170490245450"
+        },
+        {
+          "key": "key-10.3934/math.2023224-30",
+          "doi-asserted-by": "publisher",
+          "unstructured": "O. Dowson, D. P. Morton, B. K. Pagnoncelli, Partially observable multistage stochastic programming, <i>Oper. Res. Lett</i>., <b>48</b> (2020), 505–512. https://doi.org/10.1016/j.orl.2020.06.005",
+          "DOI": "10.1016/j.orl.2020.06.005"
+        },
+        {
+          "key": "key-10.3934/math.2023224-31",
+          "doi-asserted-by": "publisher",
+          "unstructured": "O. Compte, P. Jehiel, Auctions and information acquisition: sealed bid or dynamic formats? <i>Rand. J. Econ.</i>, <b>38</b> (2007), 355–372. https://doi.org/10.2307/25046310",
+          "DOI": "10.2307/25046310"
+        },
+        {
+          "key": "key-10.3934/math.2023224-32",
+          "doi-asserted-by": "publisher",
+          "unstructured": "P. Miettinen, Information acquisition during a Dutch auction, <i>J. Econ. Theory</i>, <b>148</b> (2013), 1213–1225. https://doi.org/10.1016/j.jet.2012.09.018",
+          "DOI": "10.1016/j.jet.2012.09.018"
+        },
+        {
+          "key": "key-10.3934/math.2023224-33",
+          "doi-asserted-by": "publisher",
+          "unstructured": "E. M. Azevedo, D. M. Pennock, W. Bo, E. G. Weyl, Channel auctions, <i>Manage Sci.</i>, <b>66</b> (2020), 2075–2082. https://doi.org/10.1287/mnsc.2019.3487",
+          "DOI": "10.1287/mnsc.2019.3487"
+        },
+        {
+          "key": "key-10.3934/math.2023224-34",
+          "doi-asserted-by": "publisher",
+          "unstructured": "N. Golrezaei, H. Nazerzadeh, Auctions with dynamic costly information acquisition, <i>Oper. Res.</i>, <b>65</b> (2017), 130–144. https://doi.org/10.1007/s00199-007-0301-0",
+          "DOI": "10.1007/s00199-007-0301-0"
+        },
+        {
+          "key": "key-10.3934/math.2023224-35",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Q. Fu, K. Zhu, Endogenous information acquisition in supply chain management, <i>Eur. J. Oper. Res</i>., <b>201</b> (2010), 454–462. https://doi.org/10.1016/j.ejor.2009.03.019",
+          "DOI": "10.1016/j.ejor.2009.03.019"
+        },
+        {
+          "key": "key-10.3934/math.2023224-36",
+          "doi-asserted-by": "publisher",
+          "unstructured": "G. Li, H. Zheng, S. P. Sethi, X. Guan, Inducing downstream information sharing via manufacturer information acquisition and retailer subsidy, <i>Decision Sci</i>., <b>51</b> (2020), 691–719. https://doi.org/10.1111/deci.12340",
+          "DOI": "10.1111/deci.12340"
+        },
+        {
+          "key": "key-10.3934/math.2023224-37",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Q. Fu, Y. Li, K. Zhu, Costly information acquisition under horizontal competition, <i>Oper. Res. Lett.</i>, <b>46</b> (2018), 418–423. https://doi.org/10.1016/j.orl.2018.05.003",
+          "DOI": "10.1016/j.orl.2018.05.003"
+        },
+        {
+          "key": "key-10.3934/math.2023224-38",
+          "doi-asserted-by": "publisher",
+          "unstructured": "H. Cao, X. Guan, T. Fan, L. Zhou, The acquisition of quality information in a supply chain with voluntary vs. mandatory disclosure, <i>Prod. Oper. Manag</i>., <b>29</b> (2020), 595–616. https://doi.org/10.1111/poms.13130",
+          "DOI": "10.1111/poms.13130"
+        },
+        {
+          "key": "key-10.3934/math.2023224-39",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Y. Song, T. Fan, Y. Tang, F. Zou, Quality information acquisition and ordering decisions with risk aversion, <i>Int. J. Prod. Res</i>., <b>59</b> (2021), 6864–6880. https://doi.org/10.1080/00207543.2020.1828640",
+          "DOI": "10.1080/00207543.2020.1828640"
+        },
+        {
+          "key": "key-10.3934/math.2023224-40",
+          "doi-asserted-by": "publisher",
+          "unstructured": "A. Madansky, Inequalities for stochastic linear programming problems, <i>Manage. Sci</i>., <b>6</b> (1960), 197–204. https://doi.org/10.1287/mnsc.6.2.197",
+          "DOI": "10.1287/mnsc.6.2.197"
+        },
+        {
+          "key": "key-10.3934/math.2023224-41",
+          "doi-asserted-by": "publisher",
+          "unstructured": "M. A. Stulman, Some aspects of the distributional properties of the expected value of perfect information (EVPI), <i>J. Oper. Res. Soc</i>., <b>33</b> (1982), 827–836. https://doi.org/10.1057/jors.1982.178",
+          "DOI": "10.1057/jors.1982.178"
+        },
+        {
+          "key": "key-10.3934/math.2023224-42",
+          "doi-asserted-by": "publisher",
+          "unstructured": "D. Bertsimas, M. Sim, The price of robustness, <i>Oper. Res.</i>, <b>52</b> (2004), 35–53. https://doi.org/10.1287/opre.1030.0065",
+          "DOI": "10.1287/opre.1030.0065"
+        },
+        {
+          "key": "key-10.3934/math.2023224-43",
+          "doi-asserted-by": "publisher",
+          "unstructured": "B. Colson, P. Marcotte, G. Savard, An overview of bilevel optimization, <i>Ann. Oper. Res.</i>, <b>153</b> (2007), 235–256. https://doi.org/10.1007/s10479-007-0176-2",
+          "DOI": "10.1007/s10479-007-0176-2"
+        },
+        {
+          "key": "key-10.3934/math.2023224-44",
+          "doi-asserted-by": "crossref",
+          "unstructured": "A. Ben-Tal, L. E. Ghaoui, A. Nemirovski, <i>Robust optimization</i>, Princeton, NJ: Princeton University Press, 2009, 28–60.",
+          "DOI": "10.1515/9781400831050"
+        }
+      ],
+      "container-title": [
+        "AIMS Mathematics"
+      ],
+      "original-title": [],
+      "link": [
+        {
+          "URL": "http://www.aimspress.com/article/doi/10.3934/math.2023224?viewType=html",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            5,
+            20
+          ]
+        ],
+        "date-time": "2023-05-20T10:47:15Z",
+        "timestamp": 1684579635000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "http://www.aimspress.com/article/doi/10.3934/math.2023224"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "references-count": 44,
+      "journal-issue": {
+        "issue": "2",
+        "published-print": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.3934/math.2023224",
+      "relation": {},
+      "ISSN": [
+        "2473-6988"
+      ],
+      "issn-type": [
+        {
+          "value": "2473-6988",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      }
+    }
+  }
+}

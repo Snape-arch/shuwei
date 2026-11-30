@@ -1,0 +1,21 @@
+{
+  "version": "2026-11-20-v1",
+  "gap_threshold": "3/nominal_fps seconds plus 1e-6 tolerance",
+  "representative": "source keypoint index 0; anatomical name only when explicitly declared",
+  "timestamp_rule": "integer nanosecond subtraction before converting to seconds; EgoDemo native seconds retained",
+  "quaternion_rule": "source scalar field names retained; no normalization or sign flipping",
+  "reference_candidate_rule": "all 21 xyz finite AND known hand quality AND no source bad flag",
+  "model_feature_exclusions": [
+    "UUIDs",
+    "sample names",
+    "environment identifiers",
+    "future segment endpoints",
+    "full semantic descriptions",
+    "offline label tables"
+  ],
+  "speed_threshold_fit_split": "train only; diagnostic, never auto-delete",
+  "missing_values": "preserve; no interpolation, backfill or future smoothing",
+  "stage_labels": "offline only; not merged into hand-observation inputs",
+  "information_replay": "mask raw inputs first and recompute backward derived features; precomputed full-record features must not bypass masking",
+  "ai_assistance": "OpenAI Codex used for preprocessing scripts; user must verify and disclose actual use"
+}

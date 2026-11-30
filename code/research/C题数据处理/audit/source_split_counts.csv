@@ -1,0 +1,10 @@
+﻿dataset,split,records,timestamps
+EgoDemo,test,2,648
+EgoDemo,train,27,14369
+EgoDemo,validation,2,1397
+EgoPro,test,2,3137
+EgoPro,train,8,9652
+EgoPro,validation,4,4853
+EgoStandard,test,3,8456
+EgoStandard,train,20,23025
+EgoStandard,validation,1,533

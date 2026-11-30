@@ -1,0 +1,859 @@
+{
+  "key": "primer",
+  "requested_doi": "10.1111/2041-210X.13692",
+  "url": "https://api.crossref.org/works/10.1111%2F2041-210X.13692",
+  "checked_at_utc": "2026-11-21T11:31:55.088904+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T23:04:52Z",
+        "timestamp": 1795215892327,
+        "version": "4.10.3"
+      },
+      "reference-count": 87,
+      "publisher": "Wiley",
+      "issue": "11",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                9,
+                14
+              ]
+            ],
+            "date-time": "2021-09-14T00:00:00Z",
+            "timestamp": 1631577600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "besjournals.onlinelibrary.wiley.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Methods Ecol Evol"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            11
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    <jats:list>\n                      <jats:list-item>\n                        <jats:p>Partially observable Markov decision processes (POMDPs) are a convenient mathematical model to solve sequential decision‐making problems under imperfect observations. Most notably for ecologists, POMDPs have helped solve the trade‐offs between investing in management or surveillance and, more recently, to optimise adaptive management problems.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Despite an increasing number of applications in ecology and natural resources, POMDPs are still poorly understood. The complexity of the mathematics, the inaccessibility of POMDP solvers developed by the Artificial Intelligence (AI) community, and the lack of introductory material are likely reasons for this.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>We propose to bridge this gap by providing a primer on POMDPs, a typology of case studies drawn from the literature, and a repository of POMDP problems.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>We explain the steps required to define a POMDP when the state of the system is imperfectly detected (state uncertainty) and when the dynamics of the system are unknown (model uncertainty). We provide input files and solutions to a selected number of problems, reflect on lessons learned applying these models over the last 10 years and discuss future research required on interpretable AI.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Partially observable Markov decision processes are powerful decision models that allow users to make decisions under imperfect observations over time. This primer will provide a much‐needed entry point to ecologists.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>",
+      "DOI": "10.1111/2041-210x.13692",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2021,
+            8,
+            2
+          ]
+        ],
+        "date-time": "2021-08-02T14:16:52Z",
+        "timestamp": 1627913812000
+      },
+      "page": "2058-2072",
+      "update-policy": "https://doi.org/10.1002/crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 42,
+      "title": [
+        "A primer on partially observable Markov decision processes (POMDPs)"
+      ],
+      "prefix": "10.1111",
+      "volume": "12",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7442-2850",
+          "authenticated-orcid": false,
+          "given": "Iadine",
+          "family": "Chadès",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "CSIRO Dutton Park Queensland Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5389-4461",
+          "authenticated-orcid": false,
+          "given": "Luz V.",
+          "family": "Pascal",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ENSTA Palaiseau France"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1160-7444",
+          "authenticated-orcid": false,
+          "given": "Sam",
+          "family": "Nicol",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CSIRO Dutton Park Queensland Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5543-4330",
+          "authenticated-orcid": false,
+          "given": "Cameron S.",
+          "family": "Fletcher",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CSIRO Atherton Queensland Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6647-9937",
+          "authenticated-orcid": false,
+          "given": "Jonathan",
+          "family": "Ferrer‐Mestres",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "CSIRO Dutton Park Queensland Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "311",
+      "published-online": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            14
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_2_12_2_1",
+          "first-page": "64",
+          "volume-title": "Advances in neural information processing systems",
+          "author": "Araya M.",
+          "year": "2010"
+        },
+        {
+          "key": "e_1_2_12_3_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/0022-247X(65)90154-X"
+        },
+        {
+          "key": "e_1_2_12_4_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jebo.2016.04.016"
+        },
+        {
+          "issue": "4",
+          "key": "e_1_2_12_5_1",
+          "first-page": "679",
+          "article-title": "A Markovian decision process",
+          "volume": "6",
+          "author": "Bellman R.",
+          "year": "1957",
+          "journal-title": "Journal of Mathematics and Mechanics"
+        },
+        {
+          "key": "e_1_2_12_6_1",
+          "first-page": "303",
+          "volume-title": "State and transition models: Theory, applications, and challenges",
+          "author": "Bestelmeyer B. T.",
+          "year": "2017"
+        },
+        {
+          "key": "e_1_2_12_7_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/4003894"
+        },
+        {
+          "key": "e_1_2_12_8_1",
+          "volume-title": "sarsop: Approximate POMDP Planning Software",
+          "author": "Boettiger C.",
+          "year": "2020"
+        },
+        {
+          "key": "e_1_2_12_9_1",
+          "first-page": "370",
+          "volume-title": "International Conference on Machine Learning",
+          "author": "Brechtel S.",
+          "year": "2013"
+        },
+        {
+          "key": "e_1_2_12_10_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/science.293.5530.643"
+        },
+        {
+          "key": "e_1_2_12_11_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/2041-210X.12423"
+        },
+        {
+          "key": "e_1_2_12_12_1",
+          "volume-title": "Working notes of AAAI 1998 fall symposium on planning with partially observable Markov decision processes",
+          "author": "Cassandra A. R.",
+          "year": "1998"
+        },
+        {
+          "key": "e_1_2_12_13_1",
+          "unstructured": "Cassandra A. R.(2015).The POMDP page. Retrieved fromhttps://www.pomdp.org/"
+        },
+        {
+          "key": "e_1_2_12_14_1",
+          "series-title": "AAAI'12",
+          "volume-title": "AAAI Conference on Artificial Intelligence",
+          "author": "Chadès I.",
+          "year": "2012"
+        },
+        {
+          "key": "e_1_2_12_15_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/ecog.00888"
+        },
+        {
+          "key": "e_1_2_12_16_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1016846108"
+        },
+        {
+          "key": "e_1_2_12_17_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.0805265105"
+        },
+        {
+          "key": "e_1_2_12_18_1",
+          "unstructured": "Chadès I. &Nicol S.(2016a).Small data big ideas.https://doi.org/10.5281/zenodo.164443"
+        },
+        {
+          "key": "e_1_2_12_19_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/539031e"
+        },
+        {
+          "key": "e_1_2_12_20_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12080-016-0313-0"
+        },
+        {
+          "key": "e_1_2_12_21_1",
+          "article-title": "Conservation‐decisions/POMDPproblems: Initial (v1.0)",
+          "author": "Chades I.",
+          "year": "2021",
+          "journal-title": "Zenodo"
+        },
+        {
+          "key": "e_1_2_12_22_1",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1093/oso/9780195122664.001.0001",
+          "volume-title": "Dynamic state variable models in ecology: Methods and applications",
+          "author": "Clark C. W.",
+          "year": "2000"
+        },
+        {
+          "key": "e_1_2_12_23_1",
+          "series-title": "IJCAI'15",
+          "first-page": "2582",
+          "volume-title": "International Joint Conference on Artificial Intelligence",
+          "author": "Dujardin Y.",
+          "year": "2015"
+        },
+        {
+          "key": "e_1_2_12_24_1",
+          "series-title": "AAAI'17",
+          "first-page": "4495",
+          "volume-title": "AAAI Conference on Artificial Intelligence",
+          "author": "Dujardin Y.",
+          "year": "2017"
+        },
+        {
+          "key": "e_1_2_12_25_1",
+          "unstructured": "Fackler P.(2011).MDPSolve.https://github.com/PaulFackler/MDPSolve"
+        },
+        {
+          "key": "e_1_2_12_26_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.reseneeco.2013.12.005"
+        },
+        {
+          "key": "e_1_2_12_27_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jenvman.2013.11.004"
+        },
+        {
+          "key": "e_1_2_12_28_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0102434"
+        },
+        {
+          "key": "e_1_2_12_29_1",
+          "first-page": "6933",
+          "volume-title": "Advances in neural information processing systems",
+          "author": "Fehr M.",
+          "year": "2018"
+        },
+        {
+          "key": "e_1_2_12_30_1",
+          "first-page": "110",
+          "volume-title": "Proceedings of the International Conference on Automated Planning and Scheduling",
+          "author": "Ferrer‐Mestres J.",
+          "year": "2020"
+        },
+        {
+          "key": "e_1_2_12_31_1",
+          "first-page": "14775",
+          "volume-title": "Proceedings of the Association for the Advancement of Artificial Intelligence, Virtual conference",
+          "author": "Ferrer‐Mestres J.",
+          "year": "2021"
+        },
+        {
+          "key": "e_1_2_12_32_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2193/0022-541X(2005)069[0473:OAOMEU]2.0.CO;2"
+        },
+        {
+          "key": "e_1_2_12_33_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.reseneeco.2010.04.005"
+        },
+        {
+          "key": "e_1_2_12_34_1",
+          "series-title": "UAI'99",
+          "first-page": "279",
+          "volume-title": "Proceedings of the Fifteenth Conference on Uncertainty in Artificial Intelligence",
+          "author": "Hoey J.",
+          "year": "1999"
+        },
+        {
+          "key": "e_1_2_12_35_1",
+          "series-title": "Proceedings of Machine Learning Research",
+          "first-page": "2117",
+          "volume-title": "Proceedings of the 35th International Conference on Machine Learning",
+          "author": "Igl M.",
+          "year": "2018"
+        },
+        {
+          "key": "e_1_2_12_36_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0004-3702(98)00023-X"
+        },
+        {
+          "key": "e_1_2_12_37_1",
+          "first-page": "4694",
+          "volume-title": "Advances in Neural Information Processing Systems 30",
+          "author": "Karkus P.",
+          "year": "2017"
+        },
+        {
+          "key": "e_1_2_12_38_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jeem.2017.01.001"
+        },
+        {
+          "key": "e_1_2_12_39_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/1907722"
+        },
+        {
+          "key": "e_1_2_12_40_1",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Kurniawati H. Hsu D. &Lee W. S.(2008).Sarsop: Efficient point‐based POMDP planning by approximating optimally reachable belief spaces.",
+          "DOI": "10.15607/RSS.2008.IV.009"
+        },
+        {
+          "key": "e_1_2_12_41_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jmp.2009.01.005"
+        },
+        {
+          "key": "e_1_2_12_42_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/opre.39.1.162"
+        },
+        {
+          "key": "e_1_2_12_43_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02055574"
+        },
+        {
+          "key": "e_1_2_12_44_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/2041-210X.12082"
+        },
+        {
+          "key": "e_1_2_12_45_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1890/09-2075.1"
+        },
+        {
+          "key": "e_1_2_12_46_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.biocon.2018.05.009"
+        },
+        {
+          "key": "e_1_2_12_47_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1086/702704"
+        },
+        {
+          "key": "e_1_2_12_48_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1902657116"
+        },
+        {
+          "key": "e_1_2_12_49_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/mnsc.28.1.1"
+        },
+        {
+          "key": "e_1_2_12_50_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tree.2006.08.007"
+        },
+        {
+          "key": "e_1_2_12_51_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-019-13060-1"
+        },
+        {
+          "key": "e_1_2_12_52_1",
+          "series-title": "IJCAI'13",
+          "first-page": "2955",
+          "volume-title": "Twenty‐Third International Joint Conference on Artificial Intelligence",
+          "author": "Nicol S.",
+          "year": "2013"
+        },
+        {
+          "key": "e_1_2_12_53_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0028993"
+        },
+        {
+          "key": "e_1_2_12_54_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1098/rspb.2014.2984"
+        },
+        {
+          "key": "e_1_2_12_55_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jenvman.2018.03.068"
+        },
+        {
+          "key": "e_1_2_12_56_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1073/pnas.1719367115"
+        },
+        {
+          "key": "e_1_2_12_57_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1177/0278364910369861"
+        },
+        {
+          "key": "e_1_2_12_58_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/2041-210X.13501"
+        },
+        {
+          "key": "e_1_2_12_59_1",
+          "series-title": "AAAI'17",
+          "first-page": "4531",
+          "volume-title": "Thirty‐First AAAI Conference on Artificial Intelligence",
+          "author": "Péron M.",
+          "year": "2017"
+        },
+        {
+          "key": "e_1_2_12_60_1",
+          "first-page": "1025",
+          "volume-title": "IJCAI",
+          "author": "Pineau J.",
+          "year": "2003"
+        },
+        {
+          "key": "e_1_2_12_61_1",
+          "first-page": "2329",
+          "article-title": "Point‐based value iteration for continuous POMDPs",
+          "volume": "7",
+          "author": "Porta J. M.",
+          "year": "2006",
+          "journal-title": "Journal of Machine Learning Research"
+        },
+        {
+          "key": "e_1_2_12_62_1",
+          "volume-title": "Exploiting structure to efficiently solve large scale partially observable Markov decision processes",
+          "author": "Poupart P.",
+          "year": "2005"
+        },
+        {
+          "key": "e_1_2_12_63_1",
+          "volume-title": "Introduction to statistical decision theory",
+          "author": "Pratt J. W.",
+          "year": "1995"
+        },
+        {
+          "key": "e_1_2_12_64_1",
+          "volume-title": "Markov decision processes: Discrete stochastic dynamic programming",
+          "author": "Puterman M. L.",
+          "year": "2014"
+        },
+        {
+          "key": "e_1_2_12_65_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1365-2664.2010.01915.x"
+        },
+        {
+          "key": "e_1_2_12_66_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/1365-2664.12234"
+        },
+        {
+          "key": "e_1_2_12_67_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s42256-019-0048-x"
+        },
+        {
+          "key": "e_1_2_12_68_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1162/99608f92.5a8a3a3d"
+        },
+        {
+          "key": "e_1_2_12_69_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.biocon.2010.12.020"
+        },
+        {
+          "key": "e_1_2_12_70_1",
+          "unstructured": "Russell S. &Norvig P.(2002).Artificial intelligence: A modern approach."
+        },
+        {
+          "key": "e_1_2_12_71_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/opre.34.6.871"
+        },
+        {
+          "key": "e_1_2_12_72_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s10458-012-9200-2"
+        },
+        {
+          "key": "e_1_2_12_73_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/9781118557426"
+        },
+        {
+          "key": "e_1_2_12_74_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/opre.21.5.1071"
+        },
+        {
+          "key": "e_1_2_12_75_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1287/opre.26.2.282"
+        },
+        {
+          "key": "e_1_2_12_76_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1613/jair.1659"
+        },
+        {
+          "key": "e_1_2_12_77_1",
+          "volume-title": "Proceedings of the International Conference on Automated Planning and Scheduling",
+          "author": "Sunberg Z.",
+          "year": "2018"
+        },
+        {
+          "key": "e_1_2_12_78_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5950/0738-1360-25.1.93"
+        },
+        {
+          "key": "e_1_2_12_79_1",
+          "series-title": "AAAI '98/IAAI '98",
+          "first-page": "769",
+          "volume-title": "Proceedings of the Fifteenth National/Tenth Conference on Artificial Intelligence/Innovative Applications of Artificial Intelligence",
+          "author": "Uther W.",
+          "year": "1998"
+        },
+        {
+          "key": "e_1_2_12_80_1",
+          "volume-title": "Adaptive management of renewable resources",
+          "author": "Walters C. J.",
+          "year": "1986"
+        },
+        {
+          "key": "e_1_2_12_81_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ecolmodel.2005.03.010"
+        },
+        {
+          "key": "e_1_2_12_82_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/BF02204836"
+        },
+        {
+          "key": "e_1_2_12_83_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ecolmodel.2010.12.015"
+        },
+        {
+          "key": "e_1_2_12_84_1",
+          "first-page": "76",
+          "volume-title": "Proc. IJCAI Workshop on Knowledge and Reasoning in Practical Dialogue Systems",
+          "author": "Williams J. D.",
+          "year": "2005"
+        },
+        {
+          "key": "e_1_2_12_85_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s40273-014-0219-x"
+        },
+        {
+          "key": "e_1_2_12_86_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-018-07882-8"
+        },
+        {
+          "key": "e_1_2_12_87_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.2010.2042005"
+        },
+        {
+          "key": "e_1_2_12_88_1",
+          "first-page": "707",
+          "volume-title": "IJCAI",
+          "author": "Zhou R.",
+          "year": "2001"
+        }
+      ],
+      "container-title": [
+        "Methods in Ecology and Evolution"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/2041-210X.13692",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/2041-210X.13692",
+          "content-type": "application/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://besjournals.onlinelibrary.wiley.com/doi/pdf/10.1111/2041-210X.13692",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            6
+          ]
+        ],
+        "date-time": "2023-11-06T15:10:15Z",
+        "timestamp": 1699283415000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13692"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            14
+          ]
+        ]
+      },
+      "references-count": 87,
+      "journal-issue": {
+        "issue": "11",
+        "published-print": {
+          "date-parts": [
+            [
+              2021,
+              11
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1111/2041-210X.13692"
+      ],
+      "URL": "https://doi.org/10.1111/2041-210x.13692",
+      "archive": [
+        "Portico"
+      ],
+      "relation": {
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v1/review2",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v1/review1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v1/decision1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v2/review1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v3/response1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v2/response1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v3/decision1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.1111/2041-210X.13692/v2/decision1",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "ISSN": [
+        "2041-210X",
+        "2041-210X"
+      ],
+      "issn-type": [
+        {
+          "value": "2041-210X",
+          "type": "print"
+        },
+        {
+          "value": "2041-210X",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            14
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2020-09-15",
+          "order": 0,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2021-07-15",
+          "order": 1,
+          "name": "accepted",
+          "label": "Accepted",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2021-09-14",
+          "order": 2,
+          "name": "published",
+          "label": "Published",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        }
+      ]
+    }
+  }
+}

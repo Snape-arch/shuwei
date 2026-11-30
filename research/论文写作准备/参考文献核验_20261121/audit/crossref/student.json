@@ -1,0 +1,594 @@
+{
+  "key": "student",
+  "requested_doi": "10.1080/01621459.1989.10478852",
+  "url": "https://api.crossref.org/works/10.1080%2F01621459.1989.10478852",
+  "checked_at_utc": "2026-11-21T11:28:24.763859+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ],
+        "date-time": "2026-11-20T18:50:46Z",
+        "timestamp": 1795200646478,
+        "version": "4.10.3"
+      },
+      "reference-count": 65,
+      "publisher": "Informa UK Limited",
+      "issue": "408",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Journal of the American Statistical Association"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1989,
+            12
+          ]
+        ]
+      },
+      "DOI": "10.1080/01621459.1989.10478852",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            24
+          ]
+        ],
+        "date-time": "2012-04-24T13:04:55Z",
+        "timestamp": 1335272695000
+      },
+      "page": "881-896",
+      "source": "Crossref",
+      "is-referenced-by-count": 260,
+      "title": [
+        "Robust Statistical Modeling Using the\n                    <i>t</i>\n                    Distribution"
+      ],
+      "prefix": "10.1080",
+      "volume": "84",
+      "author": [
+        {
+          "given": "Kenneth L.",
+          "family": "Lange",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Medicine",
+              "place": [
+                "USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Roderick J. A.",
+          "family": "Little",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Medicine",
+              "place": [
+                "USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeremy M. G.",
+          "family": "Taylor",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Public Health, University of California",
+              "place": [
+                "USA"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "301",
+      "published-online": {
+        "date-parts": [
+          [
+            2012,
+            3,
+            12
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_2_1_2_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/00401706.1974.10489233"
+        },
+        {
+          "key": "e_1_2_1_3_1",
+          "volume-title": "Robust Estimates of Location: Survey and Advances",
+          "author": "Andrews D. F.",
+          "year": "1972",
+          "unstructured": "Andrews , D. F. , Bickel , P. J. , Hampel , F. R. , Huber , P. J. , Rogers , W. H. and Tukey , J. W. 1972 . Robust Estimates of Location: Survey and Advances , Princeton , NJ : Princeton University Press ."
+        },
+        {
+          "key": "e_1_2_1_4_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1177/0049124188017001003"
+        },
+        {
+          "key": "e_1_2_1_5_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1469-1809.1986.tb01037.x"
+        },
+        {
+          "key": "e_1_2_1_6_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2982063"
+        },
+        {
+          "key": "e_1_2_1_7_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2517-6161.1964.tb00553.x"
+        },
+        {
+          "key": "e_1_2_1_8_1",
+          "volume-title": "Bayesian Inference in Statistical Analysis",
+          "author": "Box G. E. P.",
+          "year": "1973",
+          "unstructured": "Box , G. E. P. and Tiao , G. C. 1973 . Bayesian Inference in Statistical Analysis , Reading , MA : Addison-Wesley ."
+        },
+        {
+          "key": "e_1_2_1_9_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2044-8317.1984.tb00789.x"
+        },
+        {
+          "key": "e_1_2_1_10_1",
+          "volume-title": "Statistical Theory and Methodology in Science and Engineering,",
+          "author": "Brownlee K. A.",
+          "year": "1965",
+          "unstructured": "Brownlee , K. A. 1965 . Statistical Theory and Methodology in Science and Engineering, , 2nd ed. , New York : John Wiley .",
+          "edition": "2"
+        },
+        {
+          "key": "e_1_2_1_11_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/1403038"
+        },
+        {
+          "key": "e_1_2_1_12_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1979.10481038"
+        },
+        {
+          "key": "e_1_2_1_13_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1071/PH540531"
+        },
+        {
+          "key": "e_1_2_1_14_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1748-1716.1963.tb02652.x"
+        },
+        {
+          "key": "e_1_2_1_15_1",
+          "first-page": "663",
+          "article-title": "“Heritability of Quantitative Variation at the Group-Specific Component (Gc) Locus,”",
+          "volume": "36",
+          "author": "Daiger S. P.",
+          "year": "1984",
+          "unstructured": "Daiger , S. P. , Miller , M. and Chakraborty , R. 1984 . “Heritability of Quantitative Variation at the Group-Specific Component (Gc) Locus,” . American Journal of Human Genetics , 36 : 663 – 676 .",
+          "journal-title": "American Journal of Human Genetics"
+        },
+        {
+          "key": "e_1_2_1_16_1",
+          "volume-title": "Fitting Equations to Data",
+          "author": "Daniel C.",
+          "year": "1971",
+          "unstructured": "Daniel , C. and Wood , F. S. 1971 . Fitting Equations to Data , New York : John Wiley ."
+        },
+        {
+          "key": "e_1_2_1_17_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2517-6161.1977.tb01600.x"
+        },
+        {
+          "key": "e_1_2_1_18_1",
+          "volume-title": "BMDP Statistical Software",
+          "author": "Dixon W. J.",
+          "year": "1983",
+          "unstructured": "Dixon , W. J. , ed. 1983 . BMDP Statistical Software , Berkeley : University of California Press ."
+        },
+        {
+          "key": "e_1_2_1_19_1",
+          "volume-title": "Applied Regression Analysis,",
+          "author": "Draper N. R.",
+          "year": "1981",
+          "unstructured": "Draper , N. R. and Smith , H. 1981 . Applied Regression Analysis, , 2nd ed. , New York : John Wiley .",
+          "edition": "2"
+        },
+        {
+          "key": "e_1_2_1_20_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/biomet/41.1-2.153"
+        },
+        {
+          "key": "e_1_2_1_21_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1976.10481486"
+        },
+        {
+          "key": "e_1_2_1_22_1",
+          "volume-title": "Inference and Linear Models",
+          "author": "Fraser D. A. S.",
+          "year": "1979",
+          "unstructured": "Fraser , D. A. S. 1979 . Inference and Linear Models , New York : McGraw-Hill ."
+        },
+        {
+          "key": "e_1_2_1_23_1",
+          "volume-title": "Methods for Statistical Data Analysis of Multivariate Observations",
+          "author": "Gnanadesikan R.",
+          "year": "1977",
+          "unstructured": "Gnanadesikan , R. 1977 . Methods for Statistical Data Analysis of Multivariate Observations , New York : John Wiley ."
+        },
+        {
+          "key": "e_1_2_1_24_1",
+          "volume-title": "Matrices With Applications to Statistics,",
+          "author": "Graybill F. A.",
+          "year": "1983",
+          "unstructured": "Graybill , F. A. 1983 . Matrices With Applications to Statistics, , 2nd ed. , Monterey , CA : Wadsworth .",
+          "edition": "2"
+        },
+        {
+          "key": "e_1_2_1_25_1",
+          "volume-title": "Robust Statistics: The Approach Based on Influence Functions",
+          "author": "Hampel F. R.",
+          "year": "1986",
+          "unstructured": "Hampel , F. R. , Ronchetti , E. M. , Rousseeuw and Stahel , W. A. 1986 . Robust Statistics: The Approach Based on Influence Functions , New York : John Wiley ."
+        },
+        {
+          "key": "e_1_2_1_26_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/00031305.1986.10475420"
+        },
+        {
+          "key": "e_1_2_1_27_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1974.10480225"
+        },
+        {
+          "key": "e_1_2_1_28_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1469-1809.1982.tb01588.x"
+        },
+        {
+          "key": "e_1_2_1_29_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/0471725250"
+        },
+        {
+          "key": "e_1_2_1_30_1",
+          "volume-title": "Theory of Probability",
+          "author": "Jeffreys H.",
+          "year": "1939",
+          "unstructured": "Jeffreys , H. 1939 . Theory of Probability , Oxford , , U.K. : Clarendon Press ."
+        },
+        {
+          "key": "e_1_2_1_31_1",
+          "first-page": "56",
+          "volume-title": "Proceedings of Computer Science and Statistics, Symposium on the Interface",
+          "volume": "11",
+          "author": "Jennrich R. I.",
+          "unstructured": "Jennrich , R. I. and Sampson , P. F. “Some Problems Faced in Making a Variance Component Algorithm Into a General Mixed Model Program,” . Proceedings of Computer Science and Statistics, Symposium on the Interface . Vol. 11 , pp. 56 – 63 . Raleigh : North Carolina State University ."
+        },
+        {
+          "key": "e_1_2_1_32_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2530695"
+        },
+        {
+          "key": "e_1_2_1_33_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/ajmg.1320240311"
+        },
+        {
+          "key": "e_1_2_1_34_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/ajmg.1320140315"
+        },
+        {
+          "key": "e_1_2_1_35_1",
+          "volume-title": "“Programs for Pedigree Analysis,”",
+          "author": "Lange K.",
+          "year": "1987",
+          "unstructured": "Lange , K. , Boehnke , M. and Weeks , D. 1987 . “Programs for Pedigree Analysis,” , Los Angeles : University of California, Dept. of Biomathematics . report"
+        },
+        {
+          "key": "e_1_2_1_36_1",
+          "volume-title": "“The Analysis of Incomplete Longitudinal Data With Modeled Covariance Structures,”",
+          "author": "LaVange L. M.",
+          "year": "1983",
+          "unstructured": "LaVange , L. M. and Helms , R. W. 1983 . “The Analysis of Incomplete Longitudinal Data With Modeled Covariance Structures,” , University of North Carolina, Inst. of Statistics . Mimeo 1449"
+        },
+        {
+          "key": "e_1_2_1_37_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2347491"
+        },
+        {
+          "key": "e_1_2_1_38_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/sim.4780070135"
+        },
+        {
+          "key": "e_1_2_1_39_1",
+          "volume-title": "Theory and Pragmatics of Data Quality Control",
+          "author": "Little R. J. A.",
+          "unstructured": "Little , R. J. A. “Editing and Imputation of Multivariate Data: Issues and New Approaches,” . In Theory and Pragmatics of Data Quality Control , Edited by: Liepens , G. and Uppuluru , V. R. R. New York : Marcel Dekker . (in press)"
+        },
+        {
+          "key": "e_1_2_1_40_1",
+          "volume-title": "Statistical Analysis With Missing Data",
+          "author": "Little R. J. A.",
+          "year": "1987",
+          "unstructured": "Little , R. J. A. and Rubin , D. B. 1987 . Statistical Analysis With Missing Data , New York : John Wiley ."
+        },
+        {
+          "key": "e_1_2_1_41_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1987.10478391"
+        },
+        {
+          "key": "e_1_2_1_42_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aos/1176343347"
+        },
+        {
+          "key": "e_1_2_1_43_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/TAC.1977.1101538"
+        },
+        {
+          "key": "e_1_2_1_44_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/03610928508829021"
+        },
+        {
+          "key": "e_1_2_1_45_1",
+          "first-page": "144",
+          "volume-title": "Proceedings of the 1977 Dundee Conference on Numerical Analysis",
+          "author": "Powell M. J. D.",
+          "unstructured": "Powell , M. J. D. “A Fast Algorithm for Nonlinearly Constrained Optimization Calculations,” . Proceedings of the 1977 Dundee Conference on Numerical Analysis . Edited by: Watson , G. A. pp. 144 – 157 . Berlin : Springer-Verlag ."
+        },
+        {
+          "key": "e_1_2_1_46_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1977.10479918"
+        },
+        {
+          "key": "e_1_2_1_47_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1152/ajplegacy.1959.197.6.1205"
+        },
+        {
+          "key": "e_1_2_1_48_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.1467-9574.1972.tb00191.x"
+        },
+        {
+          "key": "e_1_2_1_49_1",
+          "first-page": "272",
+          "volume-title": "Encyclopedia of the Statistical Sciences",
+          "author": "Rubin D. B.",
+          "year": "1983",
+          "unstructured": "Rubin , D. B. 1983 . “Iteratively Reweighted Least Squares,” . In Encyclopedia of the Statistical Sciences , Vol. 4 , 272 – 275 . New York : John Wiley ."
+        },
+        {
+          "key": "e_1_2_1_50_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1980.10477560"
+        },
+        {
+          "key": "e_1_2_1_51_1",
+          "volume-title": "SAS User's Guide: Statistics",
+          "author": "SAS Institute Inc.",
+          "year": "1982",
+          "unstructured": "SAS Institute Inc. 1982 . SAS User's Guide: Statistics , Cary , NC : Author ."
+        },
+        {
+          "key": "e_1_2_1_52_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1161/01.CIR.63.6.1259"
+        },
+        {
+          "key": "e_1_2_1_53_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1987.10478544"
+        },
+        {
+          "key": "e_1_2_1_54_1",
+          "volume-title": "SPSSX User's Guide",
+          "author": "SPSS",
+          "year": "1983",
+          "unstructured": "SPSS . 1983 . SPSSX User's Guide , New York : McGraw-Hill ."
+        },
+        {
+          "key": "e_1_2_1_55_1",
+          "volume-title": "“Estimation of Standard Errors in Some Multivariate Models When Some Observations Are Missing,”",
+          "author": "Su H.-L.",
+          "year": "1988",
+          "unstructured": "Su , H.-L. 1988 . “Estimation of Standard Errors in Some Multivariate Models When Some Observations Are Missing,” , Los Angeles : University of California, Div. of Biostatistics . unpublished Ph.D. dissertation"
+        },
+        {
+          "key": "e_1_2_1_56_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/03610928608829130"
+        },
+        {
+          "key": "e_1_2_1_57_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aos/1176345072"
+        },
+        {
+          "key": "e_1_2_1_58_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aos/1176345073"
+        },
+        {
+          "key": "e_1_2_1_59_1",
+          "volume-title": "“The Inflation Variance Due to Modeling the Error Distribution With an Extra Shape Parameter,”",
+          "author": "Taylor J. M. G.",
+          "year": "1989",
+          "unstructured": "Taylor , J. M. G. 1989 . “The Inflation Variance Due to Modeling the Error Distribution With an Extra Shape Parameter,” , Los Angeles : University of California, School of Public Health . technical report"
+        },
+        {
+          "key": "e_1_2_1_60_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2530247"
+        },
+        {
+          "key": "e_1_2_1_61_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/3001938"
+        },
+        {
+          "key": "e_1_2_1_62_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1093/biomet/70.2.411"
+        },
+        {
+          "key": "e_1_2_1_63_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2517-6161.1984.tb01317.x"
+        },
+        {
+          "key": "e_1_2_1_64_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1214/aos/1176350142"
+        },
+        {
+          "key": "e_1_2_1_65_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2307/2531857"
+        },
+        {
+          "key": "e_1_2_1_66_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/01621459.1976.10480357"
+        }
+      ],
+      "container-title": [
+        "Journal of the American Statistical Association"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://www.tandfonline.com/doi/pdf/10.1080/01621459.1989.10478852",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            29
+          ]
+        ],
+        "date-time": "2026-01-29T17:06:08Z",
+        "timestamp": 1769706368000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://www.tandfonline.com/doi/full/10.1080/01621459.1989.10478852"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            1989,
+            12
+          ]
+        ]
+      },
+      "references-count": 65,
+      "journal-issue": {
+        "issue": "408",
+        "published-print": {
+          "date-parts": [
+            [
+              1989,
+              12
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1080/01621459.1989.10478852"
+      ],
+      "URL": "https://doi.org/10.1080/01621459.1989.10478852",
+      "relation": {},
+      "ISSN": [
+        "0162-1459",
+        "1537-274X"
+      ],
+      "issn-type": [
+        {
+          "value": "0162-1459",
+          "type": "print"
+        },
+        {
+          "value": "1537-274X",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            1989,
+            12
+          ]
+        ]
+      }
+    }
+  }
+}

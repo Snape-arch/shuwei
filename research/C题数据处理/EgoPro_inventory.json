@@ -1,0 +1,1850 @@
+[
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/session_metadata.csv",
+    "bytes": 3043,
+    "crc32": "ef71234b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 243424,
+    "crc32": "c21f0409",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/annotation_semantic_segments.csv",
+    "bytes": 2089,
+    "crc32": "b84dbb3d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/pose_head.csv",
+    "bytes": 556697,
+    "crc32": "89775c87",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/pose_headcam.csv",
+    "bytes": 571451,
+    "crc32": "b75e665a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/pose_left_hand.csv",
+    "bytes": 7426927,
+    "crc32": "91622e1a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/pose_right_eye_cam.csv",
+    "bytes": 571462,
+    "crc32": "45b8919d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/pose_right_hand.csv",
+    "bytes": 7404863,
+    "crc32": "0fa1e40c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 629305,
+    "crc32": "c004059f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 768261,
+    "crc32": "fc9a170d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 631566,
+    "crc32": "74095f77",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 711727,
+    "crc32": "80c720a2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 888703,
+    "crc32": "a885f9de",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 891161,
+    "crc32": "5ec53047",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/head_left.mp4",
+    "bytes": 54078114,
+    "crc32": "5f1eccb9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/head_left_frames.csv",
+    "bytes": 426425,
+    "crc32": "b1f8e877",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/head_right.mp4",
+    "bytes": 54109380,
+    "crc32": "0bedc731",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/head_right_frames.csv",
+    "bytes": 428885,
+    "crc32": "fb9516da",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/left_wrist.mp4",
+    "bytes": 63116956,
+    "crc32": "3e8a940a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/left_wrist_frames.csv",
+    "bytes": 428884,
+    "crc32": "951b6af4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/right_wrist.mp4",
+    "bytes": 67944326,
+    "crc32": "781e9373",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/291aff24-8b62-4a5e-b470-85114bdf86dc/videos/right_wrist_frames.csv",
+    "bytes": 431342,
+    "crc32": "eb57402e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/session_metadata.csv",
+    "bytes": 3003,
+    "crc32": "59719257",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 16937,
+    "crc32": "74ebc5e2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/annotation_semantic_segments.csv",
+    "bytes": 1319,
+    "crc32": "633c94c8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/pose_head.csv",
+    "bytes": 40859,
+    "crc32": "2c8183ef",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/pose_headcam.csv",
+    "bytes": 41621,
+    "crc32": "e13787ff",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/pose_left_hand.csv",
+    "bytes": 551648,
+    "crc32": "eee36dd2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/pose_right_eye_cam.csv",
+    "bytes": 41788,
+    "crc32": "4042ccce",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/pose_right_hand.csv",
+    "bytes": 552651,
+    "crc32": "583f82e3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 46162,
+    "crc32": "548d7d06",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 55954,
+    "crc32": "ab6bf975",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 46506,
+    "crc32": "a722b2d4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 51791,
+    "crc32": "3c1983e2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 64823,
+    "crc32": "d72b6b3c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 65004,
+    "crc32": "7680a3e7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/head_left.mp4",
+    "bytes": 4159504,
+    "crc32": "bdc7db43",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/head_left_frames.csv",
+    "bytes": 30625,
+    "crc32": "50774c3b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/head_right.mp4",
+    "bytes": 4176808,
+    "crc32": "8f7d6a50",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/head_right_frames.csv",
+    "bytes": 30807,
+    "crc32": "10b23da3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/left_wrist.mp4",
+    "bytes": 5220560,
+    "crc32": "d1df0650",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/left_wrist_frames.csv",
+    "bytes": 30803,
+    "crc32": "62855c3a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/right_wrist.mp4",
+    "bytes": 5957667,
+    "crc32": "b8eec46f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/2bb0222e-a5e8-4f0b-b49a-81aa87411149/videos/right_wrist_frames.csv",
+    "bytes": 30984,
+    "crc32": "5dc69d12",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/session_metadata.csv",
+    "bytes": 3050,
+    "crc32": "aef077b3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 167001,
+    "crc32": "c41cb07d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/annotation_semantic_segments.csv",
+    "bytes": 2087,
+    "crc32": "f77f6a08",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/pose_head.csv",
+    "bytes": 379646,
+    "crc32": "9109a849",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/pose_headcam.csv",
+    "bytes": 393408,
+    "crc32": "ed47390d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/pose_left_hand.csv",
+    "bytes": 5106701,
+    "crc32": "67e009d1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/pose_right_eye_cam.csv",
+    "bytes": 393517,
+    "crc32": "fd9b7ce4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/pose_right_hand.csv",
+    "bytes": 5100875,
+    "crc32": "b068c6d6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 433884,
+    "crc32": "edef1d3f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 486139,
+    "crc32": "82c7e73b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 435521,
+    "crc32": "4fb95517",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 487843,
+    "crc32": "64f03d08",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 610531,
+    "crc32": "cc1a819f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 612235,
+    "crc32": "1ce9613d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/head_left.mp4",
+    "bytes": 38052031,
+    "crc32": "80439e24",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/head_left_frames.csv",
+    "bytes": 290006,
+    "crc32": "f7a381a2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/head_right.mp4",
+    "bytes": 38082272,
+    "crc32": "dd2c4c9a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/head_right_frames.csv",
+    "bytes": 291710,
+    "crc32": "e6814f66",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/left_wrist.mp4",
+    "bytes": 50708185,
+    "crc32": "26bcc504",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/left_wrist_frames.csv",
+    "bytes": 291704,
+    "crc32": "68fbc733",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/right_wrist.mp4",
+    "bytes": 47390225,
+    "crc32": "1e631c00",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/347600c2-2623-4180-aff6-538097e87ab7/videos/right_wrist_frames.csv",
+    "bytes": 293408,
+    "crc32": "29f3a5ed",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/session_metadata.csv",
+    "bytes": 3022,
+    "crc32": "2bc36b6e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 140950,
+    "crc32": "9eb93386",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/annotation_semantic_segments.csv",
+    "bytes": 895,
+    "crc32": "dfd3deef",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/pose_head.csv",
+    "bytes": 335705,
+    "crc32": "ce033e54",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/pose_headcam.csv",
+    "bytes": 341570,
+    "crc32": "dbe1c278",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/pose_left_hand.csv",
+    "bytes": 4533238,
+    "crc32": "f1cc1270",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/pose_right_eye_cam.csv",
+    "bytes": 341525,
+    "crc32": "805a331e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/pose_right_hand.csv",
+    "bytes": 4545800,
+    "crc32": "232feef5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 371420,
+    "crc32": "11dba372",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 456480,
+    "crc32": "3d5acd1e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 372818,
+    "crc32": "f0af66c5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 421911,
+    "crc32": "a09950f8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 527121,
+    "crc32": "ab44086a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 528624,
+    "crc32": "5f8688e8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/head_left.mp4",
+    "bytes": 30181482,
+    "crc32": "13db112a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/head_left_frames.csv",
+    "bytes": 253271,
+    "crc32": "304f7f57",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/head_right.mp4",
+    "bytes": 29990723,
+    "crc32": "93ca5b73",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/head_right_frames.csv",
+    "bytes": 254772,
+    "crc32": "8936b605",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/left_wrist.mp4",
+    "bytes": 31325646,
+    "crc32": "4a9ad66f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/left_wrist_frames.csv",
+    "bytes": 254784,
+    "crc32": "70bddad9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/right_wrist.mp4",
+    "bytes": 39959707,
+    "crc32": "77b7f9ee",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/3a3e6211-f2ef-44e0-aee9-bc98b8754234/videos/right_wrist_frames.csv",
+    "bytes": 256305,
+    "crc32": "9b89a8cc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/session_metadata.csv",
+    "bytes": 3104,
+    "crc32": "230a7e30",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 115671,
+    "crc32": "f09d72f9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/annotation_semantic_segments.csv",
+    "bytes": 1030,
+    "crc32": "051e03c6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/pose_head.csv",
+    "bytes": 261219,
+    "crc32": "4c2e5171",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/pose_headcam.csv",
+    "bytes": 264609,
+    "crc32": "84d26da8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/pose_left_hand.csv",
+    "bytes": 3452094,
+    "crc32": "b86a8d23",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/pose_right_eye_cam.csv",
+    "bytes": 264257,
+    "crc32": "743411e7",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/pose_right_hand.csv",
+    "bytes": 3418718,
+    "crc32": "573eb509",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 292253,
+    "crc32": "fcc3a23b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 331255,
+    "crc32": "a7c0edd3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 292973,
+    "crc32": "95378fd8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 332405,
+    "crc32": "54e7d1a6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 415205,
+    "crc32": "ec990127",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 416355,
+    "crc32": "ddd516c6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/head_left.mp4",
+    "bytes": 25655778,
+    "crc32": "a7326dc5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/head_left_frames.csv",
+    "bytes": 198832,
+    "crc32": "aa60eed4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/head_right.mp4",
+    "bytes": 26228967,
+    "crc32": "dee72d13",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/head_right_frames.csv",
+    "bytes": 199982,
+    "crc32": "102160c8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/left_wrist.mp4",
+    "bytes": 33125878,
+    "crc32": "944553fb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/left_wrist_frames.csv",
+    "bytes": 199982,
+    "crc32": "e09f80d1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/right_wrist.mp4",
+    "bytes": 32958243,
+    "crc32": "a4078bf6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/478f3e70-4066-408b-93cf-831625320004/videos/right_wrist_frames.csv",
+    "bytes": 201132,
+    "crc32": "f7695fc2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/session_metadata.csv",
+    "bytes": 2979,
+    "crc32": "bf2f17fd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 95014,
+    "crc32": "77ca3c87",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/annotation_semantic_segments.csv",
+    "bytes": 1103,
+    "crc32": "7bbf7edb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/pose_head.csv",
+    "bytes": 222450,
+    "crc32": "447a6e24",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/pose_headcam.csv",
+    "bytes": 228126,
+    "crc32": "22719244",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/pose_left_hand.csv",
+    "bytes": 3009509,
+    "crc32": "0222b225",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/pose_right_eye_cam.csv",
+    "bytes": 228033,
+    "crc32": "65ec70f3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/pose_right_hand.csv",
+    "bytes": 2983531,
+    "crc32": "b3904fc2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 252419,
+    "crc32": "0be3c6e2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 286053,
+    "crc32": "73daaea4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 253264,
+    "crc32": "71f2c974",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 287057,
+    "crc32": "6dab11a3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 359345,
+    "crc32": "ac558cfd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 358341,
+    "crc32": "ad0a9145",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/head_left.mp4",
+    "bytes": 24582949,
+    "crc32": "92328e4c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/head_left_frames.csv",
+    "bytes": 170420,
+    "crc32": "01f1fb99",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/head_right.mp4",
+    "bytes": 24338427,
+    "crc32": "bfc4a228",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/head_right_frames.csv",
+    "bytes": 171424,
+    "crc32": "8380d591",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/left_wrist.mp4",
+    "bytes": 28799461,
+    "crc32": "6535df30",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/left_wrist_frames.csv",
+    "bytes": 171424,
+    "crc32": "a6d76aaa",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/right_wrist.mp4",
+    "bytes": 29303174,
+    "crc32": "df52b66b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/7d112e74-5837-42af-93e9-8321fbd1237e/videos/right_wrist_frames.csv",
+    "bytes": 172428,
+    "crc32": "6394321e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/session_metadata.csv",
+    "bytes": 3068,
+    "crc32": "0713fdb0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 158288,
+    "crc32": "d06a8f57",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/annotation_semantic_segments.csv",
+    "bytes": 782,
+    "crc32": "23808004",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/pose_head.csv",
+    "bytes": 367515,
+    "crc32": "3699a9fd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/pose_headcam.csv",
+    "bytes": 375690,
+    "crc32": "17223f39",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/pose_left_hand.csv",
+    "bytes": 4975504,
+    "crc32": "764dd439",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/pose_right_eye_cam.csv",
+    "bytes": 376391,
+    "crc32": "e9edf914",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/pose_right_hand.csv",
+    "bytes": 4939058,
+    "crc32": "d8dde2da",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 414840,
+    "crc32": "2903a371",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 468089,
+    "crc32": "b23400ea",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 417170,
+    "crc32": "ed17e214",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 463139,
+    "crc32": "314e502d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 585239,
+    "crc32": "5f228091",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 590189,
+    "crc32": "b37781a6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/head_left.mp4",
+    "bytes": 49587525,
+    "crc32": "fb032c42",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/head_left_frames.csv",
+    "bytes": 278181,
+    "crc32": "6169a92c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/head_right.mp4",
+    "bytes": 50435855,
+    "crc32": "d237b21d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/head_right_frames.csv",
+    "bytes": 279836,
+    "crc32": "c933bbb6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/left_wrist.mp4",
+    "bytes": 57060372,
+    "crc32": "503fe806",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/left_wrist_frames.csv",
+    "bytes": 279821,
+    "crc32": "50ab2228",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/right_wrist.mp4",
+    "bytes": 61673697,
+    "crc32": "346ecc67",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/83cee2e9-2153-4ac1-a042-f5500cecbb3f/videos/right_wrist_frames.csv",
+    "bytes": 281460,
+    "crc32": "e508f90b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/session_metadata.csv",
+    "bytes": 3022,
+    "crc32": "547d4bad",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 135023,
+    "crc32": "6be1229d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/annotation_semantic_segments.csv",
+    "bytes": 887,
+    "crc32": "05914f63",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/pose_head.csv",
+    "bytes": 312801,
+    "crc32": "c3b34580",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/pose_headcam.csv",
+    "bytes": 318539,
+    "crc32": "ed9d7593",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/pose_left_hand.csv",
+    "bytes": 4150522,
+    "crc32": "9788337b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/pose_right_eye_cam.csv",
+    "bytes": 318502,
+    "crc32": "84af0878",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/pose_right_hand.csv",
+    "bytes": 4161050,
+    "crc32": "9efa80fb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 351283,
+    "crc32": "c072a540",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 428968,
+    "crc32": "1690fff3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 352629,
+    "crc32": "e64b5713",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 397366,
+    "crc32": "f889af15",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 493546,
+    "crc32": "b5efeefc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 494920,
+    "crc32": "2aa4ee32",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/head_left.mp4",
+    "bytes": 28089718,
+    "crc32": "85cc5f5d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/head_left_frames.csv",
+    "bytes": 237803,
+    "crc32": "6403737b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/head_right.mp4",
+    "bytes": 28112796,
+    "crc32": "7d40b78b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/head_right_frames.csv",
+    "bytes": 239170,
+    "crc32": "0ce27a6f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/left_wrist.mp4",
+    "bytes": 30952057,
+    "crc32": "621eec7f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/left_wrist_frames.csv",
+    "bytes": 239183,
+    "crc32": "d1b39737",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/right_wrist.mp4",
+    "bytes": 36327841,
+    "crc32": "8918be95",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/a3a85c3e-79cd-4d76-a91c-a7405f4647c9/videos/right_wrist_frames.csv",
+    "bytes": 240565,
+    "crc32": "5d345152",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/session_metadata.csv",
+    "bytes": 2979,
+    "crc32": "f0aed7f0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 94114,
+    "crc32": "b1a4c416",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/annotation_semantic_segments.csv",
+    "bytes": 1135,
+    "crc32": "e9109fc6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/pose_head.csv",
+    "bytes": 220438,
+    "crc32": "7fe8f733",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/pose_headcam.csv",
+    "bytes": 225439,
+    "crc32": "c13cfd4e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/pose_left_hand.csv",
+    "bytes": 2988770,
+    "crc32": "6a7d0363",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/pose_right_eye_cam.csv",
+    "bytes": 225308,
+    "crc32": "cc86dd91",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/pose_right_hand.csv",
+    "bytes": 2956261,
+    "crc32": "45675b7f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 246627,
+    "crc32": "f1d387a3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 280525,
+    "crc32": "a973ba6f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 247402,
+    "crc32": "1a2fd163",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 281520,
+    "crc32": "98a63171",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 353160,
+    "crc32": "82762991",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 352165,
+    "crc32": "4917c7a0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/head_left.mp4",
+    "bytes": 23272822,
+    "crc32": "60c0cef8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/head_left_frames.csv",
+    "bytes": 168849,
+    "crc32": "8c638b63",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/head_right.mp4",
+    "bytes": 23114382,
+    "crc32": "b3632148",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/head_right_frames.csv",
+    "bytes": 169844,
+    "crc32": "331743f2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/left_wrist.mp4",
+    "bytes": 28170740,
+    "crc32": "125436c3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/left_wrist_frames.csv",
+    "bytes": 169844,
+    "crc32": "021bfb45",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/right_wrist.mp4",
+    "bytes": 27817766,
+    "crc32": "23116d86",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/c6b52545-fbce-479d-8393-17bb8c5d0311/videos/right_wrist_frames.csv",
+    "bytes": 170839,
+    "crc32": "4fe9c3fe",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/session_metadata.csv",
+    "bytes": 3033,
+    "crc32": "853d2b60",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 97868,
+    "crc32": "e55a9909",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/annotation_semantic_segments.csv",
+    "bytes": 2521,
+    "crc32": "cc79e699",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/pose_head.csv",
+    "bytes": 224480,
+    "crc32": "5183f575",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/pose_headcam.csv",
+    "bytes": 229015,
+    "crc32": "4c59ef6d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/pose_left_hand.csv",
+    "bytes": 3042432,
+    "crc32": "69b0c92d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/pose_right_eye_cam.csv",
+    "bytes": 229103,
+    "crc32": "8912adfc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/pose_right_hand.csv",
+    "bytes": 3045601,
+    "crc32": "2b1d6a34",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 253680,
+    "crc32": "3c8a1783",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 289555,
+    "crc32": "ffb66dd8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 254801,
+    "crc32": "945a6def",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 315105,
+    "crc32": "7732eead",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 362117,
+    "crc32": "04cca212",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 363139,
+    "crc32": "56925706",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/head_left.mp4",
+    "bytes": 30371406,
+    "crc32": "11c0cf10",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/head_left_frames.csv",
+    "bytes": 171853,
+    "crc32": "1b6b28d3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/head_right.mp4",
+    "bytes": 30757506,
+    "crc32": "ad13592f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/head_right_frames.csv",
+    "bytes": 172877,
+    "crc32": "0882ec6d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/left_wrist.mp4",
+    "bytes": 30815562,
+    "crc32": "3db6a58f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/left_wrist_frames.csv",
+    "bytes": 172874,
+    "crc32": "4de951f6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/right_wrist.mp4",
+    "bytes": 30840510,
+    "crc32": "bf4af16e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/cc9d0407-3b74-4f82-92dc-a25c06eaf044/videos/right_wrist_frames.csv",
+    "bytes": 173896,
+    "crc32": "4b5073bc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/session_metadata.csv",
+    "bytes": 3076,
+    "crc32": "3f430e61",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 143969,
+    "crc32": "d6412022",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/annotation_semantic_segments.csv",
+    "bytes": 3189,
+    "crc32": "571ab52a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/pose_head.csv",
+    "bytes": 332661,
+    "crc32": "c04d2233",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/pose_headcam.csv",
+    "bytes": 340465,
+    "crc32": "2834fe61",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/pose_left_hand.csv",
+    "bytes": 4471249,
+    "crc32": "19f1a1a1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/pose_right_eye_cam.csv",
+    "bytes": 341142,
+    "crc32": "56c88dc5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/pose_right_hand.csv",
+    "bytes": 4453127,
+    "crc32": "4011981a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 375922,
+    "crc32": "8ffc016b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 424106,
+    "crc32": "67cccf87",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 377991,
+    "crc32": "fd3ae53f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 419645,
+    "crc32": "183ac428",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 529683,
+    "crc32": "c2e7e3b3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 534144,
+    "crc32": "2755deab",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/head_left.mp4",
+    "bytes": 43017942,
+    "crc32": "ced3b1d0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/head_left_frames.csv",
+    "bytes": 252950,
+    "crc32": "bec986dc",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/head_right.mp4",
+    "bytes": 44150752,
+    "crc32": "ceaf699e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/head_right_frames.csv",
+    "bytes": 254445,
+    "crc32": "ce3fbb1d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/left_wrist.mp4",
+    "bytes": 48111338,
+    "crc32": "66eb7031",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/left_wrist_frames.csv",
+    "bytes": 254430,
+    "crc32": "0d573a3e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/right_wrist.mp4",
+    "bytes": 57495695,
+    "crc32": "eec018a2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/d58db8d6-2869-4d26-9217-9e0a0bfe4923/videos/right_wrist_frames.csv",
+    "bytes": 255905,
+    "crc32": "e5b955df",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/session_metadata.csv",
+    "bytes": 3007,
+    "crc32": "fa5db6f6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 143033,
+    "crc32": "76aede81",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/annotation_semantic_segments.csv",
+    "bytes": 2044,
+    "crc32": "6298e374",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/pose_head.csv",
+    "bytes": 327889,
+    "crc32": "766a5675",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/pose_headcam.csv",
+    "bytes": 334467,
+    "crc32": "966bb9b8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/pose_left_hand.csv",
+    "bytes": 4407003,
+    "crc32": "d91cf9e6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/pose_right_eye_cam.csv",
+    "bytes": 334444,
+    "crc32": "e7d2b28a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/pose_right_hand.csv",
+    "bytes": 4373772,
+    "crc32": "cb4e9f97",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 369890,
+    "crc32": "84fbd432",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 420331,
+    "crc32": "a18bdb97",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 371240,
+    "crc32": "c1d75033",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 457381,
+    "crc32": "0706312f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 528517,
+    "crc32": "ba25cfb8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 529999,
+    "crc32": "1db3f6c8",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/head_left.mp4",
+    "bytes": 31525287,
+    "crc32": "73d4d0ba",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/head_left_frames.csv",
+    "bytes": 249728,
+    "crc32": "bcd23b03",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/head_right.mp4",
+    "bytes": 32209790,
+    "crc32": "b35dc5cf",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/head_right_frames.csv",
+    "bytes": 251210,
+    "crc32": "6a74789c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/left_wrist.mp4",
+    "bytes": 42968400,
+    "crc32": "be0283bd",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/left_wrist_frames.csv",
+    "bytes": 251187,
+    "crc32": "c2f8f3f3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/right_wrist.mp4",
+    "bytes": 45152646,
+    "crc32": "2054dbe2",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/e1b42dfc-841c-400e-9beb-10bd19f17a22/videos/right_wrist_frames.csv",
+    "bytes": 252669,
+    "crc32": "e3b181ae",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/session_metadata.csv",
+    "bytes": 3015,
+    "crc32": "9e50cc1e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 143750,
+    "crc32": "6ee5fa11",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/annotation_semantic_segments.csv",
+    "bytes": 1552,
+    "crc32": "62180954",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/pose_head.csv",
+    "bytes": 325702,
+    "crc32": "cc07d0ba",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/pose_headcam.csv",
+    "bytes": 331857,
+    "crc32": "834db84b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/pose_left_hand.csv",
+    "bytes": 4291587,
+    "crc32": "864e33d9",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/pose_right_eye_cam.csv",
+    "bytes": 331841,
+    "crc32": "c90ffaae",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/pose_right_hand.csv",
+    "bytes": 4257001,
+    "crc32": "0e3baad6",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 366233,
+    "crc32": "db467cf3",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 415644,
+    "crc32": "f1833f86",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 367576,
+    "crc32": "a265221d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 451694,
+    "crc32": "f40866ea",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 520910,
+    "crc32": "80f67b5d",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 522352,
+    "crc32": "330f98a4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/head_left.mp4",
+    "bytes": 29851372,
+    "crc32": "cd648d18",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/head_left_frames.csv",
+    "bytes": 249641,
+    "crc32": "0a3bd154",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/head_right.mp4",
+    "bytes": 30548109,
+    "crc32": "494c6426",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/head_right_frames.csv",
+    "bytes": 251083,
+    "crc32": "51b4ee7c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/left_wrist.mp4",
+    "bytes": 41035540,
+    "crc32": "0e5aef80",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/left_wrist_frames.csv",
+    "bytes": 251069,
+    "crc32": "cfbfc453",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/right_wrist.mp4",
+    "bytes": 43064456,
+    "crc32": "b30857a0",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/efac6caf-deab-461b-b839-96423abff9b9/videos/right_wrist_frames.csv",
+    "bytes": 252511,
+    "crc32": "cce02cb4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/session_metadata.csv",
+    "bytes": 2995,
+    "crc32": "0c303fc1",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/annotation_bad_frame_pose_hand.csv",
+    "bytes": 17471,
+    "crc32": "319d3e99",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/annotation_semantic_segments.csv",
+    "bytes": 1304,
+    "crc32": "d9db9b8c",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/pose_head.csv",
+    "bytes": 42527,
+    "crc32": "3fac10e5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/pose_headcam.csv",
+    "bytes": 43449,
+    "crc32": "79775803",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/pose_left_hand.csv",
+    "bytes": 578522,
+    "crc32": "d3504892",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/pose_right_eye_cam.csv",
+    "bytes": 43559,
+    "crc32": "1ba2a072",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/pose_right_hand.csv",
+    "bytes": 579268,
+    "crc32": "33183284",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/sensor_camera_head_left_extrinsic.csv",
+    "bytes": 48185,
+    "crc32": "2fd5b8fb",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/sensor_camera_head_left_intrinsic.csv",
+    "bytes": 58414,
+    "crc32": "7e8c7553",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/sensor_camera_head_right_extrinsic.csv",
+    "bytes": 48500,
+    "crc32": "fff8359a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/sensor_camera_head_right_intrinsic.csv",
+    "bytes": 54044,
+    "crc32": "f183a3f5",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/sensor_camera_left_wrist_intrinsic.csv",
+    "bytes": 67724,
+    "crc32": "0a15e545",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/tables/sensor_camera_right_wrist_intrinsic.csv",
+    "bytes": 67914,
+    "crc32": "3bd50d09",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/head_left.mp4",
+    "bytes": 4161724,
+    "crc32": "c5d3d62f",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/head_left_frames.csv",
+    "bytes": 31835,
+    "crc32": "31f9c60a",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/head_right.mp4",
+    "bytes": 4175045,
+    "crc32": "3482e993",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/head_right_frames.csv",
+    "bytes": 32025,
+    "crc32": "c2e913d4",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/left_wrist.mp4",
+    "bytes": 5366498,
+    "crc32": "410f3a1b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/left_wrist_frames.csv",
+    "bytes": 32021,
+    "crc32": "896a538b",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/right_wrist.mp4",
+    "bytes": 6022295,
+    "crc32": "def9e56e",
+    "encrypted": false
+  },
+  {
+    "path": "EgoPro/fdbb7805-04f7-46c0-ae1e-1b454accd7a8/videos/right_wrist_frames.csv",
+    "bytes": 32211,
+    "crc32": "098f0f13",
+    "encrypted": false
+  }
+]

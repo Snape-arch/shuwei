@@ -1,0 +1,254 @@
+{
+  "rules": {
+    "Damped6_Student4_cal": {
+      "0.2": {
+        "q90": 6.815458604100043,
+        "q95": 10.562358012089456,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 5.5782008161693835,
+            "q95": 9.118307475955584,
+            "windows": 945
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 6.815458604100043,
+            "q95": 10.562358012089456,
+            "windows": 409
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 4.397577450327102,
+            "q95": 7.02950579073567,
+            "windows": 1718
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 2.4088355147756735,
+            "q95": 3.5138163581916246,
+            "windows": 1308
+          }
+        ]
+      },
+      "0.5": {
+        "q90": 9.697716614549181,
+        "q95": 13.439186922097756,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 6.338411780040571,
+            "q95": 9.086971151140808,
+            "windows": 934
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 9.697716614549181,
+            "q95": 13.439186922097756,
+            "windows": 400
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 5.665679101521356,
+            "q95": 9.763998922034446,
+            "windows": 1705
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 2.63660553253079,
+            "q95": 3.7153294877669336,
+            "windows": 1306
+          }
+        ]
+      },
+      "1.0": {
+        "q90": 11.219986628032487,
+        "q95": 15.399596316492294,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 8.549858090539244,
+            "q95": 12.465906993837551,
+            "windows": 929
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 11.219986628032487,
+            "q95": 14.156758298677264,
+            "windows": 377
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 8.62550198559481,
+            "q95": 15.399596316492294,
+            "windows": 1710
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 2.7906620338936503,
+            "q95": 3.976491273709283,
+            "windows": 1300
+          }
+        ]
+      },
+      "2.0": {
+        "q90": 10.955926702828236,
+        "q95": 27.43529211022169,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 10.955926702828236,
+            "q95": 13.553635967043316,
+            "windows": 909
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 6.6685005680145935,
+            "q95": 9.05316702960816,
+            "windows": 337
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 10.55891289958689,
+            "q95": 27.43529211022169,
+            "windows": 1700
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 2.1930899487875815,
+            "q95": 2.6685432163085867,
+            "windows": 1290
+          }
+        ]
+      }
+    },
+    "Conditional_cal": {
+      "0.2": {
+        "q90": 15.449422704004364,
+        "q95": 25.234932819356967,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 13.948851722820372,
+            "q95": 21.65392784451771,
+            "windows": 945
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 15.449422704004364,
+            "q95": 25.234932819356967,
+            "windows": 409
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 7.675623076665607,
+            "q95": 13.473131055005972,
+            "windows": 1718
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 5.477605921612665,
+            "q95": 7.682030700736485,
+            "windows": 1308
+          }
+        ]
+      },
+      "0.5": {
+        "q90": 31.024163668025878,
+        "q95": 38.24865945385592,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 14.370583162254986,
+            "q95": 23.174124210870943,
+            "windows": 934
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 31.024163668025878,
+            "q95": 38.24865945385592,
+            "windows": 400
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 9.722731459232786,
+            "q95": 15.026241941423638,
+            "windows": 1705
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 6.809370577946678,
+            "q95": 9.760567008676677,
+            "windows": 1306
+          }
+        ]
+      },
+      "1.0": {
+        "q90": 52.778746338391336,
+        "q95": 87.4232189708311,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 24.00293863740668,
+            "q95": 43.28323195897628,
+            "windows": 929
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 52.778746338391336,
+            "q95": 87.4232189708311,
+            "windows": 377
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 13.641531585489284,
+            "q95": 22.778065557090585,
+            "windows": 1710
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 8.247758739267354,
+            "q95": 13.344144508567648,
+            "windows": 1300
+          }
+        ]
+      },
+      "2.0": {
+        "q90": 42.24835149842585,
+        "q95": 66.04631362565799,
+        "calibration_environment_quantiles": [
+          {
+            "environment_id": "home_x_apartment_0701",
+            "q90": 40.02462095571765,
+            "q95": 66.04631362565799,
+            "windows": 909
+          },
+          {
+            "environment_id": "retail_x_supermarket_0037",
+            "q90": 42.24835149842585,
+            "q95": 64.00801209423165,
+            "windows": 337
+          },
+          {
+            "environment_id": "retail_x_supermarket_0059",
+            "q90": 21.28185667544107,
+            "q95": 36.91099960176894,
+            "windows": 1700
+          },
+          {
+            "environment_id": "retail_x_supermarket_0124",
+            "q90": 7.716573840237453,
+            "q95": 12.112847658080792,
+            "windows": 1290
+          }
+        ]
+      }
+    }
+  },
+  "mean_and_density_unchanged": true,
+  "rule_fitted_only_on_calibration": true,
+  "posthoc_motivated_by_coverage_failures": true,
+  "replaces_original_frozen_selection": false,
+  "independent_confirmation": false,
+  "coverage_guarantee": false
+}

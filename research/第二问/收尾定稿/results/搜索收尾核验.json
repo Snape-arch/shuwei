@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "scope": "training-only search closure; no held-out retuning",
+  "archived_calls": 108,
+  "archived_unique_parameters": 60,
+  "runs": 9,
+  "shared_initial_points": 4,
+  "replay_max_error": 4.440892098500626e-16,
+  "BO_median_gain_percent": 0.09686776466487634,
+  "dense_grid_points": 55,
+  "dense_grid_best": {
+    "rho": 0.9,
+    "kappa": 0.0,
+    "horizon": 1.0,
+    "mse": 2.131742855134955,
+    "fold_0": 2.3392381047603985,
+    "fold_1": 2.2383870790336178,
+    "fold_2": 1.8176033816108468
+  },
+  "frozen_parameters": {
+    "rho": 0.6703606,
+    "kappa": 0.5123823,
+    "horizon": 0.9083682
+  },
+  "frozen_cv_mse": 2.147375642890401,
+  "full_horizon_cv_mse": 2.147375642890401,
+  "frozen_gap_to_grid_best_percent": 0.7333336531556878,
+  "frozen_within_one_percent": true,
+  "horizon_diagnostic_points": 11,
+  "frozen_and_full_horizon_equal": true,
+  "training_environments": 12,
+  "held_out_used": false,
+  "protected_files": {
+    "第二问\\完成研究\\实验协议_v2.json": "57c1952d370897806b47d26ec2d5a47ff25e51fcd1b8b10e3851f2e1c6ce8d29",
+    "第二问\\完成研究\\资料\\资源切换候选_预验证补充.md": "b356fa0ce4a45fe3995dde407ffd1433f2bd8a49f54e2e5ff817ca10c4a10ce9",
+    "第二问\\完成研究\\scripts\\value_native.c": "65ddaecfcdb7dbf6eab5860ed73684504b14ca273d2cb60e1a74ea46d03a5fdf",
+    "第二问\\完成研究\\scripts\\value_common.py": "5a6cd233582b720f64c9d73ec2ae4975cfbe29cc934229bf0fec9e0d48c20d92",
+    "第二问\\完成研究\\results\\final_policy.json": "e7fd1980504bc39195b45c94886c4f8ecd67ce80f369b4e6ee019d9c008be509",
+    "第二问\\完成研究\\results\\final_value_model.json": "1b2c677eb64bcca90166821778e6b2a9e443129a5c3d999eb534e16fb7568fb1",
+    "第二问\\完成研究\\results\\mde_heads.json": "fe31e64f8778479c5ff49f5809ee1f359aa8c7cd9d5a5ae681764c402290aa2b",
+    "第二问\\完成研究\\results\\parameter_search.csv": "a54bfc765b7a4d0fd975bbe83e719b4c4713693130102fcec99bf52eb8736510",
+    "第二问\\完成研究\\results\\candidate_selection.json": "45656d9781dd963da5a4a5df0e305254d735fff6c44cdf5ea8fcdde85c59c43e",
+    "第二问\\完成研究\\results\\evaluation_summary.csv": "a99cbeb61540bb024c0d91dcdf8a574f0fc482b6cc6e5d7f0e9c904173a3bad5",
+    "第二问\\完成研究\\results\\final_audit.json": "95ac02a927c532f1f26efdc7ee47eea4c4398ce2dcb1fe3a5368e3776734ebdd"
+  },
+  "seconds": 61.861877600022126
+}

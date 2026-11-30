@@ -1,0 +1,15 @@
+{
+  "source_archive": "2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）赛题\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版.zip",
+  "original_files_sha256": {
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\demo.pdf": "4f2b8ae0cdb204d3ff0ff17f7396822ef90f2c058153163008c8d8175d7cdc08",
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\demo.tex": "8dcf4038f481901cc7e48ae47ab97eea55bc0c6aab8c8ce5bd17edf4f80f858d",
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\swmcmthesis.cfg": "4cfe8b505c776ed875d432e1a3ea6c5afcedbdf547e8446833b1fe21d4b782e2",
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\swmcmthesis.cls": "93f7a2e799d139739c628ac7b60bb01674ddb2f81d372d2c91aa64a0f91c278c",
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\figures\\cat.pdf": "3d7400e3afb59649fc9cad9d84f5327032d8b5fa49053b55c26a79417d79c692",
+    "论文写作准备\\LaTeX官方模板原始解包\\2026年第十二届数维杯全国大学生数学建模挑战赛（秋季赛）LaTeX模版\\figures\\gongzhonghao-n.jpg": "b92abeef83020c3d8e908306cd9a3b816f82436431e785b1efb9f4277c7e5472"
+  },
+  "class_and_cfg_unchanged": true,
+  "working_copy": "LaTeX中文工作稿",
+  "working_language": "Chinese draft; translate after team review",
+  "changes": "main.tex replaces demo examples; xeCJK preloaded before class CJKnumb; inherited global .otf extension reset before ctex/windows fonts; real Times New Roman restored at begin-document after newtxtext end-preamble setup; Chinese 12 pt; header height 20 pt; visible team placeholder 14 pt in narrow cover slot; one-level TOC without self-entry; physical page count kept. Official class/cfg unchanged."
+}

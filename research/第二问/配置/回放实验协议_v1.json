@@ -1,0 +1,22 @@
+{
+  "version": "q2-stageAB-v1", "seed": 20261121,
+  "status": "registered_before_q2_outcomes", "official_numeric_rule": false,
+  "primary": {"window_s": 1.0, "budget": 2, "latency_s": 0.1},
+  "sensitivity": [{"window_s":0.5,"budget":2,"latency_s":0.1},{"window_s":2.0,"budget":2,"latency_s":0.1},{"window_s":1.0,"budget":1,"latency_s":0.1},{"window_s":1.0,"budget":4,"latency_s":0.1},{"window_s":1.0,"budget":2,"latency_s":0.0},{"window_s":1.0,"budget":2,"latency_s":0.2}],
+  "clock": {"origin_stride_s":1.0,"warmup_s":0.5,"checkpoint_s":0.1,"snap":"first existing frame at or after nominal time","score_before_current_action":true,"origin_already_observed":true,"max_pending":1,"arrival":"capture + latency","use":"first checkpoint at or after arrival","charge":"on request even if too late"},
+  "cohorts": {"qualified":"all underlying frames from origin to last checkpoint qualified","natural_stress":"origin qualified, at least one underlying bad frame; score only qualified checkpoints","policy_receives_cohort_or_future_quality":false},
+  "predictor": "unchanged Q1 final P0 Damped6; fixed R; evaluation normalized coordinates; no physical unit assertion",
+  "loss": "mean squared Euclidean recorded-reference error; primary hard budget and zero extra request penalty",
+  "methods": ["none","uniform","raw_threshold","cal_threshold","greedy","cov_dp","risk_dp","quality_dp"],
+  "threshold_grid_training_rms_multipliers":[0.25,0.5,0.75,1,1.5,2,3],
+  "cost_training_mse_multipliers":[0,0.05,0.2,0.5],
+  "training": "Q1 twelve fitting environments, three environment-held-out folds; empirical risk heads use base predictions excluding their environments; outer-head training uses nested inner base bundles",
+  "risk_head":"nonnegative weighted least squares with fixed ridge; features 1,3V,A(age)^2*last_velocity_norm_squared,3V*last_bad; quality coefficient gated by >=50 qualified checkpoint rows after a bad return and >=3 environments",
+  "planner":"finite action-tree expected-moment approximation; Gaussian innovation second moments; no independent Student trajectory sampling; replan on packet arrival",
+  "selection":"threshold minimum training CV environment-macro MSE, within 1% prefer fewer requests; primary planning cost 0; compare all registered methods; do not claim optimal true process",
+  "calibration":"policy-specific replay path inflation fitted on reserved four training calibration environments after policy freezing; no finite-sample coverage guarantee",
+  "test":"freeze policy parameters before Q2 test; official validation/test already used in Q1, therefore not fresh independent confirmation",
+  "uncertainty":"environment-level paired summaries and bootstrap descriptive intervals; windows/frames not independent samples",
+  "claims":{"physical_safety":false,"guaranteed_95_percent":false,"global_POMDP_optimality":false},
+  "missing_official_attachment":"missing_observation_experiments.md absent; timing/budget values are local declared scenarios"
+}

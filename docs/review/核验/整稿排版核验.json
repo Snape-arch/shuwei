@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "main_pages_including_summary_toc_references": 25,
+  "total_pages": 36,
+  "appendix_pages": 11,
+  "no_undefined_citations": true,
+  "no_missing_characters": true,
+  "no_overfull_boxes": true,
+  "all_pages_rendered": true,
+  "sheets": [
+    "contact_1.png",
+    "contact_2.png",
+    "contact_3.png"
+  ],
+  "visual_review_pending": false,
+  "official_english_requirement": "Chinese integrated working manuscript as requested; English translation and real team ID remain separate submission steps",
+  "visual_review_passed": true,
+  "final_review_date": "2026-11-23",
+  "team": "SWBMCM2635565"
+}

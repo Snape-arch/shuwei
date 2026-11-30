@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "rows": 264366,
+  "primary_trace_rows": 147140,
+  "request_events": 156990,
+  "timing_budget_violations": 0,
+  "state_only_API_cases": 63,
+  "state_only_API_max_error": 0.0,
+  "seconds": 121.82823324203491,
+  "final_freeze_unchanged": true
+}
